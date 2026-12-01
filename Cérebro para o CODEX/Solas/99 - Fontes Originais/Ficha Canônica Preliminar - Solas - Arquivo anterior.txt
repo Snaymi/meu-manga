@@ -1,0 +1,791 @@
+# SOLAS — A GUERREIRA DAS CHAMAS
+## MEU MANGÁ 2.0 | Ficha canônica preliminar
+
+**Referências visuais fornecidas:**
+- `Solas.png` — aparência habitual.
+- `Solas FERVENDO.png` — estado de superaquecimento.
+- `Solas - Fire zone.png` — referência citada nos roteiros do capítulo 14, ainda não apresentada nesta revisão.
+
+**Abrangência:** acontecimentos conhecidos até o capítulo 35.
+
+**Estado:** aparência, personalidade e habilidades demonstradas estabelecidas. Origem e limites de seus poderes ainda precisam de complementação.
+
+---
+
+## 1. IDENTIDADE
+
+| Informação | Descrição |
+|---|---|
+| Nome utilizado nos capítulos | Solas |
+| Nome na arte | Sola |
+| Idade | 20 anos |
+| Raça | Ainda não confirmada |
+| Origem | Desconhecida |
+| Classe | Guerreira de combate mágico |
+| Especialidade | Combate corpo a corpo e magia de fogo |
+| Elemento | Fogo e calor |
+| Armas | Manoplas rúnicas |
+| Acessório | Pingente de cristal alaranjado |
+| Afiliação | Independente; integra um grupo de aventureiros |
+| Companheiros | Samantha, Mushua e Uhaho |
+| Motivação conhecida | Encontrar adversários poderosos e continuar evoluindo |
+
+Solas é uma combatente extraordinariamente forte que utiliza magia de fogo combinada com ataques físicos.
+
+Sua personalidade é marcada pela empolgação diante de inimigos perigosos.
+
+Quanto mais difícil o confronto, mais interessada ela parece ficar.
+
+A própria arte resume sua filosofia:
+
+**"Quanto mais forte você for... mais divertido fica."**
+
+Ela não participa das aventuras apenas para conquistar recompensas ou reconhecimento.
+
+O combate em si representa uma grande fonte de prazer e realização pessoal.
+
+---
+
+## 2. APARÊNCIA FÍSICA
+
+A aparência habitual de Solas é estabelecida pela referência `Solas.png`.
+
+### Cabelos
+
+Solas possui cabelos longos, volumosos e extremamente bagunçados, em tons alaranjados e avermelhados.
+
+Parte dos cabelos fica presa no alto da cabeça, enquanto numerosas mechas permanecem soltas.
+
+Durante o combate, seus cabelos frequentemente se movimentam com a intensidade dos golpes e das chamas.
+
+### Olhos
+
+Seus olhos possuem tonalidade âmbar-alaranjada.
+
+Seu olhar é especialmente expressivo durante batalhas.
+
+Pode demonstrar entusiasmo, provocação, alegria, irritação ou concentração.
+
+### Vestimentas
+
+Solas utiliza um traje de combatente composto por peças escuras e claras, incluindo:
+
+- Colete e top escuros.
+- Jaqueta longa, aberta, com partes brancas e vermelhas.
+- Shorts escuros com cintos e correias.
+- Luvas e manoplas de combate.
+- Proteções nas pernas.
+- Botas reforçadas.
+- Detalhes metálicos e ornamentações.
+- Pingente com cristal alaranjado.
+
+O traje permite grande liberdade de movimento durante os confrontos.
+
+### Expressões
+
+Solas possui expressões bastante variadas.
+
+A referência visual destaca quatro:
+
+**Desafiadora:** quando encontra alguém que considera forte.
+
+**Insana:** expressão exageradamente empolgada durante combates.
+
+**Confiante:** quando acredita conseguir superar um desafio.
+
+**Irritada:** quando algo a incomoda ou atrapalha.
+
+A expressão de entusiasmo extremo não significa que Solas tenha perdido permanentemente a razão ou seja incapaz de reconhecer seus companheiros.
+
+---
+
+## 3. PERSONALIDADE
+
+Solas é extremamente competitiva, impulsiva, provocadora e apaixonada por combates.
+
+### Busca por adversários fortes
+
+Essa é sua característica mais marcante.
+
+Solas procura constantemente pessoas ou criaturas que possam oferecer desafios interessantes.
+
+Não se satisfaz facilmente com adversários fracos.
+
+Sua reação diante de alguém poderoso costuma ser de entusiasmo.
+
+### Impulsividade
+
+Solas frequentemente age movida pela empolgação.
+
+Pode iniciar confrontos, desafiar adversários ou insistir em continuar lutando mesmo quando outras pessoas consideram a situação perigosa.
+
+Isso aparece claramente no treinamento contra Samantha.
+
+### Provocações
+
+Solas gosta de provocar seus oponentes.
+
+Suas provocações podem incluir sorrisos, risadas e comentários sobre a força do inimigo.
+
+Entretanto, seu entusiasmo é genuíno.
+
+Ela realmente aprecia encontrar adversários capazes de enfrentá-la.
+
+### Respeito pela força
+
+Solas respeita pessoas poderosas.
+
+Sua admiração pode surgir imediatamente quando presencia alguém demonstrando habilidades extraordinárias.
+
+Sua preferência por adversários fortes não deve ser confundida automaticamente com crueldade contra pessoas indefesas.
+
+### Bom humor
+
+Solas também é uma personagem divertida.
+
+Costuma rir, sorrir e fazer comentários espontâneos.
+
+Durante o capítulo 30, depois de uma batalha extremamente perigosa, demonstrou satisfação e perguntou se os outros também haviam se divertido.
+
+### Competitividade
+
+Mesmo em treinamentos amistosos, Solas pode se empolgar excessivamente.
+
+No confronto contra Samantha, as duas chegaram ao ponto de precisar ser interrompidas.
+
+Ainda assim, Solas queria continuar.
+
+---
+
+## 4. VIDA COMO AVENTUREIRA
+
+Solas é apresentada na arte como uma combatente independente.
+
+Entretanto, ela também integra o grupo formado por Samantha, Mushua e Uhaho.
+
+Essas condições não precisam ser contraditórias.
+
+Ela pode manter uma personalidade independente enquanto participa de uma equipe de aventureiros.
+
+### Origem do grupo
+
+Os quatro se aproximaram durante uma missão.
+
+Depois dessa experiência, tornaram-se companheiros de aventura.
+
+Ainda não sabemos os acontecimentos específicos dessa missão.
+
+### Samantha
+
+Samantha é uma ladina experiente que utiliza Furtividade e acumulação de dano.
+
+As duas possuem uma relação de amizade e competitividade.
+
+### Mushua
+
+Mushua utiliza magia de gelo.
+
+Já precisou intervir para impedir que Solas e Samantha continuassem um treinamento perigoso.
+
+### Uhaho
+
+Uhaho possui magia relacionada à abertura de portais.
+
+Também participou da interrupção do treinamento.
+
+Durante o Labirinto de Classificação, ajudou a equipe utilizando portais para procurar o centro da prova.
+
+---
+
+## 5. ESTILO DE COMBATE
+
+Solas é especializada em combate corpo a corpo.
+
+Utiliza principalmente:
+
+- Força física extraordinária.
+- Socos e chutes.
+- Manoplas rúnicas.
+- Magia de fogo.
+- Explosões flamejantes.
+- Movimentação agressiva.
+- Controle de calor.
+
+Seu estilo favorece aproximação direta e ataques intensos.
+
+Ela não depende de uma espada ou de armas de longo alcance para enfrentar adversários perigosos.
+
+### Força física
+
+Solas já demonstrou força suficiente para enfrentar criaturas monstruosas e adversários de grande resistência.
+
+Sua força não vem exclusivamente das chamas.
+
+Mesmo sem utilizar uma grande explosão, continua sendo extremamente perigosa fisicamente.
+
+### Resistência
+
+Solas possui resistência física extraordinária.
+
+Consegue suportar impactos e continuar lutando.
+
+Entretanto, não é invulnerável.
+
+Já sofreu ferimentos, foi arremessada contra o chão e chegou a ser temporariamente incapacitada por veneno.
+
+---
+
+## 6. MANOPLAS RÚNICAS
+
+As manoplas são suas principais armas.
+
+Possuem estrutura reforçada e detalhes rúnicos relacionados à sua magia.
+
+A referência visual destaca sua capacidade de:
+
+**Conduzir e amplificar a magia de Solas.**
+
+Elas permitem concentrar poder nos punhos e executar ataques flamejantes.
+
+### Aplicações conhecidas
+
+Solas utiliza as manoplas para:
+
+- Aplicar socos poderosos.
+- Concentrar chamas.
+- Produzir ataques explosivos.
+- Enfrentar ataques físicos.
+- Conduzir sua magia durante combates próximos.
+
+### Limitações ainda não estabelecidas
+
+Não sabemos a origem das manoplas, quem as criou ou quais são seus limites de amplificação.
+
+Também não foi definido se Solas consegue executar todas as mesmas técnicas com a mesma intensidade sem utilizá-las.
+
+---
+
+## 7. HABILIDADES DE FOGO
+
+A referência oficial apresenta quatro aplicações principais.
+
+### 7.1. Explosão Flamejante
+
+Técnica de combate que combina golpes físicos com fogo concentrado.
+
+Solas pode utilizar chamas para ampliar a intensidade de seus ataques próximos.
+
+### 7.2. Passo em Chamas
+
+Aplicação de movimentação rápida e agressiva.
+
+A habilidade é associada à utilização do fogo em deslocamentos durante o combate.
+
+Seu alcance, custo e velocidade máxima ainda não foram definidos.
+
+### 7.3. Quebra de Guarda
+
+Aplicação baseada em impactos extremamente poderosos.
+
+Solas utiliza ataques brutos para tentar destruir defesas e abrir oportunidades ofensivas.
+
+Não significa que consiga quebrar automaticamente qualquer proteção.
+
+### 7.4. Domínio Térmico
+
+Solas consegue utilizar calor de maneira extraordinária.
+
+A arte descreve essa capacidade como o aumento da temperatura do ambiente.
+
+A intensidade máxima, área de influência e custo ainda precisam de definição.
+
+---
+
+## 8. FIRE ZONE — CAPÍTULO 14
+
+Os roteiros do capítulo 14 registram uma técnica chamada:
+
+**FIRE ZONE**
+
+Essa manifestação é importante porque demonstra um tipo de controle muito diferente das explosões espalhadas pelo ambiente.
+
+### Contexto
+
+Durante o confronto contra o Portador da Máscara, Solas enfrentava uma criatura gigantesca.
+
+O inimigo entrou em um estado de colapso, aumentando de tamanho enquanto seu próprio corpo começava a se destruir.
+
+O Portador tentou esmagar Solas utilizando um pé colossal.
+
+Ela conseguiu resistir ao impacto.
+
+### Concentração
+
+Depois de suportar a pressão, Solas começou a concentrar as chamas espalhadas pelo cenário.
+
+O fogo foi atraído para seu corpo.
+
+As chamas deixaram de se espalhar descontroladamente pelo ambiente.
+
+### Aparência da Fire Zone
+
+Durante essa manifestação, o fogo fica extremamente concentrado.
+
+Uma linha flamejante acompanha a silhueta de Solas:
+
+- Cabelos.
+- Ombros.
+- Braços.
+- Manoplas.
+- Tronco.
+- Pernas.
+- Botas.
+
+Não há necessidade de uma enorme aura flamejante se expandindo em todas as direções.
+
+A característica visual é a concentração do poder.
+
+### Aplicação no combate
+
+Depois da concentração, Solas utilizou sua força e energia flamejante para atravessar de baixo para cima a estrutura monstruosa que tentava esmagá-la.
+
+A técnica demonstra que Solas não depende exclusivamente de ataques descontrolados.
+
+Ela também consegue concentrar deliberadamente seu poder.
+
+### Informações desconhecidas
+
+Não foram definidos completamente:
+
+- Duração máxima da Fire Zone.
+- Custo de energia.
+- Condições necessárias para ativá-la.
+- Possibilidade de utilizá-la continuamente.
+- Limite de concentração das chamas.
+
+**Importante:** a Fire Zone não deve ser confundida automaticamente com o superaquecimento espontâneo do capítulo 30.
+
+---
+
+## 9. SOLAS CONTRA O PORTADOR DA MÁSCARA — CAPÍTULO 14
+
+Durante os acontecimentos do capítulo 14, Solas enfrentou o Portador da Máscara em uma região montanhosa.
+
+Enquanto ela lutava contra o Portador, Samantha, Mushua e Uhaho enfrentavam Morvak em outra parte da montanha.
+
+### Confronto de força bruta
+
+O Portador possuía força e tamanho extraordinários.
+
+Solas conseguiu enfrentar a criatura diretamente.
+
+Em determinada sequência, os dois permaneceram presos em uma disputa de força.
+
+Solas utilizava as manoplas para segurar os membros do inimigo.
+
+### A empolgação
+
+Mesmo diante de uma criatura enorme, Solas demonstrou entusiasmo.
+
+Continuou sorrindo e pressionando o adversário.
+
+Durante a disputa, conseguiu empurrá-lo, abrindo sulcos e rachaduras na rocha.
+
+### Fire Zone
+
+Outro momento importante dessa batalha foi a concentração das chamas ao redor do corpo de Solas.
+
+A técnica permitiu enfrentar a pressão colossal do inimigo.
+
+### Estado da informação
+
+Os trechos examinados confirmam essas ações, mas não estabelecem com segurança o desfecho definitivo de toda a batalha.
+
+Não atribuir uma vitória final sem a confirmação do resultado.
+
+---
+
+## 10. SOLAS CONTRA SAMANTHA — CAPÍTULO 28
+
+Esse foi um dos treinamentos mais destrutivos registrados em Vaizel.
+
+O confronto aconteceu no campo de treinamento da Pousada Incandescente.
+
+### Início
+
+Solas e Samantha decidiram realizar uma luta amistosa.
+
+Solas utilizava manoplas rúnicas e fogo.
+
+Samantha utilizava velocidade, golpes físicos e sua habilidade de acumulação de dano.
+
+### Primeira fase
+
+Samantha conseguiu desviar de ataques e começar a acumular dano na adversária.
+
+Solas respondeu utilizando fogo para pressionar a ladina.
+
+### A adaga
+
+Durante a luta, Solas retirou a adaga de Samantha da disputa e a lançou sobre uma mesa.
+
+Samantha continuou lutando sem a arma.
+
+### Oito impactos
+
+Samantha acumulou oito impactos ofensivos.
+
+Mais tarde, conseguiu liberar esse dano no abdômen de Solas, provocando dor e hematomas.
+
+### O arremesso
+
+Solas também conseguiu agarrar a perna de Samantha.
+
+Ergueu a adversária e a arremessou violentamente contra o chão.
+
+O impacto produziu uma pequena cratera.
+
+### O confronto decisivo
+
+Solas preparou um ataque flamejante a curta distância.
+
+Samantha preparou um soco ascendente.
+
+Antes de os ataques finais se encontrarem, Mushua e Uhaho intervieram.
+
+Mushua bloqueou Samantha com uma barreira de gelo.
+
+Uhaho desviou o fogo de Solas com um portal.
+
+### Resultado
+
+**Não houve vencedora declarada.**
+
+O campo ficou danificado.
+
+Mesmo assim, as duas ainda queriam discutir quem teria vencido.
+
+Chegaram a considerar um segundo round.
+
+Posteriormente, fizeram um cumprimento de punhos e voltaram à pousada.
+
+O episódio demonstra que Solas consegue competir com Samantha e que ambas possuem uma relação de rivalidade amistosa.
+
+---
+
+## 11. INTERESSE EM ENFRENTAR SNAYMI
+
+Durante os acontecimentos em Vaizel, Solas conheceu melhor Snaymi.
+
+Ao observar o protagonista, demonstrou entusiasmo.
+
+Uma de suas falas foi:
+
+**"VOCÊ PARECE FORTE!!!"**
+
+Ela passou a demonstrar grande interesse em enfrentá-lo.
+
+Snaymi aceitou a possibilidade de um combate durante o torneio.
+
+Solas ficou extremamente feliz.
+
+Samantha precisou lembrá-la de que o confronto seria no torneio, não naquele momento.
+
+### Estado atual
+
+Não há confirmação, nos acontecimentos consultados até o capítulo 35, de que Solas e Snaymi já tenham realizado esse confronto prometido.
+
+A expectativa permanece como uma possibilidade narrativa.
+
+---
+
+## 12. SOLAS CONTRA ZIRO — CAPÍTULO 30
+
+Essa é uma das batalhas mais importantes para compreender a natureza física de Solas.
+
+### O encontro
+
+Durante o Labirinto de Classificação, Solas surgiu enfrentando Ziro, uma criatura monstruosa extremamente perigosa.
+
+Ziro possuía grande velocidade e capacidades venenosas.
+
+Solas decidiu enfrentá-lo sozinha.
+
+### A ajuda dos companheiros
+
+Uma horda de formigas gigantes também ameaçava a região.
+
+Snaymi e os outros aventureiros concordaram em enfrentar as formigas enquanto Solas continuava seu duelo.
+
+Assim, a luta contra Ziro permaneceu individual.
+
+### A resistência de Ziro
+
+Ziro era um adversário habilidoso.
+
+Conseguia esquivar de ataques, explorar aberturas e contra-atacar.
+
+Não deve ser representado como um inimigo incompetente.
+
+### Os dois ferimentos
+
+Durante o confronto, Solas sofreu exatamente dois pequenos ferimentos envenenados:
+
+**Primeiro:** arranhão na bochecha.
+
+**Segundo:** perfuração no tornozelo direito, provocada pela cauda de Ziro.
+
+Os ferimentos eram pequenos, mas o veneno era perigoso.
+
+### O efeito do veneno
+
+Solas começou a perder o controle dos músculos.
+
+Veias arroxeadas apareceram em seu corpo.
+
+Seus movimentos ficaram rígidos.
+
+Ela caiu de joelhos.
+
+Ziro acreditou que havia vencido.
+
+---
+
+## 13. O SUPERAQUECIMENTO — SOLAS FERVENDO
+
+**Referência visual: `Solas FERVENDO.png`**
+
+Essa manifestação ocorreu durante o combate contra Ziro.
+
+É diferente de uma técnica comum de fogo.
+
+### O que aconteceu
+
+Enquanto o veneno comprometia seus movimentos, o corpo de Solas começou a reagir espontaneamente.
+
+Sua temperatura corporal aumentou de maneira extraordinária.
+
+A pele ficou avermelhada.
+
+Vapor começou a subir de seu corpo.
+
+A região ao redor apresentou distorções térmicas.
+
+### Neutralização do veneno
+
+O superaquecimento neutralizou os efeitos do veneno de Ziro.
+
+Solas recuperou seus movimentos.
+
+Entretanto, os ferimentos não desapareceram automaticamente.
+
+### Controle
+
+**Não foi confirmado que Solas consiga ativar esse fenômeno voluntariamente.**
+
+Ela própria não compreendeu completamente o que havia acontecido.
+
+Sua reação foi de curiosidade e entusiasmo.
+
+### Uma característica extraordinária
+
+O capítulo descreve Solas como alguém extraordinariamente forte desde o nascimento.
+
+Conforme enfrentava desafios cada vez maiores, seu corpo parecia desenvolver maneiras de acompanhá-los.
+
+Diante do veneno de Ziro, esse fenômeno manifestou-se de uma maneira inédita.
+
+### Limitações
+
+O episódio não confirma:
+
+- Imunidade universal a venenos.
+- Regeneração automática.
+- Invulnerabilidade.
+- Controle voluntário do superaquecimento.
+- Transformação permanente.
+- Imunidade a todas as temperaturas extremas.
+
+É importante preservar essas diferenças.
+
+---
+
+## 14. A DERROTA DE ZIRO
+
+Depois de neutralizar o veneno, Solas continuou lutando.
+
+### Punhos flamejantes
+
+Solas lançou dois grandes punhos de fogo pelas laterais para pressionar Ziro.
+
+O inimigo conseguiu bloquear os ataques e prender o braço direito dela utilizando a cauda.
+
+### A cratera
+
+Ziro arremessou o braço de Solas contra o chão, abrindo uma pequena cratera.
+
+Acreditou que havia conseguido impedir sua reação.
+
+Entretanto, Solas segurou sua cauda e impediu que escapasse.
+
+### O ataque subterrâneo
+
+Dezenas de punhos flamejantes surgiram do chão.
+
+Os ataques atingiram Ziro de vários ângulos.
+
+Sua armadura foi danificada, e ele acabou lançado para o alto.
+
+### O golpe decisivo
+
+Solas saltou atrás do inimigo.
+
+Concentrou chamas no punho direito.
+
+No ar, atingiu o abdômen de Ziro com um soco extremamente poderoso.
+
+O golpe incapacitou definitivamente a criatura para aquele combate.
+
+Ziro caiu no chão, abrindo uma cratera, e permaneceu imóvel.
+
+**Sua morte não foi confirmada.**
+
+### Após a batalha
+
+Solas ficou extremamente satisfeita.
+
+O superaquecimento corporal desapareceu espontaneamente.
+
+Sua temperatura voltou ao normal.
+
+Entretanto, os ferimentos da bochecha e do tornozelo continuaram presentes.
+
+---
+
+## 15. RILEY CURA SOLAS
+
+Depois da batalha contra Ziro, Solas retornou ao grupo.
+
+Snaymi percebeu os dois pequenos ferimentos.
+
+Pediu que Riley cuidasse deles.
+
+Riley utilizou magia de cura verde.
+
+Primeiro, tratou a bochecha.
+
+Depois, curou o tornozelo direito.
+
+Os ferimentos foram completamente fechados.
+
+### Importância desse acontecimento
+
+Solas não regenerou automaticamente os ferimentos por causa do superaquecimento.
+
+A recuperação física foi resultado da magia de Riley.
+
+Esse detalhe é fundamental para não transformar sua resistência extraordinária em regeneração ilimitada.
+
+---
+
+## 16. A ESCOLHA DE PERMANECER NO LABIRINTO
+
+Após a batalha contra Ziro, Solas contou aos companheiros que Samantha já havia concluído a prova.
+
+Segundo seu relato, Uhaho utilizou portais sucessivos para procurar o centro do Labirinto de Classificação.
+
+Isso permitiu que a equipe avançasse rapidamente.
+
+### Por que Solas não terminou junto?
+
+Porque queria continuar lutando.
+
+Para Solas, concluir a prova sem enfrentar mais adversários não seria divertido.
+
+Ela escolheu permanecer no labirinto procurando novos desafios.
+
+### Despedida
+
+Depois da conversa com Snaymi e os demais aventureiros, Solas partiu sozinha por um corredor lateral.
+
+Estava saudável, com os ferimentos curados e sem superaquecimento ativo.
+
+Seu destino imediato após essa separação não foi estabelecido nos registros consultados.
+
+---
+
+## 17. O PINGENTE
+
+A imagem oficial apresenta Solas utilizando um pingente com cristal alaranjado.
+
+Sua origem é identificada como desconhecida.
+
+Até o momento, não foram confirmadas propriedades mágicas desse acessório.
+
+Não atribuir ao pingente a origem do fogo, do superaquecimento ou da Fire Zone sem autorização do autor.
+
+---
+
+## 18. RELACIONAMENTOS CONHECIDOS
+
+| Personagem | Relação |
+|---|---|
+| Samantha | Amiga, companheira de equipe e rival de treinamento |
+| Mushua | Companheiro de equipe |
+| Uhaho | Companheiro de equipe |
+| Snaymi | Aliado e adversário que deseja enfrentar |
+| Riley | Aliada; curou seus ferimentos após a luta contra Ziro |
+| Fernanda | Conhecida e aliada |
+| Brick | Conhecido e aliado; compartilham entusiasmo por combates |
+| Zack | Conhecido e aliado, irmão de Samantha |
+| Miku | Conhecida e aliada |
+| Lufa | Conhecida e aliada |
+| Ziro | Adversário derrotado no capítulo 30 |
+| Portador da Máscara | Adversário enfrentado no capítulo 14 |
+
+---
+
+## 19. REGRAS CANÔNICAS OBRIGATÓRIAS
+
+1. Solas utiliza magia de fogo e calor.
+2. Suas principais armas são as manoplas rúnicas.
+3. Possui força física extraordinária.
+4. É extremamente competitiva, impulsiva e apaixonada por batalhas.
+5. Procura adversários poderosos.
+6. Respeita força e gosta de testar os próprios limites.
+7. Não deve ser reduzida a uma personagem cruel ou sádica.
+8. Possui amizade e companheirismo com Samantha, Mushua e Uhaho.
+9. Seu grupo se formou após uma missão compartilhada.
+10. Já enfrentou o Portador da Máscara no capítulo 14.
+11. Utilizou a técnica Fire Zone nesse confronto.
+12. A Fire Zone concentra as chamas ao redor da silhueta do corpo.
+13. Fire Zone e superaquecimento espontâneo são manifestações distintas.
+14. Enfrentou Samantha em treinamento no capítulo 28.
+15. A luta foi interrompida por Mushua e Uhaho.
+16. Não houve vencedora declarada.
+17. Solas demonstrou interesse em enfrentar Snaymi no torneio.
+18. Derrotou Ziro no capítulo 30.
+19. Ziro causou dois pequenos ferimentos envenenados.
+20. O veneno provocou rigidez muscular e perda de movimento.
+21. Seu corpo reagiu espontaneamente com superaquecimento.
+22. O superaquecimento neutralizou aquele veneno específico.
+23. Não existe confirmação de imunidade universal a venenos.
+24. O superaquecimento não regenerou os ferimentos.
+25. Riley curou os dois ferimentos posteriormente.
+26. A temperatura corporal de Solas voltou ao normal espontaneamente.
+27. A morte de Ziro não foi confirmada.
+28. Solas não concluiu imediatamente o labirinto com Samantha porque preferia continuar lutando.
+29. Seu destino após partir sozinha por outro corredor permanece desconhecido.
+30. Não inventar idade, origem ou propriedades especiais do pingente.
+
+---
+
+## 20. ESTADO DA FICHA
+
+Solas possui personalidade, aparência, estilo de combate e acontecimentos importantes bem estabelecidos.
+
+Suas principais características são a busca constante por adversários fortes, o domínio de fogo em combate, as manoplas rúnicas e uma resistência física extraordinária.
+
+Entretanto, ainda existem dúvidas sobre sua origem, seus mecanismos corporais e os limites reais de seus poderes.
+
+**STATUS: FICHA CANÔNICA PRELIMINAR, AGUARDANDO COMPLEMENTAÇÕES DO AUTOR.**

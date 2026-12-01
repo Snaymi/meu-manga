@@ -1,0 +1,24 @@
+# Linha do tempo — Lufa
+
+> A sequência segue a ficha consolidada até o capítulo 35, página 41. As datas da infância não especificadas permanecem abertas.
+
+1. **Infância — origem:** nasce e cresce na aldeia de Snaymi; conhece-o enquanto ele leva lenha.
+2. **Infância — amizade:** aproxima-se de Snaymi e, mais tarde, de Brick, que chega com o mestre. Forma-se o trio; eles crescem juntos.
+3. **Invasão da aldeia:** Snaymi salva Lufa e a mãe; o pai de Lufa morre. O Campo Dourado aparece durante o resgate.
+4. **Depois da tragédia:** Snaymi mora com Brick; Lufa visita, leva comida e participa do apoio durante o luto.
+5. **Adolescência:** aos 13 anos declara amor e diz que se casará com Snaymi. Ele agradece por ela cuidar dele, sem formalizar casamento ou namoro.
+6. **Jornada atual:** Lufa integra o grupo de Snaymi com Brick e os novos companheiros.
+7. **Capítulo 33:** fica entre os sete aventureiros protegidos pela cúpula de Riley durante a explosão monumental.
+8. **Capítulo 35, página 41 — sétima arena:** enfrenta e derrota Mwak, termina ilesa e recolhe uma poção de vigor físico.
+9. **Presente no encerramento da fonte:** Lufa tem 18 anos, mantém suas memórias normalmente e segue apaixonada por Snaymi.
+
+## Futuro reservado
+A perda de memórias relacionadas exclusivamente a Snaymi ocorrerá muito mais adiante. Não tem data definida e não aconteceu no presente.
+
+## Capítulo 35 — após a sétima arena
+
+Depois de derrotar Mwak, Lufa recebeu uma poção verde de vigor físico e a entregou a Snaymi; ele bebeu e recuperou vigor, sem curar os ferimentos. Acompanhou os companheiros até a oitava arena e permaneceu aflita do lado de fora da cúpula intacta, reconhecendo o BIOCOLOR sem conhecer o resultado de uma batalha completa nesse estado.
+
+## Capítulo 36 — devolução do amuleto e classificação
+
+Acompanhou o combate contra Baruka. Após a vitória, recolheu o amuleto de Snaymi entre os destroços e o devolveu; a queda do objeto não foi mostrada. Tocou o cristal e foi aprovada. Lufa continua com as memórias normais.

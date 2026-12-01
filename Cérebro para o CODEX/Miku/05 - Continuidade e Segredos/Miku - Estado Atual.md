@@ -1,0 +1,85 @@
+---
+id: miku-miku-estado-atual
+personagem: Miku
+tipo: continuidade
+status_canon: CANÔNICO PRELIMINAR; SEGREDO DO AUTOR; PENDENTE
+fontes:
+  - "[[Temporada 2/Capítulo 4 - Dimensão Paralela]]"
+  - "E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt"
+  - "[[99 - Fontes Originais/Quem é miku.txt]]"
+tags: [miku, meu-manga]
+revisado_em: 2026-11-28
+---
+
+# Estado Atual de Miku
+
+## Encerramento do capítulo 4 da 2ª temporada
+
+- Está no Plano da Forja Eterna, o Espelho de Cinzas, ao lado de Snaymi. Chora e segura uma das mãos dele com as duas mãos enquanto Elizabeth começa a restauração cardíaca.
+- A roupa de treino que Merlin encantou bloqueou a penalidade dimensional. Durante a possessão, o terror absoluto paralisou seus movimentos e surgiram partículas azul-negativas. A energia divina de Elizabeth amenizou a paralisia e permitiu que Miku voltasse a agir.
+- Ativou voluntariamente a transformação parcial, com consciência preservada, e atravessou a aura protetora de Érebo por compatibilidade energética. Absorveu diretamente a energia negativa emanada pela entidade manifestada e se fortaleceu enquanto permaneceu próxima. Zeldris a protegeu da explosão.
+- Com a volta de Snaymi, as manifestações secundárias passaram de azul-negativo para azul-claro e a aura roxo-negra violeta persistiu por instantes. No desmaio dele, as manifestações energéticas da transformação se dissiparam. A causa dessa simultaneidade e as consequências da absorção direta seguem em aberto.
+- A Barreira de Teleporte individual funcionou durante o confronto, mas Érebo conseguiu atraí-la de volta pela ressonância negativa. O estado final da barreira permanece em aberto.
+
+Fonte de continuidade [[Temporada 2/Capítulo 4 - Dimensão Paralela]]
+
+## Dados de base e registros anteriores
+
+- **Idade:** não confirmada e a ficha diz que não será confirmada.
+- **Identidade verdadeira:** familiar lendário invocado acidentalmente por Snaymi. Segredo do autor; a ficha diz que somente Érebo sabe e que nenhum personagem, inclusive Miku, sabe.
+- **Forma habitual:** garota humanoide com características felinas; cabelo escuro com reflexos violetas, olhos dourados, orelhas negras com interior claro e cauda escura.
+- **Personalidade:** expressiva, curiosa, brincalhona, impulsiva e afetuosa; corajosa/feroz em combate e sensível ao sofrimento dos amigos.
+- **Vínculo com Snaymi:** amizade e desejo de protegê-lo; não é romance. Sua motivação inicial para acompanhá-lo era consumir a energia de Érebo; vínculo afetivo desenvolveu-se com o tempo.
+- **Energia:** consome naturalmente energia negativa liberada por Érebo, até dormindo. Alcance de referência: 800 m. Além disso, Snaymi pode ficar cerca de quatro horas afastado antes que Érebo possa começar a manifestar-se. É risco, não certeza de possessão.
+- **Combate:** sentidos felinos, agilidade, deslocamento em quatro apoios, garras. Há forma pequena de gata, transformação parcial e outras formas felinas não completamente classificadas.
+- **Sincronização:** pelagem pode emitir reflexos/pontos azuis com energia bicolor de Snaymi; a intenção pode ser percebida instintivamente, sem telepatia convencional.
+- **Capítulo 31:** derrotou Kurou na arena individual. “Karron” é grafia intermediária do mesmo inimigo.
+- **Capítulo 32:** deixou recompensa para trás; não há confirmação de recuperação.
+- **Capítulo 33:** participou contra Zulu e foi uma das sete pessoas protegidas pela cúpula de Riley.
+- **Capítulo 34:** buscou Snaymi, encontrou-o ferido sob pedras e ajudou a resgatá-lo; ao final retornou à forma felina habitual, sem transformação parcial ativa.
+- **Poderes sem limite:** a arte contém frases promocionais como “magia infinita” e “sem limites”; não estão confirmadas pela ficha como capacidades. “Mana ilimitada para Miku” é informação de bastidor sobre sustentar o familiar, não invulnerabilidade ou força física infinita.
+
+## Não presumir
+
+Não revelar a origem, inventar mecanismo de invocação, fazer de Érebo aliado, converter quatro horas em possessão inevitável, atribuir limites máximos às transformações, assumir a função da recompensa ou tomar slogans nas imagens como regras.
+
+## Capítulo 35 — estado anterior ao desfecho (histórico)
+
+Fonte: ROTEIROS PARA MEMORIA/capitulo 35.txt, cena final da página 171.
+
+- Miku permanece fora da oitava arena com os outros companheiros; a cúpula iridescente está intacta e ela não interfere.
+- Seus sentidos felinos permitem distinguir os vultos de Snaymi e Baruka um pouco melhor, mas não acompanhar todas as trocas. A intenção assassina de Baruka provoca pavor genuíno.
+- Durante o BIOCOLOR, aparecem partículas azul-claras ao redor de seus cabelos, braços, ombros e cauda; a cauda fica imóvel por um instante de reconhecimento. O mecanismo dessa reação ainda não foi explicado.
+- Miku observa Snaymi e pensa “Eu tô vendo, Snaymi...”. Isso não é telepatia, leitura de pensamentos nem prova de que ela compreende a habilidade.
+- Naquele encerramento do capítulo 35, a batalha ainda não tinha resultado; não havia golpe em andamento.
+
+## Capítulo 36 — registro histórico da 1ª temporada
+
+Fonte: `E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt`, páginas 1–44. Este registro incorpora somente os fatos úteis do capítulo.
+
+- Miku acompanhou e apoiou Snaymi durante o confronto com Baruka.
+- Na carga final do BIOCOLOR, os pelos de Miku emitiram chamas azuladas luminosas junto à reação das cicatrizes de Fernanda. A manifestação não a feriu e cessou quando o BIOCOLOR terminou. Controle voluntário, mecanismo e capacidade ofensiva continuam desconhecidos.
+- Demonstrou curiosidade pelo mascote roxo tentacular que acompanhava Kaito; sua natureza não foi explicada.
+- A recompensa esquecida após vencer Kurou continua sem recuperação ou descrição confirmada.
+- Tocou o cristal e foi aprovada com o grupo. Sua origem como familiar lendário continua secreta para os personagens.
+
+## 2ª temporada, capítulo 1 — Paz
+
+Fonte: páginas ilustradas em E:/GitHub/Personal/meu-manga/2° temporada/Capitulo 1 - Paz/; síntese em [[Temporada 2/Capítulo 1 - Paz]].
+
+- Presenciou a decisão que manteve Pillow na competição apesar da morte da garota e reagiu com indignação. Ao fim da noite, acompanhou os amigos de volta aos quartos para descansar.
+- King anunciou que o Torneio de Vaizel começará em um mês; a classificação foi concluída, mas o torneio ainda não começou.
+
+<!-- atualizacao-cap2-2026-11-25 -->
+
+## 2ª temporada, capítulo 2 — registro histórico
+
+Fonte: [[Temporada 2/Capítulo 2 - O novo desconhecido]], páginas 001–093. Miku aceita acompanhar Snaymi e Fernanda numa investigação do BIOCOLOR porque seu corpo reagiu quando Snaymi o ativou no labirinto. Os três chegam ao Bosque de Valdaris, mas nenhum novo teste ou resultado aparece. Não atribuir explicação à reação ou poder novo a Miku.
+
+
+## 2ª temporada, capítulo 3 — Adaptação
+
+Fonte: [[Temporada 2/Capítulo 3 - Adaptação]].
+
+- No teste do BIOCOLOR, manifestou partículas e chamas azul-claras pelo corpo e sentiu força muito acima do habitual. Um golpe pequeno e sem intenção arrancou e lançou uma árvore; não foram medidos limites de força. A manifestação cessou quando Snaymi desativou o BIOCOLOR. Recebeu um anel de inventário e aprendeu a fazê-lo aparecer pensando na ação; capacidade e armazenamento de alimentos não foram confirmados. Atravessou o portal com Snaymi e Fernanda para destino não revelado. Sua natureza de familiar lendário continua secreta aos personagens.
+

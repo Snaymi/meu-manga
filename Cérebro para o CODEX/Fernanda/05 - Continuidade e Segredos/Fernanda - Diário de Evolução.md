@@ -1,0 +1,73 @@
+---
+id: fernanda-fernanda-diario-de-evolucao
+personagem: Fernanda
+tipo: registro
+status_canon: CANÔNICO
+fontes:
+  - "[[99 - Fontes Originais/Fernanda - Ficha Canônica Consolidada.txt]]"
+tags: [fernanda, meu-manga]
+revisado_em: 2026-11-28
+---
+
+# Diário de Evolução
+
+## Registro inicial — operação documental
+- **Data:** 2026-11-09.
+- **Fonte:** ficha canônica consolidada de Fernanda, atualizada em 9 de novembro de 2026, e duas imagens de referência.
+- **Acontecimento:** organização documental do conteúdo recebido; não é evento da história.
+- **Estado anterior:** fonte consolidada fora desta pasta; pasta Fernanda sem documentos, conforme verificação inicial.
+- **Novo estado:** primeira versão do conjunto de notas para Fernanda.
+- **Impacto físico/emocional/habilidades/relacionamentos:** nenhum; não foram acrescentados eventos narrativos.
+- **Arquivos afetados:** apenas arquivos criados dentro da pasta Fernanda.
+- **Aprovação do autor:** organização solicitada; não representa aprovação de acontecimentos novos.
+
+## Modelo para mudanças narrativas aprovadas
+- **Data do registro:**
+- **Capítulo ou fonte:**
+- **Acontecimento:**
+- **Estado anterior:**
+- **Novo estado:**
+- **Impacto físico:**
+- **Impacto emocional:**
+- **Mudanças de habilidades:**
+- **Mudanças de relacionamentos:**
+- **Arquivos afetados:**
+- **Aprovação explícita do autor:**
+
+## 2026-11-10 — Atualização de continuidade do capítulo 35 para o capítulo 36
+
+Fonte: ROTEIROS PARA MEMORIA/capitulo 35.txt, resumo encerrado na página 171. O autor solicitou explicitamente atualizar apenas participantes do capítulo e apenas o que importa para a continuação imediata. Atualizei o estado atual e a cronologia; não alterei ficha-mestre, poderes ou personagens ausentes. A atualização registra acontecimentos fornecidos pelo autor, sem completar as lacunas do final. Aprovação explícita: pedido do autor nesta conversa.
+
+## 2026-11-12 — atualização do capítulo 36 para continuação
+
+Fonte: `E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt`, páginas 1–44. A pedido explícito do autor, atualizei somente a continuidade relevante de Fernanda: amparo e proximidade com Snaymi, reação luminosa temporária das cicatrizes, ausência de esclarecimento sobre Aki e aprovação no cristal. Mantive a falta de controle voluntário das chamas azuis e não acrescentei estado romântico novo.
+
+
+System.Collections.Hashtable.Text
+
+## 2026-11-23 — 2ª temporada, capítulo 1: Paz
+
+- **Fonte:** páginas ilustradas de E:/GitHub/Personal/meu-manga/2° temporada/Capitulo 1 - Paz/; [[Temporada 2/Capítulo 1 - Paz]].
+- **Registro:** Reagiu à permanência de Pillow após a morte da garota envenenada; à noite recusou a conversa com Aki e pediu distância. Riley ofereceu apoio, mas Fernanda adiou a conversa.
+- **Autorização:** pedido explícito do autor para atualizar o Cérebro com os acontecimentos deste capítulo.
+
+<!-- atualizacao-cap2-2026-11-25 -->
+
+## 2026-11-25 — 2ª temporada, capítulo 2
+
+Fonte: páginas ilustradas 001–093; [[Temporada 2/Capítulo 2 - O novo desconhecido]]. A pedido explícito do autor, atualizei continuidade, cronologia, conhecimento e vínculos: Fernanda esclarece a Snaymi o incidente com Aki, o mal-entendido é resolvido, Zari e Lyn retornam a Vaizel e Fernanda inicia com Snaymi e Miku a investigação do BIOCOLOR. Não registrei namoro, declaração verbal, resultado da investigação ou esclarecimento aos demais observadores.
+
+## 2026-11-27 — Capítulo 3 da 2ª temporada: Adaptação
+
+- **Fonte:** resumo canônico do autor e páginas do capítulo; [[Temporada 2/Capítulo 3 - Adaptação]].
+- **Registro:** Participou com Snaymi e Miku do teste de BIOCOLOR. Suas cicatrizes emitiram chamas azul-claras refrescantes e não danosas; sentiu leveza e maior facilidade de movimento e quase inclinou uma árvore com pressão suave. Não demonstrou controle voluntário das chamas. Amparou Snaymi quando a energia dourada começou a falhar e foi convidada por Merlin para acompanhar a investigação dimensional por causa das cicatrizes. Atravessou o portal com Snaymi, Miku, Merlin e Meliodas; destino desconhecido. Continua sem conversa esclarecedora ou namoro oficial com Snaymi.
+- **Autorização:** pedido explícito do autor para atualizar o Cérebro com os acontecimentos do capítulo.
+
+
+## 2026-11-27 — Referências de roupa da 2ª temporada, capítulo 4
+
+Fonte: imagens de roupa de treino fornecidas pelo autor e [[Temporada 2/Referências Visuais/Capítulo 4 - Roupas]]. Registrei o mesmo traje de treino de Fernanda nas versões com BIOCOLOR inativo e ativo. A imagem ativa mostra manifestação azul junto às cicatrizes; preservei que isso não confirma controle voluntário. É referência visual, sem novo acontecimento ou alteração da continuidade.
+
+## 2026-11-28 — 2ª temporada, capítulo 4
+
+Registrei as três manifestações distintas, o primeiro golpe através da aura de Érebo e o estado de Fernanda durante o início da restauração cardíaca. Registro solicitado pelo autor com base no resumo canônico de encerramento e nas imagens de referência. [[Temporada 2/Capítulo 4 - Dimensão Paralela]]

@@ -1,0 +1,35 @@
+---
+id: snaymi-lufa
+personagem: Snaymi
+tipo: relacionamento
+status_canon: CANÔNICO; PENDENTE
+fontes:
+  - "[[99 - Fontes Originais/Quem é Snaymi.txt]]"
+  - "[[Lufa/99 - Fontes Originais/Ficha Canônica Consolidada - Lufa.txt]]"
+tags: [snaymi, lufa, relacionamento]
+revisado_em: 2026-11-10
+---
+
+# Snaymi e Lufa
+
+> Relação registrada pela perspectiva de Snaymi e alinhada com a ficha consolidada mais recente de Lufa.
+
+## História compartilhada
+Lufa conheceu Snaymi na infância, quando o observava levar lenha para ajudar o pai. Admiração e curiosidade se tornaram amizade e depois amor. Snaymi salvou Lufa e sua mãe durante a invasão da aldeia. Brick juntou-se a eles depois, e os três cresceram com mais de quinze anos de convivência e intimidade.
+
+## Luto
+Depois da invasão, Lufa apoiou Snaymi, que passou a morar com Brick. Ela o visitava e levava comida, permanecendo próxima enquanto ele se recuperava gradualmente.
+
+## Declaração adolescente
+Quando Snaymi tinha 14 anos e Lufa 13, ela declarou que o amava e disse que se casariam. Snaymi agradeceu por ela cuidar dele. Naquele momento não houve aceitação formal de casamento ou início de namoro.
+
+## Sentimentos atuais
+A ficha consolidada mais recente de Lufa estabelece que Snaymi ama profundamente Lufa e que ela ocupa um espaço único em seu coração, construído durante muitos anos. Lufa continua apaixonada por ele, mas não o pressiona.
+
+Esse vínculo mútuo não significa que já exista namoro ou compromisso matrimonial formal.
+
+## Continuidade
+Preservar tanto o amor atual quanto a ausência de compromisso formal. Não reduzir Lufa a uma paixão unilateral nem transformar o agradecimento adolescente em pedido ou aceitação de casamento.
+
+## Referências
+[[Lufa/04 - Relacionamentos/Lufa - Snaymi]] · [[Lufa/02 - História/Lufa - Declaração a Snaymi]] · [[01 - Identidade/Snaymi - Ficha Mestre]] · [[02 - História/Snaymi - Linha do Tempo]]

@@ -1,0 +1,1384 @@
+# LUFA — A ARQUEIRA DAS FLECHAS VERDES
+## MEU MANGÁ 2.0 | FICHA CANÔNICA CONSOLIDADA
+
+**Atualização:** 10 de novembro de 2026  
+**Estado:** Cânone consolidado, com informações futuras reservadas ao autor.  
+**Abrangência narrativa:** Infância de Snaymi até o capítulo 35, página 41.
+
+---
+
+# 1. IDENTIDADE GERAL
+
+| Informação | Descrição |
+|---|---|
+| Nome | Lufa |
+| Idade atual | 18 anos |
+| Raça | Humana |
+| Origem | Aldeia natal de Snaymi, distante de Britânia |
+| Especialidade | Arco e flecha |
+| Estilo de combate | Precisão absoluta, estratégia, multiplicação de projéteis e teleporte |
+| Mana | Reserva normal |
+| Energia mágica | Verde |
+| Arma principal | Arco comum personalizado |
+| Personalidade | Extrovertida, alegre, carinhosa, expressiva e confiante |
+| Melhor amigo e amor de infância | Snaymi |
+| Amigo de infância | Brick |
+| Tempo de convivência com os dois | Mais de quinze anos |
+| Pai | Falecido durante a invasão da aldeia |
+| Mãe | Viva, permanece na aldeia |
+| Sonho pessoal | Construir histórias memoráveis com os amigos |
+| Grupo atual | Aventureiros de Snaymi |
+| Vitória individual conhecida | Mwak, sétima arena do Labirinto de Classificação |
+| Recompensa mais recente | Poção de vigor físico |
+
+Lufa é uma arqueira humana de 18 anos, extremamente talentosa e habilidosa.
+
+Nasceu e cresceu na mesma aldeia de Snaymi, onde também conheceu Brick.
+
+Possui um vínculo emocional muito profundo com os dois, construído durante mais de quinze anos de convivência.
+
+É alegre, extrovertida e não teme demonstrar seus sentimentos.
+
+Apesar da aparência delicada, é uma combatente extremamente perigosa, capaz de executar estratégias complexas utilizando sua precisão extraordinária, flechas mágicas e teleporte.
+
+Seu maior sonho não está relacionado a fama, títulos ou reconhecimento.
+
+**Lufa deseja viver aventuras e construir histórias memoráveis ao lado de seus amigos.**
+
+---
+
+# 2. APARÊNCIA FÍSICA
+
+Lufa possui cabelos negros, longos e volumosos.
+
+Seus olhos apresentam tonalidade castanho-dourada.
+
+Sua aparência é delicada e expressiva.
+
+Costuma utilizar pequenos ornamentos florais nos cabelos.
+
+Suas roupas possuem elementos naturais, florais e ornamentais, com predominância de tons verdes, brancos, creme e dourados.
+
+## 2.1. Aparência casual
+
+**Referência oficial: `LUFA roupa casual.png`**
+
+Aparência:
+
+- Cabelos negros longos.
+- Olhos castanho-dourados.
+- Pequenos adornos florais no cabelo.
+- Blusa branca ornamentada.
+- Calças verde-oliva.
+- Cintos e detalhes dourados.
+- Botas altas de couro marrom.
+
+Essa versão deve ser utilizada nas situações cotidianas em que Lufa não esteja utilizando o traje de combate.
+
+## 2.2. Aparência de arqueira
+
+**Referência oficial: `LUFA.png`**
+
+Apresenta:
+
+- Cabelos negros longos.
+- Olhos castanho-dourados.
+- Traje verde com elementos dourados.
+- Tecidos claros.
+- Capa verde.
+- Luvas e braceletes.
+- Botas altas ornamentadas.
+- Aljava com flechas.
+- Arco personalizado.
+
+Essa é sua principal referência para combates.
+
+## 2.3. Aparência infantil
+
+**Referência oficial: `Lufa criança.png`**
+
+Apresenta:
+
+- Cabelos negros longos.
+- Olhos castanhos.
+- Pequenos adornos florais.
+- Vestido verde com detalhes claros.
+- Babados.
+- Botas marrons.
+
+Essa referência deve ser utilizada em cenas de infância.
+
+## 2.4. Aparência familiar
+
+**Referência oficial: `lufa-paiEmãe.png`**
+
+Apresenta Lufa com seus pais.
+
+O arquivo deve ser utilizado como referência visual da família.
+
+Não deve ser interpretado como representação da condição atual dos pais, pois seu pai já faleceu.
+
+---
+
+# 3. FAMÍLIA E ORIGEM
+
+Lufa nasceu em uma aldeia distante de Britânia.
+
+Cresceu com os pais e conheceu Snaymi ainda durante a infância.
+
+## 3.1. O pai
+
+Seu pai vivia na aldeia.
+
+Durante a invasão, sofreu ferimentos fatais e morreu.
+
+A morte dele faz parte dos acontecimentos traumáticos da infância de Lufa.
+
+## 3.2. A mãe
+
+Sua mãe estava com Lufa quando a aldeia foi atacada.
+
+Snaymi conseguiu salvar as duas.
+
+**A mãe de Lufa sobreviveu e continua vivendo na aldeia.**
+
+## 3.3. Situação familiar atual
+
+Lufa está viajando com o grupo de aventureiros.
+
+Sua mãe permanece na aldeia.
+
+Não foram estabelecidos outros parentes ou acontecimentos familiares posteriores.
+
+---
+
+# 4. PRIMEIRO ENCONTRO COM SNAYMI
+
+Lufa conheceu Snaymi quando ambos ainda eram crianças.
+
+Naquela época, Snaymi ajudava seu pai com as tarefas domésticas e recolhia lenha.
+
+## 4.1. A curiosidade
+
+Lufa frequentemente observava Snaymi trabalhando.
+
+Ficava impressionada com a dedicação do garoto.
+
+Mesmo com tantas responsabilidades, ele continuava sorrindo.
+
+## 4.2. A admiração
+
+Lufa começou a admirar sua bondade e disposição.
+
+Entretanto, inicialmente não estava apaixonada.
+
+## 4.3. A aproximação
+
+Depois de observá-lo durante algum tempo, reuniu coragem para conversar.
+
+**LUFA:**
+
+"Hm... o que vc tá fazendo?"
+
+**SNAYMI:**
+
+"Ah, levando a lenha para nosso jantar hoje! 😅😁"
+
+## 4.4. O desenvolvimento
+
+A partir daquele encontro, os dois passaram a conversar e brincar com mais frequência.
+
+A amizade se fortaleceu gradualmente.
+
+A evolução correta dos sentimentos de Lufa foi:
+
+**Admiração → Amizade → Amor.**
+
+---
+
+# 5. A CHEGADA DE BRICK
+
+Posteriormente, Brick chegou à aldeia acompanhado de seu mestre.
+
+Brick e Snaymi rapidamente desenvolveram uma amizade.
+
+Os dois começaram a treinar juntos.
+
+Lufa frequentemente acompanhava os treinamentos.
+
+## 5.1. O trio
+
+Snaymi, Brick e Lufa tornaram-se grandes amigos.
+
+## 5.2. Intimidade
+
+Os três cresceram juntos.
+
+Atualmente possuem mais de quinze anos de amizade e convivência.
+
+## 5.3. Conhecimento mútuo
+
+Lufa conhece profundamente a personalidade de Snaymi e Brick.
+
+Também compreende características dos dois que os companheiros mais recentes ainda estão descobrindo.
+
+---
+
+# 6. A INVASÃO DA ALDEIA
+
+Durante a infância, a aldeia foi atacada por invasores.
+
+Lufa e sua mãe ficaram em perigo.
+
+Snaymi ouviu seus gritos de socorro e decidiu ajudá-las.
+
+## 6.1. O resgate
+
+Snaymi enfrentou os agressores.
+
+Sofreu ferimentos graves.
+
+Mesmo assim, continuou lutando.
+
+## 6.2. O Campo Dourado
+
+Durante o confronto, Snaymi manifestou instintivamente o Campo Dourado.
+
+Conseguiu derrotar três agressores e salvar Lufa e sua mãe.
+
+## 6.3. O nascimento do amor
+
+**Foi nesse momento que Lufa se apaixonou verdadeiramente por Snaymi.**
+
+O motivo não foi apenas a beleza de sua energia dourada.
+
+Lufa se apaixonou porque Snaymi continuou se levantando para proteger outras pessoas, mesmo gravemente ferido.
+
+## 6.4. As perdas
+
+Seu pai morreu durante o ataque.
+
+Snaymi também perdeu o pai.
+
+Brick perdeu seu mestre.
+
+Os três amigos foram profundamente afetados pelos acontecimentos.
+
+---
+
+# 7. LUFA DURANTE O LUTO DE SNAYMI
+
+Depois da tragédia, Snaymi passou a morar com Brick no campo de treinamento.
+
+O protagonista ficou emocionalmente devastado.
+
+## 7.1. A preocupação
+
+Snaymi quase não comia, não treinava e não sorria.
+
+Lufa ficou profundamente preocupada.
+
+## 7.2. O apoio
+
+Ela visitava o alojamento frequentemente.
+
+Levava comida.
+
+Tentava conversar com Snaymi.
+
+## 7.3. A conversa
+
+Posteriormente, Brick e Lufa ajudaram Snaymi a expressar seu sofrimento.
+
+## 7.4. O abraço
+
+Quando Snaymi finalmente começou a chorar, Lufa o abraçou.
+
+Brick abraçou os dois em seguida.
+
+## 7.5. A recuperação
+
+A melhora de Snaymi aconteceu gradualmente.
+
+Ele voltou a conversar, treinar e sorrir.
+
+Lufa permaneceu próxima durante todo esse processo.
+
+Esse período fortaleceu enormemente o vínculo entre os três.
+
+---
+
+# 8. A DECLARAÇÃO DE AMOR
+
+Durante a adolescência, Lufa declarou abertamente seus sentimentos.
+
+Naquela fase:
+
+- Snaymi tinha 14 anos.
+- Lufa tinha 13 anos.
+- Brick tinha 15 anos.
+
+## 8.1. A noite
+
+Snaymi estava sentado do lado de fora do alojamento, olhando para o céu.
+
+Lufa se aproximou e sentou-se ao lado dele.
+
+## 8.2. A declaração
+
+Lufa afirmou:
+
+**"Nós vamos nos casar! 🥰❤️"**
+
+Snaymi ficou extremamente surpreso.
+
+## 8.3. O sentimento
+
+Lufa segurou carinhosamente seu braço e disse:
+
+**"Eu te amo ❤️"**
+
+## 8.4. A consciência
+
+Lufa sabia que Snaymi ainda a enxergava como amiga.
+
+Também sabia que os dois ainda eram adolescentes.
+
+Não exigiu uma resposta imediata.
+
+## 8.5. A resposta
+
+Snaymi sorriu e agradeceu:
+
+**"Obrigado por cuidar de mim! 😁"**
+
+Essa fala representou gratidão, não uma aceitação formal de casamento.
+
+## 8.6. Brick
+
+Brick encontrou os dois abraçados.
+
+Lufa voltou a afirmar que se casaria com Snaymi.
+
+A situação terminou em gargalhadas entre os três amigos.
+
+---
+
+# 9. PERSONALIDADE ATUAL
+
+**Lufa é extrovertida, alegre, expressiva e muito carinhosa.**
+
+## 9.1. Extroversão
+
+Lufa gosta de conversar e interagir com outras pessoas.
+
+Não é naturalmente tímida ou retraída.
+
+## 9.2. Expressividade
+
+Não tem medo de demonstrar o que sente.
+
+Pode declarar carinho, alegria e entusiasmo abertamente.
+
+## 9.3. Humor
+
+Gosta de brincar com Snaymi e Brick sempre que pode.
+
+Os três compartilham grande intimidade.
+
+## 9.4. Afeto
+
+É naturalmente carinhosa.
+
+Demonstra seus sentimentos sem considerar isso algo vergonhoso.
+
+## 9.5. Amizade
+
+Lufa valoriza profundamente seus amigos.
+
+Não limita toda sua personalidade ao sentimento amoroso por Snaymi.
+
+## 9.6. Coragem
+
+Apesar da aparência delicada, não é indefesa.
+
+Consegue enfrentar inimigos extremamente perigosos.
+
+## 9.7. Calma nos combates
+
+Durante confrontos, Lufa pode apresentar uma expressão completamente diferente de seu comportamento cotidiano.
+
+Torna-se extremamente concentrada, paciente e precisa.
+
+## 9.8. Inteligência estratégica
+
+Consegue desenvolver estratégias envolvendo posicionamento, ataques múltiplos e movimentação.
+
+Sua confiança não significa imprudência.
+
+---
+
+# 10. OBJETIVO PESSOAL
+
+**O sonho de Lufa é construir histórias memoráveis com seus amigos.**
+
+## 10.1. Aventuras
+
+Lufa deseja conhecer lugares e viver experiências inesquecíveis.
+
+## 10.2. Amizade
+
+A presença dos companheiros é parte fundamental desse sonho.
+
+## 10.3. Reconhecimento
+
+Não possui atualmente o objetivo estabelecido de tornar-se uma arqueira lendária ou alcançar um título específico.
+
+## 10.4. Romance
+
+Embora deseje se casar com Snaymi, esse não é seu único objetivo.
+
+Lufa também deseja viver plenamente suas aventuras.
+
+## 10.5. O grupo
+
+Lufa passou a fazer parte do grupo de Snaymi juntamente com Brick.
+
+**Não existe planejamento atual para que os dois se separem permanentemente dos companheiros.**
+
+---
+
+# 11. O ARCO DE LUFA
+
+**Referência oficial: `LUFA.png`**
+
+## 11.1. Natureza
+
+**O arco de Lufa é um arco comum.**
+
+Não é originalmente uma arma mágica.
+
+## 11.2. História
+
+Lufa possui esse arco há muito tempo.
+
+## 11.3. Personalização
+
+Ela modificou sua aparência para combinar com seu próprio estilo.
+
+## 11.4. Aparência
+
+Possui detalhes ornamentais inspirados na natureza, com tons de madeira, verde e dourado.
+
+## 11.5. Fonte dos poderes
+
+As habilidades mágicas apresentadas durante o combate pertencem a Lufa.
+
+**Não atribuir ao arco propriedades mágicas próprias que não foram estabelecidas.**
+
+## 11.6. Regra
+
+O arco é uma ferramenta utilizada pela personagem.
+
+Seu talento e suas capacidades mágicas são independentes da existência de um encantamento na arma.
+
+---
+
+# 12. RESERVA DE MANA
+
+**Lufa possui reserva normal de mana.**
+
+## 12.1. Quantidade
+
+Sua reserva não é excepcional.
+
+## 12.2. Aplicação
+
+Lufa utiliza mana para executar suas técnicas mágicas.
+
+## 12.3. Precisão
+
+**A precisão extraordinária de Lufa não depende de mana.**
+
+Ela consegue executar disparos extremamente precisos naturalmente.
+
+## 12.4. Técnicas especiais
+
+Multiplicação de flechas, teleporte e outros efeitos mágicos utilizam suas capacidades energéticas.
+
+## 12.5. Limitações
+
+A reserva de mana é normal.
+
+Portanto, não deve ser representada como uma fonte inesgotável de energia.
+
+---
+
+# 13. A PRECISÃO ABSOLUTA
+
+Esta é uma das características mais importantes de Lufa.
+
+**Quando Lufa encaixa uma flecha, prepara o disparo e define um alvo, ela possui precisão suficiente para acertá-lo.**
+
+Essa capacidade não depende de mana.
+
+## 13.1. Natureza
+
+A precisão é uma habilidade extraordinária da própria Lufa.
+
+Não precisa ser ativada com magia.
+
+## 13.2. Obstáculos preexistentes
+
+Se um obstáculo já existe antes do disparo, Lufa consegue calcular a trajetória necessária para atingir o alvo.
+
+Pode preparar um disparo que contorne o obstáculo ou encontre um caminho através dele, quando possível.
+
+## 13.3. Obstáculos inesperados
+
+Se uma nova barreira surgir depois que a flecha tiver sido disparada, o projétil poderá ser interceptado.
+
+## 13.4. Interceptação
+
+**As flechas de Lufa podem ser interceptadas.**
+
+Sua precisão não torna os projéteis indestrutíveis ou impossíveis de bloquear.
+
+## 13.5. Diferença fundamental
+
+Lufa não erra por falta de precisão.
+
+Entretanto, uma interferência posterior pode impedir que sua flecha alcance o alvo.
+
+## 13.6. Exemplo
+
+Lufa prepara um disparo contra um inimigo.
+
+Calcula corretamente a trajetória.
+
+Se nada interferir, acertará.
+
+Entretanto, se outro combatente criar uma barreira entre a flecha e o alvo depois do disparo, o projétil poderá ser bloqueado.
+
+## 13.7. Regra absoluta
+
+**Precisão extraordinária não significa ataque impossível de defender.**
+
+Não fazer Lufa errar casualmente apenas para criar suspense.
+
+Também não fazer suas flechas atravessarem automaticamente qualquer defesa.
+
+---
+
+# 14. A ENERGIA VERDE
+
+Lufa consegue utilizar energia mágica esverdeada durante os disparos.
+
+## 14.1. Aparência
+
+A energia apresenta tonalidades verdes, podendo se tornar verde-clara durante concentrações intensas.
+
+## 14.2. Aplicações
+
+Pode utilizar essa energia para realizar técnicas mágicas com flechas.
+
+## 14.3. Concentração
+
+Consegue concentrar energia em uma única flecha.
+
+## 14.4. Preparação
+
+Pode manter a energia acumulada enquanto aguarda o momento correto para disparar.
+
+## 14.5. Limitação de interpretação
+
+A cor verde não significa automaticamente que Lufa controla plantas, raízes, folhas ou toda a natureza.
+
+Essas propriedades não foram estabelecidas.
+
+---
+
+# 15. MULTIPLICAÇÃO DE FLECHAS
+
+Lufa consegue multiplicar magicamente seus projéteis.
+
+## 15.1. Funcionamento
+
+Depois de realizar disparos, pode utilizar magia para multiplicar as flechas.
+
+## 15.2. Natureza
+
+As flechas multiplicadas são projéteis reais.
+
+Não são ilusões.
+
+## 15.3. Quantidade máxima atual
+
+**Lufa consegue multiplicar flechas até atingir trinta projéteis.**
+
+Esse é o limite atual confirmado de sua habilidade.
+
+## 15.4. Demonstração
+
+Durante o Labirinto de Classificação, Lufa já utilizou ataques com trinta flechas.
+
+## 15.5. Controle
+
+Consegue direcionar as trajetórias para diferentes posições ou regiões de ataque.
+
+## 15.6. Regra
+
+Não ultrapassar trinta flechas por meio dessa técnica no estágio atual da história.
+
+A habilidade poderá evoluir futuramente, mas ainda não recebeu autorização para superar esse limite.
+
+---
+
+# 16. TELEPORTE PELAS FLECHAS
+
+Lufa consegue utilizar flechas como pontos de marcação para teleporte.
+
+Essa é uma habilidade mágica confirmada.
+
+## 16.1. Quantidade máxima
+
+**Lufa consegue marcar até quatro flechas para utilizar como pontos de teleporte.**
+
+## 16.2. Distância máxima
+
+**A distância entre as flechas marcadas não pode ultrapassar cinquenta metros.**
+
+## 16.3. Custo energético
+
+O teleporte possui custo energético elevado.
+
+## 16.4. Funcionamento
+
+Lufa consegue desaparecer de uma posição e reaparecer junto a uma flecha marcada.
+
+## 16.5. Natureza do deslocamento
+
+É teleporte verdadeiro.
+
+Não é corrida extremamente rápida.
+
+## 16.6. Aplicação defensiva
+
+Pode utilizar essa habilidade para escapar de ataques.
+
+## 16.7. Aplicação ofensiva
+
+Também consegue modificar sua posição para surpreender o adversário e executar um disparo.
+
+## 16.8. Destruição das marcações
+
+Se uma flecha marcada for destruída, ela deixa de funcionar como ponto de teleporte.
+
+## 16.9. Regras
+
+- Máximo de quatro flechas marcadas.
+- Distância máxima de cinquenta metros entre as marcações.
+- Custo energético elevado.
+- A habilidade depende da existência de uma marcação válida.
+- O deslocamento é instantâneo.
+
+## 16.10. Informações ainda não estabelecidas
+
+Não foi definida uma duração máxima absoluta para as marcações.
+
+Também não foi estabelecido o número máximo de teleportes consecutivos antes de esgotar a mana.
+
+Não inventar essas limitações.
+
+---
+
+# 17. O DISPARO SUPERSÔNICO
+
+Lufa possui uma técnica capaz de lançar uma flecha a velocidade superior à do som.
+
+## 17.1. Domínio
+
+**Lufa já domina essa habilidade.**
+
+Não foi uma manifestação acidental durante a batalha contra Mwak.
+
+## 17.2. Preparação
+
+A técnica exige tempo de carregamento.
+
+## 17.3. Concentração
+
+Lufa concentra grande quantidade de energia na flecha.
+
+## 17.4. Concentração final
+
+A energia se concentra especialmente na ponta do projétil antes da liberação.
+
+## 17.5. Disparo
+
+Quando a corda é liberada, a flecha avança a velocidade supersônica.
+
+## 17.6. Onda de pressão
+
+A velocidade provoca uma forte perturbação no ar.
+
+## 17.7. Recuo
+
+Durante o disparo contra Mwak, a força fez Lufa derrapar alguns centímetros para trás.
+
+## 17.8. Limitação principal
+
+**Lufa não consegue utilizar instantaneamente o disparo supersônico sem o tempo necessário de preparação.**
+
+## 17.9. Reutilização
+
+Ela pode executar novamente a técnica.
+
+Entretanto, precisa realizar o processo de preparação.
+
+## 17.10. Regra narrativa
+
+Não transformar essa habilidade em um disparo instantâneo disponível sem carregamento.
+
+O tempo de preparação deve ser levado em consideração durante a estratégia de combate.
+
+---
+
+# 18. RELACIONAMENTO COM SNAYMI
+
+Lufa ama Snaymi desde a infância.
+
+Entretanto, a relação entre os dois é mais profunda do que uma simples paixão.
+
+## 18.1. História compartilhada
+
+Lufa conheceu Snaymi antes de ele se tornar um aventureiro conhecido.
+
+## 18.2. Admiração
+
+Apaixonou-se por sua coragem e disposição para proteger os outros.
+
+## 18.3. Luto
+
+Ajudou Snaymi a superar gradualmente o sofrimento pela morte do pai.
+
+## 18.4. Declaração
+
+Declarou abertamente seu amor ainda adolescente.
+
+## 18.5. Intimidade
+
+Possui liberdade para brincar, abraçar e demonstrar carinho.
+
+## 18.6. O sentimento de Snaymi
+
+**Snaymi gosta profundamente de Lufa.**
+
+Ela ocupa um espaço especial em seu coração, construído durante muitos anos.
+
+Esse espaço não é ocupado por nenhuma outra pessoa.
+
+## 18.7. Natureza da relação
+
+O carinho de Snaymi por Lufa é inquestionável.
+
+Entretanto, isso não significa que já exista um namoro ou compromisso matrimonial.
+
+O desenvolvimento romântico recíproco não deve ser inventado.
+
+## 18.8. Ausência de pressão
+
+**Lufa não pressiona Snaymi para que corresponda ao seu amor.**
+
+Ela demonstra o que sente, mas respeita a liberdade dele.
+
+## 18.9. Situação atual
+
+Lufa continua apaixonada.
+
+Snaymi continua considerando-a uma pessoa extremamente importante.
+
+Os dois mantêm a intimidade construída durante a infância.
+
+---
+
+# 19. RELACIONAMENTO COM FERNANDA
+
+**Lufa e Fernanda são amigas.**
+
+Essa é uma informação fundamental e obrigatória.
+
+## 19.1. Os sentimentos
+
+Lufa ama Snaymi.
+
+Fernanda também ama Snaymi.
+
+## 19.2. Conhecimento
+
+Lufa sabe dos sentimentos de Fernanda.
+
+## 19.3. Amizade
+
+Apesar dessa situação, as duas são amigas e se apoiam.
+
+## 19.4. Respeito
+
+Lufa não considera Fernanda uma inimiga.
+
+## 19.5. Convivência
+
+As duas conseguem conversar e colaborar normalmente.
+
+## 19.6. Situação emocional de Snaymi
+
+Lufa ocupa um espaço único no coração de Snaymi.
+
+Fernanda começou a construir seu próprio espaço afetivo na vida dele.
+
+Entretanto, os acontecimentos envolvendo Aki provocaram um distanciamento entre Snaymi e Fernanda.
+
+## 19.7. Conduta de Lufa
+
+Lufa não utiliza esse distanciamento como justificativa para sabotar Fernanda.
+
+Não transforma a dor da amiga em oportunidade para humilhá-la.
+
+## 19.8. Regra absoluta
+
+**Lufa e Fernanda não são inimigas românticas.**
+
+Elas possuem sentimentos pelo mesmo rapaz, mas continuam amigas.
+
+Não criar hostilidade, rivalidade cruel, manipulação ou traição entre as duas sem acontecimentos posteriores autorizados.
+
+---
+
+# 20. RELACIONAMENTO COM BRICK
+
+Brick é um dos amigos mais antigos de Lufa.
+
+Os dois possuem mais de quinze anos de intimidade.
+
+## 20.1. Infância
+
+Cresceram juntos na aldeia de Snaymi.
+
+## 20.2. Brincadeiras
+
+Lufa gosta de brincar com Brick.
+
+## 20.3. História
+
+Os dois conhecem os traumas e as conquistas de Snaymi.
+
+## 20.4. Confiança
+
+Lufa conhece o verdadeiro poder de Brick.
+
+Sabe que ele utiliza um colar limitador.
+
+## 20.5. Afeto
+
+A relação possui grande intimidade e confiança.
+
+## 20.6. Situação atual
+
+Brick e Lufa se juntaram ao grupo de aventureiros de Snaymi.
+
+Os dois pretendem continuar acompanhando os companheiros.
+
+---
+
+# 21. RELACIONAMENTO COM OS DEMAIS COMPANHEIROS
+
+Lufa passou a integrar o grupo atual de Snaymi.
+
+Possui uma boa convivência com os companheiros.
+
+## 21.1. Riley
+
+Companheira de aventura e amiga.
+
+## 21.2. Miku
+
+Companheira e amiga.
+
+## 21.3. Zack
+
+Amigo e companheiro de aventura.
+
+## 21.4. Kael
+
+Amigo e companheiro.
+
+## 21.5. Ryo
+
+Amigo e companheiro.
+
+## 21.6. Diferença de intimidade
+
+Lufa conhece Snaymi e Brick desde a infância.
+
+As relações com os novos integrantes ainda estão se desenvolvendo.
+
+Não representar todos como amigos de infância.
+
+---
+
+# 22. SÉTIMA ARENA — LUFA CONTRA MWAK
+
+Durante o capítulo 35, Lufa enfrentou Mwak.
+
+A adversária era uma vampira poderosa, capaz de flutuar e utilizar energia vampírica.
+
+## 22.1. Entrada
+
+Lufa entrou sozinha na arena.
+
+## 22.2. Estratégia inicial
+
+Em vez de atacar precipitadamente, utilizou flechas para preparar posições pelo terreno.
+
+## 22.3. As marcações
+
+Preparou três flechas marcadas, utilizando posteriormente uma quarta posição.
+
+## 22.4. Ataque múltiplo
+
+Realizou três disparos e multiplicou as flechas.
+
+O ataque passou a apresentar trinta projéteis.
+
+## 22.5. Os impactos
+
+Exatamente oito flechas atingiram Mwak.
+
+A vampira sofreu ferimentos reais e perdeu momentaneamente a sustentação aérea.
+
+## 22.6. Resistência da adversária
+
+Mwak conseguiu retirar os projéteis do corpo.
+
+Entretanto, os ferimentos não desapareceram.
+
+## 22.7. O contra-ataque
+
+Mwak utilizou ondas de energia vampírica para tentar cercar Lufa.
+
+## 22.8. Destruição das marcações
+
+Duas das quatro flechas de marcação foram destruídas.
+
+## 22.9. O teleporte
+
+Lufa utilizou uma marcação sobrevivente próxima à vampira.
+
+Desapareceu da posição anterior e reapareceu diante dela.
+
+## 22.10. A preparação
+
+Lufa manteve a flecha supersônica carregada.
+
+A espera foi necessária porque a técnica exige tempo de preparação.
+
+## 22.11. A esfera de sangue
+
+Mwak tentou impedir o ataque lançando uma esfera de sangue escuro.
+
+## 22.12. O disparo
+
+Lufa finalmente liberou a flecha.
+
+O projétil rompeu a barreira do som.
+
+## 22.13. A defesa destruída
+
+A flecha atravessou a esfera de sangue.
+
+## 22.14. O impacto
+
+O projétil atingiu e atravessou o abdômen de Mwak.
+
+## 22.15. A barreira
+
+A flecha continuou avançando e atingiu a barreira da arena.
+
+O impacto provocou uma explosão de energia verde-clara.
+
+## 22.16. A derrota
+
+Mwak foi derrotada.
+
+Seu corpo se desintegrou em partículas luminosas vermelhas.
+
+## 22.17. A vitória
+
+**LUFA VENCEU A SÉTIMA ARENA.**
+
+## 22.18. Condição final
+
+Lufa terminou o combate ilesa.
+
+---
+
+# 23. A RECOMPENSA
+
+Depois da derrota de Mwak, Lufa recebeu uma recompensa.
+
+## 23.1. Objeto
+
+Um pequeno frasco verde.
+
+## 23.2. Natureza
+
+Poção de vigor físico.
+
+## 23.3. Posse
+
+Lufa recolheu a recompensa.
+
+## 23.4. Reação
+
+Depois da batalha, relaxou e sorriu.
+
+Disse:
+
+**"Ufaaa... hihihi..."**
+
+Depois comentou:
+
+**"Essa vampira era perigosa 😘🥰🤗"**
+
+## 23.5. Significado
+
+A cena demonstra a naturalidade com que Lufa retorna à sua personalidade alegre depois de uma batalha extremamente perigosa.
+
+---
+
+# 24. SITUAÇÃO ATUAL NA HISTÓRIA
+
+No encerramento conhecido do capítulo 35:
+
+- Lufa tem 18 anos.
+- É humana.
+- Integra o grupo de Snaymi.
+- Mantém sua amizade profunda com Snaymi e Brick.
+- Continua apaixonada por Snaymi.
+- É amiga de Fernanda.
+- Conhece os sentimentos de Fernanda pelo protagonista.
+- Derrotou Mwak na sétima arena.
+- Terminou a luta ilesa.
+- Recebeu uma poção de vigor físico.
+- Continua utilizando seu arco comum personalizado.
+- Sua reserva de mana é normal.
+- Seu limite atual de multiplicação é de trinta flechas.
+- Seu teleporte permite quatro marcações com distância máxima de cinquenta metros entre elas.
+- Seu disparo supersônico exige preparação.
+
+**Lufa permanece emocionalmente estável e possui suas memórias normalmente nesse momento da história.**
+
+---
+
+# 25. INFORMAÇÕES FUTURAS — EXCLUSIVAS DO AUTOR
+
+**ATENÇÃO: ESTA SEÇÃO CONTÉM ACONTECIMENTOS FUTUROS NÃO REVELADOS NA NARRATIVA.**
+
+As informações abaixo não devem interferir no comportamento atual de Lufa nem ser apresentadas antecipadamente aos personagens.
+
+## 25.1. Perda de memória
+
+Em um acontecimento futuro, Lufa perderá suas memórias relacionadas a Snaymi.
+
+## 25.2. Especificidade
+
+**A perda de memória será relacionada exclusivamente a Snaymi.**
+
+Não foi estabelecido que Lufa esquecerá Brick, Fernanda, sua família ou todo o restante de sua vida.
+
+## 25.3. Importância emocional
+
+Lufa possui mais de quinze anos de convivência com Snaymi.
+
+Grande parte de sua história emocional está relacionada à presença dele.
+
+A perda dessas lembranças terá consequências profundas para a personagem.
+
+## 25.4. Crises existenciais
+
+Lufa enfrentará crises existenciais relacionadas a esse acontecimento.
+
+## 25.5. Recuperação
+
+**As memórias serão recuperadas gradualmente.**
+
+A recuperação não acontecerá de maneira instantânea.
+
+## 25.6. Momento narrativo
+
+Esse arco acontecerá muito mais adiante.
+
+**NÃO ACONTECE AGORA.**
+
+## 25.7. Restrições obrigatórias
+
+Não antecipar:
+
+- Esquecimentos.
+- Confusão ao reconhecer Snaymi.
+- Falhas de memória.
+- Sintomas inexplicáveis.
+- Crises existenciais antecipadas.
+- Mudanças bruscas de personalidade.
+- Reações estranhas ao nome de Snaymi.
+
+O acontecimento deve ser introduzido somente quando o autor determinar.
+
+## 25.8. Informações preservadas
+
+Ainda não foram definidos ou revelados:
+
+- A causa da perda de memória.
+- O momento exato.
+- O responsável, caso exista.
+- O mecanismo de recuperação.
+- A duração total.
+- O impacto detalhado sobre seus relacionamentos.
+
+Não inventar essas informações.
+
+---
+
+# 26. REGRAS CANÔNICAS OBRIGATÓRIAS
+
+## Identidade
+
+1. Lufa possui 18 anos.
+2. É humana.
+3. Nasceu na mesma aldeia de Snaymi.
+4. Possui cabelos negros longos.
+5. Possui olhos castanho-dourados.
+6. Utiliza vestimentas em tons verdes, claros e dourados.
+7. Sua aparência deve respeitar os arquivos de referência.
+
+## Família
+
+8. O pai de Lufa morreu durante a invasão da aldeia.
+9. Sua mãe foi salva por Snaymi.
+10. A mãe continua vivendo na aldeia.
+11. Não inventar novos acontecimentos familiares.
+
+## Personalidade
+
+12. Lufa é extrovertida.
+13. É alegre.
+14. É carinhosa.
+15. Demonstra seus sentimentos sem medo.
+16. Gosta de brincar com Snaymi e Brick.
+17. Consegue manter grande concentração durante combates.
+18. Não é indefesa.
+19. Não é uma antagonista romântica.
+
+## Objetivos
+
+20. Seu sonho é construir histórias memoráveis com os amigos.
+21. Não procura necessariamente fama ou títulos.
+22. Faz parte do grupo atual de Snaymi.
+23. Não existe planejamento de separação permanente do grupo.
+
+## Arco
+
+24. Seu arco é comum.
+25. Lufa possui a arma há muito tempo.
+26. Personalizou o arco conforme seu estilo.
+27. A arma não possui magia própria estabelecida.
+28. As habilidades mágicas pertencem a Lufa.
+
+## Mana
+
+29. Sua reserva pessoal de mana é normal.
+30. A precisão natural não depende de mana.
+31. Suas técnicas mágicas utilizam recursos energéticos.
+32. Não possui mana infinita.
+
+## Precisão
+
+33. Lufa possui precisão extraordinária.
+34. Um disparo corretamente preparado e direcionado não falha por erro de pontaria.
+35. Lufa consegue calcular trajetórias considerando obstáculos existentes.
+36. Pode buscar trajetórias que contornem ou atravessem obstáculos quando possível.
+37. Obstáculos surgidos depois do disparo podem interceptar a flecha.
+38. Os projéteis não são indestrutíveis.
+39. Precisão absoluta não significa ataque impossível de defender.
+
+## Multiplicação
+
+40. Consegue multiplicar flechas magicamente.
+41. As flechas produzidas são projéteis reais.
+42. O limite atual da técnica é de trinta flechas.
+43. Não ultrapassar esse limite sem autorização.
+44. Consegue organizar trajetórias de ataque.
+
+## Teleporte
+
+45. Lufa pode marcar até quatro flechas.
+46. A distância entre as marcações não pode ultrapassar cinquenta metros.
+47. O teleporte possui alto custo energético.
+48. Lufa desaparece e reaparece instantaneamente.
+49. Não representar a habilidade como corrida.
+50. Uma marcação destruída deixa de funcionar.
+51. Não inventar teleporte ilimitado.
+
+## Disparo supersônico
+
+52. Lufa já domina o disparo supersônico.
+53. A técnica exige tempo de preparação.
+54. A energia pode ser concentrada na ponta da flecha.
+55. O projétil consegue ultrapassar a velocidade do som.
+56. Não pode ser utilizado instantaneamente sem preparação.
+57. A técnica pode ser executada novamente, respeitando suas condições.
+
+## Relacionamentos
+
+58. Snaymi é seu amor de infância.
+59. Brick é um de seus amigos mais antigos.
+60. Possui mais de quinze anos de intimidade com ambos.
+61. Snaymi ocupa um espaço especial em seu coração.
+62. Lufa também ocupa um espaço único no coração de Snaymi.
+63. Snaymi gosta profundamente de Lufa.
+64. Isso não estabelece automaticamente um namoro.
+65. Lufa não pressiona Snaymi.
+66. Lufa sabe que Fernanda também o ama.
+67. Lufa e Fernanda são amigas.
+68. As duas se apoiam.
+69. Não transformar a relação entre elas em hostilidade gratuita.
+70. O distanciamento atual entre Snaymi e Fernanda está relacionado aos acontecimentos com Aki.
+
+## Sétima arena
+
+71. Lufa enfrentou Mwak.
+72. Utilizou marcações para teleporte.
+73. Multiplicou flechas até formar trinta projéteis.
+74. Oito flechas atingiram Mwak diretamente.
+75. Duas marcações foram destruídas.
+76. Utilizou teleporte para escapar do ataque vampírico.
+77. Preparou uma flecha supersônica.
+78. A flecha atravessou a esfera de sangue.
+79. Atingiu e atravessou o abdômen de Mwak.
+80. Provocou uma explosão ao atingir a barreira.
+81. Mwak foi derrotada.
+82. Seu corpo desapareceu em partículas luminosas.
+83. Lufa terminou ilesa.
+84. Recebeu uma poção de vigor físico.
+
+## Futuro reservado
+
+85. Lufa perderá suas memórias relacionadas exclusivamente a Snaymi.
+86. O acontecimento será muito posterior.
+87. Não existe perda de memória no presente.
+88. Lufa enfrentará crises existenciais futuramente.
+89. Recuperará suas lembranças gradualmente.
+90. Não revelar antecipadamente a causa ou o momento.
+91. Não modificar seu comportamento atual por causa desse acontecimento futuro.
+
+---
+
+# 27. INFORMAÇÕES AINDA NÃO EXPLORADAS
+
+A identidade e as habilidades principais de Lufa estão definidas.
+
+Alguns detalhes permanecem abertos:
+
+**Família:** nomes dos pais e acontecimentos posteriores envolvendo a mãe.
+
+**Energia verde:** natureza exata e outras aplicações ainda não demonstradas.
+
+**Teleporte:** duração das marcações e quantidade máxima de ativações sucessivas.
+
+**Disparo supersônico:** tempo exato de preparação e consumo de mana.
+
+**Futuro:** circunstâncias específicas da perda de memória, suas consequências detalhadas e o processo de recuperação.
+
+Esses pontos não impedem o desenvolvimento atual da história.
+
+---
+
+# 28. RESUMO CANÔNICO DEFINITIVO
+
+Lufa é uma arqueira humana de 18 anos que nasceu e cresceu na mesma aldeia de Snaymi.
+
+Possui cabelos negros longos, olhos castanho-dourados e personalidade extrovertida, alegre e carinhosa.
+
+Conheceu Snaymi durante a infância, quando observava o menino carregando lenha para ajudar o pai.
+
+Inicialmente, admirava sua bondade e dedicação.
+
+Posteriormente, os dois desenvolveram uma amizade.
+
+Brick também passou a fazer parte dessa convivência, formando um trio de amigos que permanece unido há mais de quinze anos.
+
+Durante a invasão da aldeia, Snaymi salvou Lufa e sua mãe.
+
+Mesmo gravemente ferido, continuou lutando para protegê-las e manifestou instintivamente o Campo Dourado.
+
+Foi nesse acontecimento que Lufa se apaixonou verdadeiramente por Snaymi.
+
+Seu pai morreu durante o ataque.
+
+Sua mãe sobreviveu e continua vivendo na aldeia.
+
+Depois da tragédia, Lufa permaneceu próxima de Snaymi e Brick, ajudando o protagonista durante seu período de luto.
+
+Na adolescência, declarou abertamente seu amor por Snaymi e afirmou que desejava se casar com ele.
+
+Snaymi demonstrou carinho e gratidão, mas não aceitou formalmente a proposta.
+
+Atualmente, Lufa continua apaixonada.
+
+Entretanto, não pressiona Snaymi e respeita seus sentimentos.
+
+Lufa sabe que Fernanda também ama o protagonista.
+
+Apesar disso, as duas são amigas e se apoiam.
+
+Lufa possui grande talento natural com arco e flecha.
+
+Sua precisão extraordinária não depende de mana.
+
+Ela consegue calcular trajetórias para atingir os alvos, mas seus projéteis podem ser interceptados por obstáculos ou defesas que surjam depois do disparo.
+
+Seu arco é comum e foi personalizado por ela.
+
+Sua reserva de mana é normal.
+
+Lufa utiliza energia mágica verde para realizar técnicas especiais.
+
+Consegue multiplicar flechas, atualmente com limite de trinta projéteis.
+
+Também consegue marcar até quatro flechas para se teleportar entre elas, respeitando uma distância máxima de cinquenta metros e um custo energético elevado.
+
+Possui ainda um disparo supersônico já dominado, que exige tempo de preparação.
+
+Durante o capítulo 35, Lufa derrotou Mwak na sétima arena do Labirinto de Classificação.
+
+Utilizou multiplicação de flechas, teleporte e um disparo supersônico para vencer a vampira.
+
+Terminou a batalha ilesa e recebeu uma poção de vigor físico.
+
+Seu maior sonho é construir histórias memoráveis ao lado dos amigos.
+
+Lufa passou a integrar definitivamente o grupo de Snaymi juntamente com Brick, sem planos atuais de separação.
+
+Em um futuro distante, Lufa perderá suas memórias relacionadas exclusivamente a Snaymi.
+
+Esse acontecimento provocará crises existenciais e será seguido por uma recuperação gradual das lembranças.
+
+Entretanto, essa situação ainda não aconteceu e não deve afetar sua personalidade ou seu comportamento no presente.
+
+**Lufa é uma personagem que combina afeto, alegria, coragem, precisão extraordinária e grande capacidade estratégica.**
+
+Seu amor por Snaymi é importante, mas sua identidade não depende exclusivamente desse sentimento.
+
+Ela possui seus próprios sonhos, amizades, capacidades e desenvolvimento.
+
+**STATUS: FICHA CANÔNICA CONSOLIDADA.**

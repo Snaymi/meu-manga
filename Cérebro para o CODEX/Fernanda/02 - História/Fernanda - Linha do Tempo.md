@@ -1,0 +1,47 @@
+---
+id: fernanda-fernanda-linha-do-tempo
+personagem: Fernanda
+tipo: cronologia
+status_canon: CANÔNICO; PENDENTE
+fontes:
+  - "E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt"
+  - "[[99 - Fontes Originais/Fernanda - Ficha Canônica Consolidada.txt]]"
+tags: [fernanda, meu-manga]
+revisado_em: 2026-11-28
+---
+
+# Linha do Tempo
+
+| Ordem | Marco | Capítulo/local | Estado |
+|---|---|---|---|
+| Antes da jornada | Nascimento e crescimento em Liones; treinamento básico com Richard; sonho de ser aventureira | Liones | anterior ao capítulo 1; idades dos eventos não detalhadas |
+| 1 | Snaymi salva Fernanda de três delinquentes; ela vê energia dourada; conversa com Ban; apresentação a Meliodas; Riley entra no grupo | Liones, capítulo 1 | capítulo explicitamente associado aos primeiros encontros e início do trio |
+| 2 | Primeira missão do trio; encontros com Zack e Samantha; luta contra centopeia e Cavaleiro Amaldiçoado; Fernanda abraça Snaymi possuído e sofre combustão azul | Mekuia | após início do trio; número do capítulo não informado |
+| ? | Enfrentamento de Dialos; sincronização de poderes através da espada | Dialos | posição/capítulo não informados na ficha |
+| ? | Festival e dança com Snaymi; Zari amplifica sentimentos existentes por meio de música | Heart Farm | ordem exata e capítulo não informados |
+| 28 | Fernanda agradece a Snaymi por viver seu sonho; ele reconhece que a aventureira já existia nela | capítulo 28 | citado explicitamente |
+| 29 | Aki tenta beijá-la sem consentimento; Fernanda rejeita. Snaymi vê parte, interpreta mal e se distancia dela | capítulo 29 | mal-entendido continua sem esclarecimento até cap. 36 |
+| ? | Snaymi é engolido por Albion por dois dias; Fernanda sofre com desaparecimento, acompanha sua recuperação; ele traz a espada | Albion | capítulo não informado aqui; espada encontrada por Snaymi dentro da criatura |
+| 33 | Snaymi empurra Fernanda para dentro da barreira da sexta arena para salvá-la; desafio individual é ativado; explosão monumental encerra o capítulo | Labirinto de Classificação / Vaizel | último ponto documentado; resultado do desafio desconhecido |
+
+A sequência entre Mekuia, Dialos, Heart Farm e Albion não deve ser deduzida apenas por essa tabela. Para qualquer trecho sem posição clara, manter **ordem pendente**.
+
+O autor também confirma que Miku, Zack, Riley, Lufa e Brick presenciaram uma situação de intimidade entre Aki e Fernanda e a interpretaram errado. Não foi especificado se isso ocorreu no mesmo momento do capítulo 29; não atribuir capítulo ou detalhes adicionais.
+
+## Capítulo 35 — despedida e oitava arena
+
+Após a vitória de Lufa, Fernanda segurou a mão de Snaymi e pediu que ele voltasse. Ele entrou sozinho na oitava arena para enfrentar Baruka. Fernanda permaneceu fora da cúpula intacta; ao ver o BIOCOLOR, suas cicatrizes antigas brilharam azul-claro. A conversa sobre Aki permaneceu pendente e não houve resultado do combate.
+
+## Capítulo 36 — apoio a Snaymi e classificação
+
+Amparou Snaymi quando ele desmaiou após derrotar Baruka e permaneceu próxima durante o descanso no seu colo. Suas cicatrizes reagiram com chamas azuladas luminosas junto à manifestação final do BIOCOLOR de Snaymi; não houve ferimento e a reação cessou com o fim da técnica. Não conversou com Snaymi sobre Aki. Tocou o cristal e foi aprovada com o grupo.
+
+<!-- atualizacao-cap2-2026-11-25 -->
+
+## 2ª temporada, capítulo 2
+
+Fernanda esclareceu a Snaymi que rejeitou a tentativa de beijo de Aki e que Aki a segurou quando tentou segui-lo; Snaymi acredita nela e o mal-entendido se encerra. Ela adormece junto dele, sem declaração verbal ou oficialização. Pela manhã reencontra Zari e Lyn em Vaizel; depois acompanha Snaymi e Miku ao Bosque de Valdaris para investigar o BIOCOLOR, sem resultado mostrado. [[Temporada 2/Capítulo 2 - O novo desconhecido]]
+
+## 2ª temporada, capítulo 4 — Dimensão Paralela
+
+No Espelho de Cinzas, Fernanda apoia Miku diante do terror absoluto, é teleportada para longe e atraída de volta por Érebo. Após testemunhar a destruição do coração de Snaymi, manifesta chamas alaranjadas próprias e desfere o primeiro golpe a atravessar a aura protetora estabelecida. A mudança das cicatrizes para o azul-claro indica o retorno de Snaymi. As duas manifestações cessam no desmaio dele. Fernanda encerra ao lado do amigo, pedindo ajuda a Elizabeth. [[Temporada 2/Capítulo 4 - Dimensão Paralela]]

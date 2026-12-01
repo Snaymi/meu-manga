@@ -1,0 +1,50 @@
+---
+id: miku-miku-linha-do-tempo
+personagem: Miku
+tipo: cronologia
+status_canon: CANÔNICO PRELIMINAR; PENDENTE
+fontes:
+  - "E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt"
+  - "[[99 - Fontes Originais/Quem é miku.txt]]"
+tags: [miku, meu-manga]
+revisado_em: 2026-11-28
+---
+
+# Linha do Tempo
+
+> Abrangência declarada: capítulos 1–34. Não atribuir capítulo quando a ficha não informa.
+
+| Marco | Capítulo/local | Acontecimento e estado |
+|---|---|---|
+| Primeira aparição | Após Mekuia | Depois da morte, possessão e retorno de Snaymi, ele ficou inconsciente. Portal surgiu; Miku em pequena forma felina deitou-se ao lado dele. Capítulo não identificado. |
+| Roseweell | Mercado clandestino | Acompanhou Snaymi em forma de gatinha durante libertação de pessoas escravizadas, incluindo Layla. Número de capítulo não indicado. |
+| Dialos | Confronto contra Dialos | Combateu em forma felina; pelagem reagiu à energia bicolor de Snaymi; participou da sincronização instintiva com Fernanda. Capítulo não indicado. |
+| Heart Farm | Festival | Conviveu com o grupo enquanto Zari usou música para intensificar sentimentos preexistentes. Capítulo não indicado. |
+| Vaizel | Cafeteria | Com Fernanda e Riley, encontrou King; demonstrou curiosidade pelas asas do Rei das Fadas. |
+| Armadilha no labirinto | Capítulo 29 | Curiosa, acionou mecanismo apesar dos avisos; chão abriu; Brick e Fernanda ajudaram a salvá-la. |
+| Poko e Askun | Capítulo 29 | Combateu junto de Fernanda, Riley e Lufa; absorveu energia negativa liberada quando Campo Dourado interagiu com Érebo, evitando catástrofe. |
+| Arena individual contra Kurou | Capítulo 31 | Traída e isolada na arena; usou transformação parcial, enfrentou Kurou e baratas, dividiu o corpo dele em cinco partes e venceu. “Karron” é grafia intermediária do mesmo inimigo; forma final: Kurou. |
+| Recompensa esquecida | Capítulo 32 | Percebeu que deixou recompensa para trás por estar preocupada em reencontrar amigos. Objeto e função desconhecidos; não há confirmação de que retornou para buscá-la. |
+| Batalha contra Zulu | Capítulo 33 | Usou sentidos, mobilidade e transformação parcial; ajudou na ofensiva. Foi uma das sete pessoas protegidas pela cúpula de Riley durante explosão. |
+| Busca por Snaymi | Capítulo 34 | Snaymi estava aproximadamente 2 km distante, fora da percepção de Miku. Encontrou amuleto dele nos destroços, correu pelos túneis; depois de percorrer cerca de 1.200 m voltou a sentir sua assinatura. Ryo seguiu por trilha de gelo. |
+| Resgate e retorno | Capítulo 34 | Encontrou Snaymi preso sob pedras, gravemente ferido; ajudou a soltá-lo e sustentá-lo até Ryo chegar. Não prometeu ocultar gravidade dos ferimentos. Ao final do capítulo, retornou à aparência felina habitual, sem transformação parcial ativa. |
+
+A lista registra apenas a ordem permitida pela ficha. Não ordenar globalmente Roseweell, Dialos, Heart Farm e Vaizel sem evidência adicional.
+
+## Capítulo 35 — observação da oitava arena
+
+Miku ficou fora da cúpula intacta. Seus sentidos permitiram distinguir um pouco melhor os vultos de Snaymi e Baruka, sem acompanhar todas as trocas. O BIOCOLOR trouxe partículas azul-claras ao redor do corpo e da cauda, que ficou imóvel por um instante; a conexão não foi explicada e não houve telepatia.
+
+## Capítulo 36 — reação energética e classificação
+
+Apoiou Snaymi no confronto com Baruka. Os pelos de Miku emitiram chamas azuladas luminosas no golpe final do BIOCOLOR; a manifestação cessou ao fim da técnica e não causou ferimentos. Demonstrou curiosidade pelo mascote de Kaito. A recompensa de Kurou não foi recuperada. Tocou o cristal e foi aprovada.
+
+<!-- atualizacao-cap2-2026-11-25 -->
+
+## 2ª temporada, capítulo 2
+
+Miku aceita acompanhar Snaymi e Fernanda para observar o BIOCOLOR, lembrando que seu corpo reagiu durante a classificação. O trio vai ao Bosque de Valdaris; a investigação fica em aberto no gancho do capítulo. [[Temporada 2/Capítulo 2 - O novo desconhecido]]
+
+## 2ª temporada, capítulo 4 — Dimensão Paralela
+
+No Espelho de Cinzas, Miku e Fernanda se apoiam diante do terror absoluto. A energia divina de Elizabeth permite a Miku recuperar os movimentos. Miku ativa conscientemente a transformação parcial, atravessa a aura de Érebo, absorve energia diretamente da manifestação e luta ao lado de Zeldris, que a protege da explosão. Reconhece o BIOCOLOR na volta de Snaymi e encerra segurando sua mão após o desmaio, com as manifestações dissipadas. [[Temporada 2/Capítulo 4 - Dimensão Paralela]]

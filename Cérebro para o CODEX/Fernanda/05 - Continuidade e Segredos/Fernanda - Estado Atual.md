@@ -1,0 +1,88 @@
+---
+id: fernanda-fernanda-estado-atual
+personagem: Fernanda
+tipo: continuidade
+status_canon: CANÔNICO; PENDENTE
+fontes:
+  - "[[Temporada 2/Capítulo 4 - Dimensão Paralela]]"
+  - "E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt"
+  - "[[99 - Fontes Originais/Fernanda - Ficha Canônica Consolidada.txt]]"
+tags: [fernanda, meu-manga]
+revisado_em: 2026-11-28
+---
+
+# Estado Atual de Fernanda
+
+## Encerramento do capítulo 4 da 2ª temporada
+
+- Está no Plano da Forja Eterna, o Espelho de Cinzas. Ao fim da batalha, ajoelha-se chorando ao lado de Snaymi, segura seu braço com as duas mãos e pede a Elizabeth que o salve. A restauração cardíaca acabou de começar.
+- Presenciou a destruição do coração. Em meio a medo, tristeza e raiva, manifestou involuntariamente chamas alaranjadas da própria mana ígnea e atravessou a aura de Érebo por compatibilidade com a energia negativa das cicatrizes. Seu golpe atingiu o rosto e o arremessou contra uma formação rochosa.
+- Durante a possessão, as cicatrizes brilharam em azul-negativo com dormência. Com a volta de Snaymi, o brilho passou a azul-claro, a dormência deu lugar ao frescor e à leveza e as chamas alaranjadas persistiram por instantes. Chamas alaranjadas e brilho azul-claro cessaram no desmaio de Snaymi. Ao fim, as cicatrizes estão sem brilho ativo.
+- A roupa de treino foi trocada por Merlin para facilitar o movimento e ficou sem o encantamento que bloqueava a penalidade em Snaymi e Miku. Merlin aplicou a Fernanda uma Barreira de Teleporte individual durante o confronto. Seu estado final e os efeitos posteriores do esforço continuam em aberto.
+
+Fonte de continuidade [[Temporada 2/Capítulo 4 - Dimensão Paralela]]
+
+## Dados de base e registros anteriores
+
+- **Idade:** 18 anos; humana; segunda protagonista.
+- **Origem/família:** nasceu e cresceu em Liones; Richard e Miroll permanecem lá. Não há ruptura familiar como motivo da viagem.
+- **Motivação:** sonho próprio de conhecer o mundo e se tornar aventureira; antecede Snaymi.
+- **Personalidade:** determinada, corajosa, carinhosa e leal; pavio curto quando ameaçam pessoas queridas; não aceita ser tratada como incapaz.
+- **Condição física:** cicatrizes permanentes de queimadura de Mekuia por grande parte do corpo, sobretudo do pescoço para baixo. Em repouso, discretas, pele próxima ao tom natural; não são feridas abertas.
+- **Capacidades:** reserva colossal de mana natural, ainda não totalmente controlada; chamas vermelhas próprias; esgrima e magia em desenvolvimento; canaliza mana pela Espada do Rei Caído, que a consome deliberadamente.
+- **Chamas azuis:** reações ligadas à energia de Érebo, com manifestações azul-claras e azul-negativas distintas. Fernanda não as controla voluntariamente.
+- **Relação com Snaymi:** sentimentos recíprocos, mas sem relação oficial. O mal-entendido sobre Aki foi esclarecido entre os dois no capítulo 2 da 2ª temporada.
+- **Marco do capítulo 33:** Snaymi empurrou Fernanda para a barreira da sexta arena para protegê-la da bomba; iniciou-se seu desafio individual contra adversário desconhecido. Snaymi ficou fora, ergueu o polegar e disse que não morreria naquele dia. A explosão encerrou o capítulo.
+- **Situação registrada no capítulo 35 (histórica):** a luta da oitava arena ainda não tinha resultado; o capítulo 36 registra o desfecho.
+
+## Limites de uso em cenas futuras
+
+Manter separadas as chamas vermelhas naturais e as chamas azuis ligadas a Érebo. Não dar controle voluntário das azuis. Não converter o romance em namoro oficial. Não atribuir a Fernanda fragilidade ou dependência que contradiga sua autonomia.
+
+## Referências
+
+[[02 - História/Fernanda - Linha do Tempo]] · [[03 - Poderes e Combate/Fernanda - Espada do Rei Caído]] · [[03 - Poderes e Combate/Fernanda - Cicatrizes e Chamas Azuis]]
+
+## Capítulo 35 — estado anterior ao desfecho (histórico)
+
+Fonte: ROTEIROS PARA MEMORIA/capitulo 35.txt, páginas finais.
+
+- Fernanda está do lado de fora da oitava arena, junto aos outros sete companheiros. A cúpula iridescente permanece intacta; ela não interfere no duelo.
+- Antes de Snaymi entrar, segurou a mão dele e pediu: “Só volta pra gente.” Ele respondeu: “Guardem meu lugar... Eu já volto.”
+- Ama Snaymi e está aflita porque já o viu morrer em Mekuia; a preocupação não significa que deixou de confiar nele.
+- Ao vê-lo ativar o BIOCOLOR, reconhece a manifestação. Suas cicatrizes antigas de queimadura brilham azul-claro; a causa dessa reação continua desconhecida. Recorda o perigo de uma manifestação anterior e teme que Snaymi prolongue o uso.
+- A conversa sobre o mal-entendido com Aki ainda não aconteceu. Não presumir que Snaymi conhece a situação completa nem que os dois se reconciliaram.
+- O capítulo não registra ferimento novo em Fernanda. A luta da oitava arena permanece em andamento, sem resultado.
+
+## Capítulo 36 — registro histórico da 1ª temporada
+
+Fonte: `E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt`, páginas 1–44. Este registro substitui a situação provisória do capítulo 35.
+
+- Fernanda permaneceu com o grupo durante e após o confronto de Snaymi com Baruka.
+- Quando Snaymi perdeu a consciência por alguns segundos, ela o amparou. Depois, às 19h55, ele descansou com a cabeça em seu colo; Fernanda fez carinho nele e demonstrou alívio por ele ter voltado.
+- Durante o golpe final do BIOCOLOR, suas cicatrizes reagiram com chamas azuladas luminosas junto à pelagem de Miku. A manifestação não as feriu e desapareceu quando o BIOCOLOR terminou. Controle voluntário, mecanismo e uso ofensivo não foram estabelecidos.
+- A proximidade com Snaymi permanece afetiva; não houve conversa sobre Aki, beijo ou oficialização do relacionamento. O mal-entendido continua pendente.
+- Fernanda tocou o cristal na sequência final e foi aprovada. O grupo principal concluiu a etapa; o destino após o teleporte não foi especificado.
+
+## 2ª temporada, capítulo 1 — Paz
+
+Fonte: páginas ilustradas em E:/GitHub/Personal/meu-manga/2° temporada/Capitulo 1 - Paz/; síntese em [[Temporada 2/Capítulo 1 - Paz]].
+
+- Reagiu com indignação à permanência de Pillow após o envenenamento e a morte da garota. À noite recusou a aproximação de Aki e pediu que ele se afastasse. Riley ofereceu escuta; Fernanda preferiu descansar e adiar a conversa. O mal-estar não foi resolvido.
+- King anunciou que o Torneio de Vaizel começará em um mês; a classificação foi concluída, mas o torneio ainda não começou.
+
+<!-- atualizacao-cap2-2026-11-25 -->
+
+## 2ª temporada, capítulo 2 — registro histórico
+
+Fonte: [[Temporada 2/Capítulo 2 - O novo desconhecido]], páginas ilustradas 001–093. Fernanda conta a Snaymi que não quis beijar Aki e que Aki a segurou quando ela tentou ir atrás dele. Snaymi diz que acredita nela e confia nela; o mal-entendido entre os dois está resolvido. Fernanda chora de alívio, adormece encostada nele e, mais tarde, ele a leva para a própria cama; ninguém mais vê o gesto. Ela pensa que gosta muito de Snaymi, mas não se declara em voz alta e não há namoro oficial. Pela manhã, reencontra Zari e Lyn, que vieram a Vaizel; Zari traz lembranças de Heart Farm e Lyn prepara uma música nova. Mais tarde, Fernanda acompanha Snaymi e Miku ao Bosque de Valdaris para iniciar uma investigação do BIOCOLOR, ainda sem resultado. O torneio com quarenta classificados começa em um mês.
+
+[[Fernanda/02 - História/Fernanda - Linha do Tempo]] · [[Fernanda/04 - Relacionamentos/Fernanda - Aki]] · [[Fernanda/04 - Relacionamentos/Fernanda - Snaymi]] · [[Locais/Bosque de Valdaris]]
+
+
+## 2ª temporada, capítulo 3 — Adaptação
+
+Fonte: [[Temporada 2/Capítulo 3 - Adaptação]].
+
+- Participou com Snaymi e Miku do teste de BIOCOLOR. Suas cicatrizes emitiram chamas azul-claras refrescantes e não danosas; sentiu leveza e maior facilidade de movimento e quase inclinou uma árvore com pressão suave. Não demonstrou controle voluntário das chamas. Amparou Snaymi quando a energia dourada começou a falhar e foi convidada por Merlin para acompanhar a investigação dimensional por causa das cicatrizes. Atravessou o portal com Snaymi, Miku, Merlin e Meliodas; destino desconhecido. A conversa do capítulo 2 esclareceu o mal-entendido. O vínculo permanece sem oficialização.
+

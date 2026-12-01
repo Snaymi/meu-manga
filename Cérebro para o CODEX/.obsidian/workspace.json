@@ -1,0 +1,236 @@
+{
+  "main": {
+    "id": "f27c0cb197edd4fe",
+    "type": "split",
+    "children": [
+      {
+        "id": "524b1f76438fad05",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "aa299368e4bda07f",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Visualização em gráfico"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "faa67d1ade185b52",
+    "type": "split",
+    "children": [
+      {
+        "id": "1c40f0b0b22e268d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c4251d5bf81f7b5b",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de arquivos"
+            }
+          },
+          {
+            "id": "e431e239ce3763cb",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "aki",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Procurar"
+            }
+          },
+          {
+            "id": "9b740bb553a2c493",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "eefa3f44ec2ea10a",
+    "type": "split",
+    "children": [
+      {
+        "id": "c9a9c35bd3166976",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "52e436e40e19bd2c",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Fernanda/06 - Referências Visuais/Fernanda - Guia Visual.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Links inversos"
+            }
+          },
+          {
+            "id": "4bbee28b68ec6eb4",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Fernanda/06 - Referências Visuais/Fernanda - Guia Visual.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Links de saída"
+            }
+          },
+          {
+            "id": "f942c7e4d8187db0",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "efcb3e993049b166",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas as propriedades"
+            }
+          },
+          {
+            "id": "902b7676aaf35bf7",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Fernanda/06 - Referências Visuais/Fernanda - Guia Visual.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Sumário"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir a troca rápida": false,
+      "graph:Abrir visualização em gráfico": false,
+      "canvas:Criar novo canvas": false,
+      "daily-notes:Abrir a nota de hoje": false,
+      "templates:Inserir modelo": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Criar nova base": false
+    }
+  },
+  "active": "aa299368e4bda07f",
+  "lastOpenFiles": [
+    "Temporada 2/Referências Visuais/Capítulo 4/Fernanda roupa de treino 2 + BIOCOLOR.png",
+    "Temporada 2/Referências Visuais/Capítulo 4/Fernanda roupa de treino 2.png",
+    "Temporada 2/Referências Visuais/Capítulo 4 - Roupas.md",
+    "Temporada 2/Capítulo 3 - Adaptação.md",
+    "Zeldris/99 - Fontes Originais/Fontes e Proveniência.md",
+    "Zeldris/01 - Identidade/Zeldris - Ficha Mestre.md",
+    "Zeldris/04 - Relacionamentos/Zeldris - Meliodas.md",
+    "Temporada 2/Capítulo 2 - O novo desconhecido.md",
+    "Aki/05 - Continuidade e Segredos/Aki - Conhecimento e Pendências.md",
+    "Locais/Bosque de Valdaris.md",
+    "Fernanda/04 - Relacionamentos/Fernanda - Lyn.md",
+    "Aki/06 - Referências Visuais/Aki - Guia Visual.md",
+    "Aki/05 - Continuidade e Segredos/Aki - Diário de Evolução.md",
+    "Aki/04 - Relacionamentos/Aki - Mapa de Relacionamentos.md",
+    "Aki/01 - Identidade/Aki - Ficha Mestre.md",
+    "Aki/00 - Central/Painel - Aki.md",
+    "Aki/06 - Referências Visuais/Imagens/AKI.png",
+    "Aki/06 - Referências Visuais/Imagens",
+    "Aki/06 - Referências Visuais",
+    "Aki/05 - Continuidade e Segredos",
+    "Aki/04 - Relacionamentos",
+    "Aki/01 - Identidade",
+    "Aki/00 - Central",
+    "Aki",
+    "Riley/04 - Relacionamentos/Riley - King.md",
+    "Lufa/00 - Central/Painel - Lufa.md",
+    "Baruka/06 - Referências Visuais/Baruka - Guia Visual.md",
+    "Baruka/05 - Continuidade e Segredos/Baruka - Estado Atual.md",
+    "Baruka/05 - Continuidade e Segredos",
+    "Baruka/00 - Central/Painel - Baruka.md",
+    "Baruka/00 - Central",
+    "Baruka/06 - Referências Visuais/Imagens/Baruka - mostro FORTE.png",
+    "Snaymi/06 - Referências Visuais/Imagens/Snaymi biocolor + capuz do lobo.png",
+    "Baruka/06 - Referências Visuais/Imagens",
+    "Lufa/06 - Referências Visuais/Imagens/lufa-paiEmãe.png",
+    "Lufa/06 - Referências Visuais/Imagens/LUFA roupa casual.png",
+    "Lufa/06 - Referências Visuais/Imagens/LUFA.png",
+    "Lufa/99 - Fontes Originais/Fontes e Proveniência.md",
+    "Lufa/05 - Continuidade e Segredos/Lufa - Diário de Evolução.md",
+    "Lufa/06 - Referências Visuais/Imagens/Lufa criança.png",
+    "Lufa/06 - Referências Visuais/Lufa - Guia Visual.md",
+    "Lufa/05 - Continuidade e Segredos/Lufa - Estado Atual.md",
+    "Lufa/05 - Continuidade e Segredos/Lufa - Mistérios e Pendências.md",
+    "Lufa/05 - Continuidade e Segredos/Lufa - Segredos e Conhecimento.md",
+    "Brick/06 - Referências Visuais/Imagens/Brick-mestre.png",
+    "Brick/06 - Referências Visuais/Imagens/BRICK.png"
+  ]
+}

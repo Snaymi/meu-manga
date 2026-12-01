@@ -1,0 +1,24 @@
+# Linha do tempo — Brick
+
+> A ordem abaixo segue a ficha consolidada. Datas e idades de infância não especificadas permanecem abertas.
+
+1. **Infância — chegada à aldeia:** Brick chega com seu mestre, conhece Snaymi e aproxima-se dele e de Lufa.
+2. **Infância — treino e amizade:** os três convivem e treinam; o monge orienta Brick e Snaymi.
+3. **Invasão da aldeia:** Érebo assume o corpo de Snaymi. O mestre enfrenta a entidade e morre. Brick entende que Snaymi não agia por vontade própria.
+4. **Depois da tragédia:** Snaymi, em luto, passa a morar com Brick no alojamento do campo de treinamento. Brick e Lufa apoiam sua recuperação.
+5. **Anos depois — Vaizel:** Brick reencontra Snaymi na Pousada Incandescente. A data exata não está especificada nesta ficha.
+6. **Capítulo 33 — quinta arena:** Brick enfrenta e derrota Loar; recebe uma runa, cuja função permanece oculta aos personagens.
+7. **Capítulo 33 — confronto contra Zulu:** participa da batalha coletiva. Não há confirmação de que tenha retirado o colar ou ativado as tatuagens nessa luta.
+8. **Explosão monumental:** Riley protege Brick e outros seis companheiros com uma cúpula. Snaymi fica do lado de fora e Fernanda está dentro da arena individual.
+9. **Capítulo 34 — desaparecimento:** Snaymi não é encontrado de imediato. Brick recolhe a capa branca de lobo e conserva a esperança, lembrando a promessa do amigo de que não morreria naquele dia.
+
+## Fontes correlatas
+[[Brick/02 - História/Brick - Invasão da Aldeia e Luto]] · [[Brick/02 - História/Brick - Quinta Arena contra Loar]] · [[Brick/02 - História/Brick - Explosão e Desaparecimento de Snaymi]]
+
+## Capítulo 35 — oitava arena
+
+Com Snaymi já de volta ao grupo desde o capítulo 34, Brick acompanhou a travessia para a área externa da oitava arena. Diante da decisão do irmão de coração de ativar o BIOCOLOR, apertou o bastão e permaneceu preocupado fora da cúpula intacta.
+
+## Capítulo 36 — vitória de Snaymi e classificação
+
+Torcendo por Snaymi durante o duelo com Baruka, comemorou a vitória e despediu-se dele junto ao cristal. Foi o primeiro dos nove integrantes do grupo a tocar o cristal e foi aprovado.

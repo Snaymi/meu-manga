@@ -1,0 +1,198 @@
+{
+  "main": {
+    "id": "ce8ced0f22f27998",
+    "type": "split",
+    "children": [
+      {
+        "id": "da142ca79f00ea1c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f7b1fd5df6c8ef0c",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Nova aba"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "708b791688f79a5f",
+    "type": "split",
+    "children": [
+      {
+        "id": "4cc00a6c1daab874",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "849c65945d9e2236",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de arquivos"
+            }
+          },
+          {
+            "id": "fde477af42363a3e",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Procurar"
+            }
+          },
+          {
+            "id": "a72636f4883f1489",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "57f4ba7349980b82",
+    "type": "split",
+    "children": [
+      {
+        "id": "5d9ed4ea333ff7f9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "736eeb44ff465dbe",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Links inversos"
+            }
+          },
+          {
+            "id": "aa3cb2ecc8b36f54",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Links de saída"
+            }
+          },
+          {
+            "id": "a1fe82977865be3e",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "976dbf9af3e8461e",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas as propriedades"
+            }
+          },
+          {
+            "id": "e4a35ac50ad44666",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Sumário"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir a troca rápida": false,
+      "graph:Abrir visualização em gráfico": false,
+      "canvas:Criar novo canvas": false,
+      "daily-notes:Abrir a nota de hoje": false,
+      "templates:Inserir modelo": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Criar nova base": false
+    }
+  },
+  "active": "f7b1fd5df6c8ef0c",
+  "lastOpenFiles": [
+    "AGENTS.md",
+    "04 - Relacionamentos/Snaymi - Fernanda.md",
+    "04 - Relacionamentos/Snaymi - Kael.md",
+    "06 - Referências Visuais/Snaymi - Guia Visual.md",
+    "06 - Referências Visuais/Imagens/Snaymi com capuz do lobo branco.png",
+    "01 - Identidade/Snaymi - Personalidade e Comportamento.md",
+    "01 - Identidade/Snaymi - Motivações, Promessas e Traumas.md",
+    "01 - Identidade/Snaymi - Ficha Mestre.md",
+    "00 - Central/Política de Cânone.md",
+    "00 - Central/Painel - Snaymi.md",
+    "00 - Central/Guia de Consulta do Codex.md"
+  ]
+}

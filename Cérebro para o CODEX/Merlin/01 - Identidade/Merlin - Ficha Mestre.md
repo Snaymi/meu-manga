@@ -1,0 +1,37 @@
+---
+id: merlin-ficha-mestre
+personagem: Merlin
+tipo: ficha-mestre
+status_canon: "CANÔNICO ATÉ O CAPÍTULO 4 DA SEGUNDA TEMPORADA"
+fontes:
+  - "[[Temporada 2/Capítulo 3 - Adaptação]]"
+  - "[[Temporada 2/Capítulo 4 - Dimensão Paralela]]"
+  - "[[Temporada 2/Referências Visuais/Capítulo 4 - Roupas]]"
+revisado_em: 2026-11-28
+tags: [merlin, meu-manga]
+---
+
+# Merlin — Ficha Mestre
+
+## Identidade e vínculos
+
+Maga responsável pelo selo de Érebo em Snaymi e pela investigação da consciência da entidade. Conduz a expedição ao **Plano da Forja Eterna**, nome que usa para o Espelho de Cinzas. Chama Elizabeth de “Irmãzona” ao trazê-la para a emergência de Snaymi. O capítulo registra o tratamento afetuoso. [[Érebo/04 - Relacionamentos/Érebo - Merlin e CAOS]] · [[Elizabeth/01 - Identidade/Elizabeth - Ficha Mestre]]
+
+## Participação no capítulo 4
+
+- Troca as roupas de treino do trio e encanta as vestes de Snaymi e Miku para bloquear a penalidade que os derrubou. O traje de Fernanda facilita os movimentos. Antes da possessão, remove a penalidade de Meliodas e Zeldris e retira a proteção de Snaymi. Prepara o agravamento da penalidade em resposta à liberação de poder de Érebo. A pressão só chega ao máximo durante o confronto.
+- Instala cinco **Cubos Perfeitos** invisíveis delimitando uma área de um quilômetro. Os cubos também amenizam a presença de Érebo. A entidade, criadora da magia, desfaz a primeira barreira com um toque e depois desfaz as outras quatro juntas.
+- Aplica uma **Barreira de Teleporte** individual a Fernanda e outra a Miku. Ao detectar hostilidade contra a pessoa protegida, o feitiço a retira automaticamente para alguns quilômetros de distância. O caso de Fernanda mostra que a barreira funciona mais de uma vez. Érebo consegue trazer as duas de volta pela ressonância negativa.
+- Usa magia para afastar Érebo de Zeldris e preservar o braço dele. Quando Meliodas a chama diante da ameaça ao coração de Snaymi, deixa a dimensão para buscar Elizabeth e retorna com ela.
+- Cria um círculo rúnico com correntes que prendem braços, pernas e tronco ao terreno. A soma com a penalidade máxima restringe o corpo de Érebo durante a reta final. Érebo ainda consegue lançar a esfera.
+- Durante a explosão, teleporta-se até Elizabeth e a leva consigo para ganhar tempo. No encerramento, posiciona-se ao lado dela e acompanha a restauração cardíaca.
+
+## Estado no início do capítulo 5
+
+Está no Espelho de Cinzas ao lado de Elizabeth, observando o procedimento. Há zero Cubos Perfeitos ativos. A intensidade atual da penalidade e o estado final das correntes rúnicas e das Barreiras de Teleporte permanecem em aberto.
+
+## Visual de referência
+
+A arte mostra traje violeta e preto com detalhes dourados, pele clara sobre os ombros e círculos mágicos violetas. As inscrições sobre Infinity pertencem à arte de referência.
+
+![[Temporada 2/Referências Visuais/Capítulo 4/Merlin.png]]
