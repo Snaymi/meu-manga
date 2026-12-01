@@ -1,0 +1,628 @@
+# ZACK — O GUERREIRO DO ESCUDO
+## MEU MANGÁ 2.0 | Ficha canônica preliminar
+
+**Abrangência:** acontecimentos conhecidos até o capítulo 35  
+**Referência visual principal:** `zack com armadura.png`  
+**Estado:** trajetória e habilidades conhecidas; passado e limites de combate ainda precisam de complementação.
+
+---
+
+## 1. IDENTIDADE
+
+| Informação | Descrição |
+|---|---|
+| Nome | Zack |
+| Idade | 17 anos |
+| Raça | Humano |
+| Origem geográfica | Britânia - vilarejo pequeno |
+| Ocupação | Aventureiro e guerreiro |
+| Especialidade | Combate defensivo, espada e escudo |
+| Cabelos | Castanhos e curtos |
+| Irmã | Samantha |
+| Interesse amoroso | Riley |
+| Relacionamento oficial | Nenhum |
+| Principal referência | Snaymi |
+| Primeira aparição conhecida | Masmorra de Mekuia |
+
+Zack é um dos companheiros de aventura de Snaymi.
+
+É irmão mais novo de Samantha, uma guerreira extremamente habilidosa que utiliza uma técnica de energia roxo-escarlate baseada em acumulação e liberação de impactos.
+
+Zack possui um estilo de combate diferente do dela, concentrado principalmente na utilização de armadura e escudo.
+
+É um personagem entusiasmado, leal e que demonstra grande admiração pelas pessoas que considera fortes.
+
+---
+
+## 2. APARÊNCIA FÍSICA
+
+Zack possui cabelos castanhos curtos e aparência de jovem guerreiro.
+
+Sua caracterização atual utiliza como referência principal o arquivo:
+
+**`zack com armadura.png`**
+
+### Armadura
+
+Zack utiliza uma armadura com predominância de azul, prata e detalhes dourados.
+
+Seu equipamento apresenta placas metálicas e elementos ornamentais.
+
+A caracterização deve preservar os detalhes originais da referência visual, principalmente os símbolos de leão.
+
+### Escudo
+
+Seu principal equipamento é um escudo azul, ornamentado com um leão dourado.
+
+Essa é uma das características visuais mais importantes do personagem.
+
+O escudo é utilizado tanto para defesa quanto para ataques de impacto.
+
+### Espada
+
+Zack também possui uma espada em seu equipamento de aventureiro.
+
+Entretanto, a maior parte das demonstrações de combate detalhadas nos capítulos recentes concentra-se em sua utilização do escudo.
+
+Não foram estabelecidas técnicas especiais exclusivas de sua espada.
+
+---
+
+## 3. PERSONALIDADE
+
+Zack é um jovem entusiasmado, expressivo, leal e bastante amigável.
+
+Costuma demonstrar empolgação diante de batalhas, novas descobertas e acontecimentos inesperados.
+
+Seu comportamento contrasta com personagens mais reservados ou sérios.
+
+### 3.1. Entusiasmo
+
+Zack frequentemente reage de maneira intensa aos acontecimentos.
+
+Quando está animado, pode falar alto, comemorar e demonstrar admiração abertamente.
+
+Não costuma esconder o orgulho que sente pelo desenvolvimento dos companheiros.
+
+### 3.2. Admiração por pessoas fortes
+
+Zack admira guerreiros habilidosos.
+
+Essa característica aparece principalmente em sua relação com Snaymi.
+
+Depois dos acontecimentos em Mekuia, passou a tratá-lo como uma referência.
+
+Também demonstra interesse em melhorar suas próprias capacidades de combate.
+
+### 3.3. Lealdade
+
+Zack demonstra forte lealdade aos amigos.
+
+Quando os companheiros estão em perigo, procura ajudar utilizando suas capacidades defensivas.
+
+Não abandona facilmente alguém que necessita de proteção.
+
+### 3.4. Bom humor
+
+Zack participa das brincadeiras do grupo.
+
+Durante o Labirinto de Classificação, compartilhou momentos descontraídos com Brick, Snaymi e os demais aventureiros.
+
+Seu entusiasmo pode gerar situações cômicas, especialmente quando fica impressionado com alguma habilidade extraordinária.
+
+### 3.5. Sensibilidade
+
+Apesar da aparência e do comportamento de guerreiro, Zack demonstra preocupação verdadeira com as pessoas próximas.
+
+Isso fica evidente em suas reações quando Snaymi desaparece ou quando Riley corre perigo.
+
+Ele não deve ser representado como alguém indiferente ao sofrimento dos amigos.
+
+---
+
+## 4. FAMÍLIA — SAMANTHA
+
+Samantha é irmã mais velha de Zack.
+
+Ela é uma guerreira veloz, especializada em combate físico e na utilização de energia roxo-escarlate.
+
+Sua técnica permite acumular impactos para posteriormente liberá-los.
+
+### Relação entre os irmãos
+
+Zack e Samantha possuem uma relação importante para a história.
+
+Antes de conhecerem Snaymi, já participavam de aventuras e combates.
+
+Os dois foram encontrados durante os acontecimentos em Mekuia.
+
+### Treinamento com Samantha
+
+Samantha também participou do desenvolvimento das habilidades de Zack.
+
+Durante os acontecimentos anteriores ao Labirinto de Classificação, Zack treinou com sua irmã.
+
+Os resultados desse treinamento foram demonstrados durante o confronto contra Poko.
+
+Zack apresentou melhor domínio defensivo e uma técnica relacionada à absorção e devolução de impactos através do escudo.
+
+### Samantha em Vaizel
+
+Durante os preparativos do Grande Torneio de Vaizel, Samantha apareceu treinando com Solas.
+
+O treinamento das duas foi extremamente intenso.
+
+Zack também manteve contato com a irmã sobre acontecimentos recentes.
+
+Samantha soube através dele que Snaymi havia permanecido desaparecido dentro de Albion durante dois dias.
+
+
+
+---
+
+## 5. COMO CONHECEU SNAYMI
+
+Zack conheceu Snaymi na masmorra de Mekuia.
+
+Na ocasião, estava acompanhado de Samantha.
+
+Snaymi, Fernanda e Riley encontraram os dois durante a exploração.
+
+Os aventureiros acabaram enfrentando perigos em conjunto.
+
+### A centopeia gigante
+
+Durante a missão, o grupo enfrentou uma centopeia monstruosa.
+
+O confronto exigiu cooperação entre os participantes.
+
+Foi uma das primeiras experiências de Zack lutando ao lado de Snaymi.
+
+### O Cavaleiro Amaldiçoado
+
+Posteriormente, os aventureiros enfrentaram o Cavaleiro Amaldiçoado.
+
+O combate tornou-se extremamente perigoso.
+
+Snaymi morreu de verdade durante os acontecimentos desse confronto.
+
+Após sua morte, Érebo assumiu o corpo do protagonista.
+
+A entidade derrotou o Cavaleiro Amaldiçoado, salvando os presentes da ameaça imediata.
+
+Depois, Fernanda conseguiu alcançar Snaymi e fazê-lo retornar à consciência, sofrendo as queimaduras que deram origem às suas cicatrizes.
+
+Snaymi acabou inconsciente após os acontecimentos.
+
+### O nascimento do apelido
+
+Depois de tudo o que testemunhou em Mekuia, Zack passou a chamar Snaymi de:
+
+**"CHEFE!"**
+
+O apelido tornou-se uma marca de seu relacionamento.
+
+Zack demonstra enorme respeito pelo protagonista.
+
+Isso não significa que Snaymi tenha assumido oficialmente uma patente militar ou que Zack seja seu subordinado formal.
+
+Trata-se de uma forma espontânea e carinhosa de demonstrar admiração.
+
+---
+
+## 6. RELACIONAMENTO COM SNAYMI
+
+Zack considera Snaymi uma pessoa extraordinária.
+
+Admira sua coragem, força, disposição para proteger os outros e capacidade de enfrentar adversários perigosos.
+
+Desde Mekuia, passou a chamá-lo frequentemente de chefe.
+
+### Amizade
+
+Com o passar das aventuras, o vínculo deixou de ser apenas admiração.
+
+Os dois desenvolveram uma amizade verdadeira.
+
+Zack participa das brincadeiras de Snaymi, acompanha seus confrontos e se preocupa com sua segurança.
+
+### Preocupação com o chefe
+
+Durante os acontecimentos envolvendo Albion, Zack soube do desaparecimento de Snaymi.
+
+Posteriormente, no Labirinto de Classificação, demonstrou grande preocupação quando o protagonista sofreu ferimentos graves.
+
+Após a explosão monumental do capítulo 33, ficou angustiado com seu desaparecimento.
+
+Quando Snaymi retornou no capítulo 34, Zack demonstrou enorme alívio.
+
+O reencontro foi acompanhado de perguntas, preocupação e entusiasmo.
+
+### Confiança
+
+Zack confia em Snaymi, mas também reconhece que ele frequentemente coloca a própria vida em risco.
+
+Em determinado momento, afirmou que o grupo também precisava protegê-lo.
+
+Isso representa um aspecto importante de sua evolução como companheiro.
+
+---
+
+## 7. HABILIDADES DE COMBATE
+
+Zack é especializado no combate utilizando escudo e armadura.
+
+Possui capacidade para proteger aliados, resistir a ataques e utilizar impactos como recursos ofensivos.
+
+Seu estilo de combate apresenta uma combinação de defesa e contra-ataque.
+
+### 7.1. Combate com escudo
+
+Zack utiliza seu escudo para bloquear ataques e proteger áreas do próprio corpo.
+
+Também pode utilizá-lo ofensivamente, atingindo e lançando adversários.
+
+Sua capacidade de combate não depende exclusivamente da utilização da espada.
+
+### 7.2. Armadura
+
+Zack utiliza armadura metálica durante os combates.
+
+O equipamento oferece proteção contra impactos e ataques físicos.
+
+Durante confrontos importantes, sua armadura demonstrou boa resistência.
+
+Entretanto, não há confirmação de que seja indestrutível ou que consiga impedir qualquer tipo de dano.
+
+### 7.3. Combate com espada
+
+Zack também possui uma espada.
+
+O equipamento faz parte de sua caracterização de guerreiro.
+
+As técnicas especiais dessa arma ainda não foram descritas detalhadamente.
+
+### 7.4. Técnica de absorção de impacto
+
+Essa é uma das habilidades mais importantes demonstradas por Zack.
+
+Após treinar com Samantha, passou a utilizar seu escudo de maneira que permite receber e devolver a força de determinados impactos.
+
+**Funcionamento demonstrado:**
+
+O escudo recebe um ataque.
+
+A força do impacto é absorvida e pode ser devolvida em uma descarga ofensiva.
+
+A habilidade foi utilizada durante o confronto contra Poko.
+
+### 7.5. Devolução de força
+
+Na batalha contra Poko, Zack posicionou seu escudo para receber um golpe eletrificado.
+
+Depois, liberou a força concentrada contra o adversário.
+
+Essa técnica demonstrou o resultado de seu treinamento com Samantha.
+
+**Limitações ainda não definidas:**
+
+- Quantidade máxima de impacto que pode absorver.
+- Quantidade de energia que pode devolver.
+- Se existe perda de energia durante o processo.
+- Se a técnica consome mana.
+- Se existe limite de armazenamento.
+- Se determinados ataques podem ultrapassar sua capacidade defensiva.
+- Se o funcionamento depende exclusivamente do escudo atual.
+
+Não atribuir automaticamente absorção ilimitada ou reflexão de qualquer magia.
+
+### 7.6. Combate em equipe
+
+Zack demonstra boa capacidade de cooperação.
+
+Já lutou ao lado de Snaymi e Brick utilizando combinações de defesa, força física e contra-ataque.
+
+Sua especialização permite que outros companheiros preparem movimentos ofensivos enquanto ele sustenta a defesa.
+
+---
+
+## 8. CONFRONTO CONTRA POKO
+
+O combate aconteceu no capítulo 29, durante o Labirinto de Classificação.
+
+O grupo enfrentou dois mercenários perigosos: Poko e Askun.
+
+Os aventureiros dividiram-se em duas frentes.
+
+**Snaymi, Brick e Zack enfrentaram Poko.**
+
+**Fernanda, Miku, Riley e Lufa enfrentaram Askun.**
+
+### O escudo de Zack
+
+Poko utilizava eletricidade e velocidade elevada.
+
+Durante o confronto, Zack demonstrou sua nova técnica defensiva.
+
+Recebeu um ataque e utilizou seu escudo para absorver e devolver sua força.
+
+A habilidade permitiu pressionar Poko.
+
+### Trabalho em equipe
+
+Zack combinou suas ações com Brick e Snaymi.
+
+Enquanto sustentava a defesa, Brick utilizava seu bastão e Snaymi preparava ataques físicos.
+
+A coordenação colocou Poko em dificuldade.
+
+### A armadilha de Askun
+
+Posteriormente, Askun utilizou fios de sangue para prender seis aventureiros.
+
+Zack foi uma das vítimas.
+
+Poko conduziu eletricidade pelos fios, provocando descargas dolorosas.
+
+Zack não conseguiu se libertar imediatamente.
+
+A situação demonstrou que, apesar de suas habilidades defensivas, ele continua vulnerável a determinadas técnicas de contenção.
+
+---
+
+## 9. RELACIONAMENTO COM RILEY ❤️
+
+**Zack é apaixonado por Riley.**
+
+Riley também está apaixonada por ele.
+
+Entretanto, os dois ainda não conversaram abertamente sobre esses sentimentos.
+
+Não existe um relacionamento oficial confirmado.
+
+### Como se conheceram
+
+Zack e Riley começaram a conviver durante os acontecimentos de Mekuia.
+
+Ao longo das aventuras, passaram por situações perigosas e desenvolveram confiança e carinho.
+
+### Festival de Heart Farm
+
+Durante o festival, Zari utilizou sua habilidade de succubus para multiplicar sentimentos que já existiam nas pessoas que escutavam sua música.
+
+Foi nesse período que Riley percebeu que sentia algo diferente por Zack.
+
+**A magia não criou o amor.**
+
+Ela apenas amplificou sentimentos preexistentes.
+
+Zack também possui sentimentos românticos por Riley, embora a evolução exata de sua consciência sobre eles ainda possa ser detalhada.
+
+### O lado protetor de Zack
+
+Zack frequentemente demonstra preocupação com Riley.
+
+Utiliza seu escudo para protegê-la de inimigos e ataques.
+
+Durante a batalha contra Foxlox, ficou desesperado quando a elfa foi agarrada e teve sua mana absorvida.
+
+Após a vitória, comemorou sua conquista.
+
+### A confiança de Riley
+
+No capítulo 33, durante a batalha contra Zulu, Zack protegeu Riley de ataques e explosivos.
+
+Riley confiou nele enquanto preparava suas próprias magias defensivas.
+
+Essa confiança também foi importante no momento em que precisou reunir energia para criar uma grande cúpula protetora.
+
+### Depois da explosão
+
+Riley ficou extremamente debilitada após sustentar a cúpula.
+
+Zack a ajudou fisicamente quando ela quase desabou.
+
+Esse comportamento demonstra carinho, preocupação e disposição para protegê-la.
+
+**Regra obrigatória:**
+
+Os sentimentos são correspondidos, mas ainda não ocorreu uma conversa de declaração amorosa entre os dois.
+
+---
+
+## 10. RELACIONAMENTO COM BRICK
+
+Zack desenvolveu uma amizade com Brick durante as aventuras.
+
+Os dois compartilham entusiasmo pelo combate e participam das brincadeiras do grupo.
+
+### Capítulo 31
+
+Durante a exploração do Labirinto de Classificação, Zack e Brick foram separados dos demais companheiros.
+
+Precisaram enfrentar monstros em conjunto.
+
+Entre os inimigos estavam:
+
+- Duas formigas vermelhas gigantes.
+- Uma criatura menor armada com machadinho.
+
+Zack enfrentou uma das formigas utilizando seu escudo.
+
+Brick enfrentou a outra com seu bastão.
+
+Ambos derrotaram suas respectivas adversárias.
+
+Depois, enfrentaram juntos o monstro menor.
+
+Zack utilizou o escudo para lançar o inimigo, permitindo que Brick completasse a ofensiva com seu bastão.
+
+Os dois comemoraram a vitória com um cumprimento de punhos.
+
+Essa sequência demonstra uma amizade baseada em confiança, humor e cooperação.
+
+---
+
+## 11. OUTROS RELACIONAMENTOS
+
+| Personagem | Relação conhecida |
+|---|---|
+| Snaymi | Amigo e referência; chama-o de chefe |
+| Samantha | Irmã e participante de seu treinamento |
+| Riley | Interesse amoroso correspondido, ainda não declarado entre os dois |
+| Brick | Amigo e companheiro de combate |
+| Fernanda | Amiga e companheira de aventura |
+| Miku | Amiga e companheira de aventura |
+| Lufa | Amiga e companheira de aventura |
+| Kael | Amigo e companheiro; compartilham reações cômicas |
+| Ryo | Amigo e companheiro no labirinto |
+| Solas | Conhecida ligada aos treinamentos de Samantha |
+
+Os relacionamentos individuais com Fernanda, Miku, Lufa, Ryo e Kael ainda podem ser aprofundados.
+
+---
+
+## 12. PRINCIPAIS ACONTECIMENTOS DA JORNADA
+
+### Mekuia
+
+Zack conhece Snaymi, Fernanda e Riley.
+
+Luta ao lado deles contra a centopeia gigante e o Cavaleiro Amaldiçoado.
+
+Depois dos acontecimentos envolvendo Érebo, passa a chamar Snaymi de chefe.
+
+### Confronto contra Dialos
+
+Participa do confronto coletivo contra Dialos.
+
+Atua ao lado dos companheiros diante de uma ameaça extremamente perigosa.
+
+### Albion
+
+Acompanha os acontecimentos envolvendo o desaparecimento de Snaymi dentro da criatura.
+
+Depois, conta à irmã Samantha sobre os dois dias em que o protagonista permaneceu desaparecido.
+
+### Heart Farm
+
+Participa do festival com os companheiros.
+
+O acontecimento é importante para o desenvolvimento dos sentimentos entre Zack e Riley.
+
+### Vaizel
+
+Continua treinando e desenvolvendo suas capacidades.
+
+Sua irmã Samantha participa de treinamentos de grande intensidade com Solas.
+
+### Capítulo 29 — Poko e Askun
+
+Zack enfrenta Poko ao lado de Snaymi e Brick.
+
+Demonstra sua técnica de absorção e devolução de impactos.
+
+É posteriormente capturado pelos fios de Askun, junto de outros companheiros.
+
+### Capítulo 31 — Zack e Brick
+
+Zack e Brick percorrem juntos uma parte do labirinto.
+
+Enfrentam duas formigas gigantes e uma criatura menor.
+
+Demonstram boa coordenação de combate.
+
+Mais tarde, reencontram o grupo após os acontecimentos envolvendo a traição contra Snaymi.
+
+### Capítulo 32 — Recuperação de Snaymi
+
+Depois de Snaymi sofrer ferimentos graves e manifestar o Assassin Mode, Zack demonstra preocupação com sua condição.
+
+Reafirma sua disposição de proteger os companheiros com o escudo.
+
+### Capítulo 33 — Riley contra Foxlox
+
+Zack observa a batalha individual de Riley.
+
+Fica extremamente preocupado quando Foxlox captura a elfa e começa a absorver sua mana.
+
+Após a vitória de Riley, demonstra alegria e admiração.
+
+### Capítulo 33 — Confronto contra Zulu
+
+Zack utiliza seu escudo para enfrentar os ataques do inimigo.
+
+Consegue rebater explosivos e defender Riley.
+
+Posteriormente, permanece dentro da grande cúpula criada pela elfa.
+
+### Capítulo 34 — Após a explosão
+
+Zack sobrevive graças à barreira de Riley.
+
+Ajuda a sustentar a companheira quando ela está extremamente exausta.
+
+Participa da busca por Snaymi.
+
+Quando o protagonista retorna, demonstra enorme alívio.
+
+Também incentiva Lufa quando ela decide enfrentar o desafio da sétima arena.
+
+### Capítulo 35 — Vitória de Lufa
+
+Zack acompanha o combate de Lufa contra Mwak.
+
+Depois da vitória da arqueira, demonstra surpresa diante das capacidades que ela revelou.
+
+Em uma sequência cômica, Zack e Kael ficam impressionados com a força da companheira.
+
+Esse momento preserva a personalidade expressiva e o humor de Zack.
+
+---
+
+## 13. PRINCÍPIOS CANÔNICOS OBRIGATÓRIOS
+
+1. Zack é irmão de Samantha.
+2. Conheceu Snaymi durante os acontecimentos em Mekuia.
+3. Passou a chamar Snaymi de chefe após os acontecimentos envolvendo Érebo.
+4. É um personagem entusiasmado, leal, expressivo e brincalhão.
+5. Demonstra respeito por combatentes habilidosos.
+6. Utiliza armadura azul, prateada e dourada.
+7. Seu escudo azul possui um leão dourado.
+8. Também possui uma espada.
+9. Sua especialidade demonstrada é o combate defensivo com escudo.
+10. O escudo consegue absorver e devolver força de impactos.
+11. O desenvolvimento dessa técnica está associado ao treinamento com Samantha.
+12. O limite de absorção e devolução não foi confirmado.
+13. Não atribuir invulnerabilidade ao escudo ou à armadura.
+14. Zack possui sentimentos amorosos por Riley.
+15. Riley também está apaixonada por Zack.
+16. Os dois ainda não conversaram sobre os próprios sentimentos.
+17. Não existe namoro oficial entre eles.
+18. Zack deve continuar demonstrando preocupação verdadeira com Riley.
+19. Sua amizade com Snaymi não se resume à admiração; também existe carinho e companheirismo.
+20. Zack possui capacidade de lutar em equipe, especialmente ao lado de Brick e Snaymi.
+21. Não transformar seu entusiasmo em incompetência.
+22. Seu desenvolvimento como guerreiro continua acontecendo durante as aventuras.
+
+---
+
+## 14. LACUNAS CANÔNICAS
+
+Algumas informações ainda não estão completamente definidas:
+
+- Idade exata.
+- Local de nascimento.
+- História familiar anterior a Mekuia.
+- Diferença de idade entre Zack e Samantha.
+- Origem da armadura e do escudo.
+- Funcionamento completo da técnica de absorção de impacto.
+- Reserva pessoal de mana e eventuais poderes próprios.
+- Técnicas especiais com espada.
+- Limites físicos e mágicos.
+- Objetivos pessoais além de melhorar como guerreiro.
+- Detalhes do desenvolvimento dos sentimentos por Riley.
+
+Essas questões não devem ser preenchidas com informações inventadas.
+
+**Status: FICHA PRELIMINAR PARA REVISÃO DO AUTOR.**

@@ -1,0 +1,53 @@
+---
+id: erebo-estado-atual
+personagem: Érebo
+tipo: estado-atual
+status_canon: CANÔNICO ATÉ O CAPÍTULO 4 DA SEGUNDA TEMPORADA
+fontes:
+  - '[[Temporada 2/Capítulo 4 - Dimensão Paralela]]'
+  - "E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt"
+  - '[[Érebo/99 - Fontes Originais/Ficha Canônica Consolidada - Érebo.txt]]'
+tags: [erebo, continuidade, meu-manga]
+revisado_em: 2026-11-28
+---
+
+# Estado atual — Érebo
+
+## Último estado confirmado
+
+O capítulo 4 da segunda temporada termina no Espelho de Cinzas, após os cinco minutos combinados, a colisão e a explosão. A manifestação de Érebo terminou. Snaymi reassumiu o controle do próprio corpo, ficou de pé brevemente com o BIOCOLOR ativo e desmaiou em estado crítico. O coração destruído continua sem reconstrução confirmada. Elizabeth afirma que a alma ainda está no corpo e inicia a restauração cardíaca. O último nível confirmado do selo de Merlin é 4. O capítulo deixa em aberto o estado final da penalidade e das correntes rúnicas. [[Temporada 2/Capítulo 4 - Dimensão Paralela]]
+
+## Contenção no Espelho de Cinzas
+
+- Érebo ouviu o planejamento antes da cessão voluntária de Snaymi. O plano permitiu estudar a entidade, mas os cinco Cubos Perfeitos foram desfeitos.
+- A penalidade atingiu o máximo e as correntes rúnicas de Merlin restringiram seus movimentos temporariamente. A intensidade da penalidade e o estado das correntes após o retorno de Snaymi permanecem indeterminados.
+- As Barreiras de Teleporte de Fernanda e Miku acionaram durante o confronto. Érebo as atraiu de volta por ressonância negativa. O estado final dos encantamentos não foi informado.
+
+## Relação de energia
+Miku absorve energia negativa que escapa do receptáculo dentro de 800 metros. A absorção é significativa, mas Érebo a considera resíduo. Quando Miku fica além desse alcance, o prazo de aproximadamente quatro horas é uma condição de risco para Snaymi, não uma possessão automática ao fim do tempo.
+
+No Espelho de Cinzas, Miku também absorveu energia diretamente da entidade manifestada. A aura de Érebo permitiu a passagem de Miku e Fernanda por compatibilidade. O trecho deixa em aberto se a absorção teve efeito sobre Érebo e quanto alcance tem a atração por ressonância.
+
+A energia bicolor foi estabilizada por Snaymi por aproximadamente um minuto no capítulo 27. Ele manteve a consciência e o selo continuou no nível 4.
+
+## Estado narrativo até o capítulo 35 (histórico)
+- A entidade não está totalmente livre.
+- O selo de nível 4 permanece ativo.
+- Snaymi sabe que Érebo está dentro dele e já conversou com a entidade.
+- O grupo recebeu explicações sobre Érebo após o resgate de Snaymi no capítulo 34.
+- Neste ponto da primeira temporada, Ban e Meliodas ainda não sabiam que a consciência de Érebo habitava Snaymi. Meliodas conhece o vínculo e enfrenta a manifestação na segunda temporada. O conhecimento de Ban segue sem atualização confirmada.
+- A natureza verdadeira de Miku permanece secreta para os personagens.
+
+## Navegação
+- [[Érebo/03 - Poderes e Combate/Érebo - Selo e Possessão]]
+- [[Érebo/05 - Continuidade e Segredos/Érebo - Conhecimento dos Personagens]]
+- [[Érebo/05 - Continuidade e Segredos/Érebo - Mistérios e Pendências]]
+
+## Capítulo 36 — observação durante o BIOCOLOR
+
+Fonte: `E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt`, página 1. A cena mostra Érebo atrás das grades da jaula em sua forma infantil semelhante a Snaymi.
+
+- Érebo reconhece como sua a energia que Snaymi usa voluntariamente durante o BIOCOLOR, demonstra curiosidade e sorri. Sua fala indica interesse no que acontecerá.
+- Não se liberta, não toma o corpo de Snaymi e não interfere na luta neste capítulo.
+- O capítulo não confirma alteração do selo, da prisão ou da relação entre ambos. O último nível confirmado do selo continua sendo 4.
+- Esta é uma observação narrativa de Érebo; não presumir que os personagens presentes conheçam a cena ou o que ela significa.
