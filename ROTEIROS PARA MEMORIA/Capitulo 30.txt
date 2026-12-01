@@ -1,0 +1,617 @@
+MEU MANGÁ 2.0 — ARQUIVO DE CONTINUIDADE CANÔNICA
+CAPÍTULO 30 — O LABIRINTO DE CLASSIFICAÇÃO
+RESUMO DOS PRINCIPAIS ACONTECIMENTOS
+
+Versão de arquivo: 26/10/2026
+CAPÍTULO CONCLUÍDO: 136 páginas.
+LOCAL: Labirinto de Classificação de Vaizel, Britânia, incluindo regiões subterrâneas.
+PERÍODO: madrugada e manhã, da abertura do capítulo às 03h23 até depois das 07h00.
+ÚLTIMA CENA: Brick e Zack descendo uma escadaria escura para procurar os amigos.
+
+==========================================================================
+LEIA PRIMEIRO — FINALIDADE E REGRAS DO ARQUIVO
+==========================================================================
+
+Este TXT serve como MEMÓRIA CANÔNICA para restaurar o contexto do Capítulo 30
+em conversas futuras. Preserva acontecimentos importantes, relações, poderes,
+limitações, informações que cada personagem conhece e estados exatos ao fim
+do capítulo. NÃO substitui os roteiros completos nem os ZIPs de referência
+visual usados para desenhar as páginas.
+
+REGRAS DE FIDELIDADE:
+1. Correções e roteiros mais recentes do autor prevalecem sobre versões antigas.
+2. Não inventar eventos intermediários, mortes, poderes, localizações ou falas.
+3. Distinguir FATOS vistos na narrativa de HIPÓTESES dos personagens.
+4. Não resolver antecipadamente a classificação, a separação do grupo nem o
+   mal-entendido amoroso entre Snaymi e Fernanda.
+5. Para criar imagens/páginas, reler os ZIPs oficiais e usar os arquivos exatos.
+6. Este capítulo TERMINA na página 136 COM O GRUPO SEPARADO. Planos anteriores
+   que supunham o fim do labirinto no Capítulo 30 foram superados pelo roteiro
+   concluído. Não declarar a temporada encerrada só com base em plano antigo.
+
+NOTA DE COBERTURA:
+Este registro reúne os roteiros disponíveis das páginas 1–13, 22–110,
+123–136, os registros de continuidade dos trechos 14–21 e 111–122 e as
+confirmações do autor. Para os trechos não recuperados integralmente,
+registram-se apenas fatos confirmados, sem reconstruir painéis ausentes.
+
+==========================================================================
+1. RESUMO EXECUTIVO — O QUE ACONTECE NO CAPÍTULO
+==========================================================================
+
+- Os sete aventureiros — SNAYMI, FERNANDA, MIKU, RILEY, LUFA, BRICK e ZACK —
+  continuam tentando atravessar o Labirinto de Classificação, iniciado no
+  capítulo anterior. O objetivo é alcançar o CRISTAL CENTRAL no prazo da prova.
+- Snaymi segue alegre, afetuoso e descontraído com os amigos, mas permanece
+  emocionalmente afastado de Fernanda por interpretar ERRADAMENTE o incidente
+  com Aki. Fernanda tenta conversar e esclarecer o ocorrido várias vezes.
+- Lufa surpreende o grupo com uma capacidade extraordinária de acessar
+  informações numéricas, como o tempo transcorrido, de modo aparentemente
+  automático. A origem/mecanismo dessa capacidade não é explicado.
+- Às 03h28 aproximadamente, mecanismos reorganizam as muralhas e tornam
+  inviável o caminho que os sete haviam percorrido. O grupo analisa rotas e
+  desenha um mapa improvisado no chão junto a uma grande rocha e árvore.
+- SOLAS irrompe no local combatendo ZIRO, um inimigo forte, monstruoso e
+  venenoso. Ela exige enfrentá-lo sozinha; os sete concordam em impedir que
+  uma HORDA DE FORMIGAS GIGANTES interfira no duelo.
+- Os sete cooperam para derrotar as formigas. Riley ergue três barreiras;
+  Lufa transforma três flechas em trinta; Fernanda usa a espada flamejante;
+  Brick e Zack combinam bastão e escudo; Miku ativa uma transformação
+  PARCIAL ofensiva roxo-escura; Snaymi protege companheiros com suas adagas.
+- Solas recebe veneno de Ziro por dois ferimentos, mas uma reação térmica
+  extraordinária do corpo dela neutraliza o veneno. Em uma sequência de
+  golpes com punhos flamejantes, ela derrota Ziro. MORTE NÃO CONFIRMADA.
+- Às 05h39 o sol começa a nascer. Solas informa que, segundo ela, SAMANTHA
+  já terminou o labirinto e que UHAHO procurou o centro com portais sucessivos.
+  Solas preferiu ficar enfrentando adversários por diversão.
+- Snaymi nota dois pequenos ferimentos de Solas, pede ajuda a Riley e a elfa
+  fecha ambos com mana VERDE. Solas parte sozinha por um corredor lateral,
+  interessada em outra possível luta. Seu destino seguinte é desconhecido.
+- Às 07h00, quando Fernanda finalmente chama Snaymi para conversar, dois
+  mecanismos se acionam e separam os sete: Riley/Lufa descem numa PLATAFORMA;
+  Fernanda/Miku caem em outro POÇO; Snaymi salta voluntariamente para salvá-las.
+- Snaymi pede que Miku fique pequena; ela assume a forma de GATINHA, distinta
+  da transformação parcial de combate. Ele protege as duas com os braços, a
+  capa branca e o próprio corpo durante a queda e os túneis inclinados.
+  Apenas Snaymi sofre arranhões superficiais.
+- O trio chega ao LABIRINTO SUBTERRÂNEO, numa sala de arquitetura antiga.
+  A passagem de chegada se fecha. Depois Miku retorna à forma humanoide,
+  inala pólen sonífero de uma pequena flor amarela e adormece. Um arqueiro
+  humanoide desconhecido, oculto nas sombras, dispara uma flecha de gelo;
+  Snaymi protege Fernanda e impede o ataque. A identidade do arqueiro não
+  é revelada e a conversa entre Snaymi/Fernanda continua sem conclusão.
+- A narrativa retorna em paralelo à descida de RILEY e LUFA. Sua plataforma
+  desacelera e para intacta, com a grande rocha. O acesso superior se fecha.
+  As duas exploram apenas visualmente o início de outro setor subterrâneo e
+  optam por manter a calma, sem escolher ainda uma rota.
+- BRICK e ZACK ficam na superfície, veem os poços inacessíveis e recordam uma
+  ESCADARIA de pedra já observada por Brick. Partem juntos para procurar os
+  companheiros e começam a descer. O capítulo termina ANTES de chegarem ao fim
+  dos degraus ou reencontrarem qualquer pessoa.
+
+==========================================================================
+2. O CONTEXTO HERDADO DO CAPÍTULO 29
+==========================================================================
+
+- A classificação de Vaizel é supervisionada por King/Harlequin.
+- A prova começou à meia-noite. Os competidores possuem 24 horas para
+  alcançar o cristal central e utilizar o amuleto de classificação.
+- O labirinto possui muralhas, mecanismos móveis e restrições; voar por cima
+  das paredes não é uma rota livre. O funcionamento exato dos portais de Uhaho
+  em relação à regra NÃO é estabelecido como regra universal no capítulo 30.
+- Os sete permanecem juntos após enfrentarem Poko e Askun no Capítulo 29.
+- O incidente com Aki aconteceu ANTES: Aki tentou beijar Fernanda SEM seu
+  consentimento; ela o rejeitou; não houve beijo. Snaymi não viu toda a cena
+  e interpretou a proximidade como uma escolha romântica de Fernanda por Aki.
+- Snaymi não briga nem a trata com hostilidade. Mantém educação e cuidado,
+  porém perdeu a espontaneidade íntima que tinha especificamente com Fernanda.
+- Fernanda continua apaixonada por Snaymi e deseja esclarecer o mal-entendido.
+
+==========================================================================
+3. PÁGINAS 1–13 — CAMINHADA, AMIZADE E A HABILIDADE DE LUFA
+==========================================================================
+
+- O capítulo abre às 03h23 nos corredores monumentais e noturnos.
+- Snaymi, Brick e Zack riem de uma formiga que quase carregou Zack junto ao
+  escudo. Zack é chamado de "chefe"? NÃO: é ZACK quem chama SNAYMI de "chefe".
+- Lufa se aproxima de Snaymi com carinho, agarra seu braço e brinca que o
+  soltará rapidamente se ele precisar lutar. Brick ri da situação.
+- Snaymi e os rapazes provocam Miku lembrando quando ela apertou um botão
+  de mecanismo anteriormente. Miku reclama, e todos riem.
+- Fernanda observa que Snaymi continua igual com os amigos, mas diferente
+  com ELA. Sua tristeza aparece por gestos, hesitação e olhares discretos.
+- Lufa percebe o sofrimento, solta Snaymi, aproxima-se de Fernanda e conversa
+  com ela e Riley. Fernanda explica que não houve briga: "Ele só saiu..."
+  e está se afastando, sem gritar ou tratá-la mal.
+- Lufa e Riley sugerem que Fernanda converse diretamente com Snaymi. NÃO
+  conhecem automaticamente todos os detalhes do incidente com Aki.
+- Snaymi pergunta a Lufa há quanto tempo estão no labirinto. Ela responde:
+  "Três horas, vinte e três minutos e trinta e três segundos!"
+- Zack, Miku e Riley ficam surpresos com a precisão; Snaymi e Brick, amigos
+  de infância, já conhecem essa particularidade de Lufa.
+- Lufa explica que informações simplesmente aparecem em sua cabeça como se
+  recuperasse um objeto de uma bolsa. Ela não precisa calcular conscientemente.
+  NÃO inventar leitura mental, interface, clarividência ou efeito mágico.
+- Fernanda admira sinceramente a habilidade e comenta "Incrível...!".
+
+==========================================================================
+4. PÁGINAS 14–30 — PAREDES MÓVEIS, MAPA E PRIMEIRA TENTATIVA DE CONVERSA
+==========================================================================
+
+- Por volta de 03h28, o labirinto se REORGANIZA por mecanismos de pedra,
+  bloqueando o retorno pelo percurso anterior. Os sete continuam juntos.
+- O grupo identifica que rotas conhecidas deixaram de corresponder ao cenário.
+- Próximos de uma grande rocha e de uma árvore, os amigos param e desenham
+  um mapa improvisado na terra, tentando reconstruir entrada, bifurcações,
+  caminho do confronto anterior e alterações das muralhas.
+- Snaymi insiste em separar fatos de suposições. Brick brinca que o desenho
+  está parecendo uma "receita de macarrão".
+- Fernanda sente saudade de conversar naturalmente com Snaymi.
+- Lufa e Riley a aconselham; Lufa, que conhece Snaymi desde criança,
+  sugere que ele talvez esteja respeitando um caminho que ACREDITA que
+  Fernanda escolheu, mesmo tendo entendido a situação de maneira errada.
+  É interpretação de Lufa, não esclarecimento efetivo do mal-entendido.
+- Miku nota o sofrimento de Fernanda, segura sua mão e promete acompanhá-la:
+  "Se você ficar nervosa, eu fico pertinho!".
+- Fernanda finalmente se aproxima de Snaymi para falar, mas a situação é
+  interrompida antes que consiga explicar Aki.
+- Riley elogia Lufa pela generosidade; Lufa demonstra que deseja o bem dos
+  amigos, sem ciúme ou antagonismo com Fernanda.
+
+==========================================================================
+5. PÁGINAS 31–47 — SOLAS, ZIRO E O ATAQUE DAS FORMIGAS
+==========================================================================
+
+- Uma batida violenta contra uma muralha interrompe o momento do grupo.
+  SOLAS aparece numa luta com ZIRO, criatura enorme, musculosa, de pele
+  esverdeada, armadura orgânica escura/violeta, chifres, garras e cauda.
+- Solas possui cabelos alaranjados volumosos, olhos âmbar, traje escuro,
+  sobretudo branco, pingente e MANOPLAS RÚNICAS.
+- Ela está entusiasmada com o adversário e insiste em enfrentá-lo sozinha.
+  Quando Snaymi pergunta se quer ajuda, ela manda que se afastem para
+  deixá-la se divertir: "SAI FORA!!! DEIXA EU ME DIVERTIR AQUI!!!".
+- Solas consegue provocar um ferimento superficial na bochecha de Ziro
+  durante esse primeiro trecho; a luta ainda está em andamento.
+- A relação com Snaymi inclui uma PENDÊNCIA / PROMESSA DE POSSÍVEL DUELO
+  FUTURO, condicionada a se encontrarem no chaveamento do torneio.
+  Não afirmar que já lutaram ou que o confronto está garantido.
+- Uma horda de FORMIGAS GIGANTES, de tamanho humano, carapaças vermelhas e
+  olhos azuis, surge de diferentes corredores, podendo interferir no duelo.
+- Os sete formam uma linha defensiva e decidem proteger a luta de Solas,
+  bloqueando e combatendo as formigas. Ela agradece animadamente:
+  "HAH... vocês são demais!!!".
+- Duas frentes de batalha ficam estabelecidas:
+  (A) os SETE vs. formigas; (B) SOLAS vs. ZIRO.
+  Não misturar as ações do grupo com ataques conjuntos contra Ziro.
+
+==========================================================================
+6. PÁGINAS 48–60 — A BATALHA EM EQUIPE CONTRA A HORDA
+==========================================================================
+
+- Miku utiliza uma transformação PARCIAL ofensiva: energia roxo-escura,
+  traços felinos e garras perigosas. Sua velocidade surpreende; não é a
+  transformação em pequena gata utilizada mais adiante.
+- Riley cria e mantém TRÊS barreiras mágicas azuladas para bloquear
+  os acessos, controlar o terreno e segurar as formigas.
+- Lufa, com seu arco, dispara TRÊS flechas, que se multiplicam em TRINTA;
+  forma uma chuva concentrada sobre as criaturas presas numa passagem.
+- Fernanda utiliza a espada flamejante em ataques precisos, inclusive
+  um grande corte controlado contra as formigas do segundo corredor.
+- Zack emprega o escudo azul e dourado, capaz de ACUMULAR e LIBERAR impactos;
+  Brick usa seu bastão vermelho com pontas douradas. Os dois coordenam
+  movimentos de defesa e contra-ataque.
+- Snaymi utiliza suas adagas, intercepta ataques e protege Riley e os demais.
+- Os sete se protegem mutuamente enquanto a horda é eliminada.
+- A competição amistosa de abates registra exatamente:
+  BRICK: 9 formigas; SNAYMI: 12 formigas; MIKU: 15 formigas.
+  Esses números pertencem à brincadeira naquele momento, não a uma contagem
+  definitiva de todos os inimigos eliminados por cada personagem no capítulo.
+- O grupo termina unido, brincando e ainda concentrado na defesa, enquanto
+  o duelo Solas × Ziro prossegue sem sua interferência.
+
+==========================================================================
+7. PÁGINAS 61–72 — O VENENO DE ZIRO E A REAÇÃO TÉRMICA DE SOLAS
+==========================================================================
+
+- Ziro revela veneno roxo nas garras e na cauda longa, segmentada e afiada.
+- Solas enfrenta-o com manoplas rúnicas, golpes físicos e manifestações
+  flamejantes. Ela ri, provocando o adversário e desfrutando a dificuldade.
+- Ziro é tecnicamente hábil e, em alguns momentos, mais rápido, esquivando
+  e dizendo "Lento.". Não deve ser retratado como um inimigo burro.
+- No contra-ataque, Ziro causa exatamente DOIS pequenos ferimentos com
+  veneno: um arranhão na BOCHECHA de Solas e uma perfuração no TORNOZELO
+  DIREITO por sua cauda. Não fundir os dois ferimentos.
+- O veneno provoca veias roxas, rigidez muscular, perda de controle dos
+  movimentos e queda de Solas sobre os joelhos. Ziro acredita ter vencido.
+- Ela reage com curiosidade, não com pânico: "Oh... ...Isso é diferente...".
+- O corpo de Solas entra ESPONTANEAMENTE em superaquecimento: pele avermelhada,
+  vapor e distorção térmica. O veneno é neutralizado e a mobilidade retorna.
+- NÃO há prova de controle voluntário desse fenômeno, transformação
+  permanente, regeneração de ferimentos ou imunidade universal a venenos.
+- Os ferimentos da bochecha e tornozelo CONTINUAM presentes após o veneno
+  desaparecer.
+- Ziro tenta atacá-la novamente, mas Solas acerta um forte soco DIRETO
+  em seu abdômen, fazendo-o recuar e arrastar os pés pela pedra, deixando
+  dois sulcos, enquanto cospe sangue roxo.
+- Ziro se pergunta: "Quem... ...é essa humana?!...".
+- Ao fim da página 72, Ziro ainda está consciente, dolorido e lutando;
+  sua derrota definitiva acontece nas páginas seguintes.
+
+==========================================================================
+8. PÁGINAS 73–84 — A DERROTA DE ZIRO
+==========================================================================
+
+- Solas lança DOIS grandes punhos de fogo pelas laterais para pressionar os
+  braços de Ziro, enquanto avança para atacá-lo frontalmente.
+- Ziro bloqueia os punhos com os antebraços e prende o braço direito de
+  Solas com a própria cauda. Ela tenta um uppercut, mas ele interrompe o golpe:
+  "Não.". Em seguida, joga a manopla direita dela contra o chão, abrindo
+  uma cratera e parecendo imobilizá-la.
+- Ziro prepara o ataque seguinte, mas rachaduras incandescentes surgem debaixo
+  da pedra. Solas segura um segmento da cauda dele dentro da cratera,
+  impedindo que se afaste: "Não vai não... hehehehe...".
+- DEZENAS DE PUNHOS FLAMEJANTES SOBEM DO CHÃO, atingindo Ziro em vários
+  ângulos, quebrando parte da armadura e lançando-o para o alto.
+- As manifestações de fogo DESSE GOLPE passam sem ferir Solas; isso NÃO
+  estabelece intangibilidade ou imunidade geral a todo tipo de fogo.
+- Solas só solta a cauda quando os golpes começam a arremessar Ziro.
+- Ela salta atrás dele, concentra chamas no punho DIREITO e, no ar, acerta
+  UM soco brutal no ABDÔMEN enquanto grita "TOMA!!!".
+- O golpe incapacita Ziro DEFINITIVAMENTE para o combate. Seu corpo cai,
+  abre uma cratera, permanece imóvel, queimado, machucado e com sangue roxo.
+  Cauda e garras permanecem inteiras. SUA MORTE NÃO FOI CONFIRMADA.
+- Solas pousa em segurança, satisfeita, e diz:
+  "Ahhhhhh... isso foi ótimo!!". Ela gosta do desafio, não celebra sadismo.
+- A temperatura corporal elevada, o vapor e a pele avermelhada diminuem
+  ESPONTANEAMENTE até retornar ao normal.
+- Os dois pequenos ferimentos continuam presentes nessa etapa.
+- Texto final de Solas: "Na cabeça de Solas, só existia uma única conclusão:
+  A luta valeu muito a pena.".
+
+==========================================================================
+9. PÁGINAS 85–96 — O AMANHECER, SAMANTHA, UHAHO E A DESPEDIDA DE SOLAS
+==========================================================================
+
+- Às 05h39 começa o amanhecer sobre as muralhas. As formigas derrotadas
+  permanecem no chão e Ziro continua imóvel, sem morte confirmada.
+- Solas volta ao grupo feliz, com a temperatura normal, e pergunta se os
+  companheiros também se divertiram. Snaymi e Brick comemoram sua vitória;
+  os outros cinco ficam impressionados com o que testemunharam.
+- Zack pergunta onde está a irmã, SAMANTHA. Solas responde, com naturalidade,
+  que ela já concluiu o labirinto. Os sete ficam incrédulos.
+- Segundo o RELATO DE SOLAS, UHAHO abriu e fechou portais sucessivos para
+  procurar o centro, acelerando a travessia da equipe de Samantha.
+- Solas interpreta que uma proibição mencionada por King se referia a voar
+  SOBRE as muralhas. É INTERPRETAÇÃO DELA, não criação de regra universal
+  afirmando que todos os portais são sempre permitidos.
+- Fernanda pergunta por que Solas não concluiu a prova com Samantha.
+  Solas responde: "QUAL SERIA A GRAÇA DE TERMINAR SEM LUTAR PELO CAMINHO?!".
+  O grupo fica sem palavras. Ela permaneceu por escolha, buscando combates.
+- Snaymi nota que Solas ainda possui os pequenos ferimentos da bochecha e
+  tornozelo direito. Pede discretamente a RILEY que os trate.
+- Riley usa MANA VERDE DE CURA, fecha completamente PRIMEIRO a bochecha e
+  DEPOIS o tornozelo. Não usa barreiras azuis para essa ação e não sofre
+  cansaço relevante. A cura NÃO se deveu à reação térmica de Solas.
+- Snaymi diz: "Deixamos você lutar! Mas não vamos deixar você morrer por aí!".
+  O gesto reforça que continua protetor e bondoso com seus companheiros.
+- Lufa observa o cuidado dele com carinho; Fernanda reconhece a gentileza
+  espontânea de Snaymi e pensa: "Ele sempre foi assim...".
+- Solas agradece e parte SOZINHA por um corredor lateral após ouvir ruídos;
+  sugere procurar outra luta. Snaymi pede cuidado, e ela brinca que "às vezes"
+  lembra de tomar cuidado. Destino posterior não mostrado.
+- O grupo volta ao mapa improvisado, parcialmente apagado durante a batalha.
+  Não consegue decidir a rota para o centro. Snaymi mantém a calma.
+- Fernanda se lembra da conversa interrompida, pensa "Eu ia falar com ele..."
+  e "Mas... o que eu digo primeiro...?". Miku mantém o apoio prometido.
+- A página 96 fecha com o sol nascendo sobre o labirinto. Fernanda e Miku
+  permanecem próximas de Snaymi sem iniciar a conversa: "Sem se aproximar
+  mais. Sem desistir.". Os sete ainda estão reunidos e perdidos.
+
+==========================================================================
+10. PÁGINAS 97–110 — A SEPARAÇÃO DOS SETE E A PRIMEIRA REVELAÇÃO SUBTERRÂNEA
+==========================================================================
+
+- Às 07h00, Fernanda finalmente encontra coragem, com incentivo de Miku, e
+  chama Snaymi: "Snaymi...?". Ele se vira, sorridente: "Oi, Fernanda!".
+  NÃO demonstra irritação ou frieza. Antes de ela explicar algo, mecanismos
+  são acionados por ruídos "CLICK... CLACK".
+- PRIMEIRO MECANISMO: a plataforma de pedra que sustenta a grande rocha
+  começa a descer VERTICALMENTE em altíssima velocidade levando RILEY e LUFA.
+  A plataforma continua INTEIRA; elas NÃO entram em queda livre.
+- BRICK e ZACK correm à borda, mas não conseguem alcançá-las. O primeiro
+  poço permanece aberto na superfície; o destino das duas não é visto ali.
+- SEGUNDO MECANISMO: placas de pedra se RETRAEM LATERALMENTE debaixo de
+  FERNANDA e MIKU. As duas caem LIVREMENTE por outro poço, sem plataforma.
+- SNAYMI se joga VOLUNTARIAMENTE atrás delas, sem hesitar. Brick vê o salto.
+- Snaymi alcança ambas durante a queda e as abraça para protegê-las.
+  Percebendo um estreitamento no trajeto, ordena "MIKU!!! FIQUE PEQUENA!!!".
+- Miku passa da forma humanoide à forma COMPLETAMENTE FELINA: pequena gata
+  de pelagem escura, olhos âmbar e adorno violeta. NÃO é a transformação
+  PARCIAL ofensiva utilizada contra as formigas.
+- Fernanda segura a pequena Miku junto ao próprio abdômen. Snaymi envolve
+  as duas com os braços e sua capa ESPESSA de lobo branco, deixando costas,
+  braços e ombros voltados para os impactos.
+- O poço vertical desemboca em um TÚNEL INCLINADO cheio de curvas, mudanças
+  de direção, estreitamentos e trechos mais largos. O trio escorrega em alta
+  velocidade. Snaymi bate e raspa as costas, braços e ombro contra a pedra.
+- A descida termina numa sala grande; Snaymi atinge o piso de costas, dá
+  exatamente DUAS VOLTAS rolando com as duas protegidas e finalmente para.
+- Resultado: FERNANDA e MIKU chegam protegidas; SNAYMI permanece consciente
+  com APENAS ARRANHÕES SUPERFICIAIS. A capa não foi destruída.
+- A sala apresenta paredes antigas, ARCOS MONUMENTAIS, corredores escuros e
+  ausência de luz solar. Uma PLACA DE PEDRA fecha lentamente o TÚNEL DE
+  ENTRADA do trio. Outros caminhos permanecem desconhecidos.
+- Na SUPERFÍCIE, apenas Brick e Zack permanecem. O PRIMEIRO POÇO continua
+  aberto e profundo; o SEGUNDO POÇO se fecha completamente por placas.
+- A página 110 revela: "O LABIRINTO SUBTERRÂNEO". Não é confirmado que a
+  sala seja o centro ou que contenha o cristal da classificação.
+- O contato físico entre Snaymi e Fernanda foi um RESGATE EMERGENCIAL,
+  não reconciliação e não retomada de intimidade romântica.
+
+==========================================================================
+11. PÁGINAS 111–122 — FLOR SONÍFERA, ARQUEIRO E CONVERSA INTERROMPIDA
+==========================================================================
+
+REGISTRO DOS ACONTECIMENTOS CONFIRMADOS; o roteiro técnico integral desta
+faixa não estava entre os arquivos de texto recuperados nesta elaboração.
+Não atribuir os fatos abaixo a um painel específico sem o roteiro original.
+
+- Miku RETORNA da forma de pequena gata à sua aparência humanoide habitual.
+- Ao investigar a região, Miku chuta uma parede e encontra uma pequena FLOR
+  AMARELA NATURAL numa fresta. Uma interação posterior libera pólen fino.
+- Miku INALA o pólen, apresenta sonolência progressiva e acaba ADORMECIDA.
+  O efeito é sonífero; não afirmar envenenamento letal, morte ou possessão.
+- Fernanda tenta conversar com Snaymi sobre AKI. Snaymi a interrompe e
+  reafirma sua visão de que ela é livre para escolher seu caminho e que
+  continuam companheiros. ELE AINDA NÃO ENTENDEU O MAL-ENTENDIDO.
+- Fernanda segura a roupa de Snaymi e tenta impedir que ele conclua esse
+  afastamento sentimental. Sussurra algo próximo a:
+  "volta a ser mais que apenas um amigo comigo...".
+  O pedido é baixo demais para Snaymi ouvir claramente. NÃO há reconciliação.
+- Um ARQUEIRO HUMANOIDE DESCONHECIDO e oculto nas sombras dispara uma
+  FLECHA DE GELO direcionada a FERNANDA.
+- Snaymi reage, puxa Fernanda contra o peito e intercepta a flecha com
+  a PALMA DA MÃO. O contato provoca congelamento parcial momentâneo;
+  ele quebra/desfaz a flecha e dissipa o gelo.
+- O arqueiro permanece nas sombras; sua identidade, motivação e vínculos
+  NÃO foram revelados. Não inventar origem, espécie exata ou novos poderes.
+- O estado confirmado até a página 122 é MIKU ADORMECIDA por ação do pólen,
+  Snaymi e Fernanda ainda sem esclarecimento e arqueiro desconhecido oculto.
+
+==========================================================================
+12. PÁGINAS 123–130 — RILEY E LUFA NO OUTRO SETOR SUBTERRÂNEO
+==========================================================================
+
+IMPORTANTE: a narrativa RETORNA ao momento da separação, acompanhando
+PARALELAMENTE a primeira plataforma. Não acontece cronologicamente depois
+dos eventos completos de Snaymi/Fernanda/Miku nas páginas 111–122.
+
+- Riley e Lufa descem com a plataforma e com a grande rocha, agarradas à
+  pedra. Gritam de medo. Lufa: "EU NÃO GOSTEI DISSO!!"; Riley: "NEM EU!!".
+- O vento é intenso e o poço revela blocos e ENGRENAGENS ANTIGAS.
+  Não se conhece um operador nem a fonte completa do mecanismo.
+- A plataforma DESACELERA GRADUALMENTE e ESTACIONA intacta. Não desmorona,
+  não sofre colisão destrutiva e as duas NÃO caem de novo.
+- Uma enorme placa sela a comunicação com o poço superior. A grande rocha
+  permanece sobre a plataforma. Riley mantém o cajado e Lufa, arco e aljava.
+  Ambas estão CONSCIENTES e SEM FERIMENTOS ESTABELECIDOS.
+- O local tem grandes arcos de pedra, colunas naturais, corredores largos,
+  frio, ar pesado e luz fraca/difusa refletida em minerais e cristais antigos.
+  Não atribuir propriedades mágicas nem identificação com o cristal central.
+- Riley conclui que o labirinto tem uma CAMADA SUBTERRÂNEA escondida e
+  considera a possibilidade de setores distintos. Não sabe onde estão
+  os demais nem se os corredores se conectam.
+- Lufa procura Snaymi, Fernanda e Miku, sem encontrar sinais. Lembra do
+  caráter protetor de Snaymi e pensa que ele PROVAVELMENTE foi atrás delas.
+- Riley diz: "Se eles também caíram, Snaymi provavelmente protegeu as duas".
+  É APENAS UMA HIPÓTESE; elas não assistiram ao salto nem ao resgate.
+- Lufa responde "É... É a cara dele..." e consegue se acalmar um pouco.
+  A preocupação permanece.
+- Riley recomenda não entrar em desespero. Lufa respira fundo e decide:
+  "Então vamos pensar.". As duas permanecem JUNTAS e não escolhem uma rota.
+- Na página 130, um ECO DISTANTE de origem desconhecida atravessa os
+  corredores, sem revelar monstro, silhueta ou ameaça específica.
+- Texto do encerramento: "Sozinhas naquele trecho do labirinto subterrâneo.
+  Mas juntas.". Desconhecem o destino dos outros cinco.
+
+==========================================================================
+13. PÁGINAS 131–136 — BRICK E ZACK; FIM DO CAPÍTULO
+==========================================================================
+
+- A narrativa retorna à superfície: só BRICK e ZACK permanecem visíveis.
+  O sol ilumina as muralhas, mas o local antes cheio de risadas está vazio.
+- Brick está irritado com os mecanismos, NÃO com Snaymi. Examina as placas
+  que fecharam o segundo poço, sem conseguir abri-las.
+- Brick, amigo de infância de Snaymi, pensa: "Snaymi... seu idiota..." e
+  "Claro que você ia pular atrás delas...". Reconhece o instinto protetor
+  do melhor amigo, embora esteja preocupado com sua segurança.
+- Zack pergunta o que devem fazer. Brick se lembra de uma ESCADARIA DE PEDRA
+  que havia observado anteriormente durante a caminhada na superfície.
+- A passagem JÁ EXISTIA: não é portal, abertura de magia, saída secreta
+  descoberta naquele momento ou novo mecanismo.
+- Brick avisa Zack e decide procurá-la: "Se eles desceram, nós também vamos!".
+  Nenhum dos dois sabe se a escadaria leva aos amigos ou ao mesmo setor.
+- Os dois correm juntos. Zack: "A gente vai encontrar o chefe e os outros!".
+- Brick brinca que Snaymi provavelmente já entrou em outra confusão;
+  Zack ri: "HAHAHA! NÃO DUVIDO!". O humor não elimina a preocupação.
+- Encontram a abertura na parede e uma longa escadaria que mergulha nas
+  sombras. Brick a reconhece e inicia a descida; Zack vai logo atrás.
+- Última página (136): os dois seguem degrau a degrau, com bastão, armadura,
+  espada e escudo preservados. A luz da manhã fica distante, acima deles.
+  Suas silhuetas desaparecem progressivamente na ESCURIDÃO.
+- Texto narrativo final:
+  "Eles não sabiam onde seus amigos estavam.
+   Não sabiam quais perigos encontrariam lá embaixo.
+   Mas uma coisa era certa.
+   Não pretendiam abandonar os companheiros."
+- NÃO MOSTRAR onde a escadaria termina, nenhum encontro e nenhuma luta.
+- Encerramento explícito: FIM DO CAPÍTULO 30, PÁGINA 136.
+
+==========================================================================
+14. CONDIÇÃO FINAL — CADA PERSONAGEM E CADA NÚCLEO
+==========================================================================
+
+NÚCLEO A — SNAYMI + FERNANDA + MIKU
+LOCAL: setor desconhecido do Labirinto Subterrâneo.
+- Snaymi: CONSCIENTE. Possui arranhões superficiais decorrentes do túnel;
+  sua capa branca de lobo continua disponível; protegeu as duas na queda.
+  Interceptou a flecha de gelo e não descobriu o responsável. Continua
+  gentil e protetor; emocionalmente afastado de Fernanda.
+- Fernanda: com Snaymi. Espada e capa escura preservadas. Foi protegida
+  na queda e contra a flecha de gelo. Ainda ama Snaymi e não conseguiu
+  esclarecer o incidente com Aki. NÃO estão reconciliados.
+- Miku: após retornar da forma de gatinha à forma HUMANOIDE, inalou pólen
+  sonífero da flor amarela. Estado final: ADORMECIDA. Não está na forma
+  felina e sua transformação parcial ofensiva não está ativa.
+- Arqueiro: humanoide desconhecido, oculto nas sombras, após o disparo.
+- Acesso original: túnel de chegada fechado por uma placa maciça.
+- Ainda não existe caminho confirmado para o cristal ou para os amigos.
+
+NÚCLEO B — RILEY + LUFA
+LOCAL: OUTRO setor subterrâneo desconhecido; ligação com A não confirmada.
+- Riley: consciente, sem ferimentos, com cajado; recuperou a concentração
+  estratégica. Não conhece o ocorrido com Snaymi/Fernanda/Miku.
+- Lufa: consciente, sem ferimentos, com arco e aljava; preocupada, porém
+  determinada e amparada pela amizade com Riley.
+- Plataforma e grande rocha: intactas e estacionadas; a rocha permanece
+  em cima da plataforma.
+- Acesso superior: fechado por placa de pedra.
+- Rota escolhida: NENHUMA.
+- Eco distante: ORIGEM DESCONHECIDA, sem identificação de ameaça.
+
+NÚCLEO C — BRICK + ZACK
+LOCAL: escadaria descendente acessível desde a superfície.
+- Brick: consciente, preocupado com os amigos, com bastão vermelho de
+  extremidades douradas. Foi ELE quem lembrou e encontrou a escadaria.
+- Zack: consciente, com armadura azul e dourada, espada e escudo azul com
+  leão dourado; segue Brick, determinado a reencontrar o grupo.
+- Última posição: descendo na escuridão, SEM TER CHEGADO AO FINAL.
+- Destino da escada: DESCONHECIDO; nenhum reencontro confirmado.
+
+==========================================================================
+15. REGRAS DE PERSONAGEM / HABILIDADE A PRESERVAR
+==========================================================================
+
+SNAYMI
+- Cabelo castanho bagunçado, capa branca com pelagem de lobo, adagas.
+- Alegre e protetor com os amigos; NÃO se tornou frio ou cruel.
+- Sua reserva emocional afeta especificamente a intimidade com FERNANDA.
+- Não confundir o abraço de resgate com reconciliação romântica.
+- No fim do capítulo, tem pequenos arranhões; não fazê-los desaparecer
+  sem cura ou passagem temporal/explicação.
+
+FERNANDA
+- Ruiva, capa escura presenteada por Snaymi e espada sob controle.
+- Continua apaixonada por Snaymi. O beijo com Aki NÃO aconteceu;
+  a tentativa foi sem consentimento e ela rejeitou Aki.
+- Tenta conversar e é interrompida repetidamente; no subsolo existe
+  um pedido baixinho que Snaymi NÃO escuta claramente.
+- Não presumir que Riley, Lufa, Miku, Brick ou Zack conheçam o ocorrido
+  com Aki quando o roteiro não mostrou essa revelação.
+
+MIKU
+- Forma habitual: aparência humanoide com orelhas e cauda felinas.
+- Forma de COMBATE parcial: energia roxo-escura e aprimoramento ofensivo.
+- Forma FELINA completa: GATA PEQUENA de pelagem escura, olhos âmbar,
+  adorno violeta; usada no resgate, não como poder ofensivo.
+- Volta à forma humanoide nas págs. 111–122; no FINAL está DORMINDO pelo
+  pólen da flor amarela. Não mantê-la como gata na página seguinte.
+
+RILEY
+- Elfa de cabelos verde-claros, orelhas élficas descobertas e cajado.
+- Magia de BARREIRA aparece azul; sua magia de CURA mostrada em Solas é VERDE.
+- Está consciente, sem ferimentos, com Lufa no outro setor subterrâneo.
+- Não conhece o destino real do núcleo de Snaymi.
+
+LUFA
+- Cabelos longos escuros, traje verde, arco e aljava.
+- Multiplica flechas, com exemplo confirmado de 3 para 30.
+- Obtém certas informações numéricas rapidamente, aparentemente de forma
+  automática; origem desse processo não foi estabelecida.
+- Amiga de infância de Snaymi e Brick; sente carinho profundo por Snaymi,
+  mas demonstra solidariedade genuína a Fernanda.
+- Não sabe que Snaymi realmente saltou; deduziu seu provável comportamento.
+
+BRICK
+- Cabelos castanhos, roupas vermelho-alaranjadas, bastão vermelho
+  com extremidades douradas; brincalhão, leal e amigo de infância de Snaymi.
+- Viu Snaymi SALTAR no segundo poço, mas NÃO conhece o resultado do resgate.
+- Lembrou da escadaria e conduz Zack descendo por ela.
+
+ZACK
+- Armadura azul/dourada, espada e escudo com leão dourado.
+- Pode acumular e devolver impactos no escudo.
+- Chama Snaymi de "chefe"; Samantha é SUA IRMÃ.
+- Acompanha Brick voluntariamente pela escadaria.
+
+SOLAS
+- Muito alegre, competitiva e apaixonada por desafios de combate.
+- Não se tornou imortal, invulnerável ou imune a todos os venenos.
+- O superaquecimento corporal aconteceu espontaneamente e cessou sozinho.
+- Os DOIS ferimentos de Ziro foram curados DEPOIS, pela magia verde de Riley.
+- Saiu de cena SOZINHA, saudável, em busca de possíveis combates.
+
+ZIRO
+- Monstro poderoso e inteligente, venenoso; cauda segmentada e garras.
+- Derrotado por Solas, incapacitado e imóvel. MORTE NÃO CONFIRMADA.
+
+==========================================================================
+16. FATOS IMPORTANTES QUE CONTINUAM DESCONHECIDOS
+==========================================================================
+
+- Localização real do CRISTAL CENTRAL em relação aos três núcleos.
+- Caminho correto para concluir a classificação dos sete.
+- Ligação exata entre os setores subterrâneos.
+- Destino da escadaria escolhida por Brick e Zack.
+- Se e quando os sete voltarão a se encontrar.
+- Identidade e intenção do arqueiro da flecha de gelo.
+- Consequências seguintes do sono de Miku e duração do efeito do pólen.
+- Origem e funcionamento completo dos mecanismos subterrâneos.
+- Origem do eco ouvido por Riley e Lufa.
+- Próxima luta ou destino de Solas.
+- Situação vital definitiva de Ziro: DERROTA SIM, MORTE NÃO CONFIRMADA.
+- Confirmação independente do método de Uhaho e detalhes sobre a regra de
+  King; por ora valem as informações e interpretações relatadas por Solas.
+- Se o possível duelo Snaymi × Solas ocorrerá no torneio.
+- Quando Snaymi e Fernanda esclarecerão Aki e se reconciliarão.
+
+==========================================================================
+17. FRASES DE REFERÊNCIA PARA RECONHECER A CONTINUIDADE
+==========================================================================
+
+LUFA, sobre o tempo: "Três horas, vinte e três minutos e trinta e três segundos!"
+BRICK, sobre o mapa: "Receita de macarrão."
+SOLAS: "SAI FORA!!! DEIXA EU ME DIVERTIR AQUI!!!"
+SOLAS: "QUAL SERIA A GRAÇA DE TERMINAR SEM LUTAR PELO CAMINHO?!"
+SNAYMI, sobre curar Solas: "Deixamos você lutar! Mas não vamos deixar você morrer por aí!"
+SNAYMI, ao ver Fernanda e Miku caindo: "FERNANDA!! MIKU!!"
+SNAYMI, no poço: "MIKU!!! FIQUE PEQUENA!!!"
+LUFA: "Snaymi... você deve ter ido atrás delas..."
+LUFA: "É a cara dele..."
+BRICK: "Snaymi... seu idiota..."
+BRICK: "Claro que você ia pular atrás delas..."
+BRICK: "Se eles desceram, nós também vamos!"
+ZACK: "A gente vai encontrar o chefe e os outros!"
+NARRAÇÃO FINAL: "Não pretendiam abandonar os companheiros."
+
+==========================================================================
+18. REGRA DEFINITIVA DE CONTINUAÇÃO
+==========================================================================
+
+O Capítulo 31 (ou próxima cena) NÃO começa com os sete reunidos ou com o
+cristal central encontrado, a menos que o autor escreva esses eventos.
+
+ESTADOS VÁLIDOS APÓS A PÁGINA 136:
+- SNAYMI + FERNANDA + MIKU: setor subterrâneo desconhecido. Miku adormecida;
+  Snaymi com arranhões; arqueiro de gelo desconhecido e oculto.
+- RILEY + LUFA: outro ponto subterrâneo, próximas da plataforma intacta,
+  conscientes, sem ferimentos, pensando qual direção seguir.
+- BRICK + ZACK: descendo escadaria escura, SEM conhecer a saída.
+
+NÃO HOUVE REENCONTRO, CLASSIFICAÇÃO FINAL DOS SETE OU RECONCILIAÇÃO ROMÂNTICA.
+
+ÚLTIMA IMAGEM CANÔNICA: Brick e Zack desaparecem na escuridão dos degraus;
+a luz do amanhecer permanece distante, na entrada da superfície.
+
+FIM DO CAPÍTULO 30 — PÁGINA 136.
+==========================================================================

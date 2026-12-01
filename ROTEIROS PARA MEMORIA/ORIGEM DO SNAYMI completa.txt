@@ -1,0 +1,797 @@
+MEU MANGA 2.0
+ORIGEM DE SNAYMI — ARQUIVO DE MEMÓRIA CANÔNICA
+Versão consolidada em 15/10/2026 | Origem roteirizada: páginas 1–142
+Idioma: português brasileiro | Tipo: guia de continuidade e referência para IA
+
+======================================================================
+00. COMO UTILIZAR ESTE ARQUIVO
+======================================================================
+
+Este documento foi montado a partir da história estabelecida pelo CRIADOR do
+projeto MEU MANGA 2.0 e das páginas de roteiro desenvolvidas na conversa.
+Seu objetivo é permitir que outra sessão do ChatGPT recupere rapidamente a
+origem de Snaymi, os acontecimentos principais, a cronologia, as regras dos
+poderes e as relações entre personagens.
+
+HIERARQUIA DE CANONICIDADE:
+1) Uma correção explícita e posterior do criador prevalece sobre rascunhos.
+2) As afirmações narrativas diretas do criador prevalecem sobre detalhes que o
+   assistente acrescentou ao dividir a história em painéis.
+3) Os roteiros de páginas são úteis para localizar eventos, mas falas/objetos
+   secundários inventados neles não são fatos obrigatórios quando o criador
+   não os confirmou expressamente.
+4) O cânone de MEU MANGA 2.0 é próprio: não corrigir eventos da história com
+   fatos do anime/mangá original Nanatsu no Taizai.
+5) Em imagens, o arquivo PNG de referência prevalece sobre descrições textuais.
+   Ler TODO o ZIP antes de produzir CADA página; abrir INDIVIDUALMENTE a
+   referência de cada personagem/cenário de cada painel. Não improvisar visuais.
+
+RESUMO DE 1 MINUTO:
+Snaymi nasceu em uma aldeia pobre e isolada, longe de Britânia, e nunca
+conheceu a mãe (morta no parto). Seu pai o criou sozinho e trabalhou muito
+para sustentá-lo. Snaymi era uma criança inocente e sorridente que ajudava o
+pai, especialmente recolhendo lenha; desse convívio nasceu seu instinto de
+proteção. Lufa, outra criança da vila, admirava de longe sua dedicação e
+finalmente aproximou-se dele. Durante a Guerra Santa de Britânia, nesta
+continuidade Ban manteve a imortalidade ao trazer Elaine de volta, rompendo
+um ciclo natural e despertando fragmentos do primordial Érebo, malícia
+anterior aos demônios. Um fragmento apareceu a Snaymi com aparência dourada,
+quase angelical, dentro de uma caverna. Snaymi tocou a mão da entidade sem
+suspeitar e voltou para casa; naquela noite seu corpo passou a produzir
+energia dourada compatível com ele. Érebo ficou oculto, adaptando o corpo.
+Snaymi passou a treinar com Brick e o mestre de Brick; Lufa passou a associar
+'energia dourada = Snaymi'. Após seis meses, invasores atacaram a aldeia.
+Snaymi correu para salvar Lufa e a mãe dela, deixando sem saber seu pai
+cercado em casa. Mesmo espancado e sangrando, manifestou instintivamente o
+Campo Dourado de raio 3 m e derrubou três agressores. Lufa se apaixonou por
+sua coragem de sempre se levantar. Snaymi, incapaz de correr, arrastou-se
+minutos até casa, viu o pai gravemente esfaqueado e foi esfaqueado nas costas
+pelo oitavo invasor. Sua consciência se apagou e Érebo assumiu; NÃO houve
+morte de Snaymi. Érebo matou os cinco invasores restantes, atacou o mestre
+de Brick, destruiu sua barreira e perfurou seu torso. O mestre abraçou a
+criança e, morrendo, disse 'Está... tudo bem...'. Brick chegou, viu a cena e
+disse 'Não foi culpa sua...'; o eco alcançou a consciência de Snaymi, que
+retomou o corpo sem qualquer memória dos crimes de Érebo. O pai e o mestre
+estavam mortos; Snaymi entrou em luto profundo. A vila foi recuperada; ele
+passou a viver com Brick no campo de treino e recebeu visitas frequentes de
+Lufa. Durante semanas não comia, quase não bebia, não treinava e não sorria;
+Brick chegou a acertar um soco nele sem provocar reação, apenas sangue no
+nariz. Brick e Lufa conversaram com ele, Snaymi chorou e gritou segurando a
+cabeça, e os três se abraçaram. Pouco a pouco voltou a comer, falar e treinar,
+recuperando pequenos sorrisos. Enquanto isso, Érebo identificou a fragilidade
+infantil do receptáculo, começou a assumir forma de SOMBRA INFANTIL em seu
+subconsciente e acumulou por anos parte da energia dourada convertida em
+reserva azul-negra, sem voltar a se manifestar externamente antes de Mikuia.
+Os três cresceram juntos: Snaymi 14 anos, Lufa 13 e Brick 15. Snaymi ganhou
+controle melhor do dourado, Brick ficou mais forte e Lufa descobriu precisão
+absoluta com arco e flecha quando prepara um disparo e escolhe o alvo. Uma
+noite Snaymi prometeu em pensamento ao pai 'Dessa vez eu vou proteger TODOS'.
+Lufa declarou 'Nós vamos nos casar' e 'Eu te amo'; sabe que Snaymi ainda a vê
+como amiga e que não precisam ter pressa. Snaymi não aceitou casamento; ele
+sorriu e disse 'Obrigado por cuidar de mim!'. Lufa o abraçou emocionada.
+Brick flagrou os dois, Lufa repetiu que se casaria com Snaymi, e a noite
+terminou em gargalhadas entre os três.
+
+======================================================================
+01. MUNDO, TEMPO HISTÓRICO E COSMOLOGIA
+======================================================================
+
+- A infância de Snaymi acontece DURANTE a Guerra Santa em Britânia, embora
+  sua vila fique muito longe de lá. Ele não conhece Britânia nem compreende
+  as guerras, demônios ou deusas. O mundo da infância dele é a aldeia.
+- A Guerra Santa é pano de fundo distante. A aldeia não começa a história
+  imersa nela e Snaymi não deve ser desenhado com aura sombria na infância.
+- Na continuidade criada pelo autor, BAN trouxe ELAINE de volta à vida E
+  MANTEVE A IMORTALIDADE. Isso rompeu um ciclo natural entre vida e morte.
+- A ruptura foi o gatilho do despertar dos fragmentos espalhados de Érebo.
+- Érebo é uma existência primordial entre CAOS e a posterior existência dos
+  demônios: anterior a eles. O Rei dos Demônios detinha apenas uma partícula
+  do seu poder. CAOS, criador de Érebo, dividiu a entidade em muitos fragmentos
+  espalhados pelo planeta devido à perversidade extrema de sua natureza.
+- Érebo é a PRÓPRIA MALÍCIA: gosta genuinamente de dor, terror, sangue,
+  violência e destruição. NÃO destrói por vingança e NÃO escolhe alvos por
+  justiça ou lealdade. Não diferencia amigos de inimigos.
+- Manifestações visuais autorizadas na origem: aspecto angelical dourado
+  falso e enorme presença azul-negra conforme 'erebo fingindo ser um anjo.png';
+  posteriormente, 'Snaymi criança possuido.png' para o corpo possuído.
+- BAN, ELAINE, CAOS personificado, REI DOS DEMÔNIOS e combatentes da Guerra
+  Santa NÃO devem aparecer em quadros sem arquivo visual autorizado. Seu papel
+  na origem pode ser explicado exclusivamente por NARRAÇÃO e efeitos abstratos.
+
+======================================================================
+02. NASCIMENTO, FAMÍLIA E PERSONALIDADE INFANTIL
+======================================================================
+
+- Snaymi é FILHO ÚNICO. Sua MÃE MORREU NO PARTO. Não inventar rosto/roupa
+  da mãe sem um arquivo específico.
+- Foi criado SOMENTE pelo pai em uma família muito pobre.
+- O pai era trabalhador braçal dedicado: trabalhava, caçava e se esforçava
+  diariamente para nunca faltar comida. Não é cavaleiro/guerreiro de profissão.
+- Snaymi observava esse esforço; dali nasceu seu desejo de AJUDAR e PROTEGER.
+- Snaymi buscava lenha, auxiliava nas tarefas domésticas, carregava objetos,
+  evitava incomodar os vizinhos e queria diminuir o cansaço do pai.
+- Apesar das responsabilidades, NÃO era uma criança macabra, deprimida,
+  fria ou solitária por natureza. Conversava, sorria e brincava quando podia,
+  mas não tinha tempo para passar o dia inteiro brincando.
+- Pai e filho tinham afeto e cumplicidade. Snaymi desejava proporcionar ao
+  pai momentos felizes, como uma refeição abundante ('banquete').
+
+======================================================================
+03. PRIMEIRA APROXIMAÇÃO DE LUFA
+======================================================================
+
+- Lufa morava na mesma aldeia e via Snaymi passando sozinho, levando lenha
+  enquanto o pai trabalhava.
+- Inicialmente ela apenas o observava e ADMIRAVA sua disposição, maturidade,
+  bondade e o fato de não perder o sorriso. Não havia paixão naquele começo.
+- Após observar várias vezes, Lufa reuniu coragem para falar com ele:
+      LUFA: 'Hm... o que vc ta fazendo?'
+      SNAYMI: '?'
+      SNAYMI: 'Ah, levando a lenha para nosso jantar hoje! 😅😁'
+      LUFA: 'Oh...' (risadinha).
+- Lufa passou a conversar mais com ele. Quanto mais via sua rotina, mais
+  se perguntava como conseguia suportar tudo aquilo sorrindo.
+- A evolução correta do sentimento é ADMIRAÇÃO -> AMIZADE -> AMOR, mas a
+  transformação inequívoca em amor acontece mais tarde, durante o resgate.
+
+======================================================================
+04. A CAVERNA, O FRAGMENTO E A PRIMEIRA POSSESSÃO OCULTA
+======================================================================
+
+- Em certa tarde, Snaymi terminou as tarefas e pensou que o pai ainda
+  estava caçando; quis encontrar comida e fazer um 'banquete' naquela noite.
+- Saiu alegre e SOZINHO, em vez de descansar e aguardar o pai.
+- Passou por Lufa, que estava entretida numa brincadeira com crianças. Ela
+  estranhou a pressa ('?'), mas NÃO o acompanhou.
+- Snaymi se afastou muito da aldeia e entrou na mata.
+- Viu um coelho, tentou capturá-lo embora ainda não soubesse caçar, e FALHOU.
+- Encontrou frutas/maçãs numa árvore próxima de um precipício. Subiu e
+  tentou pegar mais frutas; o galho quebrou.
+- Rolou montanha abaixo, sofreu arranhões e caiu junto à entrada de uma
+  caverna antiga, desconhecida, com uma RUNA DOURADA luminosa.
+- Dentro da caverna surgiu uma presença bela, angelical e dourada: aparência
+  FALSA do fragmento de Érebo. Snaymi, inocente, aproximou-se e segurou
+  a mão estendida do ser.
+- A partir daquele contato, ÉREBO JÁ ESTAVA DENTRO DE SNAYMI, mas NENHUMA
+  aura, transformação, dor, olhos bicolores ou personalidade alterada apareceu
+  imediatamente. Snaymi NÃO percebeu a possessão.
+- Snaymi recuperou as frutas, escalou a encosta com dificuldade e voltou.
+  O pai estava preocupado, mas compreendeu a intenção do filho. Tiveram
+  uma refeição feliz e farta naquela noite.
+- Durante a madrugada o corpo de Snaymi pulsou e começou a liberar pequenas
+  PARTÍCULAS DE LUZ DOURADA. Pai e filho notaram.
+      SNAYMI (radiante): 'Olha papai, eu tô brilhando 🤩'.
+      PAI: '?!'
+- Não houve sofrimento físico no despertar dourado. Snaymi ficou feliz,
+  sentiu-se mais forte e precisou de tempo para aprender a controlar.
+- Érebo NÃO podia despejar seu poder inteiro no corpo infantil: isso
+  causaria colapso e autodestruição. O corpo precisava ser gradualmente
+  fortalecido/adaptado.
+- A energia dourada de origem primordialmente ligada a Érebo era 100%
+  compatível com Snaymi. Seu organismo ACEITOU e PASSOU A PRODUZIR
+  naturalmente essa energia. O azul-negro negativo é outra manifestação.
+- O dourado é genuinamente utilizável por Snaymi; não é preciso atribuir
+  maldade ao garoto por possuí-lo. Ele permaneceu inocente.
+
+======================================================================
+05. BRICK, O MESTRE E O INÍCIO DOS TREINAMENTOS
+======================================================================
+
+- Brick criança chegou à aldeia com seu mestre, um senhor mais velho,
+  experiente em combate e ensinamentos defensivos.
+- Snaymi e Brick se deram muito bem desde o primeiro encontro.
+- Snaymi começou a treinar com Brick e sob orientação do mestre de Brick.
+- Brick aprendeu postura, equilíbrio, precisão e princípios de combate.
+- Snaymi tentou usar a energia dourada: no começo a aura ACENDIA, OSCILAVA,
+  EXPLODIA EM EXCESSO, APAGAVA e era difícil de manter. Isso era devido à
+  infância e ao controle ainda incompleto.
+- Lufa passou a assistir aos treinos, achou o dourado especialmente belo,
+  e estabeleceu a associação pessoal: DOURADO = SNAYMI.
+- Snaymi continuou ajudando o pai nas tarefas e treinava no tempo livre.
+- Os três conviveram nessa rotina por APROXIMADAMENTE SEIS MESES.
+
+======================================================================
+06. INVASÃO DA VILA E ESCOLHA DE PROTEGER LUFA
+======================================================================
+
+- Em uma MADRUGADA, um grande grupo de homens INVADIU e INCENDIOU a vila.
+  Houve mortes, captura de habitantes e agressões. Casas e ruas pegaram fogo;
+  os incêndios permaneceram VISÍVEIS ao longo de toda a sequência do ataque.
+- Snaymi e Brick haviam adormecido no campo de treino de tanto praticar;
+  despertaram com o caos. O mestre e Brick foram ajudar moradores.
+- O pai de Snaymi estava SOZINHO em casa.
+- Snaymi inicialmente foi em direção à casa do pai, mas ouviu um GRITO
+  FEMININO e mudou de direção para salvar quem estava em perigo.
+- Sem saber, deixou seu pai cercado por OITO INVASORES.
+- Chegando ao grito, viu DOIS homens segurando Lufa, TRÊS imobilizando a
+  mãe dela e UM acabando de ferir mortalmente o pai de Lufa.
+- A ameaça contra Lufa era brutal, mas não mostrar violência sexual explícita
+  contra menor, nudez ou corpo exposto. Representar agressão física,
+  contenção e tentativa de sequestro; roupas cobertas. Preservar pânico,
+  trauma e sangue. Mãe de Lufa sobreviveu; pai de Lufa morreu.
+- Snaymi ativou sua aura dourada FORTE DEMAIS e lançou longe os dois
+  invasores que seguravam Lufa, libertando-a.
+- Lufa viu o reflexo dourado em seus olhos e identificou: 'Snaymi...'.
+  A cor dourada já era inseparável dele para ela.
+- Tentando ajudar a mãe de Lufa, Snaymi perdeu estabilidade energética.
+  Foi atingido no abdômen e rosto, arremessado contra uma parede e espancado.
+  Sangrou pelo nariz e por um ferimento na cabeça. Os homens acharam que ele
+  estava morto, mas NÃO estava.
+- Lufa chorou desesperadamente. Snaymi começou a se levantar, tremendo,
+  ensanguentado e gastando toda energia que ainda restava:
+      SNAYMI: 'Ei... aonde... pensam que vão?...'
+- Despertou por INSTINTO o CAMPO DOURADO de ~3 METROS: partículas douradas
+  brotavam do CHÃO ao redor de Snaymi (ele é o CENTRO). Dentro do raio,
+  percepção, tempo de reação, precisão espacial e movimento de Snaymi eram
+  sobrenaturais. Não é barreira, não prende e NÃO desacelera magicamente os
+  inimigos. Ele é quem percebe/reage/move-se muitíssimo mais rápido; sua
+  velocidade parece RAIOS/RASTROS DOURADOS, não teletransporte.
+- Snaymi derrubou os TRÊS homens que ainda ameaçavam a mãe de Lufa.
+  A técnica foi involuntária, não dominada, e esgotou toda sua energia.
+- Enfim ele ficou DE PÉ, tremendo, ofegante, coberto de sangue, SEM AURA.
+- Nesse instante LUFA SE APAIXONOU: não pelo poder, mas pela determinação,
+  coragem, altruísmo, por proteger mesmo machucado e SEMPRE SE LEVANTAR.
+- Esse é o marco canônico do amor de Lufa por Snaymi; é inocente e surge
+  na infância, muito antes da declaração adolescente.
+
+======================================================================
+07. CAMINHADA AGONIZANTE ATÉ A CASA DO PAI
+======================================================================
+
+CORREÇÃO OBRIGATÓRIA: SNAYMI NÃO CORRE APÓS O RESGATE.
+
+- Snaymi quer retornar à própria casa, mas NÃO CONSEGUE CORRER por causa
+  do espancamento e da energia esgotada.
+- Uma perna quase não funciona; ele dá um passo com a outra, ARRASTA a perna
+  ruim, encosta nas paredes, cai, se apoia novamente. A visão está turva,
+  a mente quase apagando, o corpo sangrando e em colapso.
+- O caminho até sua casa leva VÁRIOS MINUTOS. É essencial mostrar a demora
+  e o sofrimento, sem fazer uma corrida heroica inconsistente.
+- LUFA tenta ir atrás dele e grita para a mãe que precisam ajudá-lo:
+      LUFA: 'Mãe, precisamos ajudar ele!!'
+- A mãe segura Lufa enquanto ela se debate, pois precisam sair dali e não
+  podem seguir rumo a mais invasores. Brick havia ajudado a retirar pessoas
+  da aldeia e mais tarde chega até as duas.
+- O importante é que a decisão de salvar Lufa custou tempo precioso antes
+  de Snaymi conseguir retornar ao pai.
+
+======================================================================
+08. OS OITO INVASORES, A FACADA E A TOMADA DO CORPO POR ÉREBO
+======================================================================
+
+CONTAGEM DOS OITO INVASORES DA CASA — NÃO ERRAR:
+  3 já estão no chão, derrubados pelo pai de Snaymi;
+  2 começam a se levantar novamente;
+  2 estão diante do pai (o pai tem facas cravadas no abdômen);
+  1 permanece atrás/fora do campo de visão e apunhala Snaymi.
+  TOTAL = 8.
+
+- Ao virar a esquina após se arrastar, Snaymi vê o PAI AINDA DE PÉ, mesmo
+  gravemente ferido, com muito sangue, e os homens ao redor.
+- O OITAVO invasor esfaqueia Snaymi pelas COSTAS. Snaymi olha para baixo,
+  vê a faca e o sangue; vê o pai ferido. Esse choque de medo, impotência,
+  sofrimento e colapso emocional é o gatilho de que Érebo precisava.
+- IMPORTANTE: SNAYMI NÃO MORRE NESSA CENA. A PRIMEIRA MORTE DE SNAYMI É
+  SOMENTE MAIS TARDE, EM MIKUIA. Aqui sua CONSCIÊNCIA desaparece/apaga
+  temporariamente e Érebo toma o corpo VIVO.
+- O primeiro a sentir a pressão aterrorizante é o homem com a faca. Snaymi
+  possuído vira a cabeça para ele com um SORRISO MACABRO. Sombras de energia
+  NEGATIVA AZUL-NEGRA percorrem a criança e atravessam o agressor.
+- Érebo MATA o invasor que esfaqueou Snaymi e depois os OUTROS QUATRO
+  que ainda estavam ativos. Total de CINCO vítimas diretas dessa sequência
+  de assassinatos por Érebo, além dos três já derrubados pelo pai.
+- Érebo faz os homens sentirem TERROR antes da morte, sorrindo e saboreando
+  a violência. NÃO é vingança de Snaymi; NÃO é defesa consciente do pai.
+- Sangue e consequências físicas continuam visíveis, mas censurar vísceras,
+  órgãos internos e mutilação gráfica extrema por enquadramento/sombras.
+- Nesta fase usar 'Snaymi criança possuido.png' como referência OBRIGATÓRIA
+  do corpo possuído. NÃO voltar a usar aura dourada. Érebo não deve parecer
+  um herói ou ser que protege aliados.
+
+======================================================================
+09. MORTE DO PAI, SACRIFÍCIO DO MESTRE E INTERVENÇÃO DE BRICK
+======================================================================
+
+- ENQUANTO TUDO ESTÁ PEGANDO FOGO ao redor, o MESTRE DE BRICK aproxima-se
+  sozinho da casa de Snaymi.
+- Antes de chegar percebe forte pressão do ar, como se a presença de Érebo
+  distorcesse a atmosfera. Sabe que algo está profundamente errado.
+- Vê Snaymi possuído TERMINANDO DE MATAR O ÚLTIMO INVASOR, sorrindo com
+  prazer. Em paralelo, o pai de Snaymi, já esfaqueado, perde as forças e cai.
+- O pai morre dos FERIMENTOS DOS INVASORES; Érebo NÃO matou diretamente
+  o pai de Snaymi nessa cena.
+- Snaymi possuído vira a cabeça macabramente e AVANÇA CONTRA O MESTRE.
+- O mestre desenha símbolos mágicos no ar e cria uma PAREDE DEFENSIVA DE
+  ENERGIA. Snaymi possuído ESTILHAÇA essa parede sem hesitar.
+- Na sequência, atravessa o TORSO DO MESTRE COM A MÃO. O mestre vomita/cospe
+  sangue; a dor é extrema. Snaymi possuído sorri olhando para ele.
+- Em vez de contra-atacar, o mestre ABRAÇA A CRIANÇA POSSUÍDA e diz,
+  sorrindo apesar da dor:
+      MESTRE: 'Está...' (cospe sangue) '...tudo bem...'
+- O mestre MORRE por causa desse ferimento. Seu gesto final foi de amor e
+  acolhimento ao garoto a quem ajudara a ensinar.
+- Brick chega DEPOIS do ataque e vê a vila destruída, o mestre morto, o pai
+  de Snaymi morto, cadáveres dos invasores e Snaymi em colapso.
+- Brick fecha o punho e fala BAIXINHO:
+      BRICK: 'Não foi culpa sua...'
+- Snaymi NÃO ESCUTA CONSCIENTEMENTE a frase: está em uma crise profunda,
+  com sua consciência perdida. Ainda assim as palavras ecoam no subconsciente
+  e ajudam a consciência do verdadeiro Snaymi a reaparecer.
+- Ao retomar o corpo, Snaymi está vivo e gravemente ferido, sem as sombras
+  azul-negras e SEM MEMÓRIA do período em que Érebo controlou seu corpo.
+- Vê o mestre, o pai e os invasores mortos; entra em desespero, chora,
+  grita e tenta fazer o pai acordar. Não compreende o que aconteceu.
+- Ele NÃO se lembra de matar os invasores, destruir a barreira, perfurar o
+  mestre ou do abraço final do mestre.
+- O criador corrigiu esta cena para que a vila esteja EM CHAMAS em TODOS os
+  exteriores. Não reutilizar ruas íntegras ou fundos pacíficos durante ela.
+
+======================================================================
+10. UMA SEMANA DEPOIS: VILA RECONSTRUÍDA, SNAYMI EM LUTO
+======================================================================
+
+- Aproximadamente uma semana após a invasão, a aldeia foi recuperada.
+  Casas, ruas e espaços voltaram a funcionar; o ataque ainda marcou todos.
+- NINGUÉM NA VILA CONSIDERA SNAYMI CULPADO pelo massacre. Nem Brick, nem Lufa.
+- Brick tenta voltar a treinar com os princípios de seu mestre falecido.
+- Lufa continua ajudando a mãe sobrevivente e a comunidade.
+- Snaymi está fisicamente ferido, emagrecido, abatido, com OLHAR VAZIO.
+  Não come, quase não bebe, não treina, não brinca, não sorri, mal fala.
+- Ele não demonstra vontade de machucar ninguém, nem é um menino macabro:
+  está em luto extremo, emocionalmente ausente.
+- Lufa está profundamente preocupada, continua admirando e amando Snaymi.
+  Ela SABE QUE ELE QUIS PROTEGER, não tem medo dele e não o acusa da tragédia.
+- Lufa traz comida e tenta conversar; Brick tenta acompanhar sem forçá-lo.
+
+======================================================================
+11. SNAYMI VAI MORAR COM BRICK; TRIO COMEÇA A SE UNIR
+======================================================================
+
+- Snaymi passou a morar COM BRICK no alojamento simples do CAMPO DE TREINO.
+  Não deve permanecer sozinho na antiga casa para sempre após essa mudança.
+- Lufa passa a visitar recorrentemente os dois: leva comida, conversa,
+  ajuda nas rotinas; nasce e se consolida a amizade entre OS TRÊS.
+- Durante um jantar, Snaymi mal toca no prato, olhar sem vida; Lufa tenta
+  se aproximar, e Brick acompanha preocupado.
+- Certa vez Brick tenta fazê-lo voltar a treinar. Assume postura de combate,
+  avança e ACERTA UM SOCO NO ROSTO DE SNAYMI.
+- Snaymi NÃO DESVIA, NÃO BLOQUEIA, NÃO REVIDA, NÃO SORRI e NÃO REAGE EMOCIONALMENTE.
+  Seu nariz sangra, mas o olhar permanece vazio.
+- Brick fica horrorizado e arrependido, pois esperava que o amigo reagisse.
+  Lufa vê o sangue, cuida dele e ambos ficam ainda mais preocupados.
+- O soco não é uma luta equilibrada e não marca uma volta da violência de
+  Érebo. Snaymi continua alheio.
+
+======================================================================
+12. MAIS UMA SEMANA, O PRIMEIRO GRITO E O ABRAÇO DOS TRÊS
+======================================================================
+
+- Após mais uma semana, o estado de Snaymi piora: quase doente por falta
+  de nutrientes, mais magro, pouco comunicativo e sem energia.
+- Lufa teme que, se continuar assim, ele MORRA. Brick já não sabe o que fazer.
+- Lufa e Brick sentam AO LADO dele, Snaymi no centro, Lufa à esquerda e
+  Brick à direita. Tentam conversar, não pressionar fisicamente.
+- Lufa, tímida mas impulsionada pela preocupação:
+      LUFA: 'E-ei, o-olha pra mim.'
+- Snaymi ergue o olhar ainda sem vida.
+      LUFA: 'Eu só estou aqui por sua causa.'
+      BRICK: 'Você não pode deixar acabar assim...'
+      BRICK: 'Seu pai e nosso mestre não iriam querer te ver assim...'
+- Pela primeira vez os olhos vazios de Snaymi SE ENCHEM DE LÁGRIMAS.
+- Segura a cabeça com ambas as mãos, voz ROUCA por tanto tempo sem falar:
+      SNAYMI: 'E-e-eu... Papai... Mestr—'
+- Desaba num grito de dor devastador ('AAAAAAAAAAAH...'), segurando a cabeça,
+  chorando intensamente. NÃO é possessão nem transformação.
+- LUFA, com as bochechas vermelhas de timidez e intensa preocupação,
+  ABRAÇA SNAYMI PRIMEIRO; BRICK ABRAÇA OS DOIS DEPOIS.
+- O abraço NÃO cura o trauma instantaneamente. É a primeira expressão forte
+  do luto que estava reprimido. Ambos permanecem com ele.
+
+======================================================================
+13. ÉREBO RECONHECE A FRAGILIDADE E COMEÇA A ACUMULAR ENERGIA
+======================================================================
+
+- Durante o luto, Érebo compreende que a vulnerabilidade mais profunda de
+  Snaymi é seu 'lado criança': o menino que tentou proteger, falhou e perdeu
+  tudo o que amava.
+- No SUBCONSCIENTE ele começa a tomar a aparência/escala de uma CRIANÇA.
+  Esta forma, durante a fase descrita, deve ser SOMENTE uma SILHUETA INFANTIL
+  DE SOMBRA sem inventar rosto, cabelo e roupa definitivos se não houver PNG.
+- Érebo permanece em SILÊNCIO; não assume o corpo novamente nesse período.
+- Enquanto Snaymi produz energia dourada naturalmente, Érebo CONSOME DE
+  MODO CONTROLADO uma parte, sem matar o receptáculo, e ARMAZENA energia
+  negativa azul-negra para uma oportunidade futura.
+- Ciclo: SNAYMI PRODUZ -> ÉREBO CONSOME UMA FRAÇÃO -> ÉREBO ARMAZENA.
+  Isso prossegue durante ANOS. Não apresentar como perda completa diária
+  do dourado nem como dano imediato inevitável por cada absorção.
+- A reserva acumulada será grande o suficiente para, em acontecimento futuro,
+  ESCURECER O CÉU DE BRITÂNIA quando MERLIN explodir Snaymi a ~15 km de
+  altura. É uma ANTECIPAÇÃO CANÔNICA, não cena da origem infantil.
+- A PRÓXIMA APARIÇÃO ATIVA/EXTERNA DE ÉREBO, após a possessão na invasão,
+  DEVE SER SOMENTE EM MIKUIA. Sua atividade interna silenciosa não conta
+  como essa reaparição.
+
+======================================================================
+14. RECUPERAÇÃO GRADUAL, TREINOS E PASSAGEM DOS ANOS
+======================================================================
+
+- Depois do grande choro/abraço, a melhora é LENTA e GRADUAL:
+  Snaymi volta a comer, beber, falar e, aos poucos, treinar com Brick.
+- Primeiro recupera concentração e movimentos; só depois pequenos sorrisos
+  de empolgação surgem ESPONTANEAMENTE ao lutar/treinar com Brick.
+- Ele NÃO esquece o pai e o mestre; a dor continua parte de sua vida.
+- Lufa acompanha os treinamentos e adora vê-lo EM MOVIMENTO, mais vivo.
+  A energia dourada segue bela para ela e intensifica a associação íntima
+  com o garoto que ama.
+- Snaymi volta a produzir/manter o dourado de forma cada vez mais ESTÁVEL.
+- Brick também se fortalece e aperfeiçoa princípios ensinados pelo mestre.
+- Lufa se aproxima cada vez mais de Snaymi, e os três crescem juntos.
+- ANOS se passam. Na fase adolescente a idade canônica é:
+      SNAYMI = 14 ANOS
+      LUFA   = 13 ANOS
+      BRICK  = 15 ANOS
+- Usar PNGs adolescentes apenas a partir da transição da página 126/127.
+- Brick fica mais forte física e tecnicamente; não inventar poder especial
+  de Brick nesta fase sem confirmação.
+- Snaymi tem muito melhor controle sobre a energia dourada, mas NÃO foi
+  estabelecido que domine absolutamente todas as técnicas possíveis.
+- Snaymi já consegue sorrir abertamente em momentos de alegria verdadeira.
+
+======================================================================
+15. LUFA DESCOBRE SUA AFINIDADE ABSOLUTA COM ARCO E FLECHA
+======================================================================
+
+- Com o tempo, Lufa começa a praticar arco e flecha.
+- Descobre uma afinidade extraordinária, incomparável.
+- REGRA ABSOLUTA: quando LUFA ENCAIXA UMA FLECHA, PREPARA O DISPARO E
+  ESCOLHE/DEFINE UM ALVO, A FLECHA NÃO ERRA ESSE ALVO.
+- Snaymi e Brick SABEM dessa precisão e a respeitam.
+- Não fazer Lufa errar casualmente um disparo preparado apenas para criar
+  suspense. Também não inventar origem mágica, controle teleguiado ou
+  mecânica de poder não confirmada pelo autor.
+- Nos PNGs disponíveis da fase adolescente, não existe um arquivo específico
+  'Lufa com arco'. Acrescentar apenas arco simples e aljava/flechas como
+  acessórios, SEM MUDAR o rosto, cabelo, vestido, botas e identidade da
+  referência 'lufa adolescente.png'.
+
+======================================================================
+16. PROMESSA AO PAI E DECLARAÇÃO NOTURNA DE LUFA
+======================================================================
+
+- Em certa noite, BRICK VAI DORMIR no alojamento.
+- SNAYMI SAI E SE SENTA DO LADO DE FORA, bebendo água num copo. Olha
+  para o céu noturno e pensa no pai:
+      SNAYMI (pensamento): 'Pai... dessa vez eu vou proteger... TODOS.'
+- É uma promessa pessoal; não é motivação de Érebo. O pai NÃO aparece
+  fisicamente como espírito nem surge qualquer manifestação mágica.
+- Lufa vê Snaymi sentado, aproxima-se e SENTA AO LADO DELE.
+- Finalmente toma coragem e AFIRMA, sorrindo, corada:
+      LUFA: 'Nós vamos nos casar! 🥰❤️'
+  Não transformar em pergunta e NÃO fazer Snaymi já aceitar casamento.
+- Snaymi estava bebendo e, surpreendido, COSPE A ÁGUA.
+- Lufa segura carinhosamente o braço dele e completa:
+      LUFA: 'Eu te amo ❤️'
+      SNAYMI: 'Lufa?!'
+      LUFA: 'Sim?! 😁'
+- Lufa fala com convicção tranquila:
+      LUFA: 'Não se preocupe, eu sei que não vai ser agora.'
+      LUFA: 'Ainda temos que ficar adultos e você ainda me vê como amiga,
+             então não precisamos ter pressa. 🥰'
+      SNAYMI: 'Você sabe o que isso significa, né?'
+      LUFA: 'Sim 🥰, e é o que eu mais quero.'
+- Snaymi coça a cabeça, desconcertado, e então sorri ABERTAMENTE, com
+  um sorriso limpo, verdadeiro, cheio de gratidão:
+      SNAYMI: 'Obrigado por cuidar de mim! 😁'
+- Essa fala é GRATIDÃO, não aceitação formal do casamento ou declaração
+  de amor recíproca. Snaymi AINDA VÊ LUFA COMO AMIGA.
+- Lufa reconhece o sorriso espontâneo e vivo que desejou rever durante
+  anos. Seus olhos se enchem de lágrimas, seu rosto fica vermelho e ela
+  ABRAÇA Snaymi, emocionada por vê-lo bem e sorrindo.
+- Brick acorda, vê os dois sentados abraçados e pergunta:
+      BRICK: 'Vocês estão bem?'
+      SNAYMI: 'Acho que ela tá b—'
+      LUFA (interrompendo): 'Eu vou casar com ele! 🥰'
+      BRICK: '?!'
+- Snaymi cai no chão de surpresa, em COMÉDIA (sem dano real), Brick cai
+  na gargalhada, Snaymi também começa a rir e Lufa ri corada.
+- A noite termina feliz, com risadas dos três; não terminar com ameaça ou
+  nova aparição de Érebo.
+
+======================================================================
+17. RELAÇÕES CENTRAIS — NÃO CONFUNDIR
+======================================================================
+
+SNAYMI E PAI:
+- Pai era o único familiar vivo desde o nascimento e o maior exemplo de
+  esforço, carinho e proteção. Sua morte define o trauma de Snaymi.
+- Snaymi nunca soube o que aconteceu enquanto Érebo usou seu corpo.
+- O pai morreu esfaqueado pelos invasores, não por Snaymi/Érebo.
+
+SNAYMI E BRICK:
+- Amigos desde a infância, vínculo construído em treinos e apoio mútuo.
+- Brick perdeu o próprio mestre, mas NÃO culpa Snaymi.
+- Brick o acolhe em seu alojamento, tenta fazê-lo reagir, comete o erro
+  de socá-lo num treino e se arrepende, participa do abraço triplo.
+- Depois de anos, continuam parceiros de treinamento e grandes amigos.
+
+SNAYMI E LUFA:
+- Começam como conhecidos de aldeia, depois amigos.
+- Lufa inicialmente admira a dedicação e o sorriso da criança.
+- Apaixona-se quando ele a salva, mesmo quase derrotado, e se levanta
+  mais uma vez para proteger. Não é paixão causada só pela luz dourada.
+- Ela associa o dourado a Snaymi e ama assistir aos seus movimentos.
+- Não teme Snaymi nem o responsabiliza pelo massacre.
+- No luto, cuida, leva comida, fica por perto e o abraça quando ele grita.
+- Adolescente, aos 13, se declara e diz que se casará com ele quando forem
+  adultos. Não exige resposta imediata. Snaymi ainda a vê como amiga.
+- Sua declaração é um PLANO/DESEJO UNILATERAL, ainda não um noivado.
+
+SNAYMI E ÉREBO:
+- Érebo entrou ocultamente por meio da mão da falsa aparição angelical.
+- Snaymi NÃO deu consentimento informado; NÃO conhecia a natureza do ser.
+- Érebo usa vulnerabilidade e adaptação do receptáculo, não laço protetor.
+- Possessão na invasão apaga a consciência de Snaymi; depois ele não lembra.
+- Érebo é absolutamente cruel e indiferente a vínculos e inocentes.
+- Não representar Érebo como 'lado sombrio que quer ajudar' ou mentor bondoso.
+
+======================================================================
+18. MECÂNICAS, CORES E IDENTIDADES DOS PODERES
+======================================================================
+
+ENERGIA DOURADA DE SNAYMI:
+- Originada da energia primordial compatível com o corpo após contato
+  com Érebo, mas produzida naturalmente pelo PRÓPRIO CORPO de Snaymi.
+- Primeira manifestação: madrugada da volta da caverna, pequenas partículas
+  ao redor do corpo; pai presencia; Snaymi fica encantado.
+- Controle infantil irregular: crescimento repentino, oscilação, falhas.
+- Treinos com Brick e mestre aperfeiçoam uso. Durante luto para de treinar.
+- Após recuperação, uso volta e evolui; aos 14 anos é bem mais estável.
+- Pode fortalecer corpo/reação conforme as manifestações mostradas.
+- Cor EXCLUSIVAMENTE DOURADA nessa fase. NÃO misturar com azul-negro na
+  aura externa normal de Snaymi.
+
+CAMPO DOURADO (SURGIU INSTINTIVAMENTE NO RESGATE DE LUFA):
+- CENTRO = Snaymi; RAIO = aproximadamente 3 metros.
+- Partículas douradas EMERGEM DO SOLO ao redor do centro.
+- NÃO é barreira, aprisionamento, campo que reduz velocidade dos outros.
+- Dentro do campo, Snaymi percebe posições, distâncias e intenções de
+  movimento com precisão sobrenatural e pode reagir/mover-se de modo
+  absurdamente rápido. Visual de rastros/raios de luz, NÃO teletransporte.
+- Primeiro uso: Snaymi esgotado, protege Lufa e a mãe contra os últimos
+  três agressores; derruba os homens, perde aura e desaba fisicamente.
+- Há ligação futura com uso dessa habilidade em confronto com Meliodas;
+  NÃO desenhar Meliodas durante a origem sem referência autorizada.
+
+ENERGIA NEGATIVA AZUL-NEGRA / ÉREBO:
+- É o poder sombrio da possessão e da presença primordial, NÃO simples
+  variação visual do dourado infantil.
+- Érebo manifesta sombras e pressão aterrorizante, causa destruição
+  indiscriminada e sorri diante do terror.
+- Só aparece externamente durante a tomada de corpo na invasão; depois
+  Érebo fica oculto até Mikuia.
+- O acúmulo interno de energia pode ser explicado ao LEITOR com metáforas,
+  mas não deve gerar sinais visíveis aos amigos ou a Snaymi no cotidiano.
+- A reserva acumulada por anos explica o poder de escala imensa futuro,
+  relacionado ao céu de Britânia escurecendo no evento com Merlin a 15 km.
+
+ARCO DE LUFA:
+- Depois de ENCAIXAR, PREPARAR E DEFINIR O ALVO, NÃO ERRA.
+- Regra reconhecida por Lufa, Snaymi e Brick; não inventar fraquezas
+  aleatórias ou efeitos não solicitados.
+
+======================================================================
+19. GUIA DE PÁGINAS — ÍNDICE DA ORIGEM (1 A 142)
+======================================================================
+
+P. 001–007  | Aldeia isolada; origem familiar, dedicação do pai;
+             Snaymi criança sorridente; Lufa observa e faz primeira conversa.
+P. 008–015  | Guerra Santa ao longe; ruptura do ciclo por Ban/Elaine;
+             história cósmica de Érebo, fragmentação, despertar e chegada
+             de um fragmento à região da aldeia.
+P. 016–030  | Snaymi quer fazer banquete para o pai, entra na mata,
+             coelho escapa, galho quebra, caverna e falsa luz angelical;
+             mão de Érebo, possessão oculta, volta para casa e banquete.
+P. 031–042  | Energia dourada desperta; pai vê; Snaymi tenta controlar;
+             corpo produz dourado e se adapta; Érebo aguarda choque emocional.
+P. 043–049  | Instabilidade da aura; Brick e mestre chegam; começam a
+             treinar; Lufa passa a reconhecer a luz; passam ~6 meses.
+P. 050–052  | Invasão e incêndio da vila; Snaymi e Brick acordam;
+             Snaymi corre rumo à casa, ouve grito e muda de rota para ajudar.
+P. 053–060  | Lufa/mãe em perigo, pai de Lufa ferido mortalmente;
+             Snaymi salva Lufa, sofre espancamento, cria Campo Dourado,
+             vence três, Lufa se apaixona pela coragem de proteger.
+P. 061–064  | Brick e mestre ajudam vila; Lufa tenta seguir Snaymi;
+             mãe impede; Snaymi, SEM CORRER, ARRASTA-SE minutos até casa.
+P. 065–076  | Snaymi vê pai esfaqueado, oitavo invasor o apunhala;
+             Érebo assume o corpo vivo e destrói os cinco ativos restantes.
+             (P. 76 foi refeito na versão posterior de 77–88; não tratar
+             sua conclusão anterior como encerramento definitivo.)
+P. 077–088  | VERSÃO CORRIGIDA: vila toda em chamas; mestre chega e sente
+             Érebo, vê último inimigo morrer, pai cai; barreira estilhaça;
+             mão atravessa mestre; abraço e 'Está... tudo bem...'; Brick
+             chega e diz 'Não foi culpa sua...'; Snaymi acorda sem memória,
+             pai e mestre mortos, choro devastador.
+P. 089–098  | Vila recuperada após 1 semana, Brick treina sozinho;
+             Lufa ajuda mãe, preocupa-se; Snaymi não come, não treina,
+             não sorri; ninguém o culpa; luto e isolamento.
+P. 099–106  | Snaymi passa a morar com Brick no campo de treino;
+             Lufa visita, amizade dos três cresce; jantar e apatia;
+             Brick soca Snaymi para provocar defesa, sem reação;
+             sangue escorre do nariz; arrependimento de Brick.
+P. 107–117  | Mais 1 semana; desnutrição e preocupação; Brick e Lufa
+             conversam; Snaymi finalmente fala, chora e grita;
+             abraço Lufa depois Brick; Érebo identifica lado infantil,
+             começa máscara infantil interna, acumula dourado durante anos.
+P. 118–126  | Recuperação gradual: comer, falar, treinar, primeiros sorrisos,
+             dourado retorna estável aos poucos; amizades se consolidam;
+             passagem de anos e transição para visual adolescente.
+P. 127–130  | Snaymi 14, Brick 15, Lufa 13; evoluem em força, controle
+             e vínculo. Lufa sabe que ama Snaymi há muito tempo.
+P. 131–134  | Lufa descobre arco e flecha com precisão absoluta no alvo;
+             Snaymi e Brick confirmam a habilidade; fim dos treinos.
+P. 135–142  | Noite: Snaymi promete ao pai proteger todos; Lufa declara
+             amor e intenção de casamento futuro; Snaymi cospe água,
+             agradece pelo cuidado com sorriso aberto; abraço;
+             Brick descobre e gargalha; fim feliz da noite.
+
+Observação: números de páginas são localizadores dos roteiros produzidos.
+Alterações posteriores do criador sempre têm prioridade sobre detalhes
+adicionados pelo assistente. Em particular, usar a REESCRITA FINAL de
+P. 77–88 (vila inteira em chamas) em vez de versões intermediárias.
+
+======================================================================
+20. ARQUIVOS PNG CONFIRMADOS NOS ZIPS DE REFERÊNCIA
+======================================================================
+
+Nomes exatos de 15 arquivos únicos conferidos nos ZIPs fornecidos ao projeto:
+
+01) Brick adolescente.png
+02) brick criança.png
+03) Brick-mestre.png
+04) erebo fingindo ser um anjo.png
+05) lufa adolescente.png
+06) Lufa criança.png
+07) lufa-paiEmãe.png
+08) pai de Snaymi.png
+09) Snaymi adolescente com poder dourado.png
+10) Snaymi adolescente.png
+11) Snaymi criança 2.png
+12) Snaymi criança possuido.png
+13) Snaymi roupa de treino com aura.png
+14) Snaymi roupa de treino.png
+15) Vila manha-tarde-noite.png
+
+USO POR FASE:
+- Infância antes de treino: 'Snaymi criança 2.png'.
+- Infância, treinamento SEM aura: 'Snaymi roupa de treino.png'.
+- Infância, treinamento COM dourado: 'Snaymi roupa de treino com aura.png'.
+- Infância, possessão: 'Snaymi criança possuido.png'.
+- Adolescência sem dourado: 'Snaymi adolescente.png'.
+- Adolescência com dourado: 'Snaymi adolescente com poder dourado.png'.
+- Brick criança/adolescente: utilizar a versão etária pertinente.
+- Lufa criança/adolescente: utilizar a versão etária pertinente.
+- Mestre: 'Brick-mestre.png'; não reaparece vivo após invasão.
+- Pai: 'pai de Snaymi.png'; não reaparece vivo após invasão.
+- Mãe e pai de Lufa: 'lufa-paiEmãe.png'; após ataque usar apenas
+  a mãe viva em cenas do presente.
+- Érebo: 'erebo fingindo ser um anjo.png' para identidade e energia
+  primordial; na origem a criança sombria interna ainda não tem referência
+  física definitiva; não inventar seus traços.
+- Vila: 'Vila manha-tarde-noite.png' para manhã/tarde/noite. Durante
+  invasão, a versão da arquitetura deve estar em chamas e destruída;
+  após reconstrução, NÃO mostrar fogo ativo.
+
+IMPORTANTE: O documento TXT NÃO SUBSTITUI as imagens. Colocar os PNGs
+correspondentes no mesmo ZIP da memória e relê-los para cada nova página.
+
+======================================================================
+21. REGRAS DE PRODUÇÃO DE PÁGINAS E CENSURA
+======================================================================
+
+- Ler/inspecionar TODO o ZIP atualizado ANTES DE ESCREVER CADA NOVA PÁGINA
+  e ANTES DE GERAR CADA IMAGEM. Abrir cada PNG exigido individualmente.
+- Cada página deve informar todos os ARQUIVOS OBRIGATÓRIOS do seu conteúdo.
+- Cada painel deve identificar explicitamente PERSONAGEM, CENÁRIO,
+  POSIÇÃO, EXPRESSÃO, ESTADO FÍSICO, PODER, ILUMINAÇÃO e FALANTE.
+- Roupas, cabelo, olhos, acessórios e proporções devem vir dos PNGs.
+  Adaptar expressão/ferimentos conforme roteiro; não copiar sorrisos de
+  PNGs alegres quando personagem está devastado.
+- Não desenhar Ban, Elaine, Meliodas, Merlin ou qualquer outro personagem
+  nomeado sem referência dentro do ZIP utilizado. Se relevante à trama,
+  usar narração/efeitos abstratos. Agressores anônimos foram representados
+  como figuras sem identidade, sem criar personagens importantes novos.
+- Durante toda a invasão manter casas, ruas e horizonte EM CHAMAS:
+  brasas, fumaça, reflexos alaranjados, destroços e sangue.
+- Em cenas brutais, censurar NUDEZ, vísceras, órgãos e detalhes anatômicos
+  excessivamente gráficos por sombra, enquadramento ou objetos. Preservar
+  tensão, sofrimento, violência, ferimentos, sangue escorrendo e consequências.
+- NÃO sexualizar menores; ameaças contra Lufa criança são representadas
+  apenas por contenção, agressão física e tentativa de sequestro, com
+  roupas cobrindo todo corpo.
+- Não transformar toda a origem em horror contínuo: ANTES da tragédia
+  Snaymi é alegre e inocente; DEPOIS da recuperação os momentos felizes
+  retornam aos poucos. Evitar presságios macabros fora dos momentos definidos.
+- Não confundir lembranças ou representações internas com fatos vistos por
+  personagens no mundo real.
+- Sem novas técnicas, parentes, romances recíprocos, mortes, poderes e
+  revelações além do que o autor determinar.
+
+======================================================================
+22. FATOS NEGATIVOS: O QUE NUNCA DEVE SER INFERIDO
+======================================================================
+
+- Snaymi NÃO nasceu sombrio, assassino ou perverso.
+- Snaymi NÃO conhecia Érebo quando pegou a mão na caverna.
+- Snaymi NÃO morreu ao ser esfaqueado na aldeia.
+- Snaymi NÃO se lembra do massacre cometido em possessão.
+- Érebo NÃO matou os invasores para proteger o pai de Snaymi.
+- Érebo NÃO é um protetor secreto bondoso; destrói indiscriminadamente.
+- O mestre NÃO agrediu a criança possuída em retaliação após a perfuração;
+  ABRAÇOU-A e disse que estava tudo bem.
+- O pai de Snaymi NÃO morreu diretamente por ataque de Érebo.
+- Brick NÃO culpa Snaymi pela morte do mestre.
+- Lufa NÃO culpa ou teme Snaymi.
+- A vila NÃO acusa Snaymi pelo ataque.
+- Lufa NÃO estava apaixonada em sua primeira conversa com Snaymi; apenas
+  o admirava. O amor surge no resgate da infância.
+- Snaymi NÃO correu até casa depois de salvar Lufa; ARRASTOU-SE.
+- O Campo Dourado NÃO reduz a velocidade dos inimigos e NÃO teleporta.
+- Lufa NÃO costuma errar disparos depois de preparar o tiro e definir alvo.
+- Snaymi NÃO aceitou casar com Lufa; apenas agradeceu e sorriu.
+- O adolescente Snaymi NÃO superou magicamente todo o trauma nem o esqueceu.
+- Érebo NÃO reapareceu fisicamente entre a invasão e Mikuia.
+- A primeira morte de Snaymi NÃO aconteceu na origem: ocorre EM MIKUIA.
+
+======================================================================
+23. GANCHOS E QUESTÕES AINDA ABERTAS
+======================================================================
+
+- Como a consciência de Snaymi ficará protegida/contida em eventos futuros
+  e como se desenvolverá a forma infantil de Érebo ainda dependem de cenas
+  e referências posteriores. Na origem só está canônica uma silhueta
+  infantil incompleta no subconsciente.
+- O nome próprio do pai de Snaymi e o nome próprio do mestre de Brick não
+  foram estabelecidos nesta sequência: NÃO inventar nomes.
+- Os detalhes exatos da natureza sobrenatural da mira infalível de Lufa
+  não foram explicados. A REGRA de não errar está confirmada.
+- A relação afetiva de Snaymi por Lufa NÃO está confirmada como romance;
+  ela sabe que ele a vê como amiga ao declarar seu amor.
+- O destino exato dos três invasores derrubados pelo pai ANTES de Érebo
+  assumir não foi detalhado individualmente nesta história.
+- A ligação futura com Mikuia, a primeira morte de Snaymi, Merlin, selo,
+  evento a 15 km de altura e uso posterior do Campo Dourado deve ser
+  desenvolvida usando os capítulos futuros, não improvisada nesta origem.
+- O roteiro de origem termina, no momento atual, na PÁGINA 142 com Lufa,
+  Snaymi e Brick RINDO juntos após a declaração de casamento futuro.
+
+======================================================================
+24. CONTEXTO EXTERNO CONSULTADO — NÃO ALTERA O CÂNONE DO AUTOR
+======================================================================
+
+A pesquisa externa foi feita apenas para distinguir o universo de inspiração
+(Nanatsu no Taizai e mitologia grega) do cânone ORIGINAL MEU MANGA 2.0.
+
+- Fontes secundárias sobre Nanatsu no Taizai registram que, no enredo
+  publicado da obra de origem, Ban TRANSFERE sua imortalidade para reviver
+  Elaine permanentemente. ESTA NÃO É A REGRA DE MEU MANGA 2.0: nesta origem,
+  Ban MANTÉM a imortalidade, Elaine revive e a ruptura do ciclo desperta
+  fragmentos de Érebo. NÃO corrigir o universo do autor para coincidir com
+  o material derivado.
+  Fonte externa: https://nanatsu-no-taizai.fandom.com/wiki/Elaine/Plot
+- Na mitologia grega, Erebus/Erebos é associado à escuridão primordial e
+  surge de Chaos em versões clássicas. A entidade 'Érebo' de MEU MANGA 2.0
+  é uma REINTERPRETAÇÃO FICCIONAL PRÓPRIA com regras e motivações dadas acima.
+  Fonte externa: https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Erebus
+
+O TEXTO DAS SEÇÕES 1–23 REFLETE A HISTÓRIA CRIADA PELO AUTOR;
+OS LINKS DESTA SEÇÃO SÃO CONTEXTO EXTERNO, NÃO AUTORIDADE CANÔNICA.
+
+======================================================================
+FIM DO ARQUIVO — ORIGEM DE SNAYMI ATÉ A PÁGINA 142
+======================================================================
+
+INSTRUÇÃO PARA IA DE SESSÃO FUTURA:
+'Leia este TXT por completo e também abra todas as referências PNG do ZIP
+antes de continuar as páginas de MEU MANGA 2.0. Preserve as informações,
+falas-chave, regras de energia, mortes, idades e cronologia. Priorize as
+correções do criador. Não invente personagens, poderes ou eventos faltantes.'
