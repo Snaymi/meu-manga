@@ -6,7 +6,7 @@ status_canon: CANÔNICO
 fontes:
   - "[[99 - Fontes Originais/Fernanda - Ficha Canônica Consolidada.txt]]"
 tags: [fernanda, meu-manga]
-revisado_em: 2026-11-28
+revisado_em: 2026-12-01
 ---
 
 # Fernanda — Ficha Mestre
@@ -33,7 +33,7 @@ Em Liones, capítulo 1, Snaymi a salvou de três delinquentes em um beco; ela vi
 Reserva colossal de mana natural, chamas vermelhas próprias e esgrima aprendida desde jovem. Ainda tem dificuldade para controlar a reserva. Usa a Espada do Rei Caído como canalizadora; ela consome mana e consome mais se o usuário resistir. Cicatrizes reagem à energia de Érebo em duas manifestações azuis, sem controle voluntário. Veja notas em [[03 - Poderes e Combate/Fernanda - Mana e Chamas Vermelhas]], [[03 - Poderes e Combate/Fernanda - Espada do Rei Caído]] e [[03 - Poderes e Combate/Fernanda - Cicatrizes e Chamas Azuis]].
 
 ## Estado atual documentado
-No fim do capítulo 4 da 2ª temporada, Fernanda está no Espelho de Cinzas, ajoelhada ao lado de Snaymi, segurando seu braço enquanto Elizabeth começa a restauração cardíaca. As chamas alaranjadas e o brilho das cicatrizes cessaram. O mal-entendido com Aki foi esclarecido entre Fernanda e Snaymi no capítulo 2. [[05 - Continuidade e Segredos/Fernanda - Estado Atual]] · [[Temporada 2/Capítulo 4 - Dimensão Paralela]]
+No fim do capítulo 5, Fernanda retoma o treino com Miku e Merlin após ajudar Snaymi durante o desequilíbrio do BIOCOLOR. Suas cicatrizes emitiram chamas azul-claras e ela percebeu as intenções de Snaymi pela ressonância enquanto o BIOCOLOR estava ativo. Leva um livro de magia de comunicação; ainda não demonstrou comunicação entre dimensões. Ama Snaymi e é correspondida, sem namoro oficial. [[05 - Continuidade e Segredos/Fernanda - Estado Atual]] · [[Temporada 2/Capítulo 5 - Explorando opções]]
 
 ## Relacionamentos
 Vínculos documentados com Snaymi, Riley, Lufa, Miku, Kael, Ryo, Zack, Layla, Samantha, Richard, Miroll, Aki e Zari. [[04 - Relacionamentos/Fernanda - Mapa de Relacionamentos]]

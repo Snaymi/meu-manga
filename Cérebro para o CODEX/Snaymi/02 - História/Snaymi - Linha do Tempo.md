@@ -6,8 +6,9 @@ status_canon: CANÔNICO; PENDENTE
 fontes:
   - "E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt"
   - "[[99 - Fontes Originais/Quem é Snaymi.txt]]"
+  - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
 tags: [snaymi, meu-manga]
-revisado_em: 2026-11-28
+revisado_em: 2026-12-01
 ---
 
 # Linha do Tempo
@@ -49,3 +50,11 @@ Fernanda esclarece que não quis beijar Aki e que Aki a segurou quando ela tento
 ## 2ª temporada, capítulo 4 — Dimensão Paralela
 
 Merlin identifica que Snaymi já não é inteiramente humano e dá a ele roupa encantada para bloquear a penalidade dimensional. Durante o experimento, ele cede voluntariamente o controle a Érebo por cinco minutos e usa contagem mental. Érebo destrói o coração do receptáculo. Após a colisão, Snaymi volta com BIOCOLOR ativo, tosse sangue e desmaia. Meliodas o ampara e Elizabeth inicia a restauração cardíaca. [[Temporada 2/Capítulo 4 - Dimensão Paralela]]
+
+## 2ª temporada, capítulo 5 — registro intermediário (páginas 1–26; superado pelo encerramento abaixo)
+
+Elizabeth conclui a restauração cardíaca e Snaymi desperta. Ele relata ter ouvido o que aconteceu enquanto estava fora da consciência e confirma, sem explicar limites, que consegue trocar a consciência com Érebo quando quer. Durante a recuperação no acampamento do Espelho de Cinzas, Merlin identifica uma propriedade chamada Zenkai e planeja testá-la. Sem o encantamento protetor, Snaymi resiste com dificuldade à pressão dimensional e permanece de pé, ao contrário da primeira exposição. Ele lembra que Riley observara o desenvolvimento de seus músculos durante o repouso após Albion. Nesse ponto intermediário, o treino formal ainda não tinha começado. [[Temporada 2/Capítulo 5 - Explorando opções]]
+
+## 2ª temporada, capítulo 5 — encerramento
+
+Após conversar à noite com uma manifestação infantil de Érebo que só ele percebia, Snaymi dorme com Fernanda; o vínculo continua sem oficialização. No treino com Meliodas, a ameaça hipotética contra Fernanda e Miku leva Snaymi a imaginar a morte delas e desperta involuntariamente o Assassin Mode. Nessa ocorrência, o modo aciona involuntariamente o BIOCOLOR, que melhora sua tolerância à pressão dimensional sem removê-la. Snaymi ataca Meliodas com intenção letal; Fernanda e Miku percebem suas intenções pela ressonância enquanto o BIOCOLOR está ativo. O desequilíbrio da energia, possível influência de Érebo e intensificação da pressão por Merlin culminam no colapso e no encerramento involuntário do modo. Não há confirmação de possessão completa nem vencedor definitivo. Snaymi lembra parcialmente do combate. Meliodas assume o erro e pede desculpas; os dois se reconciliam e terminam rindo juntos. Snaymi continua exausto e com dor, em repouso com as proteções restauradas. Zenkai permanece em investigação. [[Temporada 2/Capítulo 5 - Explorando opções]] · [[05 - Continuidade e Segredos/Snaymi - Estado Atual]]

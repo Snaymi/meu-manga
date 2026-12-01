@@ -5,15 +5,23 @@ tipo: continuidade
 status_canon: CANÔNICO PRELIMINAR; SEGREDO DO AUTOR; PENDENTE
 fontes:
   - "[[Temporada 2/Capítulo 4 - Dimensão Paralela]]"
+  - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
   - "E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt"
   - "[[99 - Fontes Originais/Quem é miku.txt]]"
 tags: [miku, meu-manga]
-revisado_em: 2026-11-28
+revisado_em: 2026-12-01
 ---
 
 # Estado Atual de Miku
 
-## Encerramento do capítulo 4 da 2ª temporada
+## Estado atualizado — encerramento do capítulo 5
+
+- Continua no acampamento do Espelho de Cinzas com Fernanda e Merlin. Depois do combate de Snaymi, Merlin restaura sua proteção dimensional e Miku retoma o treino com ela.
+- Enquanto o BIOCOLOR de Snaymi está ativo, Miku recebe fortalecimento e percebe as intenções dele pela ressonância. No desequilíbrio, sente a mudança desagradável e tenta deter Snaymi junto de Fernanda. Ele não as reconhece, mas não as ataca. As manifestações cessam quando o BIOCOLOR termina.
+- Após a luta, ouve Meliodas admitir que provocou Snaymi e pedir desculpas. A amizade de Miku com Snaymi permanece; não há romance. Sua origem e idade continuam sem confirmação.
+
+Fonte de continuidade [[Temporada 2/Capítulo 5 - Explorando opções]]
+## Encerramento do capítulo 4 da 2ª temporada (histórico)
 
 - Está no Plano da Forja Eterna, o Espelho de Cinzas, ao lado de Snaymi. Chora e segura uma das mãos dele com as duas mãos enquanto Elizabeth começa a restauração cardíaca.
 - A roupa de treino que Merlin encantou bloqueou a penalidade dimensional. Durante a possessão, o terror absoluto paralisou seus movimentos e surgiram partículas azul-negativas. A energia divina de Elizabeth amenizou a paralisia e permitiu que Miku voltasse a agir.

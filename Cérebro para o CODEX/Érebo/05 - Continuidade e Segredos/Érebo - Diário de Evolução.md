@@ -3,6 +3,9 @@ id: erebo-diario-evolucao
 personagem: Érebo
 tipo: registro-de-alteracoes
 status_canon: INICIALIZADO
+fontes:
+  - '[[Temporada 2/Capítulo 5 - Explorando opções]]'
+revisado_em: 2026-12-01
 tags: [erebo, continuidade, meu-manga]
 ---
 
@@ -27,3 +30,11 @@ Fonte: `E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt`, pá
 ## 2026-11-28 — Segunda temporada, capítulo 4
 
 O resumo canônico de encerramento registra a cessão voluntária de cinco minutos, o terror absoluto, a origem e destruição dos Cubos Perfeitos, a ressonância com Fernanda e Miku e a destruição do coração. O estado atual passa a refletir o fim da manifestação e o início da restauração cardíaca. A ficha e as notas de poderes, conhecimento e relações incorporam os acontecimentos confirmados. A arte de Snaymi possuído foi associada ao guia visual. [[Temporada 2/Capítulo 4 - Dimensão Paralela]]
+
+## 2026-11-29 — registro intermediário do capítulo 5 (páginas 1–26; superado em 2026-12-01)
+
+Fonte: páginas 001–026 da rota H:/meu-manga/2° temporada/Capitulo 5 - Explorando opções/; [[Temporada 2/Capítulo 5 - Explorando opções]]. Snaymi desperta após Elizabeth concluir a restauração cardíaca. Merlin comenta a troca de consciência e Snaymi a confirma, sem estabelecer limites. Até aquele ponto não havia nova ação ou manifestação de Érebo; o nível do selo não foi alterado. Este era um registro parcial e foi superado pelo encerramento de 2026-12-01.
+
+## 2026-12-01 — capítulo 5 concluído
+
+Fonte: resumo canônico de continuidade e páginas 001–090; [[Temporada 2/Capítulo 5 - Explorando opções]]. Érebo manifesta-se à noite na barraca como uma versão infantil de Snaymi, perceptível somente por ele; Fernanda apenas ouve Snaymi falando com alguém que não percebe. Érebo não tenta possuir Snaymi nessa conversa. Durante o desequilíbrio do BIOCOLOR, há possível influência, mas não confirmação de possessão completa. O selo não é medido novamente e continua no último nível confirmado, 4. Merlin considera modificar o anel para comunicação sem possessão; o projeto não foi concluído nem testado. Atualização solicitada pelo autor.

@@ -6,7 +6,7 @@ status_canon: CANÔNICO; PENDENTE
 fontes:
   - "[[99 - Fontes Originais/Fernanda - Ficha Canônica Consolidada.txt]]"
 tags: [fernanda, meu-manga]
-revisado_em: 2026-11-28
+revisado_em: 2026-12-01
 ---
 
 # Cicatrizes e Chamas Azuis
@@ -40,3 +40,9 @@ Durante a possessão, com BIOCOLOR desativado, as cicatrizes brilham discretamen
 A energia negativa das cicatrizes é compatível com a aura protetora de Érebo. Isso permite a Fernanda atravessar a proteção com o punho e atingir Érebo diretamente. Na volta de Snaymi, as cicatrizes mudam de azul-negativo para azul-claro. A dormência dá lugar ao frescor e à leveza. O brilho azul-claro e o fogo alaranjado natural cessam juntos no desmaio de Snaymi. O capítulo deixa em aberto o motivo exato do vínculo entre as manifestações.
 
 Fonte de continuidade [[Temporada 2/Capítulo 4 - Dimensão Paralela]]
+
+## Ressonância no capítulo 5
+
+Durante o BIOCOLOR de Snaymi, as cicatrizes de Fernanda emitem chamas azul-claras e ela recebe fortalecimento. Pela ressonância, percebe as intenções dele, inclusive a intenção letal contra Meliodas, sem conhecer a provocação antes de ela ser explicada. Quando a energia se desequilibra, as chamas e a ressonância tornam-se desagradáveis. As manifestações cessam quando o BIOCOLOR termina. Fernanda não controla as chamas azuis voluntariamente; a ressonância não equivale a ler todos os pensamentos ou memórias.
+
+Fonte: [[Temporada 2/Capítulo 5 - Explorando opções]]

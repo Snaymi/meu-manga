@@ -2,11 +2,12 @@
 id: elizabeth-ficha-mestre
 personagem: Elizabeth
 tipo: ficha-mestre
-status_canon: "CANÔNICO ATÉ O CAPÍTULO 4 DA SEGUNDA TEMPORADA"
+status_canon: "ATUALIZADO ATÉ O FIM DO CAPÍTULO 5"
 fontes:
   - "[[Temporada 2/Capítulo 4 - Dimensão Paralela]]"
+  - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
   - "[[Temporada 2/Referências Visuais/Capítulo 4 - Roupas]]"
-revisado_em: 2026-11-28
+revisado_em: 2026-12-01
 tags: [elizabeth, meu-manga]
 ---
 
@@ -27,6 +28,10 @@ Rainha de Liones e esposa de Meliodas. Seu sangue divino lhe dá resistência ao
 ## Estado no início do capítulo 5
 
 Elizabeth está ajoelhada diante de Snaymi no Espelho de Cinzas. O Poder da Deusa segue ativo, com asas parcialmente recolhidas e luz branco-dourada surgindo perto do peito dele. Merlin observa a seu lado. O capítulo termina no começo do procedimento e o resultado da reconstrução permanece em aberto.
+
+## Capítulo 5 — participação concluída
+
+Elizabeth conclui a restauração do coração de Snaymi, que desperta. Depois de ajudar nos cuidados dos ferimentos, despede-se e parte por um portal; o destino não é mostrado. Diz que aparecerá quando puder para restaurar o grupo durante o treinamento. [[Temporada 2/Capítulo 5 - Explorando opções]]
 
 ## Formas de referência
 

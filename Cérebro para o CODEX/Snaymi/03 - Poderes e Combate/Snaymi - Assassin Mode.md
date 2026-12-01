@@ -1,24 +1,40 @@
 ---
 id: snaymi-assassin-mode
 personagem: Snaymi
-tipo: nota
-status_canon: CANÔNICO; PENDENTE
+tipo: poder-em-investigacao
+status_canon: CANÔNICO; MECANISMO INCOMPLETO
 fontes:
   - "[[99 - Fontes Originais/Quem é Snaymi.txt]]"
-tags: [snaymi, meu-manga]
-revisado_em: 2026-11-08
+  - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
+tags: [snaymi, meu-manga, assassin-mode, continuidade]
+revisado_em: 2026-12-01
 ---
 
 # Assassin Mode
 
-## Resumo e informações confirmadas
-Evolução involuntária/inconsciente do Foco Absoluto, em desespero para salvar pessoas queridas. Prioriza eliminar alvo; aparecem aberturas e pontos fatais. Após eliminar ameaça, pode ficar parado aguardando hostilidade contra amigos.
+## Ocorrência documentada no capítulo 5
 
-## Regras e consequências
-Evolução involuntária/inconsciente do Foco Absoluto, em desespero para salvar pessoas queridas. Prioriza eliminar alvo; aparecem aberturas e pontos fatais. Após eliminar ameaça, pode ficar parado aguardando hostilidade contra amigos.
+Durante o treino contra Meliodas, Snaymi imagina Fernanda e Miku mortas depois de Meliodas perguntar se conseguiria protegê-las caso ele as ameaçasse. A percepção de ameaça às amigas, ligada ao medo de perda e à promessa de proteger todos, desencadeia involuntariamente o Assassin Mode. Esse gatilho é confirmado para esta ocorrência; não está estabelecido como gatilho universal.
 
-## Limitações e desconhecidos
-Snaymi não ativa conscientemente nem demonstrou desativação voluntária. Na ocasião descrita, cessou quando corpo ferido chegou ao limite e ele quase perdeu a consciência. Não é habilidade livre.
+## Efeitos observados
+
+- A expressão fica vazia, os olhos âmbar brilham sob a sombra dos cabelos e a percepção torna-se monocromática.
+- Nesta manifestação, Snaymi deixa de ver os não hostis; Meliodas passa a ser classificado como ameaça e alvo. Durante o colapso, Snaymi não reconhece Fernanda e Miku nem suas vozes, mas não as trata como alvos hostis e não as agride.
+- O modo não aumenta por si só força ou resistência. Snaymi continua sob dor e pressão dimensional, mas ignora consequências e segue em combate.
+- Preserva planejamento e o uso de habilidades conhecidas; portanto, não é apenas fúria desorganizada.
+- Nesta luta, o Assassin Mode acionou involuntariamente o BIOCOLOR para melhorar a movimentação sob a penalidade. Essa ativação excepcional não altera o funcionamento habitual voluntário do BIOCOLOR.
+
+## Encerramento e consequências
+
+Snaymi não conseguiu interromper o modo voluntariamente. Após Merlin intensificar a penalidade apenas sobre ele, o BIOCOLOR se apagou, Snaymi entrou em colapso e o Assassin Mode terminou involuntariamente. A luta deixou lembranças parciais e confusas; Snaymi recordava as palavras de Meliodas, mas não cada movimento. Não está confirmado que o colapso seja o único modo de encerramento nem qual a extensão das lacunas.
+
+## Limites e questões em aberto
+
+- Snaymi ainda não demonstrou ativação ou desativação consciente.
+- Outros gatilhos, duração, efeitos mentais completos e método seguro de encerramento não estão definidos.
+- A relação exata entre Assassin Mode e BIOCOLOR só foi observada nesta manifestação; não os tratar como a mesma habilidade.
+- A influência possível de Érebo durante o desequilíbrio não confirmou possessão completa.
 
 ## Referências
-[[99 - Fontes Originais/Quem é Snaymi.txt]] · [[01 - Identidade/Snaymi - Ficha Mestre]] · [[05 - Continuidade e Segredos/Snaymi - Estado Atual]] · [[00 - Central/Política de Cânone]]
+
+[[Temporada 2/Capítulo 5 - Explorando opções]] · [[03 - Poderes e Combate/Snaymi - Energia Bicolor]] · [[03 - Poderes e Combate/Snaymi - Zenkai]] · [[05 - Continuidade e Segredos/Snaymi - Estado Atual]] · [[00 - Central/Política de Cânone]]

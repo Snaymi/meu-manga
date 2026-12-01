@@ -2,18 +2,26 @@
 id: erebo-estado-atual
 personagem: Érebo
 tipo: estado-atual
-status_canon: CANÔNICO ATÉ O CAPÍTULO 4 DA SEGUNDA TEMPORADA
+status_canon: "ATUALIZADO ATÉ O FIM DO CAPÍTULO 5"
 fontes:
   - '[[Temporada 2/Capítulo 4 - Dimensão Paralela]]'
+  - '[[Temporada 2/Capítulo 5 - Explorando opções]]'
   - "E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt"
   - '[[Érebo/99 - Fontes Originais/Ficha Canônica Consolidada - Érebo.txt]]'
 tags: [erebo, continuidade, meu-manga]
-revisado_em: 2026-11-28
+revisado_em: 2026-12-01
 ---
 
 # Estado atual — Érebo
 
-## Último estado confirmado
+## Estado atualizado — encerramento do capítulo 5
+
+Érebo continua selado dentro de Snaymi; o último nível confirmado do selo de Merlin continua sendo 4, sem nova medição. À noite, manifesta-se na barraca como uma versão infantil de Snaymi, perceptível apenas por Snaymi. Fernanda ouve Snaymi falando, mas não vê nem ouve Érebo. A entidade debocha do sofrimento dele e não tenta possuir seu corpo nessa conversa.
+
+Durante o desequilíbrio do BIOCOLOR no treino, surge um sorriso associado a Érebo e há sinais de possível influência. O corpo não é confirmado como plenamente possuído; Assassin Mode continua ativo até o colapso de Snaymi. Não há libertação nem nova manifestação depois disso. Merlin considera adaptar o anel em desenvolvimento para comunicação direta sem possessão e ocultação da presença aterrorizante; nada foi construído ou testado ainda.
+
+Fonte: [[Temporada 2/Capítulo 5 - Explorando opções]]
+## Fim do capítulo 4 (histórico)
 
 O capítulo 4 da segunda temporada termina no Espelho de Cinzas, após os cinco minutos combinados, a colisão e a explosão. A manifestação de Érebo terminou. Snaymi reassumiu o controle do próprio corpo, ficou de pé brevemente com o BIOCOLOR ativo e desmaiou em estado crítico. O coração destruído continua sem reconstrução confirmada. Elizabeth afirma que a alma ainda está no corpo e inicia a restauração cardíaca. O último nível confirmado do selo de Merlin é 4. O capítulo deixa em aberto o estado final da penalidade e das correntes rúnicas. [[Temporada 2/Capítulo 4 - Dimensão Paralela]]
 

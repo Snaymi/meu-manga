@@ -5,8 +5,9 @@ tipo: nota
 status_canon: CANÔNICO; PENDENTE
 fontes:
   - "[[99 - Fontes Originais/Quem é Snaymi.txt]]"
+  - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
 tags: [snaymi, meu-manga]
-revisado_em: 2026-11-08
+revisado_em: 2026-12-01
 ---
 
 # Condição Física e Regeneração
@@ -19,6 +20,10 @@ Resistência extraordinária e vulnerabilidade real. Morreu de verdade em Mekuia
 
 ## Limitações e desconhecidos
 Não equivale a imortalidade. Mecanismo de recuperação de Mekuia, extensão e limites da regeneração não definidos. Érebo não age para ajudar.
+
+## Zenkai — investigação no capítulo 5
+
+Merlin identifica em Snaymi uma propriedade que chama de Zenkai, independente de Érebo. Snaymi resiste com dificuldade à pressão natural do Plano da Forja Eterna após ela remover temporariamente o encantamento de proteção; na primeira exposição, não permanecia de pé. Ele recorda que Riley comentou que seus músculos continuavam se desenvolvendo durante o repouso após a recuperação de Albion. Durante o capítulo, o treino evolui para um combate com Meliodas sob a pressão natural. O desempenho e a precisão de Snaymi melhoram durante a luta, mas Merlin não conclui que isso seja causado pelo Zenkai. Ao fim, Snaymi está exausto, com dor muscular e tremores; sua recuperação não está completa. As vestes encantadas se restauram, mas não curam o corpo nem repõem energia. O capítulo não estabelece que o Zenkai seja regeneração, imortalidade ou crescimento ilimitado. [[03 - Poderes e Combate/Snaymi - Zenkai]]
 
 ## Referências
 [[99 - Fontes Originais/Quem é Snaymi.txt]] · [[01 - Identidade/Snaymi - Ficha Mestre]] · [[05 - Continuidade e Segredos/Snaymi - Estado Atual]] · [[00 - Central/Política de Cânone]]

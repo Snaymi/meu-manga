@@ -5,8 +5,9 @@ tipo: registro
 status_canon: CANÔNICO
 fontes:
   - "[[99 - Fontes Originais/Fernanda - Ficha Canônica Consolidada.txt]]"
+  - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
 tags: [fernanda, meu-manga]
-revisado_em: 2026-11-28
+revisado_em: 2026-12-01
 ---
 
 # Diário de Evolução
@@ -71,3 +72,11 @@ Fonte: imagens de roupa de treino fornecidas pelo autor e [[Temporada 2/Referên
 ## 2026-11-28 — 2ª temporada, capítulo 4
 
 Registrei as três manifestações distintas, o primeiro golpe através da aura de Érebo e o estado de Fernanda durante o início da restauração cardíaca. Registro solicitado pelo autor com base no resumo canônico de encerramento e nas imagens de referência. [[Temporada 2/Capítulo 4 - Dimensão Paralela]]
+
+## 2026-11-29 — registro intermediário do capítulo 5 (páginas 1–26; superado em 2026-12-01)
+
+Fonte: páginas 001–026 da rota H:/meu-manga/2° temporada/Capitulo 5 - Explorando opções/; [[Temporada 2/Capítulo 5 - Explorando opções]]. Fernanda permanece no acampamento e assume a refeição após a tentativa ruim de Meliodas. Ampara Miku durante o teste preliminar da pressão natural da dimensão. Não acrescentei novas capacidades, mudança romântica ou controle voluntário de chamas azuis. Registro parcial anterior ao encerramento; ver atualização de 2026-12-01.
+
+## 2026-12-01 — capítulo 5 concluído
+
+Fonte: resumo canônico de continuidade e páginas 001–090; [[Temporada 2/Capítulo 5 - Explorando opções]]. Fernanda passa a noite com Snaymi por escolha própria, sem oficializar a relação. Durante o treino, suas cicatrizes manifestam chamas azul-claras e ela recebe fortalecimento e percebe as intenções dele pela ressonância enquanto o BIOCOLOR está ativo. Tenta impedir Snaymi durante o desequilíbrio; ele não a reconhece, mas não a agride. Depois do colapso, ele a abraça e confirma que está segura. Fernanda retoma o treino com Miku e Merlin e leva o livro de magia de comunicação. Não adquiriu controle voluntário das chamas azuis nem comunicação entre dimensões. Atualização solicitada pelo autor.

@@ -5,8 +5,9 @@ tipo: registro
 status_canon: CANÔNICO
 fontes:
   - "[[99 - Fontes Originais/Quem é Riley.txt]]"
+  - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
 tags: [riley, meu-manga]
-revisado_em: 2026-11-25
+revisado_em: 2026-11-29
 ---
 
 # Diário de Evolução
@@ -56,4 +57,8 @@ Fonte: páginas ilustradas 001–093; [[Temporada 2/Capítulo 2 - O novo desconh
 - **Fonte:** resumo canônico do autor e páginas do capítulo; [[Temporada 2/Capítulo 3 - Adaptação]].
 - **Registro:** Em Vaizel, almoçou com Zack e demonstrou timidez/sinais de interesse; o capítulo não registra conversa de confissão nem oficialização. Recebeu de Merlin um livro sobre magia de comunicação a distância para estudar. Ficou em Vaizel; prometeu ajudar Zari com a composição e manter contato com Fernanda quando a nova magia permitir. Recebeu anel de inventário; limites do objeto não foram determinados.
 - **Autorização:** pedido explícito do autor para atualizar o Cérebro com os acontecimentos do capítulo.
+
+## 2026-11-29 — Capítulo 5 até a página 26
+
+Fonte: páginas 001–026 da rota E:/GitHub/Personal/meu-manga/2° temporada/Capitulo 5 - Explorando opções/; [[Temporada 2/Capítulo 5 - Explorando opções]]. Snaymi recorda que Riley lhe disse, durante a recuperação após Albion, que seus músculos continuavam se desenvolvendo enquanto ele repousava. Merlin usa a lembrança na investigação do Zenkai. Riley não aparece nas páginas disponíveis e nenhuma habilidade nova dela é mostrada. **Autorização:** pedido explícito do autor para atualizar o Cérebro com os acontecimentos do capítulo 5 em andamento.
 

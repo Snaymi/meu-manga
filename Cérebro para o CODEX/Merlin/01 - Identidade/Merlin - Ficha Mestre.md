@@ -2,12 +2,13 @@
 id: merlin-ficha-mestre
 personagem: Merlin
 tipo: ficha-mestre
-status_canon: "CANÔNICO ATÉ O CAPÍTULO 4 DA SEGUNDA TEMPORADA"
+status_canon: "ATUALIZADO ATÉ O FIM DO CAPÍTULO 5"
 fontes:
   - "[[Temporada 2/Capítulo 3 - Adaptação]]"
   - "[[Temporada 2/Capítulo 4 - Dimensão Paralela]]"
+  - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
   - "[[Temporada 2/Referências Visuais/Capítulo 4 - Roupas]]"
-revisado_em: 2026-11-28
+revisado_em: 2026-12-01
 tags: [merlin, meu-manga]
 ---
 
@@ -30,6 +31,15 @@ Maga responsável pelo selo de Érebo em Snaymi e pela investigação da consci�
 
 Está no Espelho de Cinzas ao lado de Elizabeth, observando o procedimento. Há zero Cubos Perfeitos ativos. A intensidade atual da penalidade e o estado final das correntes rúnicas e das Barreiras de Teleporte permanecem em aberto.
 
+## Participação concluída no capítulo 5
+
+Merlin conclui a restauração das proteções dimensionais e divide o treino: Meliodas acompanha Snaymi; ela orienta Fernanda e Miku. Identifica em Snaymi uma propriedade independente de Érebo, chamada Zenkai, mas deixa sua causalidade e funcionamento em investigação.
+
+Durante o combate, monitora Snaymi, Fernanda e Miku com círculos mágicos. Observa o BIOCOLOR involuntário, a ressonância das duas garotas, o desequilíbrio e a possível influência de Érebo, sem confirmar possessão completa nem atribuir a melhora do desempenho ao Zenkai. Intensifica a penalidade apenas sobre Snaymi; o colapso encerra BIOCOLOR e Assassin Mode. Restaura as proteções e manda Snaymi descansar; Fernanda e Miku retomam o treino.
+
+Ao saber da manifestação de Érebo na barraca, Merlin considera adaptar o anel em desenvolvimento para permitir comunicação direta sem possessão. O anel ainda não está pronto ou testado; seu objetivo também inclui ocultar a presença aterrorizante da entidade quando ela emerge, sem limitar seu poder.
+
+Fonte: [[Temporada 2/Capítulo 5 - Explorando opções]]
 ## Visual de referência
 
 A arte mostra traje violeta e preto com detalhes dourados, pele clara sobre os ombros e círculos mágicos violetas. As inscrições sobre Infinity pertencem à arte de referência.

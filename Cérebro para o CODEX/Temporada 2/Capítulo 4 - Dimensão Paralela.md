@@ -69,5 +69,6 @@ Tempos oficiais do resumo. As sequências intermediárias são identificadas pel
 ## Notas relacionadas
 
 - [[Temporada 2/Capítulo 3 - Adaptação]] · [[Temporada 2/Referências Visuais/Capítulo 4 - Roupas|Cenário, roupas e formas]] · [[Locais/Plano da Forja Eterna]]
+- Continuação em andamento: [[Temporada 2/Capítulo 5 - Explorando opções]]
 - [[Snaymi/05 - Continuidade e Segredos/Snaymi - Estado Atual]] · [[Fernanda/05 - Continuidade e Segredos/Fernanda - Estado Atual]] · [[Miku/05 - Continuidade e Segredos/Miku - Estado Atual]]
 - [[Painel - Érebo]] · [[Zeldris/01 - Identidade/Zeldris - Ficha Mestre]] · [[Meliodas - Ficha Mestre]] · [[Merlin - Ficha Mestre]] · [[Elizabeth - Ficha Mestre]]

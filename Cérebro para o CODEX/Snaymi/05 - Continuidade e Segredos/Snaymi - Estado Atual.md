@@ -5,15 +5,25 @@ tipo: continuidade
 status_canon: CANÔNICO; PENDENTE
 fontes:
   - "[[Temporada 2/Capítulo 4 - Dimensão Paralela]]"
+  - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
   - "E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt"
   - "[[99 - Fontes Originais/Quem é Snaymi.txt]]"
 tags: [snaymi, meu-manga]
-revisado_em: 2026-11-28
+revisado_em: 2026-12-01
 ---
 
 # Estado Atual de Snaymi
 
-## Encerramento do capítulo 4 da 2ª temporada
+## Estado atualizado — encerramento do capítulo 5
+
+- Está vivo e consciente no acampamento do Plano da Forja Eterna/Espelho de Cinzas, ao lado de Meliodas. Elizabeth restaurou seu coração; ferimentos e exaustão ainda não estão totalmente recuperados.
+- Está em forma base, com olhos âmbar e proteções dimensionais restauradas. Assassin Mode e BIOCOLOR estão desligados. Permanece com dor muscular e tremores após o combate; repousa com Meliodas.
+- No confronto de treino, Assassin Mode despertou involuntariamente diante da ameaça percebida às amigas e acionou o BIOCOLOR involuntariamente. Fernanda e Miku perceberam suas intenções pela ressonância enquanto o BIOCOLOR estava ativo. O modo terminou após o colapso causado pela intensificação seletiva da pressão dimensional.
+- Snaymi recorda parcialmente as palavras de Meliodas, mas não todos os movimentos e acontecimentos do combate. A extensão das lacunas é desconhecida. Ele advertiu Meliodas por ameaçar as amigas; Meliodas reconheceu o erro, pediu desculpas e os dois se reconciliaram.
+- Zenkai continua em investigação. Não foi comprovada sua relação causal com a melhora durante o combate. Érebo não assumiu o corpo por completo no capítulo; sua possível influência durante o desequilíbrio não foi resolvida.
+
+Fonte de continuidade [[Temporada 2/Capítulo 5 - Explorando opções]]
+## Encerramento do capítulo 4 da 2ª temporada (histórico)
 
 - Está no Plano da Forja Eterna, também chamado de Espelho de Cinzas. Recuperou o controle do próprio corpo após os cinco minutos combinados e a colisão das manifestações de energia.
 - Érebo extraiu e destruiu o coração do receptáculo. Snaymi reapareceu consciente e de pé por instantes, com BIOCOLOR ativo, ferimento no peito e coração ausente. Tossiu sangue, desmaiou e foi amparado por Meliodas antes de atingir o chão.
@@ -44,7 +54,7 @@ Não inferir imortalidade, duração universal do bicolor, escala do nível 4, c
 
 ## Referências
 
-[[02 - História/Snaymi - Linha do Tempo]] · [[03 - Poderes e Combate/Snaymi - Érebo e Selo de Merlin]] · [[03 - Poderes e Combate/Snaymi - Dependência Energética de Miku]] · [[Aki/04 - Relacionamentos/Aki - Mapa de Relacionamentos]]
+[[02 - História/Snaymi - Linha do Tempo]] · [[03 - Poderes e Combate/Snaymi - Érebo e Selo de Merlin]] · [[03 - Poderes e Combate/Snaymi - Dependência Energética de Miku]] · [[03 - Poderes e Combate/Snaymi - Zenkai]] · [[Aki/04 - Relacionamentos/Aki - Mapa de Relacionamentos]]
 
 ## Encerramento do capítulo 35 — estado anterior ao capítulo 36 (histórico)
 

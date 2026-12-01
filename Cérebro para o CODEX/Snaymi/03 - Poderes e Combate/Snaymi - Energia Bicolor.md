@@ -1,49 +1,54 @@
 ---
 id: snaymi-energia-bicolor
 personagem: Snaymi
-tipo: nota
-status_canon: CANÔNICO; PENDENTE
+tipo: poder-em-investigacao
+status_canon: CANÔNICO; MECANISMO E LIMITES PENDENTES
 fontes:
   - "[[99 - Fontes Originais/Quem é Snaymi.txt]]"
-tags: [snaymi, meu-manga]
-revisado_em: 2026-11-28
+  - "[[Temporada 2/Capítulo 3 - Adaptação]]"
+  - "[[Temporada 2/Capítulo 4 - Dimensão Paralela]]"
+  - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
+tags: [snaymi, meu-manga, energia-bicolor, continuidade]
+revisado_em: 2026-12-01
 ---
 
-# Energia Bicolor
+# Energia Bicolor — BIOCOLOR
 
-## Resumo e informações confirmadas
-Manifestação: lado/olho direitos dourados; lado/olho esquerdos azul-claros. Energia ligada a Érebo. Conexão visual com cicatrizes de Fernanda e pelagem de Miku. Uma manifestação temporária durou aproximadamente um minuto.
+## Manifestação
 
-## Regras e consequências
-Manifestação: lado/olho direitos dourados; lado/olho esquerdos azul-claros. Energia ligada a Érebo. Conexão visual com cicatrizes de Fernanda e pelagem de Miku. Uma manifestação temporária durou aproximadamente um minuto.
+O BIOCOLOR divide visualmente a energia de Snaymi em duas metades anatômicas:
+- **Direita:** dourada, ligada à energia própria de Snaymi.
+- **Esquerda:** azul-clara, ligada à energia de Érebo.
 
-## Limitações e desconhecidos
-Descontrole pode levar Snaymi a perder controle e Érebo emergir/possuir. Não presumir duração universal. Relação entre uso temporário e condição atual pendente; azul-claro não se confunde automaticamente com energia azul-negativa regenerativa.
+Não inverter os lados. A energia dourada tem reserva limitada; a energia de Érebo não torna ilimitada a energia que Snaymi consegue usar.
+
+## Ativação e observações dos capítulos 3–5
+
+Snaymi ativou e interrompeu voluntariamente o BIOCOLOR no teste do capítulo 3. No capítulo 5, o Assassin Mode acionou a técnica involuntariamente para melhorar sua capacidade de se mover sob a pressão dimensional. Foi um caso excepcional; não substitui o funcionamento voluntário habitual.
+
+O BIOCOLOR aumentou a tolerância de Snaymi à pressão, mas não a removeu. Durante o combate, sua reserva dourada começou a se esgotar; ele sentiu pontadas na cabeça e perdeu estabilidade. A metade azul-clara oscilou e apresentou filamentos azul-negativos, indicando desequilíbrio perigoso. Merlin intensificou a penalidade dimensional apenas sobre Snaymi; as duas metades apagaram e a técnica terminou junto ao colapso e ao fim involuntário do Assassin Mode.
+
+No capítulo 4, Snaymi retornou após a possessão com BIOCOLOR ativo. Isso não confirma que Érebo o ativou da mesma maneira nem explica a relação entre essas manifestações.
+
+## Ressonância — confirmação do autor e capítulo 5
+
+Enquanto o BIOCOLOR de Snaymi está ativo, Fernanda e Miku recebem fortalecimento e percebem suas intenções sem comunicação falada. Isso pode incluir intenções não verbalizadas e não se limita a intenção assassina. A ressonância não equivale à leitura completa de pensamentos ou memórias.
+
+- Fernanda manifesta chamas azul-claras principalmente nas cicatrizes.
+- Miku manifesta chamas azul-claras pelo corpo.
+- Ambas percebem alterações desagradáveis quando a energia de Snaymi se desequilibra.
+- O capítulo 5 mostra a ressonância cessando quando o BIOCOLOR termina.
+- Atualmente, somente Snaymi pode ativar o BIOCOLOR. A futura capacidade de Fernanda e Miku ativarem o efeito sozinhas está distante e não é capacidade presente.
+- O autor confirmou que os efeitos nas duas são “sim e não” iguais, mas não revelou as diferenças.
+
+Alcance, mecanismo completo, comunicação no sentido inverso e diferença entre as respostas individuais permanecem desconhecidos.
+
+## Duração e limites
+
+No capítulo 3 uma manifestação durou aproximadamente um minuto. No capítulo 5 o cronômetro indicou 00:32 / 01:00, isto é, 32 segundos transcorridos. A referência de um minuto não prova duração universal nem desligamento automático; o instante final da técnica no combate não foi informado.
+
+O desequilíbrio pode permitir influência de Érebo, mas o capítulo 5 não confirma possessão completa. Não confundir o azul-claro equilibrado com a energia azul-negativa regenerativa, nem o BIOCOLOR com Assassin Mode.
 
 ## Referências
-[[99 - Fontes Originais/Quem é Snaymi.txt]] · [[01 - Identidade/Snaymi - Ficha Mestre]] · [[05 - Continuidade e Segredos/Snaymi - Estado Atual]] · [[00 - Central/Política de Cânone]]
 
-<!-- atualizacao-cap2-2026-11-25 -->
-
-## Investigação planejada — capítulo 2
-
-Snaymi sabe ativar o BIOCOLOR, mas ainda não conhece seus limites nem todos os efeitos. Decide testá-lo longe de Vaizel. Como Miku reagiu no labirinto, ele a convida junto com Fernanda; Miku aceita. O trio chega ao Bosque de Valdaris, mas nenhum teste ou descoberta é mostrado. Não acrescentar efeitos, custos, limites ou mecanismo novos com base apenas neste plano. [[Temporada 2/Capítulo 2 - O novo desconhecido]] · [[Locais/Bosque de Valdaris]]
-
-## Resultado da investigação — capítulo 3
-
-- O BIOCOLOR estabilizado combina a energia dourada natural de Snaymi no lado direito anatômico e a energia azul-clara de Érebo no lado esquerdo. As energias se encontram no centro sem se misturarem visualmente.
-- Snaymi conserva controle consciente enquanto as duas energias permanecem equilibradas. A reserva dourada é limitada; a fonte azul de Érebo é inesgotável.
-- Por volta de um minuto nas condições do teste, filamentos dourados começaram a desaparecer e o azul-claro escureceu para azul-negativo. Snaymi sentiu pontadas intensas e fraqueza, percebeu o desequilíbrio e desativou a manifestação antes de perder o controle. Não houve possessão completa nem redução do selo.
-- Força demonstrada: atravessou uma grande formação rochosa com um indicador, sem impulso. Fenômeno demonstrado: a água do riacho e uma enxurrada se afastaram automaticamente, mantendo corpo e roupas secos. Não há prova de alcance definido, controle voluntário ou proteção contra outras substâncias e ataques.
-- Fernanda e Miku foram as únicas companheiras afetadas. As chamas/capacidades delas cessaram quando Snaymi desativou o BIOCOLOR. Não estender os efeitos a outros companheiros.
-- Depois, Snaymi teve tremores, braços pesados, fraqueza, sonolência e fadiga que persistiu até a noite. Na manhã seguinte disse que estava recuperado; isso não confirma restauração integral da reserva dourada.
-
-Fonte: resumo canônico do autor e páginas do capítulo 3. [[Temporada 2/Capítulo 3 - Adaptação]]
-
-## Retorno do controle no Espelho de Cinzas
-
-Ao fim da possessão acordada, Snaymi voltou a controlar o corpo com aura e olho direitos dourados e aura e olho esquerdos azul-claros. A energia azul perde os filamentos negros quando se estabiliza. Ele permanece de pé por instantes mesmo sem coração, tosse sangue e desmaia. O BIOCOLOR se desativa e os olhos voltam ao âmbar.
-
-Na mesma hora, cessam o brilho azul-claro e as chamas alaranjadas próprias de Fernanda. Miku perde as manifestações azul-claras e sua aura roxo-negra violeta começa a se dissipar. A simultaneidade foi observada neste episódio. O motivo, a ligação entre essas fontes de energia e a recuperação cardíaca continuam em aberto.
-
-Fonte de continuidade [[Temporada 2/Capítulo 4 - Dimensão Paralela]]
+[[Temporada 2/Capítulo 3 - Adaptação]] · [[Temporada 2/Capítulo 4 - Dimensão Paralela]] · [[Temporada 2/Capítulo 5 - Explorando opções]] · [[03 - Poderes e Combate/Snaymi - Assassin Mode]] · [[03 - Poderes e Combate/Snaymi - Zenkai]] · [[05 - Continuidade e Segredos/Snaymi - Estado Atual]]

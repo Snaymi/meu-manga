@@ -6,8 +6,9 @@ status_canon: CANÔNICO PRELIMINAR; PENDENTE
 fontes:
   - "E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt"
   - "[[99 - Fontes Originais/Quem é miku.txt]]"
+  - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
 tags: [miku, meu-manga]
-revisado_em: 2026-11-28
+revisado_em: 2026-12-01
 ---
 
 # Linha do Tempo
@@ -48,3 +49,11 @@ Miku aceita acompanhar Snaymi e Fernanda para observar o BIOCOLOR, lembrando que
 ## 2ª temporada, capítulo 4 — Dimensão Paralela
 
 No Espelho de Cinzas, Miku e Fernanda se apoiam diante do terror absoluto. A energia divina de Elizabeth permite a Miku recuperar os movimentos. Miku ativa conscientemente a transformação parcial, atravessa a aura de Érebo, absorve energia diretamente da manifestação e luta ao lado de Zeldris, que a protege da explosão. Reconhece o BIOCOLOR na volta de Snaymi e encerra segurando sua mão após o desmaio, com as manifestações dissipadas. [[Temporada 2/Capítulo 4 - Dimensão Paralela]]
+
+## 2ª temporada, capítulo 5 — registro intermediário (páginas 1–26; superado pelo encerramento abaixo)
+
+Permanece com o grupo no acampamento temporário do Espelho de Cinzas. Faz uma refeição preparada por Fernanda e aceita passar pelo mesmo teste preliminar de pressão dimensional que Snaymi. Não consegue ficar de pé sem a proteção e Fernanda a ampara. Elizabeth conclui a restauração cardíaca de Snaymi e parte por um portal; Zeldris deixa o grupo rumo ao Mundo dos Demônios. Não há nova transformação parcial ou interação direta com Érebo nas páginas disponíveis. [[Temporada 2/Capítulo 5 - Explorando opções]]
+
+## 2ª temporada, capítulo 5 — encerramento
+
+No acampamento do Espelho de Cinzas, participa do treino com Merlin. Durante a ativação do BIOCOLOR de Snaymi, recebe fortalecimento, consegue mover-se sob a pressão dimensional e percebe as intenções dele por ressonância. A energia em desequilíbrio provoca uma sensação desagradável; Miku e Fernanda tentam pará-lo, mas Snaymi não as reconhece e também não as ataca. Quando Merlin intensifica a pressão apenas sobre ele, o BIOCOLOR e as manifestações de Miku cessam. Merlin restaura a proteção de Miku e ela retoma o treino. Ouve a admissão e o pedido de desculpas de Meliodas. Sua origem continua secreta e nenhuma capacidade de ativação própria do BIOCOLOR é adquirida. [[Temporada 2/Capítulo 5 - Explorando opções]]

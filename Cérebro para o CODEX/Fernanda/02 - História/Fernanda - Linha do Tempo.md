@@ -6,8 +6,9 @@ status_canon: CANÔNICO; PENDENTE
 fontes:
   - "E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt"
   - "[[99 - Fontes Originais/Fernanda - Ficha Canônica Consolidada.txt]]"
+  - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
 tags: [fernanda, meu-manga]
-revisado_em: 2026-11-28
+revisado_em: 2026-12-01
 ---
 
 # Linha do Tempo
@@ -45,3 +46,11 @@ Fernanda esclareceu a Snaymi que rejeitou a tentativa de beijo de Aki e que Aki 
 ## 2ª temporada, capítulo 4 — Dimensão Paralela
 
 No Espelho de Cinzas, Fernanda apoia Miku diante do terror absoluto, é teleportada para longe e atraída de volta por Érebo. Após testemunhar a destruição do coração de Snaymi, manifesta chamas alaranjadas próprias e desfere o primeiro golpe a atravessar a aura protetora estabelecida. A mudança das cicatrizes para o azul-claro indica o retorno de Snaymi. As duas manifestações cessam no desmaio dele. Fernanda encerra ao lado do amigo, pedindo ajuda a Elizabeth. [[Temporada 2/Capítulo 4 - Dimensão Paralela]]
+
+## 2ª temporada, capítulo 5 — registro intermediário (páginas 1–26; superado pelo encerramento abaixo)
+
+Fica no acampamento temporário do Espelho de Cinzas com Snaymi, Miku, Meliodas e Merlin. Elizabeth conclui a restauração cardíaca de Snaymi e parte por um portal; Zeldris parte para o Mundo dos Demônios. Fernanda prepara a refeição do grupo e ampara Miku quando ela não consegue ficar de pé sob a pressão dimensional natural. A página 26 ainda não registra retorno ao treino ou mudança nas manifestações energéticas de Fernanda. [[Temporada 2/Capítulo 5 - Explorando opções]]
+
+## 2ª temporada, capítulo 5 — encerramento
+
+Na noite do acampamento, escolhe ficar com Snaymi e os dois adormecem juntos, vestidos, sem beijo ou oficialização. Pela manhã, Miku os encontra; Fernanda fica envergonhada com as brincadeiras, mas Snaymi está tranquilo e carinhoso. Durante o treino, suas cicatrizes emitem chamas azul-claras e ela recebe fortalecimento enquanto o BIOCOLOR está ativo. A ressonância permite perceber as intenções de Snaymi, sem leitura integral de pensamentos ou memórias. Ao perceber o desequilíbrio, tenta detê-lo junto de Miku; Snaymi não as reconhece, mas não as agride. Depois do colapso, ele as abraça e confirma que estão seguras. Meliodas admite a provocação, pede desculpas e se reconcilia com Snaymi. Fernanda retoma o treino com Miku e Merlin e leva o livro de magia de comunicação. A relação com Snaymi permanece amorosa e recíproca, sem namoro oficial. [[Temporada 2/Capítulo 5 - Explorando opções]]

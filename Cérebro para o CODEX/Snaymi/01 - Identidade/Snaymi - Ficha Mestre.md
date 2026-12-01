@@ -6,7 +6,7 @@ status_canon: CANÔNICO; PENDENTE
 fontes:
   - "[[99 - Fontes Originais/Quem é Snaymi.txt]]"
 tags: [snaymi, meu-manga]
-revisado_em: 2026-11-28
+revisado_em: 2026-12-01
 ---
 
 # Snaymi — Ficha Mestre
@@ -29,7 +29,7 @@ Nasceu após a morte da mãe no parto e foi criado pelo pai. Na infância encont
 Energia dourada/Campo Dourado; ligação perigosa com Érebo e selos; manifestação bicolor; Foco Absoluto por 2 segundos; Assassin Mode involuntário; combate físico e adaga convocável; resistência, mas vulnerabilidade. Regeneração azul-negativa involuntária no lado esquerdo. Miku absorve energia que escapa de Snaymi. Detalhes nas oito notas em [[00 - Central/Painel - Snaymi]].
 
 ## Estado atual
-No fim do capítulo 4 da 2ª temporada, recuperou o corpo de Érebo no Espelho de Cinzas, mas está inconsciente e em estado crítico, com o coração destruído e o BIOCOLOR desativado. Elizabeth começa a restauração cardíaca. O resultado pertence à continuação. [[05 - Continuidade e Segredos/Snaymi - Estado Atual]] · [[Temporada 2/Capítulo 4 - Dimensão Paralela]]
+No fim do capítulo 5 da 2ª temporada, está vivo e consciente no acampamento do Espelho de Cinzas, em forma base, com proteções dimensionais restauradas. Assassin Mode e BIOCOLOR estão desligados; permanece exausto, com dor muscular e tremores, e sua recuperação não está completa. Elizabeth restaurou seu coração. Descansa ao lado de Meliodas após os dois se reconciliarem. [[05 - Continuidade e Segredos/Snaymi - Estado Atual]] · [[Temporada 2/Capítulo 5 - Explorando opções]]
 
 ## Relacionamentos
 Fernanda, Riley, Miku, Brick, Lufa, Kael, Zack, Samantha, Chuck, Meliodas, Ban, Ryo e Layla. [[04 - Relacionamentos/Snaymi - Mapa de Relacionamentos]] · [[06 - Referências Visuais/Snaymi - Guia Visual]] · [[99 - Fontes Originais/Fontes e Proveniência]]

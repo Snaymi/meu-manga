@@ -6,8 +6,9 @@ status_canon: CANÔNICO; PENDENTE
 fontes:
   - "E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt"
   - "[[99 - Fontes Originais/Quem é Riley.txt]]"
+  - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
 tags: [riley, meu-manga]
-revisado_em: 2026-11-25
+revisado_em: 2026-11-29
 ---
 
 # Linha do Tempo
@@ -42,3 +43,7 @@ Acompanhou a luta de Snaymi contra Baruka. Curou os pequenos cortes dele após o
 ## 2ª temporada, capítulo 2
 
 Riley conta que combinou almoçar com Zack em Vaizel. Fica envergonhada com as provocações, mas esclarece que é apenas um almoço. O encontro não é mostrado e não há confissão ou namoro oficial. Promete observar Snaymi, Fernanda e Miku na investigação do BIOCOLOR. [[Temporada 2/Capítulo 2 - O novo desconhecido]]
+
+## 2ª temporada, capítulo 5 — lembrança de Snaymi
+
+Riley não participa presencialmente nas páginas 1–26. Snaymi relata que, durante sua recuperação depois de Albion, Riley lhe disse que os músculos ainda se desenvolviam enquanto ele estava em repouso. Merlin considera a lembrança relevante para investigar a propriedade que chama de Zenkai. A informação é apresentada pela recordação de Snaymi, sem nova cena de Riley. [[Temporada 2/Capítulo 5 - Explorando opções]]

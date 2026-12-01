@@ -2,12 +2,13 @@
 id: meliodas-ficha-mestre
 personagem: Meliodas
 tipo: ficha-mestre
-status_canon: "CANÔNICO ATÉ O CAPÍTULO 4 DA SEGUNDA TEMPORADA"
+status_canon: "ATUALIZADO ATÉ O FIM DO CAPÍTULO 5"
 fontes:
   - "[[Temporada 2/Capítulo 3 - Adaptação]]"
   - "[[Temporada 2/Capítulo 4 - Dimensão Paralela]]"
+  - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
   - "[[Temporada 2/Referências Visuais/Capítulo 4 - Roupas]]"
-revisado_em: 2026-11-28
+revisado_em: 2026-12-01
 tags: [meliodas, meu-manga]
 ---
 
@@ -31,6 +32,15 @@ Rei de Liones e capitão dos Sete Pecados Capitais. É irmão de Zeldris, marido
 
 Ferido, queimado e desgastado, permanece ajoelhado no campo de batalha do Espelho de Cinzas, amparando o corpo inconsciente de Snaymi. Chama Merlin diante da emergência e segue sustentando o amigo enquanto Elizabeth inicia a restauração cardíaca.
 
+## Participação concluída no capítulo 5
+
+Meliodas testa a penalidade dimensional máxima em forma base e quase desaba; Merlin interrompe a intensificação quando ele apresenta tremores, dificuldade para respirar e sangramento. Depois, move-se sob a pressão natural e reconhece a dificuldade enfrentada por Érebo, sem estabelecer comparação absoluta de poder.
+
+Durante o treino, ativa a Marca Demoníaca e ameaça hipoteticamente Fernanda e Miku para provocar uma reação em Snaymi, sem intenção real de feri-las. Snaymi entra em Assassin Mode e ataca com intenção letal. Meliodas usa Lostvayne, cria dois clones inferiores ao original com Jitsuzō Bunshin e utiliza Trillion Dark; Snaymi se esquiva e faz Meliodas ser atingido pela própria técnica. Meliodas sofre um corte superficial no pescoço. A luta não define vencedor ou superioridade absoluta.
+
+Após o colapso de Snaymi, Meliodas desativa a Marca, admite que foi errado ameaçar os amigos dele e pede desculpas sinceras. Os dois se reconciliam, reafirmam a amizade e terminam rindo juntos. Ao fim, Meliodas está na forma base, Marca desligada, descansando com Snaymi. Seu traje encantado se restaura, mas não cura ferimentos ou recupera energia.
+
+Fonte: [[Temporada 2/Capítulo 5 - Explorando opções]] · [[Temporada 2/Referências Visuais/Capítulo 5/Meliodas — traje encantado]]
 ## Visual do capítulo 4
 
 - Na forma base, a arte mostra camisa branca de mangas dobradas, colete escuro, gravata vermelha, calças claras e botas escuras. [[Temporada 2/Referências Visuais/Capítulo 4/Meliodas base.png]]

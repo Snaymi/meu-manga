@@ -6,8 +6,9 @@ status_canon: CANÔNICO; PENDENTE
 fontes:
   - "E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt"
   - "[[99 - Fontes Originais/Quem é Riley.txt]]"
+  - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
 tags: [riley, meu-manga]
-revisado_em: 2026-11-27
+revisado_em: 2026-11-29
 ---
 
 # Estado Atual de Riley
@@ -70,4 +71,8 @@ Fonte: [[Temporada 2/Capítulo 2 - O novo desconhecido]], páginas 001–093. Ri
 Fonte: [[Temporada 2/Capítulo 3 - Adaptação]].
 
 - Em Vaizel, almoçou com Zack e demonstrou timidez/sinais de interesse; o capítulo não registra conversa de confissão nem oficialização. Recebeu de Merlin um livro sobre magia de comunicação a distância para estudar. Ficou em Vaizel; prometeu ajudar Zari com a composição e manter contato com Fernanda quando a nova magia permitir. Recebeu anel de inventário; limites do objeto não foram determinados.
+
+## 2ª temporada, capítulo 5 — lembrança relatada por Snaymi
+
+Riley não aparece nas páginas disponíveis. Snaymi conta a Merlin que, depois da recuperação após Albion, Riley comentou que os músculos dele continuavam se desenvolvendo durante o repouso. A fala dá contexto à investigação do Zenkai, mas não define mecanismo ou limites. [[Temporada 2/Capítulo 5 - Explorando opções]]
 

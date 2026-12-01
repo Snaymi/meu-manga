@@ -6,7 +6,7 @@ status_canon: CANÔNICO; PENDENTE
 fontes:
   - "[[99 - Fontes Originais/Fernanda - Ficha Canônica Consolidada.txt]]"
 tags: [fernanda, meu-manga]
-revisado_em: 2026-11-28
+revisado_em: 2026-12-01
 ---
 
 # Fernanda e Snaymi
@@ -48,3 +48,7 @@ Fernanda explicou que rejeitou Aki e tentou ir atrás de Snaymi; Aki a segurou. 
 Ao ver o coração de Snaymi ser destruído, Fernanda manifesta chamas alaranjadas próprias e enfrenta Érebo. Exige que ele devolva Snaymi e defende que o corpo pertence a ele. Após o desmaio, segura o braço de Snaymi com as duas mãos e pede a Elizabeth que o salve. O capítulo registra o cuidado de Fernanda e encerra durante o procedimento.
 
 Fonte de continuidade [[Temporada 2/Capítulo 4 - Dimensão Paralela]]
+
+## Atualização — capítulo 5 concluído
+
+Fernanda escolhe ficar com Snaymi durante a noite no acampamento; os dois dormem juntos, vestidos, sem beijo, confissão nova ou oficialização. Pela manhã, a intimidade é percebida por Miku e vira brincadeira do grupo, deixando Fernanda constrangida e Snaymi tranquilo. Durante a crise do BIOCOLOR, Fernanda tenta proteger Snaymi e é protegida por ele quando o estado termina. Depois do colapso, ele confirma que ela está segura e a abraça. Fernanda demonstra carinho com mais naturalidade e se emociona ao vê-lo rir com Meliodas. O amor segue correspondido e sem namoro oficial. [[Temporada 2/Capítulo 5 - Explorando opções]]

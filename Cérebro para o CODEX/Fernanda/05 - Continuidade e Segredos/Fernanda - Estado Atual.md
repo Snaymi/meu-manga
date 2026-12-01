@@ -5,15 +5,24 @@ tipo: continuidade
 status_canon: CANÔNICO; PENDENTE
 fontes:
   - "[[Temporada 2/Capítulo 4 - Dimensão Paralela]]"
+  - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
   - "E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt"
   - "[[99 - Fontes Originais/Fernanda - Ficha Canônica Consolidada.txt]]"
 tags: [fernanda, meu-manga]
-revisado_em: 2026-11-28
+revisado_em: 2026-12-01
 ---
 
 # Estado Atual de Fernanda
 
-## Encerramento do capítulo 4 da 2ª temporada
+## Estado atualizado — encerramento do capítulo 5
+
+- Permanece no acampamento do Espelho de Cinzas com Miku e Merlin. Depois de passar a noite junto de Snaymi, retoma o treino com Miku sob orientação de Merlin e leva um livro de magia de comunicação. Ainda não demonstrou comunicação entre dimensões.
+- No combate de Snaymi contra Meliodas, as cicatrizes manifestam chamas azul-claras e Fernanda recebe fortalecimento enquanto o BIOCOLOR de Snaymi está ativo. Pela ressonância, percebe as intenções dele; também sente a alteração desagradável quando a energia entra em desequilíbrio. Não controla voluntariamente as chamas azuis.
+- Tenta impedir Snaymi durante o Assassin Mode; ele não a reconhece, mas não a ataca. Após o colapso, ele verifica que ela está segura e a abraça. Fernanda demonstra carinho com mais naturalidade; ela e Snaymi se amam, mas não oficializam relacionamento.
+- Estado final: sem chamas azuis ativas, cicatrizes permanentes sem manifestação, fisicamente funcional o bastante para retomar o treino. Não há confirmação de comunicação dimensional nem domínio das chamas vermelhas.
+
+Fonte de continuidade [[Temporada 2/Capítulo 5 - Explorando opções]]
+## Encerramento do capítulo 4 da 2ª temporada (histórico)
 
 - Está no Plano da Forja Eterna, o Espelho de Cinzas. Ao fim da batalha, ajoelha-se chorando ao lado de Snaymi, segura seu braço com as duas mãos e pede a Elizabeth que o salve. A restauração cardíaca acabou de começar.
 - Presenciou a destruição do coração. Em meio a medo, tristeza e raiva, manifestou involuntariamente chamas alaranjadas da própria mana ígnea e atravessou a aura de Érebo por compatibilidade com a energia negativa das cicatrizes. Seu golpe atingiu o rosto e o arremessou contra uma formação rochosa.

@@ -6,7 +6,7 @@ aliases: [Espelho de Cinzas, Espelho das Cinzas]
 fontes:
   - "[[Temporada 2/Capítulo 4 - Dimensão Paralela]]"
   - "[[Temporada 2/Referências Visuais/Capítulo 4/espelho das cinzas.png]]"
-revisado_em: 2026-11-29
+revisado_em: 2026-12-01
 tags: [locais, dimensao-paralela, capitulo-4, capitulo-5, acampamento]
 ---
 
@@ -66,3 +66,11 @@ A cena continua no mesmo agrupamento, sem deslocar barracas ou fogueira. O calde
 - Na página 21, Merlin troca o traje danificado de Meliodas pelo casaco encantado marfim. A referência canônica está em [[Temporada 2/Referências Visuais/Capítulo 5/Meliodas traje encantado.webp]]; manter esse traje a partir da página 21.
 - Nas páginas 22–24, os testes continuam na clareira próxima ao tronco e à fogueira. Merlin retira temporariamente a proteção dimensional de Snaymi, que permanece de pé com dificuldade; depois testa Miku, que cai de joelhos. Merlin encerra a pressão nos dois. Não deslocar o acampamento.
 - Nas páginas 25–26, Merlin revela que Zenkai é uma propriedade independente de Érebo. A conversa sobre as recuperações extremas e o comentário antigo de Riley não devem virar aura ou efeito de poder visível; não inventar efeitos além do roteiro.
+
+## Encerramento do capítulo 5 — página 90
+
+A planta do acampamento continua fixa: quatro barracas no total e fogueira central. A noite inclui a conversa de Snaymi com uma manifestação de Érebo dentro da barraca de Snaymi; Fernanda não vê a entidade. Na manhã seguinte, Miku encontra Fernanda e Snaymi dormindo abraçados na barraca dele, ambos vestidos.
+
+O treino acontece na clareira próxima ao acampamento. Meliodas luta com Snaymi; Merlin monitora a ressonância e intensifica a penalidade apenas sobre Snaymi para encerrar o colapso. Depois, restaura as proteções. Fernanda e Miku voltam ao treino com Merlin, enquanto Snaymi repousa com Meliodas. O capítulo termina sob as auroras, com os dois descansando e rindo. A forma da planície, as auroras e a disposição das barracas não mudam.
+
+Fonte: [[Temporada 2/Capítulo 5 - Explorando opções]]

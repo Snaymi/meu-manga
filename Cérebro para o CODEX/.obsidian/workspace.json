@@ -79,7 +79,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "eefa3f44ec2ea10a",
@@ -186,6 +187,7 @@
   },
   "active": "aa299368e4bda07f",
   "lastOpenFiles": [
+    "Snaymi/03 - Poderes e Combate/Snaymi - Zenkai.md",
     "Temporada 2/Referências Visuais/Capítulo 4/Fernanda roupa de treino 2 + BIOCOLOR.png",
     "Temporada 2/Referências Visuais/Capítulo 4/Fernanda roupa de treino 2.png",
     "Temporada 2/Referências Visuais/Capítulo 4 - Roupas.md",
@@ -230,7 +232,6 @@
     "Lufa/05 - Continuidade e Segredos/Lufa - Estado Atual.md",
     "Lufa/05 - Continuidade e Segredos/Lufa - Mistérios e Pendências.md",
     "Lufa/05 - Continuidade e Segredos/Lufa - Segredos e Conhecimento.md",
-    "Brick/06 - Referências Visuais/Imagens/Brick-mestre.png",
-    "Brick/06 - Referências Visuais/Imagens/BRICK.png"
+    "Brick/06 - Referências Visuais/Imagens/Brick-mestre.png"
   ]
 }

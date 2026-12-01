@@ -5,8 +5,9 @@ tipo: registro
 status_canon: CANÔNICO; PENDENTE
 fontes:
   - "[[99 - Fontes Originais/Quem é Snaymi.txt]]"
+  - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
 tags: [snaymi, meu-manga]
-revisado_em: 2026-11-28
+revisado_em: 2026-12-01
 ---
 
 # Diário de Evolução
@@ -73,3 +74,17 @@ Fonte: imagens de roupa de treino fornecidas pelo autor e [[Temporada 2/Referên
 ## 2026-11-28 — 2ª temporada, capítulo 4
 
 Acrescentei o estado crítico, a troca voluntária com Érebo, o retorno com BIOCOLOR e o ponto de corte da restauração. Associei a imagem de possessão à cena do Espelho de Cinzas. Registro solicitado pelo autor com base no resumo canônico de encerramento e nas imagens de referência. [[Temporada 2/Capítulo 4 - Dimensão Paralela]]
+
+## 2026-11-29 — registro intermediário do capítulo 5 (páginas 1–26; superado em 2026-12-01)
+
+- **Fonte:** páginas 001–026 da rota H:/meu-manga/2° temporada/Capitulo 5 - Explorando opções/; [[Temporada 2/Capítulo 5 - Explorando opções]].
+- **Registro:** Elizabeth restaura o coração e Snaymi desperta. Ele relata ter ouvido o que aconteceu durante a troca de consciência e confirma a Merlin que consegue trocar com Érebo quando quer, sem estabelecer os limites. Merlin identifica uma propriedade chamada Zenkai, independente de Érebo; Snaymi recorda que Riley lhe relatara crescimento muscular durante o repouso em Albion. Merlin ainda pretende comprovar a propriedade. Após a remoção temporária do encantamento protetor, Snaymi permanece de pé com dificuldade sob a pressão natural da dimensão. O treino formal não começou.
+- **Estado no ponto de parada:** vivo, consciente, coração restaurado, em repouso no acampamento do Espelho de Cinzas com o grupo. Este era um registro parcial e foi superado pelo encerramento do capítulo em 2026-12-01.
+- **Autorização:** pedido explícito do autor para registrar a continuidade disponível naquele ponto. Ver registro de encerramento em 2026-12-01.
+
+## 2026-12-01 — capítulo 5 concluído
+
+- **Fonte:** resumo canônico de continuidade e páginas 001–090 da rota em H:/meu-manga; [[Temporada 2/Capítulo 5 - Explorando opções]].
+- **Registro:** Elizabeth restaurou o coração de Snaymi. Durante o treino, ameaça percebida às amigas desencadeou involuntariamente o Assassin Mode e, nesta ocasião, o modo acionou o BIOCOLOR. Snaymi lutou contra Meliodas sob a pressão dimensional; Fernanda e Miku perceberam suas intenções por ressonância enquanto o BIOCOLOR estava ativo. O desequilíbrio e a pressão intensificada por Merlin levaram ao colapso e ao encerramento involuntário do modo. Possessão completa não foi confirmada. Snaymi recorda parcialmente a luta, permanece exausto e dolorido, e se reconcilia com Meliodas após um pedido de desculpas sincero. O capítulo termina com os dois rindo enquanto Fernanda e Miku retomam o treino.
+- **Continuidade:** Zenkai, limites do Assassin Mode, equilíbrio do BIOCOLOR e influência de Érebo seguem sem resolução.
+- **Autorização:** pedido explícito do autor para fechar a atualização do capítulo 5.

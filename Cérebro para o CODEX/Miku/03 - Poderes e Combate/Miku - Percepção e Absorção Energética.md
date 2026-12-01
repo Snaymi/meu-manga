@@ -5,8 +5,9 @@ tipo: poder
 status_canon: CANÔNICO PRELIMINAR; PENDENTE
 fontes:
   - "[[99 - Fontes Originais/Quem é miku.txt]]"
+  - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
 tags: [miku, meu-manga]
-revisado_em: 2026-11-09
+revisado_em: 2026-12-01
 ---
 
 # Percepção e Absorção Energética
@@ -22,3 +23,9 @@ Além de 800 m Miku não percebe/absorve a assinatura conforme a regra relatada;
 
 ## Referências relacionadas
 [[01 - Identidade/Miku - Ficha Mestre]] · [[05 - Continuidade e Segredos/Miku - Estado Atual]] · [[99 - Fontes Originais/Quem é miku.txt]]
+
+## Treino planejado no capítulo 5
+
+Merlin orienta Miku a treinar sob a pressão natural da dimensão e investigar se consegue ampliar o alcance de aproximadamente 800 m associado à absorção de energia de Érebo. O capítulo não registra resultado de ampliação nem altera o alcance de referência.
+
+Fonte: [[Temporada 2/Capítulo 5 - Explorando opções]]

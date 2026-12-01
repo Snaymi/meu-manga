@@ -6,7 +6,7 @@ status_canon: CANÔNICO PRELIMINAR; PENDENTE
 fontes:
   - "[[99 - Fontes Originais/Quem é miku.txt]]"
 tags: [miku, meu-manga]
-revisado_em: 2026-11-28
+revisado_em: 2026-12-01
 ---
 
 # Sincronização com Snaymi
@@ -34,3 +34,9 @@ Fonte: resumo canônico do autor e páginas do capítulo 3. [[Temporada 2/Capít
 Durante a possessão, surgem partículas azul-negativas nas mãos, braços, cabelos, orelhas e cauda, com BIOCOLOR desativado. Após a colisão, Miku reconhece a energia familiar de Snaymi pela passagem das manifestações secundárias para o azul-claro enquanto aura roxo-negra, marcas e garras ainda estão presentes. Ela e Fernanda reconhecem o retorno separadas por quilômetros. No desmaio de Snaymi, cessam os efeitos azul-claros e se dissipa a aura violeta. A causa do vínculo e o alcance do BIOCOLOR seguem em aberto.
 
 Fonte de continuidade [[Temporada 2/Capítulo 4 - Dimensão Paralela]]
+
+## Ressonância no capítulo 5
+
+Enquanto o BIOCOLOR de Snaymi está ativo, Miku recebe fortalecimento e percebe suas intenções, inclusive a intenção letal contra Meliodas. Isso não equivale a leitura integral de pensamentos ou memórias. Miku e Fernanda sentem a ressonância tornar-se desagradável quando o BIOCOLOR se desequilibra; as manifestações e a ressonância cessam quando a técnica termina. O capítulo não demonstra comunicação no sentido inverso nem ativação própria do BIOCOLOR por Miku.
+
+Fonte: [[Temporada 2/Capítulo 5 - Explorando opções]]

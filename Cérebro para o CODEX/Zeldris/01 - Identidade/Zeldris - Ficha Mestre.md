@@ -2,11 +2,12 @@
 id: zeldris-ficha-mestre
 personagem: Zeldris
 tipo: ficha
-status_canon: "CANÔNICO ATÉ O CAPÍTULO 4 DA SEGUNDA TEMPORADA"
+status_canon: "ATUALIZADO ATÉ O FIM DO CAPÍTULO 5"
 fontes:
   - "[[Zeldris/99 - Fontes Originais/Fontes e Proveniência]]"
   - "[[Temporada 2/Capítulo 4 - Dimensão Paralela]]"
-revisado_em: 2026-11-28
+  - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
+revisado_em: 2026-12-01
 tags: [zeldris, meu-manga]
 ---
 
@@ -33,6 +34,10 @@ Zeldris é um demônio, o atual Rei dos Demônios e irmão de Meliodas. Sua idad
 ## Estado no início do capítulo 5
 
 Permanece no Espelho de Cinzas, ferido, consciente e sério, próximo de Meliodas e Snaymi. Vê a gravidade da lesão e exige que ajam imediatamente. Elizabeth acaba de iniciar a restauração cardíaca de Snaymi.
+
+## Capítulo 5 — participação concluída
+
+Após Elizabeth restaurar o coração de Snaymi, Zeldris reconhece Snaymi como receptáculo de Érebo. Deixa o grupo através de um portal para resolver assuntos pendentes no Mundo dos Demônios. Promete retornar quando Snaymi superar a primeira etapa do treinamento. [[Temporada 2/Capítulo 5 - Explorando opções]]
 
 ## Referências visuais
 

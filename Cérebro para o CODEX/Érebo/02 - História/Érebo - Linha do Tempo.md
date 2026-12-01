@@ -2,13 +2,13 @@
 id: erebo-linha-do-tempo
 personagem: Érebo
 tipo: linha-do-tempo
-status_canon: CANÔNICO ATÉ O CAPÍTULO 4 DA SEGUNDA TEMPORADA
+status_canon: CANÔNICO ATÉ O CAPÍTULO 5 DA SEGUNDA TEMPORADA
 fontes:
   - '[[Temporada 2/Capítulo 4 - Dimensão Paralela]]'
   - "E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt"
   - '[[Érebo/99 - Fontes Originais/Ficha Canônica Consolidada - Érebo.txt]]'
 tags: [erebo, historia, cronologia, meu-manga]
-revisado_em: 2026-11-28
+revisado_em: 2026-12-01
 ---
 
 # Linha do tempo — Érebo
@@ -60,3 +60,7 @@ Merlin e Meliodas revelam a Snaymi, Fernanda e Miku que CAOS criou Érebo. Melio
 - A penalidade dimensional chega ao máximo, dificultando seus movimentos. Érebo remove e destrói o coração do receptáculo. Usa a ressonância de Fernanda e Miku para atraí-las de volta após as barreiras de teleporte as afastarem.
 - Fernanda e Miku atravessam a aura protetora por sua compatibilidade com a energia negativa. Correntes rúnicas de Merlin somadas à penalidade máxima restringem Érebo por um período. A esfera azul-negativa que ele lança colide com a espada combinada de Meliodas e Elizabeth.
 - Quando a explosão passa, Snaymi está novamente no controle, com BIOCOLOR e ainda sem coração. Ele desmaia. A manifestação de Érebo está encerrada, e Elizabeth começa a restauração cardíaca. [[Temporada 2/Capítulo 4 - Dimensão Paralela]]
+
+## Segunda temporada, capítulo 5
+
+Érebo manifesta-se na barraca de Snaymi sob a aparência infantil de seu receptáculo; apenas Snaymi consegue vê-lo e ouvi-lo. A entidade debocha dele e a manifestação desaparece quando Snaymi deixa de lhe dar atenção, sem tentativa de possessão. Mais tarde, durante o desequilíbrio do BIOCOLOR, há sinais de possível influência de Érebo, mas não se confirma controle completo do corpo. O Assassin Mode termina depois que Merlin intensifica a penalidade e Snaymi entra em colapso. Não há nova medição do selo nem alteração confirmada de seu nível. Merlin considera ajustar o anel para comunicação direta; o plano ainda não foi testado. [[Temporada 2/Capítulo 5 - Explorando opções]]

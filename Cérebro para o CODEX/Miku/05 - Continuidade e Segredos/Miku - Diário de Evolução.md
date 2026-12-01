@@ -5,8 +5,9 @@ tipo: registro
 status_canon: CANÔNICO PRELIMINAR
 fontes:
   - "[[99 - Fontes Originais/Quem é miku.txt]]"
+  - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
 tags: [miku, meu-manga]
-revisado_em: 2026-11-28
+revisado_em: 2026-12-01
 ---
 
 # Diário de Evolução
@@ -64,3 +65,11 @@ Fonte: imagens de roupa de treino fornecidas pelo autor e [[Temporada 2/Referên
 ## 2026-11-28 — 2ª temporada, capítulo 4
 
 Registrei o terror instintivo, o auxílio de Elizabeth, a transformação parcial voluntária, a absorção direta, a dissipação simultânea e a presença de Miku no início da restauração. A origem de Miku permanece reservada. Registro solicitado pelo autor com base no resumo canônico de encerramento e nas imagens de referência. [[Temporada 2/Capítulo 4 - Dimensão Paralela]]
+
+## 2026-11-29 — registro intermediário do capítulo 5 (páginas 1–26; superado em 2026-12-01)
+
+Fonte: páginas 001–026 da rota H:/meu-manga/2° temporada/Capitulo 5 - Explorando opções/; [[Temporada 2/Capítulo 5 - Explorando opções]]. Miku continua no acampamento do Espelho de Cinzas, come a refeição de Fernanda e participa do teste preliminar de pressão dimensional; não consegue permanecer de pé sem proteção. Não acrescentei nova forma, limite de poder ou revelação sobre sua origem. Registro parcial anterior ao encerramento; ver atualização de 2026-12-01.
+
+## 2026-12-01 — capítulo 5 concluído
+
+Fonte: resumo canônico de continuidade e páginas 001–090; [[Temporada 2/Capítulo 5 - Explorando opções]]. Durante o BIOCOLOR de Snaymi, Miku recebeu fortalecimento e percebeu suas intenções pela ressonância. Sentiu o desequilíbrio, tentou detê-lo com Fernanda e não foi atacada. Suas manifestações cessaram quando o BIOCOLOR terminou após Merlin intensificar a pressão sobre Snaymi; Merlin restaurou sua proteção e Miku retomou o treino. A origem de Miku permanece secreta. Nenhuma capacidade de ativação própria do BIOCOLOR foi acrescentada. Atualização solicitada pelo autor.
