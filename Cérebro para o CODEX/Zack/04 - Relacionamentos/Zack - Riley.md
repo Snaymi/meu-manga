@@ -7,7 +7,7 @@ fontes:
   - "[[99 - Fontes Originais/Ficha Canônica Consolidada - Zack.txt]]"
   - "[[99 - Fontes Originais/Quem é Zack - Ficha Preliminar.txt]]"
 tags: [zack, meu-manga]
-revisado_em: 2026-11-27
+revisado_em: 2026-12-02
 ---
 
 # Zack e Riley
@@ -44,3 +44,6 @@ Riley diz que combinou almoçar com Zack em Vaizel e esclarece, diante das brinc
 
 Zack e Riley almoçaram em Vaizel, conversaram sobre a cidade, magia e a classificação e apreciaram a companhia um do outro. Zack a encorajou a continuar falando, sem perceber que ela ficou corada. O capítulo não mostra declaração ou oficialização; permanece a situação descrita na ficha de sentimentos recíprocos ainda não conversados abertamente. [[Temporada 2/Capítulo 3 - Adaptação]]
 
+## Atualização — capítulo 6
+
+Riley escolhe a marreta de Zack como objeto importante para seu teste de comunicação. Ele confia a ela o presente de Snaymi; o vestígio energético ligado à sua essência é transferido ao cristal do cajado e os dois conversam à distância, na mesma dimensão. Quando Riley fecha a fissura, Zack a protege e ela diz que sabia que podia continuar porque ele estava à frente dela. A confiança e admiração entre ambos se aprofundam. Ainda não há confissão ou namoro oficial. [[Temporada 2/Capítulo 6 - Outra Perspectiva]]

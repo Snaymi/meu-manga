@@ -7,7 +7,7 @@ fontes:
   - "[[99 - Fontes Originais/Fernanda - Ficha Canônica Consolidada.txt]]"
   - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
 tags: [fernanda, meu-manga]
-revisado_em: 2026-12-01
+revisado_em: 2026-12-02
 ---
 
 # Diário de Evolução
@@ -80,3 +80,10 @@ Fonte: páginas 001–026 da rota H:/meu-manga/2° temporada/Capitulo 5 - Explor
 ## 2026-12-01 — capítulo 5 concluído
 
 Fonte: resumo canônico de continuidade e páginas 001–090; [[Temporada 2/Capítulo 5 - Explorando opções]]. Fernanda passa a noite com Snaymi por escolha própria, sem oficializar a relação. Durante o treino, suas cicatrizes manifestam chamas azul-claras e ela recebe fortalecimento e percebe as intenções dele pela ressonância enquanto o BIOCOLOR está ativo. Tenta impedir Snaymi durante o desequilíbrio; ele não a reconhece, mas não a agride. Depois do colapso, ele a abraça e confirma que está segura. Fernanda retoma o treino com Miku e Merlin e leva o livro de magia de comunicação. Não adquiriu controle voluntário das chamas azuis nem comunicação entre dimensões. Atualização solicitada pelo autor.
+
+## 2026-12-02 — Capítulo 6 concluído
+
+- **Fonte:** resumo canônico e rota ilustrada, páginas 001–090; [[Temporada 2/Capítulo 6 - Outra Perspectiva]].
+- **Registro:** Fernanda produziu diretamente de sua mana uma coluna contínua de chamas alaranjadas de quase 5 km, sem espada ou BIOCOLOR. A princípio não controlou a liberação. Com a orientação de Merlin e ao se tranquilizar vendo Snaymi seguro, desativou as chamas. Snaymi atravessou em forma base sem se ferir.
+- **Limites:** não definir consumo, duração, temperatura ou imunidade geral. As chamas azuis das cicatrizes permanecem fenômeno distinto. Fernanda compreende princípios de comunicação, mas não a executa.
+- **Autorização:** pedido explícito do autor para concluir a atualização do capítulo 6.

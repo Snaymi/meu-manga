@@ -6,7 +6,7 @@ status_canon: CANÔNICO; VISUALMENTE CONFIRMADO; PENDENTE
 fontes:
   - "[[99 - Fontes Originais/Fernanda - Ficha Canônica Consolidada.txt]]"
 tags: [fernanda, meu-manga]
-revisado_em: 2026-11-16
+revisado_em: 2026-12-02
 ---
 
 # Cérebro narrativo — Fernanda
@@ -33,3 +33,7 @@ Fernanda tem 18 anos, é humana, aventureira e segunda protagonista. Nasceu e cr
 - **SEGREDO / CONHECIMENTO LIMITADO:** informação cujo conhecimento varia entre personagens.
 - **PENDENTE:** ponto não resolvido ou futuro ainda não narrado.
 - **PROPOSTA CRIATIVA:** sugestão não aprovada; não consta como fato.
+
+## Continuidade mais recente — capítulo 6
+
+Fernanda manifestou chamas naturais alaranjadas numa coluna contínua de quase 5 km e conseguiu desativá-las ao se tranquilizar, com orientação de Merlin. Diferenciar do brilho azul-claro das cicatrizes. Consulte [[Temporada 2/Capítulo 6 - Outra Perspectiva]].

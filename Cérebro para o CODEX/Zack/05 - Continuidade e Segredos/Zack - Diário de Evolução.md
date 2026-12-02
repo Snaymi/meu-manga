@@ -7,7 +7,7 @@ fontes:
   - "[[99 - Fontes Originais/Ficha Canônica Consolidada - Zack.txt]]"
   - "[[99 - Fontes Originais/Quem é Zack - Ficha Preliminar.txt]]"
 tags: [zack, meu-manga]
-revisado_em: 2026-11-25
+revisado_em: 2026-12-02
 ---
 
 # Zack — Diário de evolução da ficha
@@ -42,3 +42,9 @@ Fonte: páginas ilustradas 001–093; [[Temporada 2/Capítulo 2 - O novo desconh
 - **Registro:** Almoçou com Riley em Vaizel e conversou com naturalidade; ambos apreciaram a companhia. Nenhuma confissão ou oficialização é mostrada. Recebeu anel de inventário. Ficou em Vaizel com Brick, Lufa e Riley; pretende treinar e procurar missões antes do torneio, sem missão específica escolhida.
 - **Autorização:** pedido explícito do autor para atualizar o Cérebro com os acontecimentos do capítulo.
 
+## 2026-12-02 — Capítulo 6 concluído
+
+- **Fonte:** resumo canônico e rota ilustrada, páginas 001–090; [[Temporada 2/Capítulo 6 - Outra Perspectiva]].
+- **Registro:** Zack auxiliou Riley na investigação de Sparrow, protegeu-a durante o fechamento da fissura e participou do primeiro teste bidirecional da comunicação. A marreta presenteada por Snaymi serviu como objeto de referência; não foi danificada.
+- **Limites:** Zack não aprendeu a conjurar comunicação; a habilidade permanece de Riley. Ele e os amigos não identificaram Kael Vorran e não informaram Snaymi sobre a ameaça.
+- **Autorização:** pedido explícito do autor para concluir a atualização do capítulo 6.

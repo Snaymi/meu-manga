@@ -26,3 +26,7 @@ A ficha atual esclarece que Snaymi ama profundamente Lufa e que ela ocupa um lug
 
 ## Referências
 [[Lufa/02 - História/Lufa - Declaração a Snaymi]] · [[Snaymi/04 - Relacionamentos/Snaymi - Lufa]]
+
+## Atualização — capítulo 6
+
+Lufa lembra-se de Snaymi com carinho durante a conversa junto à fogueira e deseja que ele esteja seguro no treinamento. Em Sparrow, protege sua identidade ao negar conhecer Érebo durante o interrogatório de Vorran. A amizade e os sentimentos já estabelecidos permanecem; não há nova declaração, namoro ou perda de memória. [[Temporada 2/Capítulo 6 - Outra Perspectiva]]

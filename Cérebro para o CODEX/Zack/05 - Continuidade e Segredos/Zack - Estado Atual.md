@@ -8,7 +8,7 @@ fontes:
   - "[[99 - Fontes Originais/Ficha Canônica Consolidada - Zack.txt]]"
   - "[[99 - Fontes Originais/Quem é Zack - Ficha Preliminar.txt]]"
 tags: [zack, meu-manga]
-revisado_em: 2026-11-27
+revisado_em: 2026-12-02
 ---
 
 # Zack — Estado atual
@@ -66,3 +66,11 @@ Fonte: [[Temporada 2/Capítulo 3 - Adaptação]].
 
 - Almoçou com Riley em Vaizel e conversou com naturalidade; ambos apreciaram a companhia. Nenhuma confissão ou oficialização é mostrada. Recebeu anel de inventário. Ficou em Vaizel com Brick, Lufa e Riley; pretende treinar e procurar missões antes do torneio, sem missão específica escolhida.
 
+## 2ª temporada, capítulo 6 — Sparrow
+
+Fonte: [[Temporada 2/Capítulo 6 - Outra Perspectiva]].
+
+- Viaja com Riley, Brick e Lufa até Sparrow. Ajuda a investigar a raiz e o solo contaminados, sugere procurar a origem da rede de corrupção e participa do estudo com Riley.
+- Entrega a marreta — presente de Snaymi e objeto sentimental — para o teste de comunicação. Riley transfere ao cristal do cajado um vestígio energético ligado à essência dele. Zack conversa com ela bidirecionalmente na mesma dimensão, mas não conjura nem domina a técnica.
+- Protege Riley durante o fechamento da fissura e colabora para ocultar a ligação do grupo com Snaymi quando Vorran pergunta por Érebo.
+- Permanece em Sparrow para acompanhar as plantações. Não sabe o nome ou o objetivo real do desconhecido; nenhuma notícia foi enviada a Snaymi.

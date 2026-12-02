@@ -29,3 +29,9 @@ System.Collections.Hashtable.Text
 - **Registro:** Chegou com Lufa à Pousada Incandescente e presenteou Snaymi, Fernanda, Miku, Zack e Riley com anéis de inventário obtidos como recompensa de missão. Ficou em Vaizel e pretende treinar/procurar missões com os companheiros; o plano anterior de ir à guilda com Snaymi não ocorre antes da partida dimensional.
 - **Autorização:** pedido explícito do autor para atualizar o Cérebro com os acontecimentos do capítulo.
 
+## 2026-12-02 — Capítulo 6 concluído
+
+- **Fonte:** resumo canônico e rota ilustrada, páginas 001–090; [[Temporada 2/Capítulo 6 - Outra Perspectiva]].
+- **Registro:** Brick removeu o colar para caçar no oceano, demonstrou marcas móveis em defesa, salto e ataque, e comando remoto de expansão do bastão. Abateu um Megalodon de aproximadamente 25 m, pesando 1.000,112 kg. Ele e Lufa mantiveram a rivalidade amigável.
+- **Limites:** o arremesso inicial de cerca de 8 km ocorreu com o colar; não defini mecanismo do redemoinho, tamanho máximo, custo ou duração das marcas.
+- **Autorização:** pedido explícito do autor para concluir a atualização do capítulo 6.

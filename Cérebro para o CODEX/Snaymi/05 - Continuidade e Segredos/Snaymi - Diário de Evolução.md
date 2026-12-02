@@ -7,7 +7,7 @@ fontes:
   - "[[99 - Fontes Originais/Quem é Snaymi.txt]]"
   - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
 tags: [snaymi, meu-manga]
-revisado_em: 2026-12-01
+revisado_em: 2026-12-02
 ---
 
 # Diário de Evolução
@@ -88,3 +88,10 @@ Acrescentei o estado crítico, a troca voluntária com Érebo, o retorno com BIO
 - **Registro:** Elizabeth restaurou o coração de Snaymi. Durante o treino, ameaça percebida às amigas desencadeou involuntariamente o Assassin Mode e, nesta ocasião, o modo acionou o BIOCOLOR. Snaymi lutou contra Meliodas sob a pressão dimensional; Fernanda e Miku perceberam suas intenções por ressonância enquanto o BIOCOLOR estava ativo. O desequilíbrio e a pressão intensificada por Merlin levaram ao colapso e ao encerramento involuntário do modo. Possessão completa não foi confirmada. Snaymi recorda parcialmente a luta, permanece exausto e dolorido, e se reconcilia com Meliodas após um pedido de desculpas sincero. O capítulo termina com os dois rindo enquanto Fernanda e Miku retomam o treino.
 - **Continuidade:** Zenkai, limites do Assassin Mode, equilíbrio do BIOCOLOR e influência de Érebo seguem sem resolução.
 - **Autorização:** pedido explícito do autor para fechar a atualização do capítulo 5.
+
+## 2026-12-02 — capítulo 6 concluído
+
+- **Fonte:** resumo canônico e rota ilustrada, páginas 001–090; [[Temporada 2/Capítulo 6 - Outra Perspectiva]].
+- **Registro:** no Espelho de Cinzas, incentivou Fernanda durante o treino, atravessou em forma base as chamas naturais alaranjadas dela e permaneceu ileso. Ajudou a tranquilizá-la, sem desligar o fogo diretamente.
+- **Estado/limites:** não ativou BIOCOLOR ou Assassin Mode. A travessia não estabelece imunidade geral ao fogo. Não recebeu notícia de Vorran ou da missão em Sparrow.
+- **Autorização:** pedido explícito do autor para concluir a atualização do capítulo 6.

@@ -8,7 +8,7 @@ fontes:
   - "[[99 - Fontes Originais/Fernanda - Ficha Canônica Consolidada.txt]]"
   - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
 tags: [fernanda, meu-manga]
-revisado_em: 2026-12-01
+revisado_em: 2026-12-02
 ---
 
 # Linha do Tempo
@@ -54,3 +54,7 @@ Fica no acampamento temporário do Espelho de Cinzas com Snaymi, Miku, Meliodas 
 ## 2ª temporada, capítulo 5 — encerramento
 
 Na noite do acampamento, escolhe ficar com Snaymi e os dois adormecem juntos, vestidos, sem beijo ou oficialização. Pela manhã, Miku os encontra; Fernanda fica envergonhada com as brincadeiras, mas Snaymi está tranquilo e carinhoso. Durante o treino, suas cicatrizes emitem chamas azul-claras e ela recebe fortalecimento enquanto o BIOCOLOR está ativo. A ressonância permite perceber as intenções de Snaymi, sem leitura integral de pensamentos ou memórias. Ao perceber o desequilíbrio, tenta detê-lo junto de Miku; Snaymi não as reconhece, mas não as agride. Depois do colapso, ele as abraça e confirma que estão seguras. Meliodas admite a provocação, pede desculpas e se reconcilia com Snaymi. Fernanda retoma o treino com Miku e Merlin e leva o livro de magia de comunicação. A relação com Snaymi permanece amorosa e recíproca, sem namoro oficial. [[Temporada 2/Capítulo 5 - Explorando opções]]
+
+## 2ª temporada, capítulo 6 — Outra Perspectiva
+
+No Espelho de Cinzas, estuda comunicação com Merlin e ouve que afinidades mágicas são tendências, não regras. Sob emoção intensa, manifesta uma coluna alaranjada de chamas naturais próprias, contínua e com quase 5 km de altura. Inicialmente não controla o fluxo; com orientação de Merlin, tranquiliza-se ao ver Snaymi vivo e consegue apagar o fogo. Snaymi atravessa as chamas em forma base, sem BIOCOLOR nem Assassin Mode, e não sofre ferimentos. Fernanda termina consciente, sorrindo diante dele; o vínculo permanece sem oficialização. [[Temporada 2/Capítulo 6 - Outra Perspectiva]]

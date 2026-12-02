@@ -6,7 +6,7 @@ status_canon: CANÔNICO; VISUALMENTE CONFIRMADO; PENDENTE
 fontes:
   - "[[99 - Fontes Originais/Quem é Riley.txt]]"
 tags: [riley, meu-manga]
-revisado_em: 2026-11-09
+revisado_em: 2026-12-02
 ---
 
 # Cérebro narrativo — Riley
@@ -33,3 +33,7 @@ Riley é uma elfa extremamente rara, aprendiz de magia de Elaine e integrante do
 - **SEGREDO / CONHECIMENTO LIMITADO:** verdade ou identidade cujo conhecimento varia entre personagens.
 - **PENDENTE:** mistério deliberado ou resultado ainda não narrado.
 - **PROPOSTA CRIATIVA:** sugestão não aprovada; não registrada como fato.
+
+## Continuidade mais recente — capítulo 6
+
+Em Sparrow, Riley fechou a fissura com mana ambiente, isolou amostras e concluiu seu primeiro teste de comunicação com Zack, ainda sem alcance interdimensional. Consulte [[Temporada 2/Capítulo 6 - Outra Perspectiva]] e [[Riley/03 - Poderes e Combate/Riley - Magia de Comunicação]].

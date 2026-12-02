@@ -8,7 +8,7 @@ fontes:
   - "H:/meu-manga/2° temporada/Resumo de capitulos/Meu_Manga_2.0_T2_Capitulo_05_Resumo_de_Continuidade.txt"
   - "[[Temporada 2/Capítulo 4 - Dimensão Paralela]]"
 tags: [temporada-2, capitulo-5, continuidade, explorando-opcoes]
-revisado_em: 2026-12-01
+revisado_em: 2026-12-02
 ---
 
 # 2ª temporada — Capítulo 5 · Explorando opções
@@ -104,15 +104,9 @@ revisado_em: 2026-12-01
 - Construção, efeitos e funcionamento do anel de Merlin; próxima manifestação e comunicação com Érebo.
 - Recuperação completa de Snaymi, resultado do torneio de Vaizel e proporção de passagem do tempo entre dimensões.
 
-## Ponte para o capítulo 6 — plano do autor, não cena do capítulo 5
+## Continuidade do capítulo 6 — realizada
 
-Planejamento e figurinos já estão organizados em [[Temporada 2/Capítulo 6 - Preparação]] e [[Temporada 2/Referências Visuais/Capítulo 6/Participantes e figurinos]].
-
-- O capítulo 6 acompanhará Riley, Brick, Lufa e Zack. Um dia terá passado; a primeira missão ficará fora de cena, e o grupo estará acampado numa mata a caminho da segunda.
-- Riley estudará o livro de magia de comunicação para futuramente falar com Fernanda; Merlin também ajudará Fernanda. Comunicação entre dimensões ainda não foi demonstrada.
-- O quarteto concluirá três missões. O problema que cresce a partir da terceira será tratado após a volta a Vaizel. Haverá um salto de 15 dias antes do reencontro com Snaymi, Fernanda e Miku; as mudanças serão mostradas no reencontro, sem antecipar poderes ou resultados.
-
-## Notas relacionadas
+O capítulo 6 foi concluído em [[Temporada 2/Capítulo 6 - Outra Perspectiva]]. O planejamento da ficha [[Temporada 2/Capítulo 6 - Preparação]] foi realizado e preservado como registro histórico. A narrativa acompanha Riley, Brick, Lufa e Zack em Sparrow e retorna a Fernanda, Snaymi e Miku no Espelho de Cinzas. Resultados, estados finais e pendências estão na ficha do capítulo 6. O plano da terceira missão e o salto de 15 dias ainda não se concretizaram.## Notas relacionadas
 
 [[Temporada 2/Capítulo 4 - Dimensão Paralela]] · [[Locais/Plano da Forja Eterna]]
 

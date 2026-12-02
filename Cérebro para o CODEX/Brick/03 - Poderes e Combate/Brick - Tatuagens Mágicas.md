@@ -20,3 +20,11 @@ Um brilho alaranjado foi visto entre as marcas nessa ocasião. Sua natureza não
 
 ## Custos e limites em aberto
 O custo de mana, a duração máxima e as consequências de uso prolongado ainda não foram estabelecidos. Não acrescentar exaustão ou perda de consciência como regra.
+
+## Caçada ao Megalodon — Sparrow, capítulo 6
+
+Sem o colar limitador, as marcas deslocam-se para as áreas que precisam de reforço. Protegem palmas e dedos ao segurar a mandíbula do Megalodon, concentram-se nas pernas para o salto e aterrissagem e depois reforçam braço e punho para o golpe final. Brick permanece consciente, com personalidade e controle; não é transformação de fúria. O brilho alaranjado do punho não foi identificado como fogo.
+
+O episódio amplia as demonstrações de aplicação das marcas, sem estabelecer resistência total do corpo, limite máximo, custo, origem ou duração de uso. Brick recoloca o colar e retorna à forma habitual antes de reencontrar os amigos.
+
+Fonte: [[Temporada 2/Capítulo 6 - Outra Perspectiva]]

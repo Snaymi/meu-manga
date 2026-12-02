@@ -8,7 +8,7 @@ fontes:
   - "[[99 - Fontes Originais/Quem é Snaymi.txt]]"
   - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
 tags: [snaymi, meu-manga]
-revisado_em: 2026-12-01
+revisado_em: 2026-12-02
 ---
 
 # Linha do Tempo
@@ -58,3 +58,7 @@ Elizabeth conclui a restauração cardíaca e Snaymi desperta. Ele relata ter ou
 ## 2ª temporada, capítulo 5 — encerramento
 
 Após conversar à noite com uma manifestação infantil de Érebo que só ele percebia, Snaymi dorme com Fernanda; o vínculo continua sem oficialização. No treino com Meliodas, a ameaça hipotética contra Fernanda e Miku leva Snaymi a imaginar a morte delas e desperta involuntariamente o Assassin Mode. Nessa ocorrência, o modo aciona involuntariamente o BIOCOLOR, que melhora sua tolerância à pressão dimensional sem removê-la. Snaymi ataca Meliodas com intenção letal; Fernanda e Miku percebem suas intenções pela ressonância enquanto o BIOCOLOR está ativo. O desequilíbrio da energia, possível influência de Érebo e intensificação da pressão por Merlin culminam no colapso e no encerramento involuntário do modo. Não há confirmação de possessão completa nem vencedor definitivo. Snaymi lembra parcialmente do combate. Meliodas assume o erro e pede desculpas; os dois se reconciliam e terminam rindo juntos. Snaymi continua exausto e com dor, em repouso com as proteções restauradas. Zenkai permanece em investigação. [[Temporada 2/Capítulo 5 - Explorando opções]] · [[05 - Continuidade e Segredos/Snaymi - Estado Atual]]
+
+## 2ª temporada, capítulo 6 — Outra Perspectiva
+
+No Espelho de Cinzas, descansa do treino anterior, incentiva Fernanda e a observa manifestar suas chamas naturais. Apesar do cansaço, levanta-se e atravessa a coluna alaranjada em forma base, sem BIOCOLOR nem Assassin Mode. Não sofre ferimentos; a experiência ajuda Fernanda a se tranquilizar e desativar o fogo. O capítulo não indica que Snaymi tenha recebido notícias de Sparrow ou saiba da encomenda dos Seguidores de Érebo. [[Temporada 2/Capítulo 6 - Outra Perspectiva]]

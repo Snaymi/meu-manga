@@ -7,7 +7,7 @@ fontes:
   - "E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt"
   - "[[Lufa/99 - Fontes Originais/Ficha Canônica Consolidada - Lufa.txt]]"
 tags: [lufa, continuidade]
-revisado_em: 2026-11-27
+revisado_em: 2026-12-02
 ---
 
 # Estado atual — Lufa
@@ -61,3 +61,11 @@ Fonte: [[Temporada 2/Capítulo 3 - Adaptação]].
 
 - Chegou com Brick à Pousada Incandescente e ajudou a presentear cinco companheiros (Snaymi, Fernanda, Miku, Zack e Riley) com anéis de inventário. Demonstrou carinho na despedida de Snaymi e ficou em Vaizel com Brick e os demais; missões futuras ainda não escolhidas.
 
+## 2ª temporada, capítulo 6 — Sparrow
+
+Fonte: [[Temporada 2/Capítulo 6 - Outra Perspectiva]].
+
+- Demonstrou Self-Scanning com raio de 2 km, detectando 3 monstros, 55 animais e 2 pessoas. Manteve o casal afastado das trajetórias. Abateu 81 criaturas ao todo: 78 animais comuns e 3 monstros. Deixou a aranha gigante e levou 80 criaturas para Sparrow.
+- A caça pesou 1.000,200 kg; venceu Brick por 88 g e manteve a invencibilidade na competição amistosa. A pesagem é do peso bruto dos animais.
+- Incentivou o banquete, acolheu carinhosamente o menino e protegeu Snaymi ao negar conhecer Érebo quando Vorran perguntou. Não sabe o nome ou a motivação do caçador.
+- Continua em Sparrow com Brick, Riley e Zack para acompanhar a recuperação das lavouras. As memórias de Snaymi estão normais; o arco futuro de perda de memória não começou.

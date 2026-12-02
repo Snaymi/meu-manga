@@ -7,7 +7,7 @@ fontes:
   - "[[99 - Fontes Originais/Ficha Canônica Consolidada - Zack.txt]]"
   - "[[99 - Fontes Originais/Quem é Zack - Ficha Preliminar.txt]]"
 tags: [zack, meu-manga]
-revisado_em: 2026-11-16
+revisado_em: 2026-12-02
 ---
 
 # Zack — Segredos e conhecimento
@@ -29,3 +29,9 @@ A ficha documenta fatos para o autor. Não conclua que outros personagens ouvira
 
 ## Texto de referência versus cânone
 As imagens contêm frases e quadros descritivos. Eles são arte de referência; não acrescentam, por si mesmos, regras sobre armadura, escudo, estilo ou personalidade. Uma legenda de imagem atribui madeira ao escudo, mas a ficha textual não confirma o material.
+
+## Desconhecido em Sparrow — capítulo 6
+
+Zack sabe que um homem perguntou ao grupo se conhecia Érebo. Ele não sabe seu nome, que é Kael Vorran, que foi contratado pelos Seguidores de Érebo ou que procura o receptáculo. Zack e os companheiros não confirmaram sua ligação com Snaymi. Não foi narrado aviso a Snaymi, nem contato com o grupo no Espelho de Cinzas.
+
+Fonte: [[Temporada 2/Capítulo 6 - Outra Perspectiva]]

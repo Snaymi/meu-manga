@@ -7,7 +7,7 @@ fontes:
   - "[[99 - Fontes Originais/Quem é miku.txt]]"
   - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
 tags: [miku, meu-manga]
-revisado_em: 2026-12-01
+revisado_em: 2026-12-02
 ---
 
 # Diário de Evolução
@@ -73,3 +73,7 @@ Fonte: páginas 001–026 da rota H:/meu-manga/2° temporada/Capitulo 5 - Explor
 ## 2026-12-01 — capítulo 5 concluído
 
 Fonte: resumo canônico de continuidade e páginas 001–090; [[Temporada 2/Capítulo 5 - Explorando opções]]. Durante o BIOCOLOR de Snaymi, Miku recebeu fortalecimento e percebeu suas intenções pela ressonância. Sentiu o desequilíbrio, tentou detê-lo com Fernanda e não foi atacada. Suas manifestações cessaram quando o BIOCOLOR terminou após Merlin intensificar a pressão sobre Snaymi; Merlin restaurou sua proteção e Miku retomou o treino. A origem de Miku permanece secreta. Nenhuma capacidade de ativação própria do BIOCOLOR foi acrescentada. Atualização solicitada pelo autor.
+
+## 2026-12-02 — capítulo 6 concluído
+
+Fonte: resumo canônico e rota ilustrada, páginas 001–090; [[Temporada 2/Capítulo 6 - Outra Perspectiva]]. Miku assistiu às chamas naturais de Fernanda, quis entrar na coluna, mas Merlin a impediu. Não testou a propriedade do fogo e não adquiriu nova forma ou habilidade. A origem de Miku continua secreta. Atualização pedida explicitamente pelo autor.

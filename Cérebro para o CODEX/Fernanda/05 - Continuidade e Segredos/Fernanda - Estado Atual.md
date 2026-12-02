@@ -9,7 +9,7 @@ fontes:
   - "E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt"
   - "[[99 - Fontes Originais/Fernanda - Ficha Canônica Consolidada.txt]]"
 tags: [fernanda, meu-manga]
-revisado_em: 2026-12-01
+revisado_em: 2026-12-02
 ---
 
 # Estado Atual de Fernanda
@@ -95,3 +95,11 @@ Fonte: [[Temporada 2/Capítulo 3 - Adaptação]].
 
 - Participou com Snaymi e Miku do teste de BIOCOLOR. Suas cicatrizes emitiram chamas azul-claras refrescantes e não danosas; sentiu leveza e maior facilidade de movimento e quase inclinou uma árvore com pressão suave. Não demonstrou controle voluntário das chamas. Amparou Snaymi quando a energia dourada começou a falhar e foi convidada por Merlin para acompanhar a investigação dimensional por causa das cicatrizes. Atravessou o portal com Snaymi, Miku, Merlin e Meliodas; destino desconhecido. A conversa do capítulo 2 esclareceu o mal-entendido. O vínculo permanece sem oficialização.
 
+## 2ª temporada, capítulo 6 — Espelho de Cinzas
+
+Fonte: [[Temporada 2/Capítulo 6 - Outra Perspectiva]].
+
+- Com Merlin, estuda princípios da magia de comunicação, mas ainda não executa a técnica.
+- Ao tentar manifestar suas chamas naturais sem a espada, libera mana própria em uma coluna alaranjada contínua de quase 5 km. O início é emocional e a intensidade não fica sob controle consciente.
+- Consegue desativar o fogo ao se tranquilizar, com orientação de Merlin. Snaymi atravessa as chamas em forma base, sem BIOCOLOR nem Assassin Mode, e não se fere; isso não prova imunidade geral ao fogo. A propriedade aparenta reconhecer amigos. Chamas naturais são diferentes do brilho azul-claro das cicatrizes.
+- Termina consciente e feliz no Espelho de Cinzas. Não foram medidos mana gasto, duração máxima ou temperatura. O vínculo com Snaymi continua sem namoro oficial.

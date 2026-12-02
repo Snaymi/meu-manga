@@ -6,7 +6,7 @@ status_canon: CANÔNICO; PENDENTE
 fontes:
   - "[[99 - Fontes Originais/Quem é Riley.txt]]"
 tags: [riley, meu-manga]
-revisado_em: 2026-11-27
+revisado_em: 2026-12-02
 ---
 
 # Riley e Zack
@@ -47,3 +47,6 @@ Riley informa que combinou um almoço com Zack em Vaizel. Ela fica vermelha com 
 
 Riley e Zack almoçaram juntos em Vaizel, conversaram por bastante tempo e ambos demonstraram gostar da companhia. Riley ficou tímida e corada diante de elogios; Zack a encorajou a continuar explicando magia, sem perceber seu rubor. A cena acrescenta proximidade e conforto, mas não contém confissão nem oficialização. Riley permanece em Vaizel enquanto Zack também fica com os companheiros. [[Temporada 2/Capítulo 3 - Adaptação]]
 
+## Atualização — capítulo 6
+
+Riley pede a Zack um objeto importante para testar a magia de comunicação, e ele entrega a marreta que Snaymi lhe deu. Riley transfere ao cristal do cajado um vestígio energético ligado à essência de Zack, permitindo que conversem à distância dentro da mesma dimensão. Mais tarde, enquanto ela sela a fissura, Zack se coloca à sua frente para protegê-la; Riley diz que sabia que podia continuar porque ele estava ali. A confiança, o cuidado e a admiração entre os dois se aprofundam. Não há confissão nem namoro oficial. [[Temporada 2/Capítulo 6 - Outra Perspectiva]]

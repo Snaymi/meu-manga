@@ -7,7 +7,7 @@ fontes:
   - "[[99 - Fontes Originais/Quem é Snaymi.txt]]"
   - "[[Lufa/99 - Fontes Originais/Ficha Canônica Consolidada - Lufa.txt]]"
 tags: [snaymi, lufa, relacionamento]
-revisado_em: 2026-11-10
+revisado_em: 2026-12-02
 ---
 
 # Snaymi e Lufa
@@ -33,3 +33,7 @@ Preservar tanto o amor atual quanto a ausência de compromisso formal. Não redu
 
 ## Referências
 [[Lufa/04 - Relacionamentos/Lufa - Snaymi]] · [[Lufa/02 - História/Lufa - Declaração a Snaymi]] · [[01 - Identidade/Snaymi - Ficha Mestre]] · [[02 - História/Snaymi - Linha do Tempo]]
+
+## Atualização — capítulo 6
+
+Lufa permanece preocupada com a segurança de Snaymi durante a jornada em Sparrow, recorda sua personalidade e protege sua identidade quando Vorran pergunta por Érebo. Snaymi não aparece na missão nem recebe notícia do caçador neste capítulo. A relação permanece como já estabelecida, sem mudança romântica narrada ou perda de memória de Lufa. [[Temporada 2/Capítulo 6 - Outra Perspectiva]]

@@ -6,7 +6,7 @@ status_canon: CANÔNICO; PENDENTE
 fontes:
   - "[[99 - Fontes Originais/Quem é Snaymi.txt]]"
 tags: [snaymi, meu-manga]
-revisado_em: 2026-11-08
+revisado_em: 2026-12-02
 ---
 
 # Cérebro narrativo — Snaymi
@@ -27,3 +27,7 @@ Snaymi tem 19 anos, é protagonista e aventureiro. Alegre, espontâneo e proteto
 
 ## Categorias
 **CANÔNICO:** explicitado na fonte narrativa. **VISUALMENTE CONFIRMADO:** observável nas imagens, sem prova de permanência. **SEGREDO DO AUTOR:** verdade ainda desconhecida pelos personagens. **PENDENTE:** ambiguidade ou ausência. **PROPOSTA CRIATIVA:** sugestão não aprovada, nunca fato.
+
+## Continuidade mais recente — capítulo 6
+
+No Espelho de Cinzas, Snaymi apoiou Fernanda e atravessou ileso suas chamas naturais em forma base, sem BIOCOLOR ou Assassin Mode. Não sabe da missão em Sparrow. Consulte [[Temporada 2/Capítulo 6 - Outra Perspectiva]].

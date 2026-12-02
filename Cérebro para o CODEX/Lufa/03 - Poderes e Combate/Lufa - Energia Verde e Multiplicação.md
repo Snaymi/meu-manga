@@ -14,3 +14,9 @@ Ela pode controlar trajetórias para diferentes posições e regiões de ataque.
 
 ## Continuidade
 Não exceder trinta projéteis nessa técnica no estágio atual. A possibilidade de evolução futura não autoriza ultrapassar o limite agora.
+
+## Demonstração de caça — Sparrow, capítulo 6
+
+Durante a caçada, Lufa controla trajetórias e usa a multiplicação já estabelecida em até 30 flechas por disparo. A sequência mostrada abate três monstros e animais detectados, sem atingir um casal em piquenique. O total final de caça foi 81 criaturas; não presumir que todas foram abatidas nos quatro disparos iniciais. A aranha gigante foi deixada por não ser comestível.
+
+Fonte: [[Temporada 2/Capítulo 6 - Outra Perspectiva]]

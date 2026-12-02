@@ -7,7 +7,7 @@ fontes:
   - "[[99 - Fontes Originais/Ficha Canônica Consolidada - Zack.txt]]"
   - "[[99 - Fontes Originais/Quem é Zack - Ficha Preliminar.txt]]"
 tags: [zack, meu-manga]
-revisado_em: 2026-11-09
+revisado_em: 2026-12-02
 ---
 
 # Cérebro narrativo — Zack
@@ -36,3 +36,7 @@ Zack tem 17 anos, é humano, aventureiro e guerreiro TANK, natural de um pequeno
 
 ## Categorias de informação
 **CANÔNICO:** afirmado na ficha textual consolidada. **VISUALMENTE CONFIRMADO:** observável nas artes, sem provar permanência ou mecânica. **SEGREDO DO AUTOR:** informação deliberadamente não revelada. **PENDENTE:** lacuna ou limite sem definição. **TEXTO NA ARTE:** frase gráfica, não confirmação narrativa. **PROPOSTA CRIATIVA:** sugestão ainda não aprovada.
+
+## Continuidade mais recente — capítulo 6
+
+Em Sparrow, Zack ajudou Riley a investigar a contaminação, protegeu-a no subterrâneo e participou do primeiro teste da magia de comunicação. Consulte [[Temporada 2/Capítulo 6 - Outra Perspectiva]].

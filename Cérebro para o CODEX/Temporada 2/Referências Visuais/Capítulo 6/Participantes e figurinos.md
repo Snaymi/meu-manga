@@ -8,7 +8,7 @@ fontes:
   - "H:/meu-manga/Personagens da temporada/mais utilizados/6°/LUFA.png"
   - "H:/meu-manga/Personagens da temporada/mais utilizados/6°/Riley com capuz.png"
 tags: [temporada-2, capitulo-6, figurinos, referencias-visuais]
-revisado_em: 2026-12-01
+revisado_em: 2026-12-02
 ---
 
 # Capítulo 6 — participantes e figurinos
@@ -43,4 +43,4 @@ Manto verde-escuro com capuz sobre roupa branca e verde, cintos e botas de couro
 
 Usar a aparência e os figurinos acima como referência aprovada para o capítulo 6. Frases de efeito, atributos promocionais, tabelas de habilidades e rótulos nos cards não criam acontecimentos, poderes, limites ou regras novos por si sós. Consultar as notas de cada personagem para o cânone narrativo.
 
-[[Temporada 2/Capítulo 6 - Preparação]] · [[Zack/06 - Referências Visuais/Zack - Guia Visual]] · [[Brick/06 - Referências Visuais/Brick - Guia Visual]] · [[Lufa/06 - Referências Visuais/Lufa - Guia Visual]] · [[Riley/06 - Referências Visuais/Riley - Guia Visual]]
+[[Temporada 2/Capítulo 6 - Outra Perspectiva]] · [[Temporada 2/Capítulo 6 - Preparação]] · [[Zack/06 - Referências Visuais/Zack - Guia Visual]] · [[Brick/06 - Referências Visuais/Brick - Guia Visual]] · [[Lufa/06 - Referências Visuais/Lufa - Guia Visual]] · [[Riley/06 - Referências Visuais/Riley - Guia Visual]]

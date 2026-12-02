@@ -22,3 +22,7 @@ Com Snaymi já de volta ao grupo desde o capítulo 34, Brick acompanhou a traves
 ## Capítulo 36 — vitória de Snaymi e classificação
 
 Torcendo por Snaymi durante o duelo com Baruka, comemorou a vitória e despediu-se dele junto ao cristal. Foi o primeiro dos nove integrantes do grupo a tocar o cristal e foi aprovado.
+
+## 2ª temporada, capítulo 6 — Outra Perspectiva
+
+Viaja com Lufa, Riley e Zack até Sparrow. Para contribuir com o banquete, arremessa o bastão ao mar ainda usando o colar limitador, depois o remove e manifesta tatuagens móveis que reforçam defesa, saltos e ataques. Comanda remotamente a expansão do bastão no fundo do oceano, derrota um Megalodon de 25 m e retorna com o monstro armazenado. A massa medida por Riley é 1.000,112 kg; Lufa vence por 88 g. Brick e os companheiros ajudam a vila e ficam para acompanhar a recuperação agrícola. [[Temporada 2/Capítulo 6 - Outra Perspectiva]]

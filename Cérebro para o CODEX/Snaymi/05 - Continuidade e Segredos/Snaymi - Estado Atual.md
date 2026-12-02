@@ -9,7 +9,7 @@ fontes:
   - "E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt"
   - "[[99 - Fontes Originais/Quem é Snaymi.txt]]"
 tags: [snaymi, meu-manga]
-revisado_em: 2026-12-01
+revisado_em: 2026-12-02
 ---
 
 # Estado Atual de Snaymi
@@ -107,3 +107,11 @@ Fonte: [[Temporada 2/Capítulo 3 - Adaptação]].
 
 - Ao despertar na manhã seguinte, declarou-se recuperado (“novinho em folha”), mas isso não confirma restauração integral da reserva dourada. Atravessou um portal de Merlin com Fernanda, Miku e Meliodas para dimensão não identificada, a fim de investigar selo, controle e BIOCOLOR. Em teste no bosque, o BIOCOLOR manteve consciência enquanto a energia dourada limitada e a azul de Érebo permaneciam equilibradas; por volta de um minuto, o dourado começou a falhar, o azul escureceu, surgiram dor intensa e fraqueza. Desativou conscientemente antes de perder o controle. Força e afastamento automático da água foram demonstrados; alcance e limites seguem desconhecidos.
 
+## 2ª temporada, capítulo 6 — Espelho de Cinzas
+
+Fonte: [[Temporada 2/Capítulo 6 - Outra Perspectiva]].
+
+- Descansa do treino anterior e incentiva Fernanda a encontrar as próprias chamas naturais.
+- Atravessa a coluna de fogo alaranjado de Fernanda em forma base, sem BIOCOLOR nem Assassin Mode. Sente calor, mas não sofre queimaduras nem ferimentos. Isso não estabelece imunidade geral ao fogo ou controle sobre as chamas dela.
+- Ajuda Fernanda a se tranquilizar; sua presença sorridente está associada à desativação do fogo. O capítulo não mostra contato com Sparrow ou conhecimento de Kael Vorran.
+- Termina em forma base, sem ferimentos causados pelo fogo. A relação com Fernanda segue amorosa, recíproca e não oficializada.

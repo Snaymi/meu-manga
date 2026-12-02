@@ -6,7 +6,7 @@ status_canon: CANÔNICO; PENDENTE
 fontes:
   - "[[99 - Fontes Originais/Fernanda - Ficha Canônica Consolidada.txt]]"
 tags: [fernanda, meu-manga]
-revisado_em: 2026-12-01
+revisado_em: 2026-12-02
 ---
 
 # Fernanda e Snaymi
@@ -52,3 +52,7 @@ Fonte de continuidade [[Temporada 2/Capítulo 4 - Dimensão Paralela]]
 ## Atualização — capítulo 5 concluído
 
 Fernanda escolhe ficar com Snaymi durante a noite no acampamento; os dois dormem juntos, vestidos, sem beijo, confissão nova ou oficialização. Pela manhã, a intimidade é percebida por Miku e vira brincadeira do grupo, deixando Fernanda constrangida e Snaymi tranquilo. Durante a crise do BIOCOLOR, Fernanda tenta proteger Snaymi e é protegida por ele quando o estado termina. Depois do colapso, ele confirma que ela está segura e a abraça. Fernanda demonstra carinho com mais naturalidade e se emociona ao vê-lo rir com Meliodas. O amor segue correspondido e sem namoro oficial. [[Temporada 2/Capítulo 5 - Explorando opções]]
+
+## Atualização — capítulo 6
+
+Durante o treino, Snaymi incentiva Fernanda a encontrar as próprias chamas. Quando a coluna de fogo natural permanece ativa, ele atravessa as chamas em forma base, sem BIOCOLOR ou Assassin Mode e sem sofrer ferimentos. Fernanda se tranquiliza ao vê-lo seguro e consegue desativar o fogo com a orientação de Merlin. A experiência aprofunda confiança e carinho, mas não traz beijo, declaração formal ou oficialização do relacionamento. [[Temporada 2/Capítulo 6 - Outra Perspectiva]]

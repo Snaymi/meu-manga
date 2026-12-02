@@ -7,7 +7,7 @@ fontes:
   - "[[99 - Fontes Originais/Quem é Riley.txt]]"
   - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
 tags: [riley, meu-manga]
-revisado_em: 2026-11-29
+revisado_em: 2026-12-02
 ---
 
 # Diário de Evolução
@@ -62,3 +62,9 @@ Fonte: páginas ilustradas 001–093; [[Temporada 2/Capítulo 2 - O novo desconh
 
 Fonte: páginas 001–026 da rota E:/GitHub/Personal/meu-manga/2° temporada/Capitulo 5 - Explorando opções/; [[Temporada 2/Capítulo 5 - Explorando opções]]. Snaymi recorda que Riley lhe disse, durante a recuperação após Albion, que seus músculos continuavam se desenvolvendo enquanto ele repousava. Merlin usa a lembrança na investigação do Zenkai. Riley não aparece nas páginas disponíveis e nenhuma habilidade nova dela é mostrada. **Autorização:** pedido explícito do autor para atualizar o Cérebro com os acontecimentos do capítulo 5 em andamento.
 
+## 2026-12-02 — Capítulo 6 concluído
+
+- **Fonte:** resumo canônico e rota ilustrada, páginas 001–090; [[Temporada 2/Capítulo 6 - Outra Perspectiva]].
+- **Registro:** Riley analisou a corrupção das raízes, manipulou mana ambiente para concluir CLOSE GATE e selou a fissura de Sparrow. Capturou amostras isoladas sem tocá-las diretamente. Realizou o primeiro teste de comunicação bidirecional com Zack, na mesma dimensão. Sua visão élfica provocou náusea diante da aura do desconhecido, sem revelar identidade ou motivos.
+- **Estado/limites:** os campos ainda precisam de acompanhamento; não houve chamada interdimensional. O quarteto não conhece Vorran nem o nome Demogorgon. Os sentimentos por Zack continuam sem confissão ou namoro oficial.
+- **Autorização:** pedido explícito do autor para concluir a atualização do capítulo 6.

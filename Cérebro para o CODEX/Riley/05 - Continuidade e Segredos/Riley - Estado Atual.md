@@ -8,7 +8,7 @@ fontes:
   - "[[99 - Fontes Originais/Quem é Riley.txt]]"
   - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
 tags: [riley, meu-manga]
-revisado_em: 2026-11-29
+revisado_em: 2026-12-02
 ---
 
 # Estado Atual de Riley
@@ -76,3 +76,11 @@ Fonte: [[Temporada 2/Capítulo 3 - Adaptação]].
 
 Riley não aparece nas páginas disponíveis. Snaymi conta a Merlin que, depois da recuperação após Albion, Riley comentou que os músculos dele continuavam se desenvolvendo durante o repouso. A fala dá contexto à investigação do Zenkai, mas não define mecanismo ou limites. [[Temporada 2/Capítulo 5 - Explorando opções]]
 
+## 2ª temporada, capítulo 6 — Sparrow
+
+Fonte: [[Temporada 2/Capítulo 6 - Outra Perspectiva]].
+
+- Viajou com Brick, Lufa e Zack até Sparrow e investigou a mana anormal que danificava as plantações. Guardou a raiz e, depois, o braço separado da criatura em recipientes isolados. A fissura subterrânea foi selada por ela com CLOSE GATE, usando mana do ambiente. A corrupção desapareceu da amostra observada, mas a recuperação de todos os campos ainda não foi confirmada.
+- Conseguiu comunicação bidirecional de curta distância com Zack na mesma dimensão, usando um vestígio energético vinculado à marreta dele, armazenado no cristal do próprio cajado. Encerrou a transmissão voluntariamente. Ainda não houve comunicação entre dimensões.
+- A aura de um desconhecido causou-lhe náusea e repulsa. Ela e os amigos ainda não sabem que ele é Kael Vorran ou seu objetivo; Riley não foi identificada como elfa. Mantém o capuz e sua identidade protegida.
+- Permanece com o grupo em Sparrow para acompanhar a situação. Nome da criatura, destino do outro lado da fissura e solução agrícola seguem pendentes.

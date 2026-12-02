@@ -7,7 +7,7 @@ fontes:
   - "E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt"
   - "[[Brick/99 - Fontes Originais/Ficha Canônica Consolidada - Brick.txt]]"
 tags: [brick, continuidade]
-revisado_em: 2026-11-27
+revisado_em: 2026-12-02
 ---
 
 # Estado atual — Brick
@@ -58,3 +58,11 @@ Fonte: [[Temporada 2/Capítulo 3 - Adaptação]].
 
 - Chegou com Lufa à Pousada Incandescente e presenteou Snaymi, Fernanda, Miku, Zack e Riley com anéis de inventário obtidos como recompensa de missão. Ficou em Vaizel e pretende treinar/procurar missões com os companheiros; o plano anterior de ir à guilda com Snaymi não ocorre antes da partida dimensional.
 
+## 2ª temporada, capítulo 6 — Sparrow
+
+Fonte: [[Temporada 2/Capítulo 6 - Outra Perspectiva]].
+
+- Viaja com Riley, Lufa e Zack até Sparrow. Retira o colar durante a caçada para lutar com o Megalodon; as marcas mágicas se movem para proteger partes do corpo e fortalecer o salto, a aterrissagem e os golpes. Recoloca o colar antes de reaparecer na vila. Não há perda de controle.
+- Ainda com o limitador, arremessa o bastão a cerca de 8 km da praia. Depois comanda à distância sua expansão no fundo do mar. O limite de tamanho e o mecanismo do redemoinho não foram definidos.
+- Leva um Megalodon de cerca de 25 m e 1.000,112 kg ao banquete. Lufa vence a competição por 88 g. A rivalidade entre os dois é amistosa.
+- Participa do banquete para toda Sparrow. Permanece com o grupo na vila, onde a recuperação dos campos será acompanhada.

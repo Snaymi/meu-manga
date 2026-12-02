@@ -6,7 +6,7 @@ status_canon: CANÔNICO; PENDENTE; SEGREDO DO AUTOR
 fontes:
   - "[[Lufa/99 - Fontes Originais/Ficha Canônica Consolidada - Lufa.txt]]"
 tags: [lufa, meu-manga]
-revisado_em: 2026-11-10
+revisado_em: 2026-12-02
 ---
 
 # Cérebro narrativo — Lufa
@@ -34,3 +34,7 @@ Sua precisão natural não depende de mana. Pode multiplicar flechas até trinta
 - Teleporte custa muita energia; quantidade de ativações e duração das marcações não estão definidas.
 - O disparo supersônico não é instantâneo.
 - No presente ela mantém todas as memórias. A perda futura de lembranças relacionadas exclusivamente a Snaymi é segredo e não aconteceu ainda.
+
+## Continuidade mais recente — capítulo 6
+
+Em Sparrow, Lufa demonstrou Self-Scanning com raio de 2 km, levou 80 criaturas ao banquete e venceu Brick por 88 g. Consulte [[Temporada 2/Capítulo 6 - Outra Perspectiva]] e [[Lufa/03 - Poderes e Combate/Lufa - Self-Scanning]].

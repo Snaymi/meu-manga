@@ -8,3 +8,7 @@ A relação de Brick e Lufa é de amizade; não há envolvimento romântico esta
 
 ## Referências
 [[Brick/01 - Identidade/Brick - Origem, Infância e Mestre]] · [[Brick/02 - História/Brick - Invasão da Aldeia e Luto]]
+
+## Competição de caça — Sparrow
+
+No capítulo 6, Brick e Lufa caçam para alimentar toda a vila. Lufa vence por 88 g, com 1.000,200 kg contra os 1.000,112 kg do Megalodon levado por Brick. A provocação e o drama de Brick são amistosos; os amigos riem e se cumprimentam sem ressentimento. O vínculo continua sendo amizade de infância, sem romance. [[Temporada 2/Capítulo 6 - Outra Perspectiva]]

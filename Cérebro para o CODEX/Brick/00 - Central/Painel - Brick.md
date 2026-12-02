@@ -6,7 +6,7 @@ status_canon: CANÔNICO; PENDENTE; SEGREDO DO AUTOR
 fontes:
   - "[[Brick/99 - Fontes Originais/Ficha Canônica Consolidada - Brick.txt]]"
 tags: [brick, meu-manga]
-revisado_em: 2026-11-10
+revisado_em: 2026-12-02
 ---
 
 # Cérebro narrativo — Brick
@@ -33,3 +33,7 @@ Brick e Snaymi são melhores amigos e irmãos de coração. Lufa também é amig
 - Loar não morreu na arena. A runa recebida pode invocá-lo como subordinado, mas isso permanece segredo do autor.
 - Brick terá um desenvolvimento amoroso futuro; a identidade escolhida pelo autor continua secreta.
 - A ficha não dá nome, idade ou passado ao mestre.
+
+## Continuidade mais recente — capítulo 6
+
+Em Sparrow, Brick demonstrou força e controle remoto do bastão numa caçada no oceano e levou um Megalodon de 1.000,112 kg ao banquete. Consulte [[Temporada 2/Capítulo 6 - Outra Perspectiva]].

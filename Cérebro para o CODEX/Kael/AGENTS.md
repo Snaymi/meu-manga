@@ -19,3 +19,6 @@ Kael e Snaymi são rivais e amigos; as provocações não significam ódio. Kael
 Rascunho não altera cânone. Registre novas decisões confirmadas e suas fontes em [[Kael/05 - Continuidade e Segredos/Kael - Diário de Evolução]].
 
 
+
+## Nome compartilhado — personagens distintos
+Kael Vorran é outro personagem: um vilão caçador de recompensas. Não é o Kael, rival de Snaymi e usuário de eletricidade dourada; não misture as fichas ou atribua a este Kael os atos de Vorran. Consulte [[Kael Vorran/00 - Central/Painel - Kael Vorran]] para o antagonista.

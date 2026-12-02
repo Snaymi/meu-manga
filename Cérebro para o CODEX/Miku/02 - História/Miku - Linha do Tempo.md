@@ -8,7 +8,7 @@ fontes:
   - "[[99 - Fontes Originais/Quem é miku.txt]]"
   - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
 tags: [miku, meu-manga]
-revisado_em: 2026-12-01
+revisado_em: 2026-12-02
 ---
 
 # Linha do Tempo
@@ -57,3 +57,7 @@ Permanece com o grupo no acampamento temporário do Espelho de Cinzas. Faz uma r
 ## 2ª temporada, capítulo 5 — encerramento
 
 No acampamento do Espelho de Cinzas, participa do treino com Merlin. Durante a ativação do BIOCOLOR de Snaymi, recebe fortalecimento, consegue mover-se sob a pressão dimensional e percebe as intenções dele por ressonância. A energia em desequilíbrio provoca uma sensação desagradável; Miku e Fernanda tentam pará-lo, mas Snaymi não as reconhece e também não as ataca. Quando Merlin intensifica a pressão apenas sobre ele, o BIOCOLOR e as manifestações de Miku cessam. Merlin restaura a proteção de Miku e ela retoma o treino. Ouve a admissão e o pedido de desculpas de Meliodas. Sua origem continua secreta e nenhuma capacidade de ativação própria do BIOCOLOR é adquirida. [[Temporada 2/Capítulo 5 - Explorando opções]]
+
+## 2ª temporada, capítulo 6 — Outra Perspectiva
+
+No Espelho de Cinzas, acompanha a manifestação de fogo natural de Fernanda junto de Snaymi, Meliodas e Merlin. Quer entrar na coluna, mas Merlin a impede; não testa se o fogo a reconheceria como amiga. Vibra com a conquista e incentiva Fernanda após a desativação. Não manifesta nova habilidade ou forma. Sua origem permanece secreta e ela não recebe notícia da missão de Sparrow. [[Temporada 2/Capítulo 6 - Outra Perspectiva]]

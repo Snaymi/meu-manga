@@ -8,7 +8,7 @@ fontes:
   - "[[99 - Fontes Originais/Ficha Canônica Consolidada - Zack.txt]]"
   - "[[99 - Fontes Originais/Quem é Zack - Ficha Preliminar.txt]]"
 tags: [zack, meu-manga]
-revisado_em: 2026-11-25
+revisado_em: 2026-12-02
 ---
 
 # Zack — Linha do tempo conhecida
@@ -45,3 +45,7 @@ Torcendo por Snaymi durante o combate com Baruka, recebeu dele o martelo como re
 ## 2ª temporada, capítulo 2
 
 Zack conta a Chuck sobre o labirinto; os companheiros brincam que ele narrará cada detalhe. Riley informa que combinaram um almoço em Vaizel, mas diz que é apenas um almoço; o capítulo não mostra o encontro nem uma definição romântica. [[Temporada 2/Capítulo 2 - O novo desconhecido]]
+
+## 2ª temporada, capítulo 6 — Outra Perspectiva
+
+Viaja a Sparrow com Riley, Brick e Lufa. Ajuda Riley a examinar uma amostra contaminada e contribui com hipóteses para localizar a origem da corrupção. Entrega a marreta presenteada por Snaymi para servir de objeto de referência à magia de comunicação; Riley transfere um vestígio energético associado a Zack para o cristal de seu cajado e os dois conversam à distância, na mesma dimensão. No subterrâneo, posiciona-se para proteger Riley enquanto ela fecha a fissura. Junto aos amigos, disfarça a ligação do grupo com Snaymi durante as perguntas de um desconhecido. Permanece em Sparrow para observar as plantações. [[Temporada 2/Capítulo 6 - Outra Perspectiva]]

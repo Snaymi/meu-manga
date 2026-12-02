@@ -17,3 +17,9 @@ Atacar, defender, ampliar alcance, empurrar, imobilizar e alterar a distância d
 
 ## Pendências
 Não estão definidos a origem, o criador, eventual ligação com o mestre, consumo de mana, resistência máxima ou limite final de tamanho. Não inventar essas respostas.
+
+## Demonstração no oceano — capítulo 6
+
+Brick arremessa o bastão a cerca de 8 km da praia enquanto ainda usa o colar limitador. Depois, já sem o colar, ordena que o bastão submerso se expanda à distância e sem segurá-lo. O crescimento expõe parte do leito oceânico e provoca um grande redemoinho. O roteiro não explica o mecanismo do redemoinho nem estabelece o tamanho máximo do bastão. Não atribuir hidrocinese a Brick.
+
+Fonte: [[Temporada 2/Capítulo 6 - Outra Perspectiva]]

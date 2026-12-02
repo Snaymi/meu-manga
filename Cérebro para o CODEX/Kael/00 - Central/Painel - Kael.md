@@ -6,7 +6,7 @@ status_canon: CANÔNICO
 fontes:
   - '[[Kael/99 - Fontes Originais/Ficha Canônica Consolidada - Kael.txt]]'
 tags: [kael, meu-manga]
-revisado_em: 2026-11-10
+revisado_em: 2026-12-02
 ---
 
 # Cérebro narrativo — Kael
@@ -36,3 +36,6 @@ Kael quer se tornar o mais forte e superar Snaymi. Os dois começaram como rivai
 
 
 
+
+## Nome compartilhado — personagens distintos
+**Kael Vorran é outro personagem**, um vilão mercenário e caçador de raridades. Não é o rival de Snaymi que usa eletricidade dourada. Não há parentesco, relação ou aliança estabelecida. Consulte [[Kael Vorran/00 - Central/Painel - Kael Vorran]].

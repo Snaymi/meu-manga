@@ -6,7 +6,7 @@ status_canon: CANÔNICO; PENDENTE
 fontes:
   - "[[99 - Fontes Originais/Quem é Riley.txt]]"
 tags: [riley, meu-manga]
-revisado_em: 2026-11-16
+revisado_em: 2026-12-02
 ---
 
 # Segredos e Conhecimento
@@ -43,3 +43,6 @@ A função do anel recebido como recompensa após Foxlox permanece desconhecida 
 ## Cérebro narrativo de Érebo
 Para a referência consolidada da entidade, consulte [[Érebo/00 - Central/Painel - Érebo]].
 
+## Conhecimento após o capítulo 6
+
+Riley sabe que um homem desconhecido perguntou ao grupo sobre Érebo e que sua aura lhe causou repulsa física. Não sabe que ele se chama Kael Vorran, que caça elfos ou que foi contratado pelos Seguidores de Érebo. Sua visão de aura não revelou pensamentos nem objetivos específicos. Ela não reconhece o nome Demogorgon para a criatura que perdeu o braço na fissura. O núcleo de Sparrow não teve contato com o grupo do Espelho de Cinzas. [[Temporada 2/Capítulo 6 - Outra Perspectiva]]

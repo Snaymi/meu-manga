@@ -6,7 +6,7 @@ status_canon: CANÔNICO; PENDENTE
 fontes:
   - "[[99 - Fontes Originais/Quem é Riley.txt]]"
 tags: [riley, meu-manga]
-revisado_em: 2026-11-09
+revisado_em: 2026-12-02
 ---
 
 # Riley e Lufa
@@ -36,3 +36,7 @@ História individual não detalhada.
 
 ## Referências relacionadas
 [[01 - Identidade/Riley - Ficha Mestre]] · [[02 - História/Riley - Linha do Tempo]] · [[02 - História/Riley - Acontecimentos Marcantes]] · [[05 - Continuidade e Segredos/Riley - Segredos e Conhecimento]] · [[99 - Fontes Originais/Quem é Riley.txt]]
+
+## Atualização — capítulo 6
+
+Em Sparrow, Lufa acolhe o desconforto de Riley diante do desconhecido e confia no alerta dela. Depois celebra a conquista da amiga na magia de comunicação e lembra que o mérito é de Riley, que estudou e reproduziu a técnica. A amizade segue calorosa e incentiva a autonomia da elfa. [[Temporada 2/Capítulo 6 - Outra Perspectiva]]

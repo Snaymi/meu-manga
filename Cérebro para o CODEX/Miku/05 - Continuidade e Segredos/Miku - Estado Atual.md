@@ -9,7 +9,7 @@ fontes:
   - "E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt"
   - "[[99 - Fontes Originais/Quem é miku.txt]]"
 tags: [miku, meu-manga]
-revisado_em: 2026-12-01
+revisado_em: 2026-12-02
 ---
 
 # Estado Atual de Miku
@@ -91,3 +91,8 @@ Fonte: [[Temporada 2/Capítulo 3 - Adaptação]].
 
 - No teste do BIOCOLOR, manifestou partículas e chamas azul-claras pelo corpo e sentiu força muito acima do habitual. Um golpe pequeno e sem intenção arrancou e lançou uma árvore; não foram medidos limites de força. A manifestação cessou quando Snaymi desativou o BIOCOLOR. Recebeu um anel de inventário e aprendeu a fazê-lo aparecer pensando na ação; capacidade e armazenamento de alimentos não foram confirmados. Atravessou o portal com Snaymi e Fernanda para destino não revelado. Sua natureza de familiar lendário continua secreta aos personagens.
 
+## 2ª temporada, capítulo 6 — Espelho de Cinzas
+
+Fonte: [[Temporada 2/Capítulo 6 - Outra Perspectiva]].
+
+Miku assiste à manifestação das chamas naturais de Fernanda ao lado de Snaymi e Meliodas. Quer entrar na coluna, mas Merlin a impede; portanto, Miku não testa a propriedade de reconhecimento dos amigos. Incentiva Fernanda quando ela desativa o fogo. Não manifesta nova forma ou habilidade, e sua origem permanece secreta. O núcleo não recebe notícias da missão de Sparrow.

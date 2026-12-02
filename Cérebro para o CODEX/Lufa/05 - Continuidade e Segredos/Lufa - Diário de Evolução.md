@@ -30,3 +30,9 @@ System.Collections.Hashtable.Text
 - **Registro:** Chegou com Brick à Pousada Incandescente e ajudou a presentear cinco companheiros (Snaymi, Fernanda, Miku, Zack e Riley) com anéis de inventário. Demonstrou carinho na despedida de Snaymi e ficou em Vaizel com Brick e os demais; missões futuras ainda não escolhidas.
 - **Autorização:** pedido explícito do autor para atualizar o Cérebro com os acontecimentos do capítulo.
 
+## 2026-12-02 — Capítulo 6 concluído
+
+- **Fonte:** resumo canônico e rota ilustrada, páginas 001–090; [[Temporada 2/Capítulo 6 - Outra Perspectiva]].
+- **Registro:** Lufa demonstrou Self-Scanning (raio de 2 km), caçou 81 criaturas e levou 80 para o banquete de Sparrow. Sua carga pesou 1.000,200 kg, vencendo Brick por 88 g. Também protegeu Snaymi ao negar saber de Érebo e confortou uma criança da vila.
+- **Limites:** não atribuí custo, duração ou recarga à nova técnica; a multiplicação continua limitada a 30 flechas por disparo. O futuro arco de memórias ainda não começou.
+- **Autorização:** pedido explícito do autor para concluir a atualização do capítulo 6.

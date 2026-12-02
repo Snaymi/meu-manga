@@ -6,7 +6,7 @@ status_canon: CANÔNICO; PENDENTE
 fontes:
   - "[[99 - Fontes Originais/Quem é Snaymi.txt]]"
 tags: [snaymi, meu-manga]
-revisado_em: 2026-11-25
+revisado_em: 2026-12-02
 ---
 
 # Snaymi e Fernanda
@@ -45,3 +45,7 @@ A conversa esclarecedora sobre Aki ocorreu no capítulo 2 da 2ª temporada: Snay
 ## Atualização — capítulo 2
 
 Fernanda explicou que não quis beijar Aki e que tentou ir atrás de Snaymi, mas Aki a segurou. Snaymi reconheceu que ficou confuso, mas afirmou que acredita nela e confia nela. O mal-entendido e o afastamento causado por ele estão resolvidos. Ele a consolou e abraçou; ela adormeceu perto dele. Não há namoro oficial ou declaração verbal. [[Temporada 2/Capítulo 2 - O novo desconhecido]]
+
+## Atualização — capítulo 6
+
+Snaymi incentiva Fernanda a manifestar as próprias chamas e, quando ela não consegue apagá-las, atravessa a coluna em forma base. O fogo não o fere e sua presença ajuda Fernanda a se tranquilizar. Não houve BIOCOLOR, Assassin Mode, beijo ou oficialização; o vínculo continua amoroso e recíproco. [[Temporada 2/Capítulo 6 - Outra Perspectiva]]

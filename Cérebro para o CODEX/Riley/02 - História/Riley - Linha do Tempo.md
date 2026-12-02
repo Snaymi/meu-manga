@@ -8,7 +8,7 @@ fontes:
   - "[[99 - Fontes Originais/Quem é Riley.txt]]"
   - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
 tags: [riley, meu-manga]
-revisado_em: 2026-11-29
+revisado_em: 2026-12-02
 ---
 
 # Linha do Tempo
@@ -47,3 +47,7 @@ Riley conta que combinou almoçar com Zack em Vaizel. Fica envergonhada com as p
 ## 2ª temporada, capítulo 5 — lembrança de Snaymi
 
 Riley não participa presencialmente nas páginas 1–26. Snaymi relata que, durante sua recuperação depois de Albion, Riley lhe disse que os músculos ainda se desenvolviam enquanto ele estava em repouso. Merlin considera a lembrança relevante para investigar a propriedade que chama de Zenkai. A informação é apresentada pela recordação de Snaymi, sem nova cena de Riley. [[Temporada 2/Capítulo 5 - Explorando opções]]
+
+## 2ª temporada, capítulo 6 — Outra Perspectiva
+
+Chega a Sparrow com Brick, Lufa e Zack. Analisa as raízes contaminadas, divide uma amostra dentro de recipiente isolado e identifica filamentos que tentam reconectar os fragmentos. Manipula mana ambiente e usa CLOSE GATE para selar a fissura subterrânea; uma criatura perde o braço ao tentar atravessar. Guarda a amostra da raiz e o membro em recipientes separados. Testa com sucesso a comunicação bidirecional com Zack, sem contato visual e na mesma dimensão. Sente forte reação física diante da aura do homem depois revelado ao leitor como Kael Vorran, mas não conhece sua identidade ou objetivo. O grupo permanece em Sparrow para verificar a recuperação dos campos. [[Temporada 2/Capítulo 6 - Outra Perspectiva]]

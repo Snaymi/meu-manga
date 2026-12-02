@@ -6,7 +6,7 @@ status_canon: CANÔNICO PRELIMINAR; VISUALMENTE CONFIRMADO; SEGREDO DO AUTOR; PE
 fontes:
   - "[[99 - Fontes Originais/Quem é miku.txt]]"
 tags: [miku, meu-manga]
-revisado_em: 2026-11-09
+revisado_em: 2026-12-02
 ---
 
 # Cérebro narrativo — Miku
@@ -34,3 +34,7 @@ Miku é uma companheira de características felinas cuja primeira aparição oco
 - **PENDENTE:** mistério, limite técnico ou aspecto não esclarecido.
 - **TEXTO NA ARTE:** inscrições promocionais sobre as imagens não são, por si, fatos narrativos.
 - **PROPOSTA CRIATIVA:** ideia não aprovada; não consta como fato.
+
+## Continuidade mais recente — capítulo 6
+
+Miku assistiu às chamas naturais de Fernanda no Espelho de Cinzas; Merlin a impediu de entrar e ela não testou a propriedade do fogo. Consulte [[Temporada 2/Capítulo 6 - Outra Perspectiva]].
