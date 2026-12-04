@@ -26,3 +26,13 @@ Layla viveu o cativeiro, mas os acontecimentos particulares não serão revelado
 
 ## Conhecimento dos demais
 Não atribuir a Snaymi, Miku ou aos outros personagens detalhes da história de Layla além do que presenciaram ou souberam. O resumo do autor não equivale ao conhecimento de cada pessoa em cena.
+
+
+<!-- t2-cap7-layla-knowledge -->
+## Capítulo 7 da 2ª temporada
+
+Layla conheceu Escanor em My Sweet Gluttony, ouviu sua apresentação como Pecado do Orgulho do Leão e foi informada sobre o ciclo solar de Sunshine. Também testemunhou que ele é mestre de Solas. Escanor a protegeu durante o treino. Layla não viu o experimento de Miku no Espelho de Cinzas.
+
+A ficha mestre registra Layla com 15 anos; o dossiê do capítulo 7 lista 14. A divergência fica registrada sem mudança do dado geral até reconciliação autoral.
+
+Fonte: [[Temporada 2/Capítulo 7 - Sol Ardente]]

@@ -27,3 +27,13 @@ Merlin identifica em Snaymi uma propriedade que chama de Zenkai, independente de
 
 ## Referências
 [[99 - Fontes Originais/Quem é Snaymi.txt]] · [[01 - Identidade/Snaymi - Ficha Mestre]] · [[05 - Continuidade e Segredos/Snaymi - Estado Atual]] · [[00 - Central/Política de Cânone]]
+
+
+<!-- t2-cap7-spontaneous-recovery -->
+## Recuperação do antebraço — capítulo 7 da 2ª temporada
+
+Miku Selvagem fere os dois antebraços de Snaymi. Antes de Elizabeth aplicar diretamente toda a cura no braço esquerdo, ela observa que o ferimento já começa a se fechar por conta própria. Elizabeth então cura completamente os dois braços.
+
+O autor confirmou que Snaymi deixou de ser 100% humano quando rompeu o selo de Érebo do nível 5 para o nível 4. Não foram definidos a natureza exata dessa alteração, o mecanismo que inicia a recuperação, sua velocidade máxima, custo, alcance ou garantia futura. Não atribuir o fenômeno automaticamente a BIOCOLOR, Zenkai ou imortalidade.
+
+Fonte: [[Temporada 2/Capítulo 7 - Sol Ardente]]

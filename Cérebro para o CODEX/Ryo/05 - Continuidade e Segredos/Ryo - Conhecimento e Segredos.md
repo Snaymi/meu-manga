@@ -42,3 +42,13 @@ Quando uma cena depender de informação que Ryo ainda não recebeu, não o faç
 ## Cérebro narrativo de Érebo
 Para a referência consolidada da entidade, consulte [[Érebo/00 - Central/Painel - Érebo]].
 
+
+
+<!-- t2-cap7-ryo-knowledge -->
+## Capítulo 7 da 2ª temporada
+
+Ryo conhece Escanor como o Pecado do Orgulho do Leão e vê suas formas noturna e diurna, incluindo a explicação de que Sunshine cresce com o sol. Descobre que Escanor é mestre de Solas. Não acompanha o experimento de Miku no Espelho de Cinzas.
+
+A ficha mestre registra Ryo com 19 anos; o dossiê do capítulo 7 lista 20. Como o capítulo não explica a diferença, a idade geral não foi alterada.
+
+Fonte: [[Temporada 2/Capítulo 7 - Sol Ardente]]

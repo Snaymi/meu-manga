@@ -28,3 +28,9 @@ tags: [layla, meu-manga]
 - [[Layla/02 - História/Layla - Ryo à Procura]]
 - [[Layla/02 - História/Layla - Reencontro no Capítulo 27]]
 - [[Layla/02 - História/Layla - Banquete e Hospedagem Atual]]
+
+
+<!-- t2-cap7-layla-timeline -->
+## 2ª temporada, capítulo 7 — viagem e treino de Ryo
+
+Viaja com Ryo, Solas e Kael até My Sweet Gluttony e conhece Escanor. Durante a prova entre Solas, Ryo e Kael, observa e torce pelo irmão, permanecendo segura sob a proteção prometida por Escanor. Não luta nem usa magia. [[Temporada 2/Capítulo 7 - Sol Ardente]]

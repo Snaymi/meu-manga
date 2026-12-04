@@ -36,3 +36,9 @@ Fonte: `E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt`, pá
 - **Registro:** Permaneceu em Vaizel. Na despedida, voltou a tratar Snaymi por “meu senhor”; Snaymi não explicou a origem e Meliodas demonstrou curiosidade. O capítulo não acrescenta a razão desse tratamento.
 - **Autorização:** pedido explícito do autor para atualizar o Cérebro com os acontecimentos do capítulo.
 
+
+
+<!-- t2-cap7-ryo-diary -->
+## 2026-12-04 — capítulo 7 da 2ª temporada
+
+Fonte: resumo canônico do autor e rota de 117 páginas; [[Temporada 2/Capítulo 7 - Sol Ardente]]. Registrei o combate cooperativo com Kael, o preparo de dois minutos e a esfera de gelo com 500 m de raio/1 km de diâmetro, além da exaustão final. A informação de que a esfera pode ser usada duas vezes descansado e quase o leva ao desmaio foi mantida como confirmação técnica do autor, não como cena repetida. Pedido explícito do autor para atualizar o Cérebro.

@@ -36,3 +36,14 @@ Fonte: `E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt`, pá
 - Solas reencontrou os antigos companheiros com animação e convidou Ryo e Kael para lutar. Ryo recusou; Kael aceitou. Snaymi adiou os duelos para depois da classificação. Nenhum deles começou.
 - Solas chegou à área do cristal junto de Kael, mas seu toque e sua aprovação individuais não são descritos. Ela não faz parte dos nove integrantes cuja aprovação final foi confirmada.
 - Após a perseguição, são descritos pequenos arranhões e sujeira; não há ferimento grave novo confirmado. O destino dela depois da cena do cristal não é especificado.
+
+
+<!-- t2-cap7-solas-state -->
+## 2ª temporada, capítulo 7 — registro do capítulo
+
+Fonte: [[Temporada 2/Capítulo 7 - Sol Ardente]].
+
+- Viajou com Kael, Ryo e Layla até My Sweet Gluttony e reencontrou Escanor, seu mestre desde a infância. Mostrou grande afeto e respeito por ele; Kael, Ryo e Layla presenciaram a relação.
+- Venceu a prova de combate contra Ryo e Kael juntos. A cooperação, a velocidade atual de Kael e a esfera máxima atual de Ryo criaram dificuldade real. O capítulo não mostra nenhum ataque ofensivo direto dos dois acertando o corpo de Solas.
+- Usou voluntariamente FIRE ZONE para recolher o fogo ao alcance e romper de dentro para fora a esfera de gelo. Terminou cansada e ofegante; o casaco tinha marcas de desgaste e as runas das manoplas perderam brilho. A técnica ficou desativada.
+- Escanor observou que Solas tende a prolongar os combates porque gosta de lutar. Isso pode ser perigoso contra adversários mais duráveis; não atribuir outras fraquezas sem confirmação.

@@ -29,3 +29,15 @@ Além de 800 m Miku não percebe/absorve a assinatura conforme a regra relatada;
 Merlin orienta Miku a treinar sob a pressão natural da dimensão e investigar se consegue ampliar o alcance de aproximadamente 800 m associado à absorção de energia de Érebo. O capítulo não registra resultado de ampliação nem altera o alcance de referência.
 
 Fonte: [[Temporada 2/Capítulo 5 - Explorando opções]]
+
+
+<!-- t2-cap7-absorption-targeting -->
+## Seleção de alvos na forma selvagem — capítulo 7
+
+O Cubo Perfeito impediu, nesse experimento, que a absorção natural de Miku alcançasse energias negativas externas; não impediu a transformação nem todos os poderes dela. Merlin desfez o cubo voluntariamente, e a absorção voltou a funcionar.
+
+Miku percebeu tanto a energia demoníaca emanada por Meliodas quanto a energia de Érebo em Snaymi. A energia de Érebo foi especialmente atraente por ser a mais deliciosa que Miku já experimentara. Em estado selvagem, ela não distingue adequadamente a pessoa da energia que deseja absorver e escolhe Snaymi como alvo. Isso não significa que odeie Snaymi ou goste de Érebo.
+
+O mecanismo de escolha inicial contra Merlin, a seletividade em outras condições e a interação com todos os tipos de barreira permanecem sem definição. Não generalizar o efeito do Cubo Perfeito para toda conjuração ou toda forma de absorção.
+
+Fonte: [[Temporada 2/Capítulo 7 - Sol Ardente]]

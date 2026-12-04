@@ -46,3 +46,9 @@ Cabelo prateado, olhos azuis, tiara dourada e vestido branco e lilás com bordad
 Olhos dourados com símbolos divinos, asas brancas, luz branco-dourada e vestes brancas e lilases com ornamentos dourados. Este é o estado ativo durante a restauração cardíaca.
 
 ![[Temporada 2/Referências Visuais/Capítulo 4/Elizabeth Poder divino.png]]
+
+
+<!-- t2-cap7-elizabeth -->
+## 2ª temporada, capítulo 7 — cura de Snaymi
+
+Elizabeth chega ao Espelho de Cinzas por um portal depois de Miku ter sido contida e revertida por Merlin. Ela não presencia a transformação ou o ataque. Meliodas lhe explica o ocorrido. Antes da cura direta, Elizabeth nota que o ferimento do antebraço esquerdo de Snaymi começa a fechar espontaneamente; depois cura completamente os dois antebraços com luz dourada. Não define a causa dessa recuperação. Ela adverte Merlin de que o experimento foi perigoso e também repreende Meliodas por não ter ajudado mais. [[Temporada 2/Capítulo 7 - Sol Ardente]]

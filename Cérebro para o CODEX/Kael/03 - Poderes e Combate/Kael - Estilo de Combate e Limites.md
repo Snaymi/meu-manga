@@ -23,3 +23,11 @@ Contra Naut, percebeu que os ataques externos não atravessavam a armadura e mud
 
 ## Continuidade
 Kael reconhece perigo real e muda de estratégia. Não escrevê-lo como incapaz de pensar por orgulho nem como imprudente em todas as batalhas. A ficha não estabelece consequências permanentes de sua velocidade ou sobrecarga.
+
+
+<!-- t2-cap7-kael-limits -->
+## Velocidade observada — capítulo 7 da 2ª temporada
+
+Na investida contra Solas, Kael chegou ao seu maior desempenho de velocidade atual; Solas só evitou o golpe por pouco. Não existe número em km/h nem foi definido que este seja o limite futuro definitivo. Após a luta prolongada, Kael não conseguiu gerar eletricidade naquele momento, sem indicação de perda permanente ou lesão específica.
+
+Fonte: [[Temporada 2/Capítulo 7 - Sol Ardente]]

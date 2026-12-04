@@ -58,3 +58,9 @@ Na noite do acampamento, escolhe ficar com Snaymi e os dois adormecem juntos, ve
 ## 2ª temporada, capítulo 6 — Outra Perspectiva
 
 No Espelho de Cinzas, estuda comunicação com Merlin e ouve que afinidades mágicas são tendências, não regras. Sob emoção intensa, manifesta uma coluna alaranjada de chamas naturais próprias, contínua e com quase 5 km de altura. Inicialmente não controla o fluxo; com orientação de Merlin, tranquiliza-se ao ver Snaymi vivo e consegue apagar o fogo. Snaymi atravessa as chamas em forma base, sem BIOCOLOR nem Assassin Mode, e não sofre ferimentos. Fernanda termina consciente, sorrindo diante dele; o vínculo permanece sem oficialização. [[Temporada 2/Capítulo 6 - Outra Perspectiva]]
+
+
+<!-- t2-cap7-fernanda-timeline -->
+## 2ª temporada, capítulo 7 — dosagem de fogo e lembranças para comunicação
+
+Treina reduzir a quantidade de mana usada nas chamas naturais, consegue produzir e dissipar uma chama pequena, e aprende com Merlin que lembranças significativas da aparência, voz e vínculo podem servir de essência de referência no feitiço de comunicação. Ainda não fala com Riley. Corre para ajudar Snaymi após Miku feri-lo e permanece ao lado da amiga, reafirmando seu pertencimento ao grupo. [[Temporada 2/Capítulo 7 - Sol Ardente]]

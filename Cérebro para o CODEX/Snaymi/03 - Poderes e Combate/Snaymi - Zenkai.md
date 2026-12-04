@@ -33,3 +33,13 @@ Merlin diz que ainda precisará comprovar a propriedade por meio de um teste rea
 ## Referências
 
 [[Temporada 2/Capítulo 5 - Explorando opções]] · [[03 - Poderes e Combate/Snaymi - Condição Física e Regeneração]] · [[02 - História/Snaymi - Linha do Tempo]] · [[05 - Continuidade e Segredos/Snaymi - Estado Atual]]
+
+
+<!-- t2-cap7-zenkai -->
+## Desempenho após a recuperação — capítulo 7 da 2ª temporada
+
+Sob a penalidade dimensional habitual — não a intensidade máxima do capítulo 5 — Snaymi consegue permanecer de pé, fazer flexões com Meliodas e caminhar com esforço. Isso torna observável uma melhora física associada ao Zenkai desde sua recuperação. Ele não ativa BIOCOLOR nem Assassin Mode.
+
+O episódio não mede um multiplicador nem prova crescimento infinito, imunidade à penalidade, regeneração automática por Zenkai ou aumento permanente de poderes mágicos.
+
+Fonte: [[Temporada 2/Capítulo 7 - Sol Ardente]]

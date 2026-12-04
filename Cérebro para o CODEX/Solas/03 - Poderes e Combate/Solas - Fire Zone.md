@@ -30,3 +30,13 @@ A arte entregue como Solas fire zone.png está preservada em [[Solas/06 - Refer�
 
 ## Distinção obrigatória
 Fire Zone é uma técnica voluntária dominada. O superaquecimento corporal contra Ziro ocorreu espontaneamente como reação fisiológica e é associado à adaptação de Solas. Não são o mesmo mecanismo.
+
+
+<!-- t2-cap7-fire-zone -->
+## Regras confirmadas no capítulo 7
+
+FIRE ZONE é uma técnica voluntária dominada. Solas pode recolher todo fogo que esteja ao alcance, inclusive chamas criadas por outros usuários; o fogo recolhido alimenta seu poder e passa a ser dela. A propriedade especial das chamas naturais de Fernanda — não ferir aqueles que ela reconhece como amigos — não é herdada quando Solas recolhe essas chamas.
+
+No treino, Solas reuniu as chamas do campo, concentrou-as junto ao corpo e atravessou uma esfera de gelo com 500 m de raio e 1 km de diâmetro, liberando o fogo por dentro. A esfera se rompeu, mas água, vapor e fragmentos permaneceram. Alcance, custo, temperatura, duração e capacidade máxima continuam sem medidas canônicas.
+
+Fonte: [[Temporada 2/Capítulo 7 - Sol Ardente]]

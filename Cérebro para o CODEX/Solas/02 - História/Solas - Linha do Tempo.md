@@ -35,3 +35,9 @@ revisado_em: 2026-11-12
 ## Capítulo 36 — retorno ao grupo e confronto com Feron
 
 Retornou perseguindo Cassian e Feron; derrotou Feron com um soco que rompeu sua defesa metálica e o deixou inconsciente. Aceitou quando Cassian desistiu, e não atacou os adversários rendidos. Cassian levou Feron ao cristal e ambos foram aprovados. Solas reencontrou os antigos companheiros, convidou Ryo e Kael para duelos e aceitou que Snaymi os adiasse até depois da classificação. Chegou à área do cristal, mas não há confirmação individual de seu toque ou aprovação.
+
+
+<!-- t2-cap7-solas-timeline -->
+## 2ª temporada, capítulo 7 — reencontro e prova com Escanor
+
+Solas levou Kael, Ryo e Layla à nova My Sweet Gluttony, reencontrou Escanor e o chamou de mestre. Na manhã seguinte, venceu a prova simultânea contra Kael e Ryo usando fogo e FIRE ZONE contra a esfera de gelo de Ryo. Terminou cansada e com desgaste no casaco/manoplas. Kael, Ryo e Layla agora sabem que Escanor é seu mestre; não receberam toda a história da infância. [[Temporada 2/Capítulo 7 - Sol Ardente]]

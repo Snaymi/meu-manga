@@ -47,3 +47,11 @@ Consulte [[Aki/05 - Continuidade e Segredos/Aki - Conhecimento e Pendências]].
 ## Conhecimento atualizado — capítulo 2
 
 Snaymi agora sabe diretamente por Fernanda que ela não quis beijar Aki e que Aki a segurou quando ela tentou ir atrás dele. Snaymi acredita nela e o mal-entendido foi resolvido. O capítulo não mostra que Miku, Zack, Riley, Lufa ou Brick tenham sido esclarecidos. Os limites e efeitos completos do BIOCOLOR continuam desconhecidos. [[Temporada 2/Capítulo 2 - O novo desconhecido]]
+
+
+<!-- t2-cap7-snaymi-knowledge -->
+## Capítulo 7 da 2ª temporada
+
+Snaymi percebe que Miku o ataca e sabe que ela o feriu sem intenção, mas Merlin não lhe dá uma explicação completa do experimento ou da seleção de alvos antes do ataque. Não escrever que ele conhece a hipótese de absorção de Merlin ou que compreende plenamente o papel da energia de Érebo. Ele sabe que o antebraço esquerdo começou a se recuperar espontaneamente e recebe a cura integral de Elizabeth.
+
+Fonte: [[Temporada 2/Capítulo 7 - Sol Ardente]]

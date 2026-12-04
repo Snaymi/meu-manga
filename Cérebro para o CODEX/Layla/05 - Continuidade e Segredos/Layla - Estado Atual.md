@@ -36,3 +36,11 @@ Fonte: [[Temporada 2/Capítulo 3 - Adaptação]].
 
 - Permaneceu em Vaizel. Despediu-se de Miku com um abraço; Miku prometeu contar as novidades quando voltasse.
 
+
+
+<!-- t2-cap7-layla-state -->
+## 2ª temporada, capítulo 7 — observadora no treino
+
+Fonte: [[Temporada 2/Capítulo 7 - Sol Ardente]].
+
+Layla viaja com o irmão Ryo, Solas e Kael até My Sweet Gluttony e conhece Escanor, que a recebe com gentileza. Durante a prova, permanece na área de observação sob proteção de Escanor. Incentiva os combatentes, demonstra preocupação com Ryo e não participa da luta nem manifesta magia. Termina ilesa, perto do irmão.

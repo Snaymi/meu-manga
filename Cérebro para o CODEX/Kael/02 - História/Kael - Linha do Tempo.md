@@ -42,3 +42,9 @@ Depois da vitória de Lufa, Kael acompanhou Snaymi contra Baruka do lado de fora
 ## Capítulo 36 — desafios adiados e classificação
 
 Acompanhou parte do combate de Snaymi por meio de descargas junto aos olhos e perguntou sobre as duas energias, sem receber explicação definitiva. Aceitou o desafio de Solas e manifestou vontade de lutar com Snaymi no auge; Snaymi adiou os duelos até depois da classificação. Nenhum combate ocorreu. A narração final confirma Kael entre os nove aprovados, embora seu toque individual não seja descrito.
+
+
+<!-- t2-cap7-kael-timeline -->
+## 2ª temporada, capítulo 7 — prova contra Solas
+
+Viaja com Solas, Ryo e Layla; conhece Escanor e descobre que ele é o mestre de Solas. Na prova, coopera com Ryo, usa eletricidade e alcança sua velocidade máxima atual numa investida que quase acerta Solas. O grupo é derrotado por Solas; Kael termina exausto, sem produzir eletricidade naquele momento, mas consciente. [[Temporada 2/Capítulo 7 - Sol Ardente]]

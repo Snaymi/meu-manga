@@ -42,3 +42,11 @@ Natureza da conexão e detalhes do vínculo além do registrado.
 Miku procura Fernanda quando teme ver Érebo. Fernanda a conforta diante da paralisia pelo terror e Miku tenta retribuir quando Fernanda reconhece as chamas de Mekuia. Separadas após a explosão, ambas reconhecem o retorno de Snaymi pelo BIOCOLOR. No encerramento, cada uma ampara um lado dele enquanto Elizabeth começa a restauração.
 
 Fonte de continuidade [[Temporada 2/Capítulo 4 - Dimensão Paralela]]
+
+
+<!-- t2-cap7-miku-relationship -->
+## Atualização — capítulo 7 da 2ª temporada
+
+Quando Miku Selvagem fere Snaymi, Fernanda corre para ajudar e depois a acolhe sem culpá-la. Reafirma que Miku continua fazendo parte do grupo; o abraço das duas com Snaymi e o guizo que volta a soar reforçam amizade e pertencimento. O capítulo não cria romance nem rivalidade entre as duas.
+
+[[Temporada 2/Capítulo 7 - Sol Ardente]]

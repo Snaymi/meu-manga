@@ -39,3 +39,7 @@ Solas considera o grupo de Snaymi composto por amigos; sua vontade de duelar com
 - [[Solas/04 - Relacionamentos/Solas - Riley]]
 - [[Solas/01 - Identidade/Solas - Origem, Infância e Escanor]]
 - Para os combates, ver [[Solas/02 - História/Solas - Portador da Máscara - Capítulo 14]] e [[Solas/02 - História/Solas - Labirinto e Ziro - Capítulos 30 a 35]].
+
+
+<!-- t2-cap7-escanor-link -->
+- **Escanor:** seu mestre desde a infância; reencontro, admiração e confiança registrados em [[Solas/04 - Relacionamentos/Solas - Escanor]]. Kael, Ryo e Layla agora sabem do vínculo. [[Temporada 2/Capítulo 7 - Sol Ardente]]

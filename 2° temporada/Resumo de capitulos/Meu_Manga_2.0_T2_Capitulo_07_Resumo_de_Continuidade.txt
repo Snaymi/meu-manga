@@ -1,0 +1,736 @@
+MEU MANGÁ 2.0
+2ª TEMPORADA — CAPÍTULO 7: O SOL ARDENTE
+DOSSIÊ DE CONTINUIDADE COMPLETO | SEM SPOILERS DE CAPÍTULOS POSTERIORES
+======================================================================
+
+FINALIDADE
+Este arquivo é um resumo de continuidade para retomar a escrita e a leitura do mangá em outra conversa, sem depender da memória do assistente. Ele registra os acontecimentos do capítulo 7, as características visuais, diálogos relevantes, ordem das ações, regras dos poderes, relações, informações conhecidas pelos personagens e o estado exato no encerramento. Não é um roteiro novo nem uma reprodução integral palavra por palavra de todas as páginas.
+
+CORTE NARRATIVO: FIM DO CAPÍTULO 7 DA SEGUNDA TEMPORADA.
+Nenhum acontecimento de capítulos posteriores, plano futuro, revelação de romance futuro ou teoria sobre acontecimentos futuros deve ser deduzido deste documento. Confirmações técnicas fornecidas pelo autor após o capítulo são identificadas separadamente e não constituem acontecimentos novos. Informações de capítulos anteriores aparecem apenas quando necessárias para interpretar a continuidade do capítulo 7.
+
+FONTES E LIMITES
+- Abertura, jantar, manhã, apresentação do treinamento e primeira parte do combate: conferidos nos arquivos originais Texto colado(20261202-184646).txt, Texto colado(20261202-190524).txt, Texto colado(20261202-192444).txt, Texto colado(20261202-194100).txt e Texto colado(20261202-200846).txt.
+- Continuação da luta, FIRE ZONE, retorno ao Espelho de Cinzas e primeira conversa de Merlin com Miku: reconstruídos a partir dos registros anteriores de continuidade e da recuperação de contexto da conversa. O texto integral desses trechos intermediários não estava disponível para reconferência palavra por palavra. Por isso não atribuir números de página nem tratar toda paráfrase como citação literal.
+- Explicação da essência por lembranças, Cubo Perfeito, ativação de Miku Selvagem, experimento de seleção de alvos, ferimentos de Snaymi e encerramento: baseados nos trechos integrais enviados pelo autor nesta conversa.
+- Confirmações do autor: respostas sobre FIRE ZONE, esfera de gelo, velocidade de Kael, fraqueza de Solas, natureza de Snaymi e memória de Miku. Somente as que esclarecem regras já relevantes ao capítulo foram incluídas.
+- Em caso de divergência, priorize a página/roteiro original mais recente e a confirmação expressa do autor. As interpretações narrativas deste documento não são novas regras canônicas.
+
+SUMÁRIO
+01. Contexto temporal, núcleos e regras da adaptação
+02. Caminhada noturna de Solas, Kael, Ryo e Layla
+03. My Sweet Gluttony: arquitetura e interior
+04. Reencontro de Solas com Escanor noturno
+05. Jantar e o respeito da aprendiz
+06. Manhã, Escanor diurno e Sunshine
+07. Campo de treinamento e objetivo da prova
+08. Proteção de Layla e preparação dos combatentes
+09. Combate inicial: gelo, eletricidade e punhos de Solas
+10. Prisão de gelo e relâmpago
+11. Punhos flamejantes, defesa de Ryo e pressão simultânea
+12. Golpes à distância, velocidade máxima de Kael e lança elétrica
+13. Continuação da luta e preparação de dois minutos
+14. Esfera de gelo e FIRE ZONE
+15. Desfecho do combate e avaliação do mestre
+16. Retorno ao Espelho de Cinzas: Fernanda, Snaymi e Meliodas
+17. Merlin e Miku: limitações e três condições de poder
+18. Medo de Miku e decisão de enfrentar o problema
+19. Magia de comunicação e lembranças significativas
+20. Cubo Perfeito e preparação do experimento
+21. Ativação de Miku Selvagem
+22. Ataques à barreira e reações dos companheiros
+23. Seleção de alvos: absorção e preferência por Érebo
+24. Ataque contra Snaymi, contenção e reversão
+25. Consequências emocionais imediatas
+26. Chegada de Elizabeth e recuperação espontânea
+27. Merlin conforta Miku; responsabilidade pelo experimento
+28. Cura completa e a piada de Meliodas
+29. Você é nossa Miku: pertencimento e encerramento
+30. Fichas de continuidade visual e comportamental
+31. Sistema de poderes consolidado e limites
+32. Confirmações técnicas do autor, sem eventos futuros
+33. Relações e distribuição de conhecimento
+34. Estado final, pendências e checklist
+35. Falas, símbolos e pontos temáticos essenciais
+
+======================================================================
+01. CONTEXTO TEMPORAL, NÚCLEOS E REGRAS DA ADAPTAÇÃO
+======================================================================
+
+A história se passa em Britânia, na continuidade própria de Meu Mangá 2.0, após os acontecimentos de Nanatsu no Taizai e durante a época de Os Quatro Cavaleiros do Apocalipse. A versão do autor não é uma reprodução literal do cânone original. Os acontecimentos confirmados nesta adaptação prevalecem.
+
+Escanor está vivo, possui Sunshine e alterna entre a aparência noturna frágil e a aparência diurna musculosa. Não queimou completamente seu poder a ponto de morrer. Ban continua imortal nesta continuidade, e Elaine retornou à vida sem que Ban perdesse a imortalidade. O desfecho geral de Nanatsu permanece semelhante, mas existem alterações relevantes. Não importar automaticamente mortes, perda de poderes ou outras regras incompatíveis com este mangá.
+
+Já se passaram alguns dias desde que Snaymi, Fernanda e Miku partiram de Vaizel com Meliodas e Merlin para o Espelho de Cinzas. Também se passaram alguns dias desde a chegada de Brick, Lufa, Riley e Zack a Sparrow. A abertura estabelece simultaneidade geral, não um calendário exato de todos os eventos. O núcleo de Sparrow não recebe uma nova aventura dramatizada neste capítulo; é contextualizado no início. O capítulo 7 acompanha efetivamente dois núcleos principais:
+
+A) Solas, Kael (Relâmpago Dourado, rival de Snaymi), Ryo e Layla, em viagem para encontrar Escanor e treinar.
+B) Snaymi, Fernanda, Miku, Meliodas e Merlin, no Espelho de Cinzas, com Elizabeth chegando ao final.
+
+O Torneio de Vaizel ainda é uma motivação para o treinamento. Kael quer ficar mais forte e superar Snaymi. Não estabelecer que o torneio já começou. O capítulo 7 não apresenta um salto temporal com duração determinada, nem fixa quantos dias se passaram dentro da dimensão em relação a Britânia.
+
+Atenção à nomenclatura: o Kael deste núcleo é o aventureiro loiro de 19 anos, Relâmpago Dourado, rival de Snaymi. Não é Kael Vorran, o caçador de recompensas de cabelos prateados introduzido no capítulo 6.
+
+======================================================================
+02. CAMINHADA NOTURNA DE SOLAS, KAEL, RYO E LAYLA
+======================================================================
+
+Abertura longe de Vaizel, em estrada estreita de terra que cruza uma região montanhosa. Campos rasteiros, formações de pedra, pequenas florestas, lua e estrelas em céu quase limpo. A brisa fria desce pelas montanhas, movimentando galhos e folhas secas. Os quatro caminham há horas. Solas vai à frente com passos largos e sorriso confiante; Kael e Ryo seguem atrás, com Layla perto do irmão.
+
+Solas: cabelos volumosos vermelho-alaranjados, mechas desalinhadas, olhos dourados intensos, casaco branco longo de gola alta, detalhes pretos, forro vermelho-escuro, abas divididas, top preto com detalhes avermelhados, shorts escuros, correias de couro na cintura e coxas, botas pretas reforçadas e manoplas rúnicas metálicas em tons vermelhos, negros e dourados. As manoplas foram presentes de Escanor na infância e conduzem/intensificam sua magia. Não está usando Sunshine. Sua disposição contrasta com o cansaço do grupo.
+
+Kael: mãos nos bolsos da jaqueta negra com gola alta e motivos dourados de relâmpago, camisa branca, calças escuras, correias, corrente metálica na cintura, pingente dourado em forma de cruz, cabelos loiros desgrenhados, olhos amarelo-dourados. Irritado por não saber aonde Solas os leva. Ela afirma saber o caminho; ele lembra que já ouviu a mesma resposta três horas antes. Solas responde: “E continuo sabendo!”.
+
+Ryo: 20 anos, olhos azuis, cabelos azul-escuros quase negros com franja, expressão calma. Camisa creme de gola aberta com amarrações, colete de couro escuro, cintos e correias, capa azul-marinho com bordados de flocos de neve/cristais e pelagem branca na gola, calças negras e botas altas. Analisa a hora pela lua e pergunta se chegarão naquela noite ou terão de acampar.
+
+Layla: 14 anos, irmã de Ryo, humana e ainda não combatente. Cabelos rosados presos em duas pequenas marias-chiquinhas com laços escuros, olhos rosa-violeta, blusa creme de mangas volumosas, gola alta, botões e babados nos punhos; vestido rosa-escuro abaixo dos joelhos com bordados florais, tecido creme inferior, meias escuras, botas marrons. Caminha com mãos juntas, cansada e com fome. Ryo garante que pararão se não chegarem logo. Ela confia nele e sorri.
+
+Solas reconhece uma formação rochosa, para abruptamente, quase fazendo Kael esbarrar nela. Aponta para a base da montanha e anuncia que chegaram. Layla identifica uma taverna. O cansaço e a troca de provocações dão leveza à introdução; não há combate durante a caminhada.
+
+======================================================================
+03. MY SWEET GLUTTONY: ARQUITETURA E INTERIOR
+======================================================================
+
+A nova My Sweet Gluttony está parcialmente integrada a uma cavidade natural na base de uma pequena montanha, longe das principais cidades e rotas comerciais. Trata-se de uma nova instalação com o mesmo nome da antiga taverna de Escanor; não afirmar que o estabelecimento destruído na obra original permaneceu intacto.
+
+Exterior: vigas grossas de madeira escura, paredes de pedra cinzenta, cobertura inclinada contra chuva e vento, duas lanternas de ferro com luz dourada ao lado da porta, flores brancas, arbustos aparados, banco de madeira, placa retangular suspensa por duas correntes com ornamentos dourados, fumaça na chaminé e janelas iluminadas. Atmosfera acolhedora e isolada.
+
+Interior: pedra e madeira escura, luz quente de velas/lanternas, lareira acesa, mesas de madeira (seis na descrição do ambiente), balcão, objetos de uso cotidiano, livros e papéis; o conteúdo desses registros não é estabelecido. Ambiente protegido do vento frio. Os viajantes podem comer e descansar sem montar barracas. Não inventar localização cartográfica, equipe de funcionários ou dependências não descritas.
+
+Solas bate delicadamente duas vezes à porta (TOK! TOK!). Kael brinca, espantado, que a “selvagem” sabe bater numa porta. Ryo confirma com seriedade; Layla ri discretamente. Solas ouve, ameaça acertar as contas no treino, e Kael recua diante da oferta de começar naquele instante. O clique da fechadura interrompe a discussão.
+
+======================================================================
+04. REENCONTRO DE SOLAS COM ESCANOR NOTURNO
+======================================================================
+
+A porta abre e a luz dourada revela Escanor em sua forma noturna: homem extremamente magro, ombros estreitos, postura ligeiramente curvada, cabelos ruivos curtos penteados de lado, bigode ruivo de pontas curvas, olhos azul-claros gentis. Usa camisa branca de mangas compridas abotoada, colete e calça verde-escuros, gravata-borboleta vermelha e sapatos marrons; segura um pano branco. Está em atividade cotidiana da taverna, sem aparência intimidante.
+
+Ele começa a cumprimentar os visitantes, reconhece Solas e sorri com sinceridade: “Oh! Solas! Quanto tempo!”. A expressão ameaçadora dela desaparece imediatamente. Solas ergue os braços, grita “MESTREEEEEE!!!”, aproxima-se e segura os ombros do homem, balançando-o pela empolgação. Ele pede cuidado e ri constrangido, sem rejeitar a aprendiz. Ela afirma que está MUITO mais forte desde a última vez.
+
+Escanor percebe que ela ainda usa as manoplas rúnicas. Solas mostra os punhos orgulhosamente: “Nunca deixaria de usar as manoplas que você me deu!”. Ele fica satisfeito. As manoplas são uma lembrança do vínculo mestre-aprendiz e um instrumento de combate, não uma fonte de Sunshine.
+
+Kael fica perplexo: alterna repetidamente o olhar entre o homem frágil e Solas, aponta, arregala os olhos e pergunta se foi realmente aquele sujeito quem a ensinou a lutar. Esperava um homem gigantesco que soltasse fogo pelos olhos. Escanor passa a mão pela nuca, constrangido. Ryo observa que a admiração de Solas é genuína, independentemente da aparência do mestre. Layla o considera simpático e o cumprimenta gentilmente.
+
+Escanor os convida a entrar, lembrando que estão cansados. Solas escolhe mesa e grita animadamente. Kael reclama do volume; Ryo e Layla apreciam a tranquilidade. A identidade completa e a forma diurna ainda não foram apresentadas aos visitantes nessa primeira noite.
+
+======================================================================
+05. JANTAR E O RESPEITO DA APRENDIZ
+======================================================================
+
+Escanor serve uma refeição quente e abundante. O ambiente tem cheiro de comida recém-preparada, lareira crepitando e luz sobre pedra e madeira. Carne assada, batatas, pão e acompanhamentos são parte da refeição. Solas come com entusiasmo, afirma que sentiu saudade da comida do mestre. Layla agradece e experimenta porções oferecidas pelo irmão. Ryo aprecia a refeição com serenidade.
+
+Kael lembra o objetivo da viagem: treinar para Vaizel, superar os limites e dar uma surra em Snaymi. Frustrado, pergunta por que Solas o levou até o meio das montanhas para conhecer um “senhor dono de taverna”. Ryo e Layla estão muito mais interessados no jantar; Kael pergunta se vieram para comer e Ryo responde: “Neste momento, sim.”
+
+Solas deixa de brincar e muda o semblante. Fixa Kael com firmeza e diz que ele não sabe de absolutamente nada. Aceita que ele a chame de maluca, selvagem ou qualquer outra coisa, mas estabelece um limite claro: “Mas não fale assim do meu mestre.” Kael se irrita e tenta discutir. Layla pede que não briguem durante o jantar. Solas ameaça reagir ao desrespeito.
+
+Escanor interrompe apenas chamando “SOLAS!”. Mesmo estando em sua forma noturna, a autoridade de mestre é suficiente. Ela para imediatamente, escuta e obedece. Ele explica que o treinamento começará no dia seguinte, que os amigos estão cansados e que devem comer e descansar. Solas endireita a postura, responde “SIM, MESTRE!!!” e volta a comer. A firmeza dele não depende de Sunshine nesta cena.
+
+Kael, Ryo e Layla ficam surpresos. Kael comenta que aquele senhor domesticou a selvagem falando o nome dela; Ryo lembra que presenciou o acontecimento. Solas ouve. Escanor chama-a novamente, pergunta se quer mais carne e ela responde alegremente. Layla diz que gostou dele; Kael admite que é simpático, mas considera tudo estranho; Ryo afirma que descobrirão no dia seguinte.
+
+O reencontro evidencia: Solas é barulhenta, competitiva e impulsiva, mas tem enorme respeito e afeto por Escanor. Não se trata de controle mágico, medo da forma diurna ou submissão a qualquer pessoa. Trata-se de uma relação mestre-aprendiz construída ao longo de anos.
+
+======================================================================
+06. MANHÃ, ESCANOR DIURNO E SUNSHINE
+======================================================================
+
+Por volta de 07h00, o sol ilumina as montanhas, a neblina se dissipa, há orvalho e canto de pássaros. Kael está sonolento; Layla pede um instante; eles percebem a ausência de Solas. Ouvem sua gargalhada ao lado de uma voz masculina. Ao encontrá-la, percebem um homem enorme e musculoso.
+
+Escanor diurno: cabelos ruivo-alaranjados penteados lateralmente, bigode espesso, olhos azuis, corpo musculoso, postura ereta e imponente. Túnica dourada sem mangas, calças escuras, botas marrons. Confiante, orgulhoso, educado e com tom de superioridade. Sunshine já fortalece seu organismo, mas às sete horas ainda está muito longe do ápice do meio-dia. Não há altura, temperatura ou nível de poder numérico definido.
+
+Kael pergunta quem é o grandão. Solas diz que é seu mestre. Kael insiste que o homem magrinho da noite anterior não pode ser o mesmo: “SOLAS, EU TENHO OLHOS!!!”; ela ri e responde “EU TAMBÉM, IDIOTA!”. Ryo analisa a semelhança facial e a diferença física. Layla pergunta se é o moço simpático que os recebeu. Escanor confirma gentilmente e gargalha. Reconhece os três como as adoráveis crianças da noite anterior.
+
+Ele se apresenta: “Eu sou aquele que carrega o Pecado do Orgulho do Leão. Meu nome é Escanor.” Os três ficam imóveis. Kael percebe, horrorizado, que falou mal de um dos Sete Pecados Capitais na noite anterior. Solas está radiante com a revelação.
+
+Sunshine: Escanor explica que sua força cresce naturalmente conforme o sol sobe e chega ao ápice ao meio-dia. Kael fica incrédulo, Ryo analisa a ligação com o ciclo solar, Solas diz que ele verá. A transformação noturna/diurna é real nesta continuidade. Não atribuir Sunshine a Solas; ela usa sua própria afinidade mágica com fogo.
+
+======================================================================
+07. CAMPO DE TREINAMENTO E OBJETIVO DA PROVA
+======================================================================
+
+Escanor conduz os quatro para uma extensa planície rochosa isolada, cercada por montanhas e distante o suficiente da taverna para permitir combate. O terreno possui vegetação rasteira, crateras, queimaduras antigas, rochas parcialmente derretidas e solidificadas como vidro escuro, vestígios dos antigos treinamentos de Escanor e Solas. Ryo examina uma formação sem tocar; Kael estranha as marcas. Solas orgulhosamente diz que costumava treinar ali.
+
+Solas estica braços, gira ombros e pulsos, testa as manoplas e exibe enorme sorriso. Quando Kael pergunta como será a prova, ela anuncia que Ryo e Kael lutarão contra ela simultaneamente. Escanor não participará do combate naquele momento. Primeiro, precisam demonstrar capacidade de acertar a aprendiz e oferecer-lhe alguma dificuldade.
+
+Kael interpreta isso como subestimação. Escanor explica que é um objetivo adequado às capacidades atuais. Kael fica irritado, descargas elétricas surgem perto de seus ombros. Ryo, mais calmo, pergunta se não poderiam simplesmente derrotá-la. Solas se anima, pequenas labaredas surgem e ela exige que tentem.
+
+Escanor afirma com naturalidade: “Vocês não irão derrotar Solas.” Kael protesta que ele nem viu os dois lutando. Ryo questiona a certeza. Escanor responde: “Ela é minha aprendiz. Por acaso necessito de outra razão?”. Essa fala é uma demonstração de confiança e orgulho, não uma regra universal de invencibilidade de Solas.
+
+A aprendiz fica imóvel por um instante, olhos dourados arregalados, depois abre um sorriso enorme. Fecha os punhos, inscrições das manoplas brilham em laranja, labaredas envolvem braços, calor distorce o ar. Ela quer corresponder à confiança do mestre. Kael comenta que Escanor alimentou o ego dela. Layla observa a confiança dos dois; Escanor a chama de adorável e ela cora discretamente. Kael pensa que só queria ficar mais forte para dar uma surra em Snaymi e agora precisa lidar com “DOIS MALUCOS”.
+
+======================================================================
+08. PROTEÇÃO DE LAYLA E PREPARAÇÃO DOS COMBATENTES
+======================================================================
+
+Ryo pede que Escanor cuide de Layla. O Pecado promete que ela estará perfeitamente segura com ele. Ryo agradece, retira a capa azul-marinho com bordados de cristais, dobra-a e deixa-a sobre uma rocha próxima à irmã. Durante a luta permanece sem capa; camisa creme, colete, correias e braçadeiras ficam mais visíveis. Layla ajeita o vestido e deseja boa sorte; Ryo retribui com sorriso discreto.
+
+Escanor e Layla ficam na região de observação. Ela não luta nem conjura magia. Escanor protege, comenta e avalia o treinamento sem assumir o papel de combatente. Ryo e Kael ficam lado a lado diante de Solas. Kael aquece pescoço e dedos, eletricidade dourada surge; Ryo assume postura relaxada, pés separados. Solas ajusta manoplas, casaco e cabelo balançam ao vento, alegria evidente nos olhos.
+
+Solas: “VAMOS COMEÇAR!!!”.
+
+======================================================================
+09. COMBATE INICIAL: GELO, ELETRICIDADE E PUNHOS DE SOLAS
+======================================================================
+
+Ryo age primeiro, estende braço direito e palma, mana azul e partículas cristalinas surgem, linha de gelo corre pela rocha. Kael flexiona joelhos, cobre corpo de eletricidade dourada, dispara deixando rastro luminoso. Solas não muda de posição. Chamas surgem do chão ao redor das botas, derretendo a linha de gelo antes de alcançá-la e produzindo vapor.
+
+Ryo modifica a estratégia sem perder a calma. Cria gelo sob as botas para deslizar e circular Solas, desenhando uma trajetória congelada. Kael chega pela frente, punho direito carregado de eletricidade, tenta atingir o abdômen. Solas segura o punho com uma mão; raios se espalham pela manopla. Ela desvia o braço dele com rotação do pulso e comenta que se parece com a “Papa-Léguas”, Samantha, mas que Samantha é bem mais perigosa. Não é uma comparação confirmada de velocidade absoluta; a fala diz PERIGOSA.
+
+Kael se irrita; Solas utiliza o punho livre para acertar seu rosto. Ele é lançado para trás, derrapa, recupera equilíbrio antes de cair, leva mão à bochecha e permanece de pé. Solas mexe os dedos da manopla e ri. Layla se surpreende com a velocidade; Escanor explica que uma combatente que depende dos punhos precisa acompanhar os adversários, e se vangloria de ter sido excelente professor.
+
+======================================================================
+10. PRISÃO DE GELO E RELÂMPAGO
+======================================================================
+
+Ryo completa o círculo de gelo ao redor de Solas e volta a parar perto de Kael. Os dois coordenam o ataque. Gelo se ergue e fecha o espaço em torno dela; Kael lança um ataque elétrico combinado. Solas aprecia a criatividade deles, mas intercepta o ataque com fogo concentrado acima de si e derrete a estrutura de gelo. Vapor e luminosidade dificultam a leitura imediata do resultado.
+
+Kael acredita por um instante que finalmente conseguiu acertá-la. Ryo pergunta se acertaram. Escanor observa que não. Quando a visibilidade retorna, Solas permanece protegida e sem golpe ofensivo direto recebido dos dois. Ela pergunta se realmente querem acertá-la. Kael lembra, gritando, que esse é o objetivo do treino. Solas gargalha e anuncia sua vez.
+
+O ataque combinado estabelece a complementaridade entre Ryo (controle, estruturas de gelo e estratégia) e Kael (pressão veloz e eletricidade). O fogo de Solas neutraliza as estruturas de gelo em situações demonstradas; não transformar isso em imunidade universal a magia de gelo ou eletricidade.
+
+======================================================================
+11. PUNHOS FLAMEJANTES, DEFESA DE RYO E PRESSÃO SIMULTÂNEA
+======================================================================
+
+Solas manifesta enormes punhos flamejantes através de sua magia, projetados sobre a região dos adversários. A manifestação não recebeu nome oficial. Ryo avisa Kael sobre o ataque vindo de cima e ergue rapidamente uma defesa curva de gelo, formada por várias camadas. As chamas pressionam e derretem a proteção, enquanto Ryo reconstrói/repõe as camadas. Escanor elogia a velocidade de reação e a capacidade de conjurar tantas camadas. Layla teme pelo irmão; Escanor diz que está resistindo por enquanto, deixando-a ainda mais nervosa.
+
+Solas não precisa permanecer parada para manter a pressão: aproxima-se por baixo da região atacada e aparece junto de Ryo. Kael intervém e impede que ela o ataque livremente, mas Solas o captura e arremessa contra uma árvore. Ele fica sentado entre as raízes por um momento, ainda consciente, e volta a lutar. Escanor elogia sua resistência; Layla pergunta se aquilo é mesmo treinamento. Ele responde que evidentemente sim.
+
+Ryo mantém a estrutura defensiva com a mão esquerda. Com a direita livre, usa pequenos movimentos do indicador para conjurar seis colunas pontiagudas de gelo, em sequência, partindo de diferentes posições do teto/estrutura: desce pela frente, lado, trás e diagonais. Solas desvia das primeiras cinco com inclinações de cabeça, saltos, rotação de tronco e deslocamentos mínimos. A sexta é segurada com a palma da manopla esquerda e derretida. Ela elogia a criatividade do “geladinho”. A estrutura de fogo e gelo continua pressionando Ryo.
+
+O calor de Solas também se manifesta por baixo, derretendo o gelo sob os pés de Ryo. Ele percebe que está sendo pressionado por várias direções simultaneamente. Solas ri. Kael, apesar dos impactos, declara que ainda não terminou. Layla pergunta se Solas está mesmo se divertindo; Escanor confirma, orgulhoso, e aponta sua felicidade.
+
+Atenção: não nomear automaticamente os punhos como técnica de card existente. Alcance, custo de mana e potência máxima não foram fixados. Não atribuir a Solas teletransporte real apenas pela velocidade de suas aproximações.
+
+======================================================================
+12. GOLPES À DISTÂNCIA, VELOCIDADE MÁXIMA DE KAEL E LANÇA ELÉTRICA
+======================================================================
+
+Após cessar a chuva de punhos flamejantes, Ryo desfaz sua cobertura defensiva; partículas azuis se dispersam. A respiração esbranquiçada decorre do resfriamento associado à sua mana, não de uma mudança comprovada da temperatura de todo o ambiente. Ele ainda está apto a combater.
+
+Kael aumenta progressivamente sua velocidade, buscando ultrapassar a reação de Solas. Ela não depende do alcance físico dos braços: soca o ar e projeta força/pressão quente a distância. Um golpe quase atinge Kael e destrói uma árvore. Ryo cria cinco paredes de gelo para interceptar ataques; estruturas racham sob os impactos e o fogo atinge suas bases, derretendo-as. Layla pergunta como Solas pode acertar algo tão longe; Escanor questiona por que limitar os golpes ao alcance dos braços, e Layla responde, com lógica inocente, que normalmente é assim que os braços funcionam.
+
+Kael alcança seu maior desempenho de velocidade atual. O rastro dourado aproxima-se rápido demais para Solas preparar sua defesa anterior. Ela inclina o corpo/cabeça para trás por reflexo, evita um golpe que passa a poucos centímetros de seu rosto. Kael ultrapassa a posição e derrapa, necessitando recuperar o controle do deslocamento. Solas reconhece o progresso e o elogia. Autor confirmou que essa investida foi o limite de velocidade atual de Kael, não um limite futuro definitivo ou número mensurável em km/h.
+
+Ryo recebe uma sequência de quatro impactos de golpes projetados, é arremessado e volta a se erguer. Há danos/queimaduras em peças do figurino; não estabelecer queimaduras corporais graves se não mostradas. Kael concentra eletricidade na mão direita e cria uma lança elétrica, que arremessa em direção a Solas. Ela não dispõe do mesmo tempo para desviar ou erguer uma defesa convencional; enfrenta a lança com um soco da manopla direita. A colisão provoca grande explosão, poeira, fragmentos e redução da visibilidade.
+
+Escanor protege Layla dos detritos; fragmentos não a machucam. Trata-os como pequenas pedras e considera que o combate finalmente começa a ficar interessante. Não é uma demonstração da potência máxima de Escanor; ele continua observador/protetor, não combatente contra Ryo e Kael.
+
+======================================================================
+13. CONTINUAÇÃO DA LUTA E PREPARAÇÃO DE DOIS MINUTOS
+======================================================================
+
+A poeira da colisão com a lança elétrica se dissipa. Solas está de pé, sem dano visível diretamente atribuído à lança. Restos de eletricidade percorrem sua manopla direita; ela sacode a mão, mexe os dedos e testa o pulso. Bate as manoplas uma na outra e pergunta se continuarão. Não confundir colisão defensiva na manopla com um ataque ofensivo dos adversários que efetivamente acertou o corpo de Solas.
+
+Ryo pede que Kael lhe dê dois minutos de preparação. Kael aceita. Solas aparece rapidamente diante do loiro e aplica um golpe ascendente no queixo, lançando-o ao ar. Ele se recupera com movimento acrobático, usa eletricidade nas pernas, aterrissa e limpa o sangue no lábio. Kael insiste em proteger o tempo de preparação de Ryo, chama Solas de “vulcão ambulante”, apelido que ela aprecia.
+
+Kael investe repetidamente. Solas bloqueia, desvia e se reposiciona enquanto se diverte. Ryo une as palmas, fecha os olhos e acumula mana azul, com gelo surgindo sob as botas. Layla incentiva Kael; ele responde que está tentando. Escanor reconhece a cooperação dos dois.
+
+Kael tenta surpreendê-la com uma cabeçada. Solas segura sua cabeça entre as manoplas e responde com uma cabeçada própria. Ele fica atordoado, pergunta quantas Solas existem e é jogado de costas ao chão. A perspectiva dele mostra Solas sorrindo. Ela diz que esperará que ele se levante e que, enquanto isso, o “sorvetão” continuará. Kael acredita que o ataque de Ryo será decisivo.
+
+O tempo de preparação de dois minutos é demonstrado nesta luta. Não afirmar que todo feitiço de Ryo exige dois minutos. O comportamento de Solas, que permite a continuação do combate por prazer, é relevante para a análise de Escanor.
+
+======================================================================
+14. ESFERA DE GELO E FIRE ZONE
+======================================================================
+
+Ryo completa a concentração e abre os olhos, ergue as mãos. As nuvens se separam e surge uma esfera colossal de gelo acima do campo. Dimensão confirmada pelo autor: 500 metros de RAIO, 1.000 metros (1 km) de DIÂMETRO. Não confundir raio e diâmetro. A esfera projeta uma enorme sombra e começa a descer. Ryo utilizou uma parcela extrema de sua mana, quase sem conseguir sustentar o próprio peso. Antes do ataque, verifica que Layla está com Escanor e confia na proteção prometida.
+
+Kael fica impressionado; Solas fica maravilhada com a oportunidade de enfrentá-la. Escanor demonstra surpresa e chama o feito de extraordinário. Layla se preocupa com todos que estão abaixo da esfera, inclusive ela própria; Escanor garante que está segura ao lado dele.
+
+Solas olha para o mestre com pequeno sorriso confiante. O entusiasmo dá lugar à concentração. Toda a chama espalhada pelo campo ao alcance dela é recolhida, deixando o terreno sem as labaredas anteriores. A energia forma uma camada relativamente fina e concentrada, de coloração laranja, junto de seu corpo, vestes e manoplas. Ela pronuncia “Fire... ZONE”. Não é Sunshine. Não é o superaquecimento espontâneo que já apresentou em outro combate. É uma técnica voluntária que ela aprendeu a dominar depois de se afastar do mestre; Escanor havia lhe mostrado o caminho, mas ainda não tinha testemunhado essa versão dominada.
+
+Solas salta em direção à esfera, rachando o solo na impulsão. Sua concentração de calor abre uma passagem ao derreter o gelo à medida que atravessa a massa. Ela chega ao centro, abre os braços e libera o fogo reunido. A sequência registra aproximadamente três segundos até a manifestação luminosa/ruptura. A esfera apresenta brilho alaranjado e rachaduras, depois explode de dentro para fora. Vapor, água e fragmentos de gelo se espalham, e uma breve chuva cai sob a luz do sol. Não afirmar que toda a esfera foi integralmente vaporizada; existem fragmentos e água. Não atribuir energia em joules, toneladas de TNT ou temperatura absoluta à técnica sem dados canônicos.
+
+Escanor protege Layla dos fragmentos e destrói/esmaga um bloco de gelo que cai em sua direção. Demonstra satisfação com a evolução da aprendiz. Solas aterrissa cansada e ofegante, com suor, cabelos desarrumados e marcas de desgaste no casaco; inscrições das manoplas perdem intensidade, FIRE ZONE encerra. Ryo está exausto, Kael tenta produzir eletricidade e já não consegue naquele momento.
+
+======================================================================
+15. DESFECHO DO COMBATE E AVALIAÇÃO DO MESTRE
+======================================================================
+
+Solas vence o treinamento contra os dois adversários. Ryo e Kael conseguiram oferecer dificuldade real, sobretudo pela cooperação, velocidade de Kael e manifestação máxima de gelo de Ryo. Não há golpe ofensivo direto bem-sucedido dos dois contra o corpo dela demonstrado na sequência, embora tenham forçado reação, defesa e gasto de energia. O confronto não estabelece que Solas esteja ilesa de todo esforço ou que seja invencível.
+
+Layla corre até o irmão, ajeita seus cabelos e se preocupa. Ryo diz estar apenas um pouco cansado; Layla protesta diante do cansaço evidente. Ambos acabam sorrindo. Kael permanece consciente, esgotado. Escanor pergunta se Solas se divertiu; ela responde “MUITO!!!”. O mestre e a aprendiz riem, Kael chama-os de dois malucos, mas ele e Ryo também sorriem discretamente. Kael deseja ver Escanor lutar. Escanor afirma que ainda chegarão ao seu patamar; Layla se espanta com a confiança.
+
+O autor confirmou que Escanor identificou fraquezas nos três durante a prova. O conteúdo exato das fraquezas de Ryo e Kael não foi divulgado. A fraqueza de Solas foi esclarecida após o capítulo: ela gosta tanto de lutar que prolonga demais seus combates, o que pode ser perigoso contra adversários de maior durabilidade. Não estabelecer que o problema seja necessariamente reserva de mana menor, baixa velocidade ou arrogância pura.
+
+O mestre não enfrentou pessoalmente os jovens nesta prova. É conhecido que Solas já acertou Escanor em um treino passado sem produzir efeito relevante, e o contra-ataque a arremessou por vários quilômetros; não confundir esse relato do autor sobre o passado com um evento mostrado neste capítulo. A hora e a forma de Escanor naquele episódio não foram fixadas no trecho. O estado de Layla é seguro; ela não recebe lesões nem entra no combate.
+
+======================================================================
+16. RETORNO AO ESPELHO DE CINZAS: FERNANDA, SNAYMI E MELIODAS
+======================================================================
+
+O capítulo retorna ao núcleo dimensional. O Espelho de Cinzas é o nome utilizado por Meliodas para o Plano da Forja Eterna, dimensão paralela de paisagem acinzentada, terreno áspero de cinza e rocha, montanhas escuras, céu incomum e auroras violetas/douradas. O vento é frio. O campo de treinamento fica próximo do acampamento temporário. A penalidade natural dificulta a permanência de visitantes afetados por ela, e Merlin pode conceder ou retirar encantamentos protetores. O valor da penalidade não foi quantificado.
+
+Fernanda recebeu de Merlin um livro sobre magia de comunicação e estuda inscrições, variáveis e círculos mágicos. Desde o capítulo 6, já demonstrou conseguir acessar a própria mana independentemente da Espada do Rei Caído. Suas chamas naturais vieram dessa mana. No exercício atual procura reduzir a quantidade de energia utilizada: desenha estruturas com uma pedra sobre o terreno, corrige a orientação de uma inscrição e tenta conjurar uma pequena luminosidade alaranjada. O brilho torna-se uma chama minúscula. Ela fecha a mão, relaxa e a chama se desfaz. Repete para si que precisa de menos fogo. Ainda não concluiu a transmissão de comunicação.
+
+Miku se empolga com a perspectiva de treinar: chama a atenção de Merlin, ergue a mão e agita cauda e guizo. Usa conjunto esportivo preto/violeta com símbolo de pata, shorts escuros, luvas sem dedos e tênis de cano alto. Snaymi está recuperado dos acontecimentos anteriores, camisa branca com dourados intacta graças ao encantamento de vestuário, bermuda preta com vermelho, luvas escuras e botas. A roupa restaurada não é uma demonstração de regeneração biológica.
+
+Merlin retira a proteção que amenizava a penalidade dimensional de Snaymi e Miku. É a intensidade habitual da dimensão, não a intensidade máxima testada no capítulo 5. Ela informa que não pretende restaurar essa proteção durante o exercício. Snaymi encoraja Miku; após a retirada, Miku cai de joelhos, mãos apoiadas, braços tremendo, cauda baixa, orelhas abatidas. Snaymi sofre também, mas consegue ficar de pé, joelhos um pouco flexionados e respiração esforçada.
+
+A diferença de desempenho de Snaymi em relação ao treino anterior constitui uma manifestação evidente de melhora física associada ao Zenkai após sua recuperação. Ele não está usando BIOCOLOR nem Assassin Mode. Não existe um multiplicador numérico, e a manifestação não estabelece evolução infinita, regeneração automática por Zenkai ou aumento permanente de toda capacidade mágica.
+
+Meliodas também utiliza o ambiente para treinar. Afirma que está ficando mais forte ali. Ele e Snaymi fazem flexões lado a lado; Meliodas realiza repetições com naturalidade enquanto Snaymi sofre e transpira. O objetivo é adaptar-se gradativamente à penalidade. Snaymi pergunta quantas faltam; Meliodas responde que não disse haver quantidade definida, provocando a reclamação do aprendiz. A dinâmica é amistosa, embora fisicamente exigente.
+
+Merlin concentra-se em Miku. Observa que a jovem interrompe o esforço diante da resistência e pergunta: “Por que você se limita tanto?”. Isso surpreende a garota, pois Merlin identificou um comportamento que vai além da simples dificuldade de sustentar o corpo.
+
+======================================================================
+17. MERLIN E MIKU: LIMITAÇÕES E TRÊS CONDIÇÕES DE PODER
+======================================================================
+
+Merlin percebe que parte importante da força mágica de Miku é proveniente das energias negativas que consome, inclusive a energia demoníaca emanada por Meliodas. A maga questiona por que a garota não utiliza melhor essa reserva para fortalecer o corpo. Aproxima-se e se abaixa para conversar à altura de Miku, que continua ajoelhada sob a penalidade. Pede que explique o funcionamento de seu poder.
+
+Miku explica duas transformações que consegue controlar e uma condição perigosa. As representações visualizadas nesse diálogo são explicações/ilustrações ao leitor; não significam que a garota tenha efetivamente ativado as três formas naquele momento.
+
+A) Forma parcialmente transformada: continua humanoide, preserva cabelo, orelhas e cauda felinas, vestimenta preto-violeta e acessórios. A energia roxo-violeta envolve especialmente braços e pernas; garras crescem e ficam afiadas; olhar dourado predatório, pupilas estreitas e expressão mais agressiva. Velocidade e força dos ataques multiplicam-se várias vezes (sem fator exato). A cauda auxilia o equilíbrio. Miku mantém consciência, personalidade e capacidade de decidir o que faz. Pode controlar esta transformação.
+
+B) Modo de ataque: 100% transformada. Forma de grande felino quadrúpede, corpo muito maior e robusto, membros poderosos, garras e cauda longa, olhos dourados e energia violeta. Nessa forma completa utiliza todo o seu poder e permanece capaz de controlar as ações. Não confundir o aspecto animal desta transformação controlada com a perda de consciência da condição seguinte.
+
+C) Concentração de 100% do poder da transformação completa no corpo HUMANOIDE. Miku não precisa assumir a forma de felino gigante para concentrar toda essa energia. Entretanto, quando faz isso, torna-se selvagem e perde o controle sobre as próprias ações. A energia envolve o corpo de maneira violenta, garras e caninos se acentuam, músculos ficam tensionados, olhar torna-se predatório. Pode atacar pessoas próximas, inclusive amigos. Esta é a condição designada no roteiro como Miku Selvagem. Não afirmar que esse seja o nome definitivo de uma técnica independente, nem que seja simplesmente a transformação completa.
+
+A explicação estabelece uma diferença essencial: a quantidade de poder disponível não é, sozinha, o motivo de chamar uma condição de selvagem. Miku consegue utilizar todo o poder quando assume o grande felino e mantém o controle; o descontrole está associado à maneira como o concentra na forma humanoide. O mecanismo biológico/mágico exato ainda não foi explicado.
+
+======================================================================
+18. MEDO DE MIKU E DECISÃO DE ENFRENTAR O PROBLEMA
+======================================================================
+
+Miku evita voluntariamente concentrar os 100% na forma humanoide por medo de machucar alguém importante. Explica a Merlin que não quer ferir os amigos. Merlin propõe trabalhar nessa dificuldade, informa que Elizabeth visitará o local naquele dia e poderá ajudar na recuperação se necessário. Elizabeth ainda não chegou. A maga quer observar pessoalmente a condição, mas não exige resposta instantânea.
+
+Miku olha para Fernanda, sentada estudando as inscrições, e para Snaymi e Meliodas realizando flexões e conversando. Sorri brevemente ao vê-los, mas a expressão logo se desfaz. Também não quer ferir Merlin nem Meliodas, que a ajudam. Olha para as próprias mãos e imagina as garras machucando pessoas que ama. O medo é emocional e moral, não mero receio de perder uma luta.
+
+Enquanto isso, Snaymi reclama do treinamento sem número definido de flexões, Meliodas ri. O contraste entre o humor cotidiano dos amigos e a apreensão de Miku reforça sua motivação. Não há ativação selvagem ainda. Merlin aguarda e continua a análise.
+
+======================================================================
+19. MAGIA DE COMUNICAÇÃO E LEMBRANÇAS SIGNIFICATIVAS
+======================================================================
+
+Fernanda aproxima-se de Merlin e Miku carregando o livro aberto em uma mão, indicador sobre uma inscrição. Rabo de cavalo ruivo balança. Pergunta educadamente “Dona Merlin?”; Merlin responde “Sim, querida?”. Ela mostra a estrutura mágica que não conseguiu compreender: o encantamento requer algo classificável como essência da pessoa com quem pretende comunicar-se.
+
+A dúvida de Fernanda: como obter algo de Riley se Riley está em outra dimensão em relação ao Espelho de Cinzas? Merlin esclarece que não é obrigatório possuir um objeto da pessoa. Pergunta o que Riley representa para Fernanda. Ela recorda a aparência da elfa, os longos cabelos verde-claros, orelhas pontiagudas, sorriso gentil e convivência com os companheiros. Responde com carinho: “Ela é uma companheira muito importante pra mim. Uma amiga.”
+
+Merlin explica que a essência pode ser extraída das próprias lembranças significativas. Deve concentrar-se em Riley, recordar aparência, voz e o que sente ao pensar nela, e utilizar essa lembrança na variável indicada do feitiço. Fernanda pergunta, empolgada, se pode usar suas próprias lembranças; Merlin confirma. A ruiva abraça o livro contra o peito, sorri amplamente, exclama “OOOOOOH! TÁ BOM!!!” e volta animada aos círculos mágicos, acreditando que agora conseguirá.
+
+Regra consolidada de comunicação: pelo menos duas referências conhecidas podem fornecer a essência de alguém.
+- Objeto significativo: Riley utilizou a marreta de Zack no capítulo 6, um objeto importante para ele, e armazenou um vestígio de essência no cristal do cajado. Isso não drenou sua força vital.
+- Lembrança suficientemente significativa: a pessoa que conjura pode utilizar suas próprias recordações de aparência, voz e vínculo com a pessoa desejada, como Merlin acabou de ensinar a Fernanda.
+
+A explicação não comprova que a comunicação atravesse dimensões. Fernanda pretende testar isso, mas ainda não executou a transmissão com sucesso ao final do capítulo. Não foi definida intensidade mínima de vínculo, necessidade de receptor executar encantamento, alcance máximo, duração, custo de mana, privacidade, funcionamento entre dimensões, ou como interromper/receber chamadas em todas as condições. Não transformar a essência de referência em espírito completo, leitura mental ou retirada de memórias.
+
+======================================================================
+20. CUBO PERFEITO E PREPARAÇÃO DO EXPERIMENTO
+======================================================================
+
+Merlin volta-se para Miku, que continua com mãos no chão e respiração pesada. Afasta-se alguns passos, ergue a mão direita com palma aberta, concentra mana e pronuncia “PERFECT CUBE”. Quatro pontos delimitam uma área quadrangular; paredes translúcidas rosa/violeta erguem-se, unem-se acima da garota e formam estrutura cúbica. Merlin pode observar tudo de fora. Miku ergue as orelhas, olha para as paredes e pergunta se é um cubo.
+
+Merlin explica que é uma barreira de contenção, destinada a realizar o experimento sem expor diretamente os demais ao poder. A penalidade dimensional permanece exatamente igual dentro do cubo. A magia defensiva não substitui o encantamento protetor da dimensão.
+
+Meliodas percebe a luminosidade enquanto continua flexões com Snaymi. Snaymi pergunta o que elas fazem; Meliodas supõe que Merlin realizará um teste com Miku e manda o jovem continuar as repetições. Fernanda vê a barreira, confia na supervisão da maga e volta ao estudo. Eles não receberam a explicação completa sobre a transformação.
+
+Merlin posiciona-se diante de uma parede do cubo, cruza os braços, torna-se atenta e pede: “Mostre-me esse seu descontrole.” Miku olha para as próprias mãos, pressiona a pedra com os dedos, hesita e pergunta se poderia atacar Merlin. A maga responde: “Farei tudo que estiver ao meu alcance para contê-la.” Miku observa Fernanda, Snaymi e Meliodas do outro lado e pergunta se todos ficarão bem. Merlin diz: “Confie em mim, Miku.”
+
+Miku olha nos olhos de Merlin, que permanece calma, e aceita. Ajoelhada no centro da barreira, ajusta as mãos, dedos afastados, ombros tensionados, mechas violetas caindo no rosto. Cauda estendida atrás dela, guizo completamente imóvel. Merlin observa postura, respiração e energia. Miku recorda os companheiros, pensa “Por favor... Que tudo fique bem...” e fecha os olhos. Neste ponto termina a preparação; a ativação propriamente dita vem na cena seguinte.
+
+======================================================================
+21. ATIVAÇÃO DE MIKU SELVAGEM
+======================================================================
+
+Por instantes nada acontece. A energia violeta escura surge lentamente no peito de Miku, espalha-se pela clavícula e ombros como fumaça líquida, sobe pela mandíbula e maçãs do rosto. Cobre progressivamente braços, antebraços, punhos e mãos. Os dedos se curvam, e as garras longas e afiadas emergem (SHRK!). Não é um crescimento elegante; transmite a impressão de força primitiva rompendo a contenção.
+
+O corpo NÃO aumenta de tamanho. Continua humanoide, embora assuma postura quadrúpede. A energia intensa faz o ar vibrar. Orelhas se eriçam, a sensibilidade auditiva parece amplificada: vento, atrito mágico, páginas do livro, respiração de Snaymi e compasso de Meliodas são percebidos com maior nitidez. Os lábios tremem e os caninos crescem. As pupilas ficam reduzidas a finas fendas verticais. A cauda engrossa, pelos se arrepiam, movimento se torna pesado, auxiliando o equilíbrio e transmitindo agressividade. Os pés se contraem dentro dos tênis, o tecido rasga na frente (RIP!) e as garras dos pés prendem-se ao chão.
+
+Miku fica de quatro, tronco baixo e ombros erguidos. O esforço sob a penalidade quase desaparece: braços praticamente deixam de tremer, corpo sustenta-se e movimenta-se com enorme facilidade. A penalidade não foi removida; apenas a condição física melhorou radicalmente. Não afirmar imunidade absoluta.
+
+Quando abre os olhos, apresenta olhar semelhante ao de uma pantera, feroz, faminto e predatório. Não há expressão afetuosa e brincalhona. Examina o interior do cubo e fixa Merlin do lado de fora. Mostra os dentes e rosna gravemente. Merlin permanece imóvel, estreita os olhos, observa e diz “Já entendi...”. O corpo continua reconhecível como Miku, mas ela não governa as próprias ações naquela condição.
+
+======================================================================
+22. ATAQUES À BARREIRA E REAÇÕES DOS COMPANHEIROS
+======================================================================
+
+Miku dispara de quatro contra a parede translúcida (FWOOOSH!). O primeiro golpe de garras (SKRAAAAAASH!) deixa cinco riscos profundos luminosos na superfície. O Cubo Perfeito resiste. Ela aterrissa com quatro membros cravados no chão, gira sobre o próprio eixo, usa a cauda para equilibrar-se e investe novamente. Os golpes frenéticos multiplicam-se, deixando rastros curtos de energia violeta. Recua apenas o suficiente para atacar de novo.
+
+Merlin observa que não há coordenação refinada nem intenção estratégica: Miku não analisa a defesa, apenas reconhece um bloqueio separando-a do alvo. A ausência de estratégia não significa ausência de coordenação motora: ela corre, gira, salta e utiliza a cauda. A narrativa descreve ataques cada vez mais fortes, rápidos e ferozes; não revela a origem desse aumento ou se é um crescimento efetivo ilimitado, liberação progressiva ou intensificação do esforço.
+
+Miku investe rente ao solo e atinge a parede de baixo para cima com ambas as mãos. A estrutura vibra e surge uma pequena rachadura, diferente dos riscos luminosos. Merlin ergue levemente uma sobrancelha e murmura “Hm...”. Miku continua atacando. A barreira está danificada, mas NÃO FOI DESTRUÍDA. Érebo já desfez Cubos Perfeitos em capítulo anterior, porém isso não permite equiparar Miku à entidade.
+
+Ao longe, Snaymi e Meliodas interrompem as flexões. Snaymi ergue o rosto suado, ainda sob pressão, olhos âmbar arregalados: “...Miku?”. Meliodas levanta-se e perde o sorriso descontraído. Fernanda larga a atenção ao livro, levanta-se, olhos arregalados e surpresa: “M-Miku...?”. As cicatrizes em seu corpo reagem levemente. A reação não tem cor, mecanismo nem relação com BIOCOLOR confirmados nesse momento. Snaymi não ativou a técnica.
+
+Miku segue rosnando, alternando olhar entre a rachadura e Merlin. A imagem final dessa etapa é um predador tentando sair da jaula, não uma combatente desenvolvendo estratégia contra a defesa.
+
+======================================================================
+23. SELEÇÃO DE ALVOS: ABSORÇÃO E PREFERÊNCIA POR ÉREBO
+======================================================================
+
+Merlin interessa-se mais pela seleção de alvos que pela força dos golpes. Leva dedos ao queixo, desloca-se para direita e esquerda; Miku acompanha ambos os movimentos com os olhos. A maga considera instinto de sobrevivência e fome, até formular a hipótese: “Absorção...?”. Sorri e decide testar.
+
+Merlin desfaz VOLUNTARIAMENTE o Cubo Perfeito (SNAP!), ainda rachado. As paredes rosa/violeta viram partículas. Miku para de golpear, orelhas se levantam, permanece de quatro com cauda arrepiada. Enquanto o cubo estava ativo, a barreira vinculada à magia de Merlin impedia que a absorção natural de Miku alcançasse as energias negativas EXTERNAS. A propriedade pertence à continuidade deste mangá. Não generalizar a todos os Cubos Perfeitos e todos os tipos de absorção.
+
+Sem a barreira, a absorção externa volta a funcionar. Filamentos escuros convergem para Miku. Duas fontes chamam sua atenção: energia demoníaca emanada por Meliodas e energia negativa de Érebo dentro de Snaymi. A garota vira a cabeça abruptamente na direção dos rapazes. Merlin percebe a mudança e entende a relevância da absorção.
+
+Merlin teletransporta-se entre os dois (FWISH!). Snaymi ainda recupera o fôlego das flexões, suado e com braços tremendo. Merlin diz a Meliodas que acredita que Miku avançará contra um dos dois e que vai posicioná-los em lados opostos para observar qual escolherá. Meliodas aceita sorrindo. Snaymi fica confuso e não recebe uma explicação completa. Merlin toca o ombro do capitão e os dois reaparecem do outro lado do campo. Miku está entre eles; Fernanda, perto dos círculos mágicos, pergunta o que Merlin está fazendo.
+
+Miku abaixa centro de gravidade, flexiona membros, crava superficialmente garras na rocha, orelhas movimentam-se de maneira independente. Olha primeiro para Meliodas, que fica de mãos na cintura e a cumprimenta alegremente. Mostra os dentes. Após segundos, vira-se para Snaymi. A energia de Érebo é especialmente irresistível à sua habilidade natural: é a mais deliciosa que já consumiu. Não significa que Miku goste de Érebo, nem que a quantidade de energia ou a superioridade em poder seja a causa da preferência.
+
+O estado selvagem não possui discernimento suficiente para separar a pessoa da energia que ela carrega. Ela escolhe Snaymi como alvo pela presença de Érebo. A cauda fica imóvel, músculos das pernas contraem-se, pupilas fixam o rapaz. Snaymi percebe o perigo e diz “Ah, não...”.
+
+Regra estabelecida: a agressividade de Miku Selvagem não é completamente aleatória. Sua capacidade natural de absorver energia influencia a caça; quando isolada de fontes externas, atacava Merlin, mas a motivação exata dessa primeira escolha não foi inteiramente explicada. Não reduzir todas as futuras decisões do estado a uma regra matemática de energia mais forte, pessoa mais próxima ou preferência absoluta em qualquer circunstância.
+
+======================================================================
+24. ATAQUE CONTRA SNAYMI, CONTENÇÃO E REVERSÃO
+======================================================================
+
+Miku dispara com tamanha aceleração que racha a superfície rochosa sob as garras (BOOOOOOM!). Deixa um longo rastro violeta escuro, deslocando-se rente ao chão com as quatro extremidades. Merlin ergue a mão, manifesta círculos mágicos e lança correntes de contenção (CLANK!). Inicialmente as correntes não conseguem alcançá-la. Merlin arregala discretamente os olhos, surpreendida pela velocidade; Meliodas também reage com “OPA!”. Isso não prova que Miku seja mais rápida que Merlin ou Meliodas em todas as condições, apenas que superou a velocidade inicial das correntes usadas neste teste.
+
+Snaymi mal acompanha a aproximação. Miku salta, boca aberta, caninos e garras expostos. Ele ergue instintivamente os dois antebraços. Um braço recebe arranhões que sangram; o outro fica preso entre os dentes dela. A lateral correspondente a cada tipo de ferimento não foi identificada na descrição. Não atribuir automaticamente a mordida ao esquerdo ou ao direito.
+
+Snaymi flexiona os joelhos, sustenta o impacto e a penalidade, contrai o rosto pela dor, chama Miku pelo nome. Ela não reage ao nome e continua rosnando. Ele não a golpeia, não conjura adaga, não ativa BIOCOLOR e não entra no Assassin Mode. Mantém o braço relativamente imóvel para evitar agravar a situação enquanto Merlin assume o controle. Tenta acalmá-la: “Calma... Miku...”.
+
+As correntes finalmente alcançam Miku. Uma se enrola em seu pescoço e outras em braços, pernas e tronco. Restringem os membros e impedem novos golpes de garras. Miku tenta movimentar-se e chicoteia a cauda. Embora imobilizada, não solta o antebraço. Fernanda grita “MIKU?!?!?!”, deixa o livro cair (THUD!) e corre até eles, chamando Snaymi. O rapaz permanece de pé; gotas de sangue caem no terreno.
+
+Merlin teletransporta-se ao lado de Miku, confere a imobilização, examina olhos, energia e comportamento. Considera-a totalmente instável, mas diz que podem resolver. Aproxima a mão direita do rosto de Miku. A garota acompanha os dedos, abaixa orelhas, rosna mais forte e aumenta momentaneamente a pressão da mordida, provocando dor em Snaymi. Merlin declara: “Muito bem, querida. Já vi o suficiente.” Toca o centro da testa com o indicador.
+
+Uma pequena luminosidade mágica surge. A energia violeta escura oscila e começa a se desfazer: mandíbula, peito, ombros e braços perdem as marcas; garras e caninos diminuem, cauda perde o aspecto arrepiado, orelhas relaxam, respiração torna-se irregular, pupilas voltam ao normal. A força adicional desaparece e a penalidade volta a dificultar o corpo. Miku recupera a consciência e o controle. O encantamento de reversão não recebeu nome; não chamar automaticamente de Absolute Cancel, sedação ou qualquer técnica original da série. A reversão não exigiu que Merlin nocauteasse Miku com um golpe. Não se sabe se qualquer outra pessoa conseguiria repeti-la, nem se o método funciona sempre.
+
+======================================================================
+25. CONSEQUÊNCIAS EMOCIONAIS IMEDIATAS
+======================================================================
+
+Miku pisca, parece desorientada, percebe correntes, Merlin e a respiração de alguém diante dela. Olha para baixo, vê os próprios dentes ainda presos ao antebraço de Snaymi. Pupilas dilatam-se, abre imediatamente a boca e solta o rapaz. Ele recolhe o braço com dor. As correntes afrouxam, liberam os membros; Miku cai de joelhos sob a penalidade (THUD), apoia mãos no chão e observa arranhões, marcas da mordida e sangue de Snaymi.
+
+Fernanda chega, pergunta o que aconteceu, segura delicadamente uma mão de Snaymi e examina ambos os braços. Meliodas aproxima-se, observa o ferimento e comenta que Miku ficou muito rápida. O rapaz admite que doeu. Miku quase não acompanha as conversas. Leva uma mão à boca, afasta-a e vê manchas avermelhadas nos dedos. Lábios tremem, orelhas caem, lágrimas aparecem. Abaixa a cabeça, cabelos escondem o rosto, ombros tremem, soluça e pede desculpas. Lembra que havia alertado sobre essa possibilidade: “Eu não queria!!!”, “Eu não queria machucar ninguém... Hic... Snaymi...”.
+
+Snaymi aproxima-se mesmo com dor, flexiona joelhos para tentar ficar à altura da amiga e pergunta se ela está bem. Miku grita que o machucou. Ele olha brevemente para os braços e responde: “É... Doeu bastante. Mas eu tô preocupado com você agora.” Não nega os ferimentos, mas não interpreta a ação involuntária como falta de amizade. Miku deseja abraçá-lo, porém naquele momento mal consegue levantar sob a penalidade. Recolhe mãos e olha os dedos que antes tinham garras enormes. Cauda caída e guizo imóvel.
+
+Fernanda muda de expressão: o susto dá lugar à preocupação com a amiga. Abaixa-se próxima dela, ao lado de Snaymi. Merlin observa o contraste entre a fera e a garota devastada. Conclui que a condição prejudica a capacidade de distinguir a pessoa da energia que deseja consumir. Cruza os braços, pensativa. Ainda há fenômenos a compreender.
+
+Confirmação do autor após o capítulo: Miku NÃO sofre apagão completo de memória. Ela se lembra dos acontecimentos do estado selvagem, mas não consegue reagir durante a perda de controle. Sua confusão inicial após retornar à forma base não prova amnésia. Não inferir que tenha permanecido capaz de controlar o corpo, conversar ou agir contra os instintos durante a manifestação. O nível exato de percepção consciente durante cada instante não foi detalhado.
+
+Uma luminosidade começa a se reunir próxima de Meliodas, formando um portal circular. Merlin reconhece a chegada e comenta que veio em boa hora. A silhueta feminina de cabelos prateados aparece. A cena seguinte começa com Elizabeth atravessando completamente o portal.
+
+======================================================================
+26. CHEGADA DE ELIZABETH E RECUPERAÇÃO ESPONTÂNEA
+======================================================================
+
+Elizabeth atravessa o portal. Cabelos prateados longos repousam nos ombros e costas, movidos pelo vento frio; veste traje elegante claro com delicados ornamentos dourados, iluminados pelas auroras. Seu sorriso gentil desaparece quando observa a situação. Interrompe “Olá, pessoal! Como estão os treina...” e pergunta, surpresa, o que aconteceu. Snaymi mostra braços feridos com sorriso constrangido e uma risadinha. Fernanda está ao lado dele; Miku permanece ajoelhada chorando perto de Merlin.
+
+Elizabeth aproxima-se rapidamente, solicita que Snaymi estenda os braços, segura delicadamente um pulso, examina arranhões e mordida. Sobrancelhas contraídas. Olha brevemente para Miku, que abaixa ainda mais a cabeça. Pede que o rapaz fique quietinho por um instante. Posiciona as palmas acima dos ferimentos e manifesta luminosidade dourada. Pequenas partículas curativas envolvem os antebraços, refletindo na camisa branca e ornamentos dourados. Fernanda observa com as mãos juntas.
+
+Antes que Elizabeth direcione completamente sua magia ao antebraço ESQUERDO de Snaymi, percebe que o ferimento já está começando a se fechar por conta própria. Aproxima o rosto e diz: “Seu braço esquerdo já está se recuperando...”. Snaymi coça a lateral do rosto e responde casualmente: “É... Isso acontece. Hehehehe.” Elizabeth ergue uma sobrancelha, pergunta “Acontece...?”; ele confirma. Ela ri discretamente, afirma que eles não param de surpreendê-la, e continua a cura.
+
+Fato demonstrado: recuperação espontânea já iniciada no braço esquerdo antes da aplicação direta/completa da cura de Elizabeth nessa região. Não significa que apenas o braço esquerdo possa regenerar, que a regeneração tenha começado antes de qualquer manifestação da luz dourada, que a cura dos dois braços tenha sido inteiramente espontânea ou que seja instantânea/ilimitada. Snaymi aparenta já conhecer o fenômeno. Elizabeth não define sua causa. O autor esclareceu posteriormente que Snaymi não é mais 100% humano desde que quebrou o selo de Érebo do nível 5 para o 4; isso contextualiza a alteração, mas não especifica o mecanismo da cura nem estabelece imortalidade.
+
+======================================================================
+27. MERLIN CONFORTA MIKU; RESPONSABILIDADE PELO EXPERIMENTO
+======================================================================
+
+Enquanto Elizabeth trata Snaymi, Merlin volta-se para Miku. Ela está ajoelhada, cabelos escuros escondem o rosto, orelhas abaixadas, cauda imóvel, tênis rasgados nas extremidades e pequenas manchas de sangue ao redor da boca. Tenta limpar lágrimas com costas das mãos, porém continua chorando. Merlin aproxima-se, inclina tronco à altura da garota e fala com carinho: “Ei, querida...”.
+
+Miku balança a cabeça, não consegue dizer o que sente. Merlin afirma que, de todos os problemas observados durante os treinamentos daquele dia, o de Miku é o mais fácil de resolver. Agora sabem que existe motivação para o comportamento selvagem; a escolha de alvos não ocorre completamente ao acaso. Isso proporciona um ponto de partida concreto. Miku ergue discretamente as orelhas, pergunta se Merlin realmente acredita nisso. A maga confirma com confiança, coloca mão na cintura e lembra: “Afinal, você está sendo treinada pelo Pecado da Gula. Não se esqueça disso.”
+
+Miku volta a chorar, apoia uma mão no joelho, força-se a levantar mesmo com pernas tremendo e pressão intensa. Dá pequenos passos e lança-se contra Merlin: “MERLIIIIIIIN!!!”. Abraça a cintura, pressiona o rosto contra o abdômen da maga e chora alto, repetindo que não quer machucar os amigos.
+
+Merlin fica imóvel, olhos dourados arregalados, braços afastados, sem saber imediatamente como responder a uma demonstração tão direta de afeto. Hesita, depois suaviza a expressão e repousa uma mão sobre a cabeça de Miku, acariciando os cabelos com cuidado para respeitar as orelhas sensíveis. “Eu sei, querida... Eu sei.” Não a afasta. Permanece dando apoio pelo tempo necessário. Não nomear o vínculo como parentesco ou relação maternal oficial; o que está mostrado é carinho da mestra pela aprendiz.
+
+Meliodas relata a Elizabeth o que aconteceu: condição selvagem, Cubo Perfeito, experimento de Merlin, escolha de Snaymi por Érebo, correntes e reversão. Elizabeth escuta, contrai as sobrancelhas e adverte Merlin: “Isso foi bastante perigoso, sabia?”. Merlin admite: “Sim.” Explica que sabia que Elizabeth estava prestes a chegar e precisava compreender a condição para ajudar Miku. Considera que os resultados valerão a pena. Elizabeth pede mais cuidado; Merlin responde “Compreendo”. Não houve pedido explícito de desculpas no texto, nem garantia de que todos os riscos foram eliminados. Não inventar arrependimento que não foi verbalizado. A repreensão e o reconhecimento do perigo fazem parte da cena.
+
+Meliodas ri e diz que Merlin não muda. Elizabeth também o adverte: poderia ter ajudado um pouquinho mais. Ele se surpreende de a bronca sobrar para ele. Snaymi ri. A interação preserva a intimidade dos três personagens canônicos e a curiosidade científica de Merlin, sem apagar as consequências do experimento.
+
+======================================================================
+28. CURA COMPLETA E A PIADA DE MELIODAS
+======================================================================
+
+A luminosidade dourada se dissipa, Elizabeth afasta as mãos e diz “Prontinho!”. Ambos os antebraços de Snaymi estão restaurados, sem arranhões ou marcas de presas. Fernanda segura um pulso e pergunta se está bem mesmo. Snaymi abre e fecha cada mão, gira pulsos, mexe dedos, flexiona cotovelos e confirma que, tirando a pressão desgraçada da dimensão, está tudo certo. Fernanda respira aliviada.
+
+Snaymi elogia: “Caramba... A cura da senhora Elizabeth é divina!”. Meliodas ergue o indicador e responde “LITERALMENTE!!!”. Snaymi leva um instante para compreender e começa a gargalhar. Fernanda cobre a boca e ri; Elizabeth fecha os olhos, sorri e ri; Meliodas também. A piada refere-se à natureza divina de Elizabeth, do Clã das Deusas. O ambiente recupera parte da leveza.
+
+Merlin e Miku não acompanham a gargalhada. Merlin continua acariciando a cabeça da garota abraçada à cintura. Miku ainda soluça. Snaymi percebe, o sorriso suaviza e dirige-se às duas.
+
+======================================================================
+29. VOCÊ É NOSSA MIKU: PERTENCIMENTO E ENCERRAMENTO
+======================================================================
+
+Snaymi caminha sob a penalidade, passos pesados, respiração um pouco mais intensa, mas consegue sustentar o próprio corpo. Chama Miku. Ela movimenta uma orelha, vira apenas parte do rosto e mostra um olho dourado entre os cabelos. Continua abraçada a Merlin. Snaymi ergue os braços curados, abre e fecha mãos: “Olha só! Novinhos em folha!”. Miku vê que não existem ferimentos, mas ainda está triste: “Eu... Eu machuquei você...”.
+
+Ele responde “Machucou.” As orelhas dela caem; então ele inclina a cabeça, sorri e pergunta se ela queria fazer aquilo. Miku nega energicamente, aperta o tecido da roupa de Merlin, garante que nunca desejaria machucá-lo. Snaymi afirma “Eu sei.” e propõe que resolvam aquilo juntos. Ele não minimiza a dor nem responsabiliza a amiga por intenção inexistente.
+
+Miku hesita, desvia o olhar, sobrancelhas elevadas nas extremidades internas, lábios tremendo. Pergunta em voz muito baixa: “Eu... Eu ainda faço parte do grupo?”. O sorriso de Snaymi desaparece por um instante, olhos arregalam. Merlin olha para ela, Fernanda fica imóvel e se aproxima, parando ao lado de Snaymi. A ruiva responde imediatamente: “Claro que faz, Miku!”. Miku pergunta se mesmo depois do que aconteceu. Fernanda confirma “Mesmo depois disso.” e estende a mão, reafirmando que continua sendo amiga.
+
+Snaymi recupera o sorriso e brinca: “Vai ter que fazer muito mais pra se livrar da gente!”; Fernanda concorda. Ele acrescenta que a garota vai ter de aturá-los por muito tempo ainda. Miku chora novamente, mas as orelhas começam a se levantar. Afrouxa o abraço em Merlin e tenta caminhar até os dois.
+
+Ao deixar de usar Merlin como apoio, a pressão dimensional torna a postura difícil. Joelhos flexionam, cauda arrasta-se parcialmente. Merlin estende a mão, preparada para ampará-la caso caia, mas Miku consegue manter-se de pé e avança por conta própria. Não recebe novamente proteção dimensional e não ativa transformação. Pequenos passos até alcançar os amigos; expressão mistura tristeza, alívio e felicidade. Abre os braços e lança-se contra ambos (THUMP!). Snaymi afasta uma perna para equilibrar-se, Fernanda surpreende-se, logo os dois sorriem. Miku aperta o abraço, rosto entre eles, cabelos espalhados sobre seus braços. Fernanda envolve suas costas e acaricia cabelos; Snaymi passa um braço em torno das duas, sustentando parte do peso da amiga.
+
+A cauda de Miku volta a movimentar-se. O guizo dourado retorna: “Tlim... Tlim...”. Fernanda fecha os olhos, sorri com carinho, chama-a de bobinha e diz: “Você é nossa Miku.” Snaymi concorda. A garota ergue o rosto, olhos dourados habituais, sem expressão selvagem, e declara “EU AMO VOCÊS!!!”. Volta a chorar e apertar os amigos. Fernanda responde “A gente também te ama, Miku!”; Snaymi brinca “Vem cá, sua gatinha chorona!”. O afeto de Miku pelo trio é amizade e pertencimento, NÃO declaração de romance e não cria novo casal.
+
+Elizabeth observa com mãos ao peito e sorriso encantado. Meliodas, braços atrás da cabeça, comenta que os três se dão bem demais. Elizabeth pergunta se faz bem ter pessoas assim ao lado; Meliodas concorda com sorriso mais suave. Merlin observa a própria mão, que antes acariciava Miku, e volta o olhar para os jovens. Reconhece a força extraordinária da garota e a preocupação acima de tudo com os amigos. Pensa: “Muito bem, querida. Encontraremos uma maneira.”
+
+Auroras violetas e douradas atravessam o céu do Espelho de Cinzas. O vento frio movimenta cabelos e roupas do trio abraçado. A penalidade continua. Miku ainda não domina seu estado selvagem. Fernanda ainda precisa aprender comunicação. Snaymi ainda está treinando. Contudo, naquele instante, os três não estão preocupados com o exercício. Miku reafirma o carinho e o guizo soa novamente “Tlim! Tlim! Tlim!”.
+
+O encerramento estabelece explicitamente que Miku passou o treinamento inteiro temendo machucar quem ama e, quando isso aconteceu, temeu perder seu lugar entre eles. Snaymi e Fernanda permaneceram ao seu lado. A frase final resume o pertencimento: “Porque Miku não precisava ser mais forte para merecer seu lugar no grupo. Ela já pertencia àquele lugar.”
+
+MEU MANGÁ 2.0 — 2ª TEMPORADA
+O SOL ARDENTE — CAPÍTULO 7
+FIM DO CAPÍTULO.
+
+======================================================================
+30. FICHAS DE CONTINUIDADE VISUAL E COMPORTAMENTAL
+======================================================================
+
+SOLAS
+- Maga combatente de fogo; olhos dourados, cabelo vermelho-alaranjado volumoso e irregular. Casaco branco longo de forro vermelho, top preto/vermelho, shorts escuros, correias, botas pretas, manoplas rúnicas vermelhas/pretas/douradas presenteadas por Escanor. No fim da luta: suor, cabelo desarrumado, casaco com marcas de desgaste, brilho rúnico reduzido.
+- Alegre, competitiva, impulsiva, provocadora, adora lutar e valoriza adversários capazes de surpreendê-la. Respeita Escanor profundamente e obedece mesmo à forma noturna. Não tolera que o desrespeitem. Não atribuir Sunshine a ela.
+- Domina FIRE ZONE. Também mostrou fogo surgindo do solo, grandes punhos flamejantes, golpes projetados a distância, derretimento de gelo e defesa contra eletricidade. Não oficializar novos nomes de técnicas a partir de descrições.
+
+ESCANOR
+- Pecado do Orgulho do Leão. Vivo, Sunshine ativo nesta continuidade. Noturno: frágil, ruivo, bigode, olhos azuis claros, colete e calça verde-escuros, camisa branca, gravata-borboleta vermelha, sapatos marrons. Gentil e tímido, mas firme quando necessário como mestre.
+- Diurno: corpo enorme e musculoso, cabelo e bigode ruivos, olhos azuis, túnica dourada sem mangas, calças escuras, botas marrons. Orgulhoso, confiante, educado, gargalhada característica. Seu poder cresce com o sol; não fixar porcentagem às 07h00. Mestre de Solas, responsável por apresentar desafios e avaliar. Protegeu Layla durante toda a prova.
+
+KAEL (RELÂMPAGO DOURADO)
+- 19 anos, cabelos loiros desalinhados, olhos amarelo-dourados, jaqueta negra com desenhos de raios, camisa branca, calças escuras, correias, corrente e pingente de cruz dourada. Não é o caçador.
+- Rival de Snaymi; deseja superá-lo no Torneio de Vaizel. Impaciente com Solas, provocador, persistente. Coopera com Ryo, protege seu tempo de conjuração; é mais do que rivalidade/ego. Sofre golpes, recupera-se várias vezes, chega ao limite atual de velocidade. Termina esgotado e sem conseguir produzir eletricidade naquele momento, consciente.
+
+RYO
+- 20 anos, cabelo azul-escuro quase negro, olhos azuis. Camisa creme com amarrações, colete de couro escuro, braçadeiras, correias, calças e botas escuras; capa azul-marinho com cristais/flocos, forro/gola de pelagem branca. Retirou e dobrou a capa antes da luta, deixando-a perto de Layla; não presumir que a recolocou se a próxima cena retomar imediatamente o fim do combate.
+- Mago de gelo, calmo, analítico, criativo e protetor da irmã. Usa gelo para mobilidade, contenção, defesa em camadas e ataques. Sua grande esfera é a técnica máxima ATUAL; termina quase sem mana e cansado, não morto ou inconsciente. Layla o ampara.
+
+LAYLA
+- 14 anos, humana, irmã de Ryo. Cabelos rosa, laços escuros, olhos rosa-violeta, vestido rosa-escuro floral com blusa creme, meias escuras e botas marrons. Tímida e delicada, mas participa de diálogos, ri e incentiva os amigos. Não é combatente neste capítulo. Escanor a protege e lhe explica o combate. Não demonstrou nova habilidade mágica.
+
+SNAYMI
+- Protagonista, 19 anos. Cabelo castanho volumoso/desalinhado, olhos âmbar, camisa branca de treino com ornamentos dourados, bermuda preta/vermelha, luvas escuras e botas. Roupa intacta no início do treino dimensional; ao final ambos os braços curados. Não afirmar que manchas de sangue ou rasgos foram removidos pela cura se não descrito.
+- Bem-humorado, determinado, protetor, esforça-se para adaptar-se à pressão. Diferencia ação involuntária de intenção. Prioriza o bem-estar de Miku apesar de ter sido ferido. Sem BIOCOLOR e Assassin Mode durante o teste. Sua adaga não foi usada. Melhora física associada ao Zenkai; recuperação espontânea do braço esquerdo observada.
+
+FERNANDA
+- 18 anos, olhos âmbar, cabelo ruivo longo em rabo de cavalo. Roupa de treino vinho/preta, leggings escuras com detalhes vermelhos, luvas, botas; cicatrizes antigas relacionadas a Érebo. Durante o estudo carrega livro, faz círculos e anotações. Deixa o livro cair ao correr para os amigos; não declarar que já o recolheu.
+- Reserva colossal de mana, manifesta chamas naturais sem depender da espada. Treina dosagem e comunicação. Melhor amiga de Riley e muito próxima de Miku; ama Snaymi, mas não há oficialização de namoro até este corte. Preocupa-se com os ferimentos dele e acolhe Miku sem hesitar. As cicatrizes reagiram discretamente durante a ativação selvagem; não foi demonstrado BIOCOLOR nesse momento.
+
+MIKU
+- Não humana, traços felinos naturais. Cabelos longos escuros com mechas/reflexos violetas, olhos dourados, orelhas e cauda felinas, guizo dourado no laço violeta, pequenas presas. Traje esportivo preto/violeta, top com símbolo de pata, shorts, luvas sem dedos e tênis de cano alto. Os tênis rasgaram devido às garras dos pés e continuam rasgados na forma base ao encerramento. Não inventar idade ou raça específica além do que foi confirmado.
+- Curiosa, alegre, espontânea, afetuosa, sensível. Medo de machucar os amigos; não quer perder seu lugar no grupo. Aceitou o teste por confiar em Merlin. Possui formas controladas e condição selvagem distinta. Volta à base, recorda o ocorrido, chora, recebe carinho e demonstra alívio. Guizo retoma o som no abraço final.
+
+MELIODAS
+- Capitão dos Sete Pecados Capitais, olhos verdes, cabelo loiro, casaco branco-marfim encantado com detalhes dourados (continuidade anterior), roupa interna escura/azul-marinho e gravata vermelha. Treina flexões com Snaymi e mantém humor brincalhão. Interrompe treino quando observa Miku Selvagem, participa da comparação de alvos e se surpreende com a velocidade. Não foi atacado por ela. Explica o experimento a Elizabeth e recebe uma leve repreensão pela falta de ajuda. Sorridente no final.
+
+MERLIN
+- Pecado da Gula, cabelos escuros, olhos dourados, traje de maga escuro/violeta com ornamentos dourados e peças claras conforme referências anteriores. Postura controlada, observação clínica, confiança e curiosidade. Demonstra teletransporte, Cubo Perfeito, correntes e encantamento de reversão sem nome. Reconhece que o experimento foi perigoso. Acolhe Miku, surpreende-se com o abraço e acaricia sua cabeça. Possui confiança em encontrar solução, mas ainda não executou o método de controle.
+
+ELIZABETH
+- Cabelos prateados longos, traje claro elegante com dourados, natureza divina e habilidade curativa de luz dourada. Gentil, compassiva, preocupada, mas firme com Meliodas e Merlin. Chega somente após o ataque e reversão de Miku. Cura integralmente os antebraços de Snaymi; observa recuperação espontânea em um deles. Não estava presente para impedir o ataque. Permanece junto ao grupo ao fim.
+
+RILEY, BRICK, LUFA E ZACK
+- Referidos no contexto inicial de Sparrow, e Riley nas lembranças e objetivo de comunicação de Fernanda. Não recebem novo combate, diálogo presencial ou mudança de estado dramatizada no capítulo 7. Não atribuir a eles conhecimento dos eventos no Espelho de Cinzas ou dos treinos com Escanor sem comunicação posterior demonstrada. O capítulo 6 é a referência direta de sua situação anterior.
+
+======================================================================
+31. SISTEMA DE PODERES CONSOLIDADO E LIMITES
+======================================================================
+
+SUNSHINE (Escanor)
+- Poder associado ao ciclo solar, presente nesta adaptação. Forma noturna magra/frágil, diurna musculosa/orgulhosa. Fortalecimento progressivo desde o nascer do sol, ápice ao meio-dia.
+- O capítulo mostra Escanor aproximadamente às 07h00 e depois durante a manhã. Sua defesa de Layla e destruição de fragmento de gelo não representam o máximo de sua capacidade. Não utilizar o título de Pecado do Orgulho como medida numérica.
+- Escanor é o mestre de Solas. Não transferiu Sunshine para ela.
+
+FIRE ZONE (Solas)
+- Técnica voluntária dominada por Solas. Ela recolhe todo fogo dentro de seu alcance, incluindo fogo alheio, concentra-o como camada ígnea junto do corpo e pode liberar a energia reunida. Escanor orientou seu aprendizado; ela dominou a técnica em sua ausência e demonstrou a evolução neste capítulo.
+- O fogo recolhido alimenta o poder de Solas e torna-se dela. Não preserva necessariamente propriedades exclusivas da magia de origem. Confirmação específica: as chamas de Fernanda, quando recolhidas por Solas, perdem a propriedade de não ferir amigos. Essa propriedade é de Fernanda.
+- Feito demonstrado: concentração de fogo do campo, passagem através de uma esfera de gelo de um quilômetro de diâmetro, liberação no centro e ruptura. Não há prova de capacidade infinita, absorção de toda energia térmica, absorção de magia não ígnea, neutralização de todo ataque de fogo ou recuperação ilimitada de mana.
+- Alcance exato, capacidade máxima, custo, temperatura, duração e conversão entre fogo recolhido e reserva de mana não definidos. Não transformar estimativas físicas externas em cânone.
+
+GELO (Ryo)
+- Controle refinado: linhas, superfícies para deslizar, prisão, defesas multicamadas que consegue reforçar, colunas direcionadas e paredes sucessivas. Capacidade de conjurar mais de uma estrutura simultaneamente demonstrada.
+- Esfera: raio de 500 m, diâmetro de 1 km, maior técnica atualmente. Na batalha requer cerca de dois minutos de preparação. Autor confirmou que descansado/com reserva disponível pode conjurá-la apenas duas vezes, ficando próximo de desmaiar. Após a luta contra Solas, a energia que restava permitiu apenas uma. Não afirmar que possa repetir livremente ou que sempre use toda a mana em uma única conjuração.
+- Limites de temperatura, massa, densidade, velocidade de descida, alcance e preparo futuro não quantificados. Sua capacidade não equivale a controle ilimitado de qualquer gelo externo.
+
+ELETRICIDADE (Kael, Relâmpago Dourado)
+- Eletrifica o próprio corpo, acelera deslocamento, fortalece/acompanha golpes, usa descarga projetada e lança elétrica concentrada. A reação de Solas aos ataques estabelece que ele pode pressioná-la com velocidade elevada, não que todos os seus ataques sejam inevitáveis.
+- Autor confirmou que a investida quase bem-sucedida correspondeu à sua velocidade máxima atual. Sem valor numérico. A afirmação de Solas sobre Samantha ser mais perigosa não define comparação absoluta de velocidade.
+- Cooperação com Ryo melhora o desempenho tático. Após esforço prolongado, não conseguiu produzir eletricidade naquele momento. Não presumir que tenha perdido a magia permanentemente.
+
+PENALIDADE DIMENSIONAL (Espelho de Cinzas)
+- Pressão natural afeta seres submetidos a ela; Merlin pode mascarar/proteger contra o efeito e alterar condições do treinamento. Não há valor em gravidade, multiplicador ou nível numérico oficial.
+- No capítulo 7, Snaymi e Miku têm proteção retirada e permanecem sob a penalidade habitual. Não é a penalidade máxima experimentada no capítulo 5. O Cubo Perfeito não a bloqueia.
+- Snaymi consegue ficar de pé, fazer flexões e caminhar com esforço. Miku em base tem enorme dificuldade para sustentar-se; em estado selvagem quase não demonstra incômodo; após a reversão cai de joelhos e volta a sofrer. No encerramento consegue levantar e caminhar com esforço até os amigos, sem transformação ou proteção nova.
+- Não afirmar que Miku recebeu Zenkai ou que superou definitivamente a pressão. Fernanda permanece em condições de estudar e deslocar-se. Não extrapolar quais espécies sofrem exatamente o mesmo efeito.
+
+ZENKAI (Snaymi)
+- Propriedade nomeada por Merlin no capítulo 5 e distinta da influência direta de Érebo segundo a continuidade anterior. A melhora física após recuperação é observável no desempenho sob a mesma penalidade no capítulo 7.
+- Não é sinônimo de regeneração, BIOCOLOR ou Assassin Mode. Não define multiplicador, limite, frequência, condições universais ou crescimento automático em qualquer situação. Não atribuir a Meliodas e Miku simplesmente porque também estão treinando.
+
+RECUPERAÇÃO ESPONTÂNEA (Snaymi)
+- Elizabeth observa que os ferimentos do braço esquerdo começam a se fechar antes de receberem diretamente toda a cura. Snaymi não parece surpreso. A cura completa é realizada por Elizabeth.
+- Autor esclareceu que Snaymi deixou de ser inteiramente humano quando rompeu o selo de Érebo do nível 5 para 4. Não foram definidos natureza exata da mudança, porcentagem, lado do corpo afetado, capacidade regenerativa máxima, velocidade, custo ou vínculo causal detalhado entre Érebo e a cura.
+- Não atribuir automaticamente a BIOCOLOR por ser braço esquerdo, nem a Zenkai ou imortalidade. Não confundir recuperação com ressurreição garantida.
+
+ASSASSIN MODE E BIOCOLOR (referências de capítulos anteriores)
+- Nenhum deles é ativado por Snaymi no capítulo 7. Assassin Mode é involuntário, suprime emoções, altera percepção, concentra-o em alvos hostis e pontos vitais; não aumenta força por si. Pode preservar raciocínio tático. BIOCOLOR é técnica distinta de intensificação energética/física, com equilíbrio entre energia dourada e azul, e possui condições/limitações demonstradas anteriormente.
+- A ressonância de Fernanda e Miku durante BIOCOLOR depende de sua ativação. As cicatrizes de Fernanda reagiram levemente nesta cena, sem BIOCOLOR demonstrado. Não interpretar automaticamente essa reação como ressonância.
+- Não equiparar o estado selvagem de Miku ao Assassin Mode. São mecanismos e manifestações diferentes, mesmo que ambos interfiram no controle do comportamento.
+
+CHAMAS NATURAIS (Fernanda)
+- Mana própria, independente da espada. Propriedade confirmada no capítulo 6: não machucam aqueles que considera amigos, mesmo quando ela não domina inteiramente a manifestação. Não se trata de imunidade geral dos amigos a fogo, nem de propriedade que outro usuário possa herdar ao tomar suas chamas.
+- No capítulo 7, treina reduzir a quantidade de energia, gera uma pequena chama e consegue dissipá-la. Não domina ainda todos os encantamentos, nem usa novo ataque contra Miku. Não confundir chamas naturais alaranjadas/vermelhas com energia azul associada às cicatrizes/Érebo.
+
+MAGIA DE COMUNICAÇÃO (Fernanda e Riley)
+- Essência de referência pode ser obtida por objeto significativo ou lembrança suficientemente significativa. Merlin ensina a segunda possibilidade para Fernanda.
+- Aparência, voz e sentimentos associados são parte da concentração. A essência é referência para a estrutura mágica, não necessariamente alma, memória retirada ou energia vital.
+- Riley realizou teste bidirecional com Zack no capítulo 6 usando a marreta, mas Fernanda ainda não realizou comunicação com Riley. Comunicação interdimensional não comprovada. Não estabelecer chamada de grupo, privacidade automática ou custo numérico sem nova informação.
+
+ABSORÇÃO NATURAL (Miku)
+- Consome energias negativas, inclusive energia demoníaca emanada por Meliodas e energia negativa de Érebo. Parte significativa de sua força mágica vem desse consumo. Não foi demonstrado que possa drenar toda a reserva de Meliodas ou controlar a entidade.
+- A energia de Érebo é a mais deliciosa que Miku já experimentou. Preferência gustativa/energética não equivale a afeto pela entidade e não determina hierarquia objetiva de poder.
+- Em forma base, a absorção ajuda a estabilizar Snaymi. Referência anterior: alcance habitual de aproximadamente 800 m; separação além desse alcance por cerca de quatro horas pode favorecer manifestação de Érebo, não um prazo garantido. O capítulo 7 não altera essas medidas.
+- Em Miku Selvagem, absorção continua funcionando; a seleção de alvos é influenciada pela energia desejada e pelo instinto. Não há discernimento suficiente para separar energia de portador. Não se sabe se ataques físicos são indispensáveis para consumir energia ou se são apenas resultado do instinto descontrolado.
+
+TRANSFORMAÇÕES (Miku)
+- Base: humanoide com características felinas, personalidade espontânea, garras/presas habituais e capacidade de absorção.
+- Parcial: humanoide, aura violeta, garras aumentadas, velocidade e potência ofensiva intensificadas, consciência e controle mantidos.
+- 100% transformada: grande felino quadrúpede, toda a potência disponível, controle mantido.
+- Miku Selvagem: concentração dos 100% no humanoide, sem aumento de tamanho, garras nas mãos e pés, caninos, pupilas finas, cauda espessa e arrepiada, aura violeta escura, postura quadrúpede, forte aceleração e resistência à penalidade; perda de controle, não perda total de memória. Não afirmar que seja uma transformação controlada ou um nome oficial de técnica além da designação usada no roteiro.
+- Feitos: riscos e pequena rachadura no Perfect Cube, velocidade inicialmente superior às correntes de Merlin, ferimentos em Snaymi em forma base. Não rompeu o cubo. Não venceu Merlin ou Meliodas. Não estabelecer equivalência de velocidade/força com o Assassin Mode ou a potência máxima de Érebo.
+- Reversão: toque mágico de Merlin na testa, com contenção por correntes. Retorno gradual, sem nocaute físico. Nome, mecanismo, requisitos e repetibilidade ainda não demonstrados. Miku não aprendeu a desativá-la sozinha. O treinamento não resolveu definitivamente o problema.
+
+PERFECT CUBE / CUBO PERFEITO (Merlin)
+- Barreira mágica translúcida rosada/violeta, defensiva e de contenção. Merlin pode conjurar, observar o interior e desativar. Preserva a penalidade dimensional dentro dela.
+- Propriedade específica deste experimento/adaptação: impediu que a absorção natural de Miku alcançasse energia negativa fora do cubo. Não dizer que anulou toda mana ou todas as habilidades dela, pois a transformação e ataques continuaram ativos.
+- Miku marcou e rachou uma parede, mas não destruiu a estrutura. Merlin desativou por decisão própria. Não tratar como ruptura provocada pela fera.
+
+CORRENTES E REVERSÃO (Merlin)
+- Merlin conjura correntes através de círculos mágicos. Inicialmente não alcançam Miku devido à velocidade, depois imobilizam pescoço, membros e tronco. Não impedem a mordida já iniciada até a reversão. Feitiço de contenção e feitiço da testa são ações diferentes.
+- Teletransporte permite deslocar a própria Merlin e outra pessoa, demonstrado ao mover Meliodas para o outro lado do campo. Não confundir com um portal visual idêntico ao da chegada de Elizabeth.
+
+CURA (Elizabeth)
+- Luz dourada e partículas curativas. Cura por completo os ferimentos de ambos os braços de Snaymi. Ele demonstra mobilidade após tratamento. A natureza divina permite a piada de Meliodas.
+- Não definir alcance máximo, custo ou capacidade de cura ilimitada a partir desta cena. Não dizer que Elizabeth curou o estado selvagem de Miku; a reversão ocorreu antes de sua chegada e foi obra de Merlin.
+
+======================================================================
+32. CONFIRMAÇÕES TÉCNICAS DO AUTOR, SEM EVENTOS FUTUROS
+======================================================================
+
+As seguintes informações foram esclarecidas pelo autor em conversa sobre o capítulo. São regras e fatos do universo, não cenas adicionais do capítulo. Não atribuir automaticamente conhecimento desses esclarecimentos a todos os personagens.
+
+1. Snaymi: desde a quebra do selo de Érebo de nível 5 para nível 4, não é mais 100% humano. Em resposta à pergunta sobre regeneração, o autor forneceu essa informação, sem especificar a proporção ou mecanismo causal completo.
+2. Miku: lembra-se do que aconteceu no estado selvagem, mas não consegue reagir durante a perda de controle. NÃO há apagão total de memória.
+3. Merlin: já possui uma solução concreta para o problema de Miku e a considera simples; Miku não tinha pensado nela. O método não foi revelado e não foi colocado em prática no capítulo. Não antecipar sua execução.
+4. Solas: Escanor percebeu que ela prolonga demais as lutas porque gosta de lutar. Isso é um defeito principalmente contra inimigos mais duráveis. Não substituir por outra fraqueza inventada.
+5. FIRE ZONE: pode recolher TODO FOGO ao alcance de Solas, incluindo o de outros usuários. Alimenta o poder dela e as chamas tornam-se suas. Se recolher as chamas de Fernanda, elas não preservam a propriedade de não ferir amigos; essa propriedade é exclusiva de Fernanda.
+6. Ryo: esfera de gelo com 500 m de raio; máximo ATUAL. Descansado, consegue conjurar duas vezes e quase desmaia; após a batalha com Solas, apenas uma era possível. Dois minutos de preparo observados neste combate.
+7. Kael: a investida em que quase acertou Solas corresponde à velocidade máxima atual. Não há número absoluto.
+8. Escanor: identificou fraquezas nos três combatentes. Apenas a de Solas foi explicitada pelo autor. Não inventar as outras duas.
+9. Solas: Escanor mostrou o caminho para FIRE ZONE, mas ela só dominou a técnica durante o período afastada dele. A demonstração da esfera permitiu que ele observasse a evolução. Em treino passado, Solas acertou Escanor sem eficácia relevante, e o contra-ataque a arremessou a quilômetros de distância. Esse treino passado não foi mostrado no capítulo 7.
+
+======================================================================
+33. RELAÇÕES E DISTRIBUIÇÃO DE CONHECIMENTO
+======================================================================
+
+RELAÇÕES
+- Solas/Escanor: Escanor é o mestre; Solas é a aprendiz. Admiração, gratidão, respeito e confiança mútua; não estabelecer romance. As manoplas são presente do mestre e evidência de vínculo desde a infância. A confiança que ele expressa motiva Solas intensamente.
+- Kael/Snaymi: rivalidade que motiva Kael a treinar; não é ódio declarado nem objetivo de matar Snaymi. Kael quer superá-lo no torneio. Kael e Ryo demonstram cooperação efetiva no combate contra Solas.
+- Ryo/Layla: irmãos. Ryo protetor, Layla preocupada e encorajadora. Escanor torna-se adulto de confiança durante o treino, sem assumir parentesco ou outra relação não estabelecida.
+- Snaymi/Fernanda: afeto amoroso correspondido estabelecido na continuidade anterior; nenhuma oficialização de namoro ocorre no capítulo 7. Fernanda preocupa-se com ele, mas também acolhe Miku. A cena do abraço não altera automaticamente o estado romântico.
+- Fernanda/Riley: melhores amigas. A amizade serve de referência emocional para tentar a magia de comunicação. Nenhum contato bem-sucedido ocorre no capítulo.
+- Snaymi/Miku/Fernanda: amizade profunda, afeto e pertencimento. Miku ama ambos como amigos; não é triângulo amoroso. Snaymi não a trata como inimiga por suas ações involuntárias. Fernanda não a culpa, nem disputa o carinho de Snaymi com ela. A confirmação de que ela continua no grupo é o ponto central do encerramento.
+- Merlin/Miku: vínculo mestre-aprendiz. Miku confia em Merlin apesar do incidente; Merlin a acolhe, admite o perigo do experimento ao conversar com Elizabeth e demonstra compromisso em ajudar. Carinho não implica relação maternal formal.
+- Meliodas/Snaymi: treino amistoso e exigente; Meliodas quer adaptar o jovem à pressão, também treina a si próprio. Não reproduzir automaticamente o conflito do capítulo 5 como se estivessem brigados.
+- Meliodas/Elizabeth: casal canônico presente na adaptação, cumplicidade, humor, preocupação mútua. Elizabeth é compassiva e capaz de repreender o capitão e Merlin.
+
+QUEM SABE O QUÊ NO ENCERRAMENTO
+- Merlin ouviu diretamente a descrição das transformações de Miku; observou a ativação, a perda de controle, os danos ao cubo, a preferência energética e a eficácia da reversão. Possui hipótese/solução, mas não explicou seu procedimento aos demais.
+- Miku conhece suas próprias formas e seu medo; recorda o ataque conforme confirmação do autor. Não afirmar que compreenda toda a análise experimental de Merlin ou o funcionamento do encantamento aplicado em sua testa.
+- Snaymi viu a manifestação do lado de fora, foi alvo e ouviu a explicação parcial do grupo. Não recebeu a explicação completa antes de ser colocado em posição oposta a Meliodas. Ele sabe que Miku não queria machucá-lo e conhece a recuperação espontânea de seu organismo, mas não expôs sua causa.
+- Fernanda viu o cubo, a forma selvagem, o ataque e as consequências; conhece o feitiço de comunicação e a possibilidade de usar lembranças. Não concluir que ouviu todos os pensamentos de Merlin ou que tenha testemunhado a explicação de todas as formas de Miku.
+- Meliodas participou da comparação de alvos, testemunhou o experimento, contou os acontecimentos a Elizabeth e percebeu a velocidade de Miku. Não teve de lutar contra ela. Elizabeth soube do experimento por relato de Meliodas depois de chegar, não por observação direta da transformação.
+- Elizabeth conhece os ferimentos, viu recuperação espontânea no braço esquerdo, curou ambos e aconselhou cuidado. Não definiu o mecanismo de regeneração de Snaymi.
+- Escanor, Solas, Kael, Ryo e Layla não presenciaram o experimento dimensional. Riley, Brick, Lufa e Zack não presenciaram nenhum dos dois treinos do capítulo. Não atribuir a personagens ausentes conhecimento automático de técnicas, diálogo ou resultado.
+- O leitor possui mais informação do que os personagens. Não colocar observações de continuidade, respostas do autor ou pensamentos privados em falas de personagens que não poderiam sabê-los.
+
+======================================================================
+34. ESTADO FINAL, PENDÊNCIAS E CHECKLIST
+======================================================================
+
+NÚCLEO ESCANOR — ÚLTIMA CENA MOSTRADA
+- Local: planície de treinamento montanhosa próxima à nova My Sweet Gluttony, manhã avançando; crateras, áreas queimadas e marcas da luta, água/vapor e fragmentos da esfera. Sem hora precisa do desfecho.
+- Solas: vencedora, consciente, ofegante e cansada, roupa/manoplas com sinais de desgaste, FIRE ZONE desativado. Não sofreu golpe ofensivo direto bem-sucedido dos dois adversários. Não está em estado de potência máxima constante.
+- Ryo: consciente, muito exausto após a esfera; Layla próxima, preocupada e aliviada. Capa dobrada no local onde a deixou; recolhimento não demonstrado.
+- Kael: consciente, cansado e incapaz de gerar eletricidade naquele momento; quer ver Escanor lutar. Não derrotou Solas.
+- Layla: ilesa, não combatente. Escanor: diurno, protetor, observador, satisfeito com a aprendiz; não realizou duelo pessoal com os dois jovens. Três fraquezas diagnosticadas; somente a de Solas conhecida pelo autor/leitor do dossiê.
+
+NÚCLEO ESPELHO DE CINZAS — FIM EXATO DO CAPÍTULO
+- Local: campo de treinamento sob auroras violetas e douradas, vento frio, terreno acinzentado. A penalidade habitual permanece. Não há Cubo Perfeito ativo, pois Merlin o desativou. Correntes de contenção já foram liberadas.
+- Snaymi: forma base, ambos antebraços inteiramente curados por Elizabeth. Sem BIOCOLOR e Assassin Mode. Consegue andar e sustentar os amigos com esforço. Recuperação espontânea foi observada no braço esquerdo, causa detalhada não explicada. Está abraçado a Fernanda e Miku.
+- Fernanda: forma base, amiga ao lado de Snaymi, abraçando Miku. Ferimentos de Snaymi não existem mais. Livro de comunicação caiu perto da área de estudo; nenhum recolhimento ou nova transmissão demonstrado. Chamas naturais não estão ativas. Ainda precisa dominar o encantamento.
+- Miku: forma base, consciente, recorda o ocorrido, emocionalmente aliviada apesar dos soluços. Abraçada aos amigos, cauda voltou a mover-se, guizo soa. Tênis rasgados. Penalidade permanece e exige esforço. Não domina Miku Selvagem, não aprendeu método de controle independente; não foi curada emocionalmente por feitiço, mas acolhida pelos amigos. Pequenas manchas de sangue foram descritas anteriormente; limpeza completa não mostrada.
+- Merlin: ao lado dos jovens, observando e sorrindo discretamente, comprometida em ajudar Miku. Não revelou ou executou a solução do problema. Proteção dimensional não foi restaurada.
+- Meliodas e Elizabeth: presentes, próximos um do outro, observam o abraço com carinho. Elizabeth já terminou a cura. Meliodas interrompeu as flexões; retomada do treino não mostrada.
+- Núcleo Sparrow: não teve cena nova. Referenciar capítulo 6 para retomar seu ponto narrativo.
+
+PENDÊNCIAS LEGÍTIMAS AO FIM DO CAPÍTULO
+- Como Merlin fará Miku controlar os 100% na forma humanoide? Não demonstrado.
+- Qual a natureza exata da alteração humana de Snaymi e como funciona a recuperação espontânea? Não detalhado.
+- Quais as limitações de Ryo e Kael percebidas por Escanor? Ainda não reveladas.
+- Quais os limites quantitativos de FIRE ZONE, absorção de Miku e demais técnicas? Não estabelecidos.
+- Qual a origem exata da pequena reação das cicatrizes de Fernanda durante o experimento? Não esclarecida.
+- Comunicação Fernanda/Riley entre dimensões funcionará? Ainda não demonstrado.
+- Não existe base para fixar calendário ou duração restante até o torneio a partir somente deste capítulo.
+
+CHECKLIST DE CONTINUIDADE PARA NOVAS CENAS
+[ ] Manter Escanor vivo e distinguir suas formas solar/noturna.
+[ ] Nunca confundir Kael, o Relâmpago Dourado, com Kael Vorran.
+[ ] Solas tem manoplas de Escanor, mas NÃO Sunshine.
+[ ] Ryo: esfera de 500 m de raio e 1 km de diâmetro; não de 500 m de diâmetro.
+[ ] FIRE ZONE recolhe fogo ao alcance, inclusive alheio; não herda propriedade especial de Fernanda.
+[ ] Layla não é uma combatente; preservar idade, vestimenta e relação fraternal com Ryo.
+[ ] Penalidade dimensional ainda ativa; não substituir proteção pelo Cubo Perfeito.
+[ ] Snaymi não ativou BIOCOLOR nem Assassin Mode no capítulo.
+[ ] Miku se lembra do estado selvagem, mas não controla/reage durante ele.
+[ ] Miku não rompeu o Cubo Perfeito: apenas o rachou; Merlin desativou.
+[ ] O estado selvagem mantém corpo humanoide, diferente do grande felino controlado.
+[ ] O alvo foi Snaymi devido à energia de Érebo, não por ódio ou intenção consciente contra ele.
+[ ] Merlin reverteu Miku por toque mágico na testa; nome da magia não revelado.
+[ ] Elizabeth curou ambos os braços; braço esquerdo mostrava recuperação espontânea.
+[ ] Tênis de Miku ainda rasgados; roupa e acessórios não voltam automaticamente ao estado anterior sem demonstração.
+[ ] Comunicação com Riley ainda não realizada; livro de Fernanda está no local onde caiu, salvo recolhimento posterior narrado.
+[ ] Não criar relacionamento romântico para Miku a partir do abraço; é amor de amizade.
+[ ] Distinguir fatos mostrados, esclarecimentos do autor, conhecimento de personagens e hipóteses.
+[ ] Escrever expressões, movimentos, roupas, posições e ambiente com consistência; preservar diálogos naturais e a personalidade de cada personagem.
+
+======================================================================
+35. FALAS, SÍMBOLOS E PONTOS TEMÁTICOS ESSENCIAIS
+======================================================================
+
+Falas de referência do capítulo (seleção de citações e expressões recorrentes):
+- Solas: “MESTREEEEEE!!!” / “Nunca deixaria de usar as manoplas que você me deu!” / “Mas não fale assim do meu mestre.”
+- Escanor: “Eu sou aquele que carrega o Pecado do Orgulho do Leão. Meu nome é Escanor.” / “Ela é minha aprendiz. Por acaso necessito de outra razão?”
+- Kael: “SOLAS, EU TENHO OLHOS!!!” / deseja superar Snaymi e não desistir do treino.
+- Ryo: pergunta se não poderiam derrotar Solas; depois pede o tempo necessário para a esfera. Confia a segurança da irmã a Escanor.
+- Solas: “Fire... ZONE” / responde que se divertiu muito ao mestre.
+- Merlin: “Por que você se limita tanto?” / “Confie em mim, Miku.” / “Mostre-me esse seu descontrole.”
+- Fernanda: “Ela é uma companheira muito importante pra mim. Uma amiga.”
+- Miku (pensamento): “Por favor... Que tudo fique bem...”
+- Merlin: “PERFECT CUBE.” / “Absorção...?” / “Muito bem, querida. Já vi o suficiente.”
+- Snaymi: “Calma... Miku...” / “É... Doeu bastante. Mas eu tô preocupado com você agora.”
+- Miku: “Eu não queria!!!” / “EU NÃO QUERO MACHUCAR MEUS AMIGOS!!!”
+- Elizabeth: “Seu braço esquerdo já está se recuperando...”
+- Snaymi: “É... Isso acontece. Hehehehe.”
+- Merlin: “Afinal, você está sendo treinada pelo Pecado da Gula. Não se esqueça disso.” / “Eu sei, querida... Eu sei.”
+- Elizabeth: “Isso foi bastante perigoso, sabia?” / “Mesmo assim, tenha mais cuidado...”
+- Snaymi: “A cura da senhora Elizabeth é divina!”; Meliodas: “LITERALMENTE!!!”.
+- Snaymi: “Olha só! Novinhos em folha!” / “Machucou.” / “Mas você não queria fazer aquilo, né?” / “Eu sei.”
+- Miku: “Eu... Eu ainda faço parte do grupo?”
+- Fernanda: “Claro que faz, Miku!” / “Mesmo depois disso.” / “Você continua sendo nossa amiga.”
+- Snaymi: “Vai ter que fazer muito mais pra se livrar da gente!”
+- Fernanda: “Você é nossa Miku.”
+- Miku: “EU AMO VOCÊS!!!”
+- Snaymi: “Vem cá, sua gatinha chorona!”
+- Merlin (pensamento): “Muito bem, querida. Encontraremos uma maneira.”
+- Guizo: “Tlim! Tlim! Tlim!”
+
+Símbolos narrativos:
+- O sol: ciclo de Sunshine, presença imponente de Escanor, orgulho pela aprendiz e calor literal da magia de Solas. O capítulo tem nome O Sol Ardente; não renomear.
+- Manoplas: lembrança da infância de Solas e prova concreta de respeito pelo mestre.
+- Gelo de Ryo: paciência, preparo e criatividade; a enorme esfera obriga Solas a mostrar FIRE ZONE.
+- Guizo de Miku: silêncio enquanto teme machucar os amigos e depois sente culpa; retorno do som quando se sente acolhida. A cauda funciona como indicador visível do estado emocional, sem precisar verbalizar tudo.
+- O abraço final: reconhecimento de que Miku pertence ao grupo independentemente de seu domínio de poder. Não há alteração romântica; é demonstração de amizade.
+
+Interpretação temática (não nova regra canônica): Solas e Miku manifestam enorme poder, porém relacionam-se com ele de formas distintas. Solas ama combater e procura oportunidades de utilizar tudo que aprendeu, chegando a prolongar confrontos. Miku limita voluntariamente sua capacidade por medo das consequências para os amigos. Escanor demonstra orgulho e confiança em sua aprendiz; Merlin descobre o mecanismo do problema e acolhe Miku em sua vulnerabilidade. O capítulo começa com poder destrutivo, espetáculo e orgulho, e termina com afeto, responsabilidade, confiança e pertencimento. O progresso físico não substitui domínio emocional, e o valor de uma amiga não é condicionado à sua força.
+
+ENCERRAMENTO OFICIAL DA HISTÓRIA NESTE DOSSIÊ
+“Porque Miku não precisava ser mais forte para merecer seu lugar no grupo.
+Ela já pertencia àquele lugar.”
+
+FIM DO CAPÍTULO 7 — O SOL ARDENTE.
+======================================================================

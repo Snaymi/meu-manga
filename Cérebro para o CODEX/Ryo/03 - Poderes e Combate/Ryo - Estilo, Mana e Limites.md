@@ -27,3 +27,13 @@ Muralhas podem resistir a ataques poderosos, mas não são indestrutíveis. Neut
 
 ## Limites ainda não quantificados
 A fonte não define o máximo de gelo criado, distância, temperatura mínima, volume das construções, resistência estrutural ou custo preciso de cada técnica. A ausência desses números não significa mana infinita ou poder absoluto; tampouco autoriza criar limites arbitrários.
+
+
+<!-- t2-cap7-ice-sphere -->
+## Esfera de gelo — referência atualizada no capítulo 7
+
+A esfera tem **500 m de raio e 1 km de diâmetro** e é a técnica mais poderosa de Ryo no momento. Na prova, preparou-a por cerca de dois minutos, consumindo quase toda a energia que ainda tinha após os ataques anteriores. Nesse estado só tinha energia para uma conjuração. O autor esclareceu que, descansado, pode conjurá-la duas vezes e fica perto de desmaiar.
+
+Não inverter raio e diâmetro. Não transformar esses números numa estimativa de massa, temperatura ou poder destrutivo; tais medidas não foram definidas.
+
+Fonte: [[Temporada 2/Capítulo 7 - Sol Ardente]]

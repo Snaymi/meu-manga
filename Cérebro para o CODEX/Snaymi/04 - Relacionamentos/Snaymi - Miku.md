@@ -39,3 +39,11 @@ Limites das formas, distância/tempo e motivo da absorção.
 
 ## Referências do vault
 [[01 - Identidade/Snaymi - Ficha Mestre]] · [[02 - História/Snaymi - Linha do Tempo]] · [[02 - História/Snaymi - Acontecimentos Marcantes]] · [[05 - Continuidade e Segredos/Snaymi - Segredos e Revelações]] · [[99 - Fontes Originais/Quem é Snaymi.txt]]
+
+
+<!-- t2-cap7-miku-relationship -->
+## Atualização — capítulo 7 da 2ª temporada
+
+Miku Selvagem fere Snaymi, que não a trata como inimiga nem revida. Após voltar à forma base, ela lamenta o que ocorreu e teme perder seu lugar no grupo. Snaymi diz que sabe que ela não queria machucá-lo e reafirma que ela continua sendo sua amiga. Ele a abraça junto de Fernanda. O vínculo continua fraterno; o capítulo não cria romance entre os dois.
+
+[[Temporada 2/Capítulo 7 - Sol Ardente]]

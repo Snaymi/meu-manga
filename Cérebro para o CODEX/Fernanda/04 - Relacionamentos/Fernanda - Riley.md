@@ -36,3 +36,11 @@ Detalhes de história compartilhada fora dos marcos listados.
 
 ## Referências relacionadas
 [[01 - Identidade/Fernanda - Ficha Mestre]] · [[02 - História/Fernanda - Linha do Tempo]] · [[02 - História/Fernanda - Acontecimentos Marcantes]] · [[99 - Fontes Originais/Fernanda - Ficha Canônica Consolidada.txt]]
+
+
+<!-- t2-cap7-riley-communication -->
+## Atualização — capítulo 7 da 2ª temporada
+
+Merlin ensina Fernanda a usar lembranças significativas de Riley — aparência, voz e vínculo — como essência de referência para tentar a magia de comunicação. Fernanda ainda não conclui uma transmissão nem prova que o feitiço atravesse dimensões. As amigas não conversam durante o capítulo.
+
+[[Temporada 2/Capítulo 7 - Sol Ardente]]

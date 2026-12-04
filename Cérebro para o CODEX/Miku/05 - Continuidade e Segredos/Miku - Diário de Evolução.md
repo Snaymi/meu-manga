@@ -77,3 +77,9 @@ Fonte: resumo canônico de continuidade e páginas 001–090; [[Temporada 2/Cap�
 ## 2026-12-02 — capítulo 6 concluído
 
 Fonte: resumo canônico e rota ilustrada, páginas 001–090; [[Temporada 2/Capítulo 6 - Outra Perspectiva]]. Miku assistiu às chamas naturais de Fernanda, quis entrar na coluna, mas Merlin a impediu. Não testou a propriedade do fogo e não adquiriu nova forma ou habilidade. A origem de Miku continua secreta. Atualização pedida explicitamente pelo autor.
+
+
+<!-- t2-cap7-miku-diary -->
+## 2026-12-04 — capítulo 7 da 2ª temporada
+
+Fonte: resumo canônico do autor, rota de 117 páginas e esclarecimento autoral incorporado ao dossiê; [[Temporada 2/Capítulo 7 - Sol Ardente]]. Registrei a distinção entre formas controladas e Miku Selvagem, o teste no Cubo Perfeito, a seleção de Snaymi pela energia de Érebo, a contenção/reversão por Merlin, os ferimentos e o acolhimento final. Miku se lembra do ocorrido, mas não controlou o próprio corpo durante a condição. Não atribuí apagão de memória, controle aprendido, rompimento do cubo ou romance com Snaymi/Fernanda.

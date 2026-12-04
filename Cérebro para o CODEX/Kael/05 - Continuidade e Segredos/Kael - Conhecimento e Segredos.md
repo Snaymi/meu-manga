@@ -30,3 +30,11 @@ Kael tem 19 anos, conforme confirmação direta mais recente do autor. A ficha t
 ## Frases das artes
 Lemas como “Onde há escuridão, eu faço a luz responder” e “Energia é escolha, e eu escolho proteger” aparecem na imagem, mas não estão confirmados como falas canônicas. Não os atribua em diálogo sem autorização.
 
+
+
+<!-- t2-cap7-kael-knowledge -->
+## Capítulo 7 da 2ª temporada
+
+Kael conheceu Escanor, soube que ele é o Pecado do Orgulho do Leão e viu Sunshine em suas formas noturna e diurna. Também descobriu que Escanor é mestre de Solas e deu a ela as manoplas. Não conhece a história completa da relação. Não presencia o experimento de Miku no Espelho de Cinzas e não recebe informação sobre ele neste capítulo.
+
+Fonte: [[Temporada 2/Capítulo 7 - Sol Ardente]]

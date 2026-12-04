@@ -63,3 +63,11 @@ Fonte: [[Temporada 2/Capítulo 3 - Adaptação]].
 
 - Desafiou Snaymi em tom competitivo e ambos prometeram enfrentar-se no Torneio de Vaizel. A fala de ficar três vezes mais forte caso Snaymi retorne duas vezes mais forte é provocação, não medida oficial. Kael permanece em Vaizel enquanto Snaymi parte com Merlin, Meliodas, Fernanda e Miku.
 
+
+
+<!-- t2-cap7-kael-state -->
+## 2ª temporada, capítulo 7 — treino com Solas
+
+Fonte: [[Temporada 2/Capítulo 7 - Sol Ardente]].
+
+Kael acompanhou Solas, Ryo e Layla até My Sweet Gluttony e conheceu Escanor, o mestre de Solas e Pecado do Orgulho do Leão. Treinou junto de Ryo contra Solas: combinou eletricidade e combate físico, protegeu o tempo de preparação de Ryo e chegou à sua velocidade máxima atual numa investida que quase acertou Solas. A luta terminou com vitória de Solas. Kael ficou consciente, muito cansado e, naquele momento, não conseguia gerar eletricidade; isso não é perda permanente do poder.

@@ -96,3 +96,11 @@ Fonte: [[Temporada 2/Capítulo 3 - Adaptação]].
 Fonte: [[Temporada 2/Capítulo 6 - Outra Perspectiva]].
 
 Miku assiste à manifestação das chamas naturais de Fernanda ao lado de Snaymi e Meliodas. Quer entrar na coluna, mas Merlin a impede; portanto, Miku não testa a propriedade de reconhecimento dos amigos. Incentiva Fernanda quando ela desativa o fogo. Não manifesta nova forma ou habilidade, e sua origem permanece secreta. O núcleo não recebe notícias da missão de Sparrow.
+
+
+<!-- t2-cap7-miku-state -->
+## 2ª temporada, capítulo 7 — estado ao fim
+
+Fonte: [[Temporada 2/Capítulo 7 - Sol Ardente]].
+
+Durante o treino no Espelho de Cinzas, Miku continua sob a penalidade habitual. Explica a Merlin que pode controlar a forma parcial e a transformação completa em grande felino, mas que concentrar 100% no corpo humanoide a torna selvagem e sem controle. Aceita o experimento por confiar em Merlin. Na forma selvagem, ataca e fere Snaymi; Merlin a contém e reverte a condição com um toque mágico na testa. Miku lembra-se do que ocorreu, embora não controlasse as ações durante a transformação. Depois, teme perder seu lugar no grupo; Snaymi e Fernanda a acolhem. Termina na forma base, sem proteção dimensional, com os tênis rasgados e ainda sem controlar a condição selvagem.

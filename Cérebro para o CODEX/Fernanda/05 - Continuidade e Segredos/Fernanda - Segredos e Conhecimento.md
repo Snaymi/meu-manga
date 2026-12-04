@@ -43,3 +43,11 @@ A ficha informa que a música de Zari multiplicava sentimentos existentes e não
 ## Conhecimento após o capítulo 2
 
 Fernanda contou a Snaymi, em particular, que não quis beijar Aki e que Aki a segurou quando ela tentou segui-lo. Snaymi agora sabe disso, acredita nela e o mal-entendido está resolvido. O capítulo não mostra Fernanda esclarecendo Miku, Zack, Riley, Lufa ou Brick; não presumir que eles receberam a informação nem definir se mudaram suas interpretações. [[Temporada 2/Capítulo 2 - O novo desconhecido]] · [[Aki/05 - Continuidade e Segredos/Aki - Conhecimento e Pendências]]
+
+
+<!-- t2-cap7-fernanda-knowledge -->
+## Capítulo 7 da 2ª temporada
+
+Fernanda sabe que pode usar lembranças próprias de Riley — aparência, voz e vínculo — como essência de referência para tentar a magia de comunicação. Ainda não executou a transmissão, portanto não sabe se o feitiço funciona entre dimensões. Vê a transformação de Miku, o ataque e a reversão, mas o capítulo não estabelece que tenha recebido de Merlin toda a explicação da seleção de alvos ou do mecanismo mágico. As cicatrizes dela reagem levemente ao incidente, sem causa definida.
+
+Fonte: [[Temporada 2/Capítulo 7 - Sol Ardente]]

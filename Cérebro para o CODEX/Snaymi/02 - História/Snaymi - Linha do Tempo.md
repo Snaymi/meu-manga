@@ -62,3 +62,9 @@ Após conversar à noite com uma manifestação infantil de Érebo que só ele p
 ## 2ª temporada, capítulo 6 — Outra Perspectiva
 
 No Espelho de Cinzas, descansa do treino anterior, incentiva Fernanda e a observa manifestar suas chamas naturais. Apesar do cansaço, levanta-se e atravessa a coluna alaranjada em forma base, sem BIOCOLOR nem Assassin Mode. Não sofre ferimentos; a experiência ajuda Fernanda a se tranquilizar e desativar o fogo. O capítulo não indica que Snaymi tenha recebido notícias de Sparrow ou saiba da encomenda dos Seguidores de Érebo. [[Temporada 2/Capítulo 6 - Outra Perspectiva]]
+
+
+<!-- t2-cap7-snaymi-timeline -->
+## 2ª temporada, capítulo 7 — Miku Selvagem e reencontro afetivo
+
+Treina com Meliodas sob a penalidade dimensional habitual e demonstra melhora física associada ao Zenkai. Miku Selvagem o escolhe devido à energia de Érebo, fere seus antebraços e é contida/revertida por Merlin. Snaymi não revida nem ativa BIOCOLOR ou Assassin Mode. Elizabeth nota recuperação espontânea começando no braço esquerdo e cura os dois. Fernanda e Snaymi acolhem Miku; os três reafirmam a amizade. [[Temporada 2/Capítulo 7 - Sol Ardente]]

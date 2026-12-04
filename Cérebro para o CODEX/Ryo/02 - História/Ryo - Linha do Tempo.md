@@ -39,3 +39,9 @@ Ryo observou de fora da cúpula intacta Snaymi ativar o BIOCOLOR pela primeira v
 ## Capítulo 36 — recusa a Solas e classificação
 
 Acompanhou o desfecho do combate de Snaymi, manteve o tratamento “meu senhor” e recusou educadamente o convite de Solas para um duelo. Tocou o cristal e foi aprovado.
+
+
+<!-- t2-cap7-ryo-timeline -->
+## 2ª temporada, capítulo 7 — My Sweet Gluttony e prova de treino
+
+Viaja com Solas, Kael e Layla, conhece Escanor e confia a segurança da irmã a ele. Na prova contra Solas, coordena ataques de gelo com Kael e prepara sua esfera de 500 m de raio, após aproximadamente dois minutos. Solas vence; Ryo termina exausto. [[Temporada 2/Capítulo 7 - Sol Ardente]]

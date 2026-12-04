@@ -61,3 +61,9 @@ No acampamento do Espelho de Cinzas, participa do treino com Merlin. Durante a a
 ## 2ª temporada, capítulo 6 — Outra Perspectiva
 
 No Espelho de Cinzas, acompanha a manifestação de fogo natural de Fernanda junto de Snaymi, Meliodas e Merlin. Quer entrar na coluna, mas Merlin a impede; não testa se o fogo a reconheceria como amiga. Vibra com a conquista e incentiva Fernanda após a desativação. Não manifesta nova habilidade ou forma. Sua origem permanece secreta e ela não recebe notícia da missão de Sparrow. [[Temporada 2/Capítulo 6 - Outra Perspectiva]]
+
+
+<!-- t2-cap7-miku-timeline -->
+## 2ª temporada, capítulo 7 — demonstração de Miku Selvagem
+
+Merlin explica a Miku as diferenças entre a forma parcial controlada, a transformação completa controlada em grande felino e a concentração de 100% no corpo humanoide, que causa perda de controle. Miku aceita demonstrar dentro do Cubo Perfeito. Em Miku Selvagem, ataca a barreira e depois escolhe Snaymi sob influência da energia de Érebo, ferindo seus antebraços. Merlin a prende com correntes e a reverte por toque mágico na testa. Elizabeth cura Snaymi. Miku recorda o episódio, teme deixar o grupo e é acolhida por Fernanda e Snaymi. Continua sem dominar a condição selvagem. [[Temporada 2/Capítulo 7 - Sol Ardente]]

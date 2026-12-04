@@ -95,3 +95,9 @@ Acrescentei o estado crítico, a troca voluntária com Érebo, o retorno com BIO
 - **Registro:** no Espelho de Cinzas, incentivou Fernanda durante o treino, atravessou em forma base as chamas naturais alaranjadas dela e permaneceu ileso. Ajudou a tranquilizá-la, sem desligar o fogo diretamente.
 - **Estado/limites:** não ativou BIOCOLOR ou Assassin Mode. A travessia não estabelece imunidade geral ao fogo. Não recebeu notícia de Vorran ou da missão em Sparrow.
 - **Autorização:** pedido explícito do autor para concluir a atualização do capítulo 6.
+
+
+<!-- t2-cap7-snaymi-diary -->
+## 2026-12-04 — capítulo 7 da 2ª temporada
+
+Fonte: resumo canônico do autor e rota de 117 páginas; [[Temporada 2/Capítulo 7 - Sol Ardente]]. Registrei a melhora sob a penalidade habitual após a recuperação anterior, o ataque involuntário de Miku Selvagem, a decisão de Snaymi de não revidar, a recuperação espontânea observada no antebraço esquerdo e a cura completa de Elizabeth. Acrescentei a confirmação autoral de que Snaymi não é mais 100% humano desde a ruptura do selo de Érebo do nível 5 para o 4; a causa/mecânica da recuperação permanece indefinida. Pedido explícito do autor.

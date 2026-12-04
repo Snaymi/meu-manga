@@ -28,3 +28,11 @@ Informações da ficha do autor não equivalem automaticamente ao conhecimento d
 - Não inserir Escanor fisicamente antes de sua introdução autorizada.
 - Não inventar outros encontros, diálogos ou acontecimentos entre Solas e Escanor.
 - Não estender o segredo aos demais por associação.
+
+
+<!-- t2-cap7-solas-knowledge -->
+## Atualização — quem sabe do vínculo com Escanor
+
+No capítulo 7 da 2ª temporada, Kael, Ryo e Layla presenciam Solas chamar Escanor de mestre e Escanor confirmar o vínculo; também ouvem que as manoplas foram presente dele. Esses três passam a conhecer a relação de mestre e aprendiz. Não se estabelece que tenham recebido a história completa do encontro na infância. O capítulo não mostra Snaymi, Fernanda, Miku, Merlin, Meliodas, Elizabeth ou o núcleo de Sparrow sendo informados.
+
+Fonte: [[Temporada 2/Capítulo 7 - Sol Ardente]]

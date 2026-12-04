@@ -31,3 +31,9 @@ A atualização reorganiza os fatos fornecidos pelo autor; não acrescenta resul
 ## 2026-11-12 — atualização do capítulo 36 para continuação
 
 Fonte: `E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt`, páginas 36–44. Atualizei o retorno e o combate de Solas, a desistência aceita por Cassian, a aprovação explícita de Cassian e Feron, os convites de duelo ainda não realizados e a ausência de confirmação individual da aprovação de Solas. Não revelei seu segredo sobre Escanor nem acrescentei poderes.
+
+
+<!-- t2-cap7-solas-diary -->
+## 2026-12-04 — capítulo 7 da 2ª temporada
+
+Fonte: resumo canônico do autor e rota de 117 páginas; [[Temporada 2/Capítulo 7 - Sol Ardente]]. Registrei o reencontro com Escanor, a prova em que Solas vence Kael e Ryo, o uso dominado de FIRE ZONE e o desgaste ao fim. Incluí a fraqueza que Escanor identificou e que o autor confirmou: Solas tende a alongar as lutas por gostar de combater. Atualizei o conhecimento: Kael, Ryo e Layla agora presenciaram a relação de mestre e aprendiz; a história completa não foi revelada. Pedido explícito do autor para atualizar o Cérebro.

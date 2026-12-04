@@ -115,3 +115,11 @@ Fonte: [[Temporada 2/Capítulo 6 - Outra Perspectiva]].
 - Atravessa a coluna de fogo alaranjado de Fernanda em forma base, sem BIOCOLOR nem Assassin Mode. Sente calor, mas não sofre queimaduras nem ferimentos. Isso não estabelece imunidade geral ao fogo ou controle sobre as chamas dela.
 - Ajuda Fernanda a se tranquilizar; sua presença sorridente está associada à desativação do fogo. O capítulo não mostra contato com Sparrow ou conhecimento de Kael Vorran.
 - Termina em forma base, sem ferimentos causados pelo fogo. A relação com Fernanda segue amorosa, recíproca e não oficializada.
+
+
+<!-- t2-cap7-snaymi-state -->
+## 2ª temporada, capítulo 7 — estado ao fim
+
+Fonte: [[Temporada 2/Capítulo 7 - Sol Ardente]].
+
+No Espelho de Cinzas, permanece sob a penalidade dimensional habitual, sem BIOCOLOR e sem Assassin Mode. A melhora física desde o capítulo 5 permite-lhe ficar em pé, fazer flexões e caminhar com esforço. Miku Selvagem o escolhe por causa da energia de Érebo e o fere nos antebraços; Snaymi não a golpeia. Elizabeth observa o braço esquerdo começando a se recuperar e cura os dois braços por completo. Ao fim, ele sustenta parte do peso de Miku e a acolhe com Fernanda. A recuperação espontânea não foi explicada e não implica imortalidade.

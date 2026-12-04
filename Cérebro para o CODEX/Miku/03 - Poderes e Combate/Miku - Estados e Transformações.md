@@ -28,3 +28,16 @@ Transformação parcial não é forma bestial completa, teletransporte nem posse
 Miku ativa voluntariamente a transformação parcial com consciência e identidade preservadas. A forma tem aura roxo-negra violeta, pequenas chamas azul-negativas, garras negativas alongadas e marcas como fissuras no pescoço, braços, abdômen e pernas. Olhos dourados felinos, orelhas, cauda, roupa de treino e sino permanecem. Aumentam força, velocidade e sentidos. Ela é vista fugindo em quatro apoios nesse estado. Quando Snaymi retorna, os efeitos secundários ficam azul-claros e o roxo permanece inicialmente. A transformação perde suas manifestações energéticas quando ele desmaia. As condições futuras e o custo da forma seguem em aberto.
 
 Fonte de continuidade [[Temporada 2/Capítulo 4 - Dimensão Paralela]]
+
+
+<!-- t2-cap7-wild-state -->
+## Distinção estabelecida no capítulo 7 — Miku Selvagem
+
+Merlin e Miku distinguem três condições:
+1. **Forma parcial:** silhueta humanoide com garras maiores, energia violeta e aumento de velocidade/força; Miku mantém personalidade, consciência e controle.
+2. **Transformação completa / modo de ataque:** grande felino quadrúpede que utiliza todo o poder e continua sob controle de Miku.
+3. **Miku Selvagem:** concentração de 100% da potência no corpo humanoide. Miku não cresce até o tamanho de um felino gigante; assume postura quadrúpede, aura violeta escura, garras e caninos acentuados, pupilas finas e cauda eriçada. Perde o controle das ações e pode atacar amigos. O capítulo não define mecanismo completo nem confirma um nome técnico definitivo.
+
+Na demonstração, a condição reduz drasticamente a dificuldade de sustentar o corpo sob a penalidade, sem removê-la. Os tênis rasgam por causa das garras dos pés. Merlin a reverte por meio de toque mágico na testa após prendê-la com correntes; nome, requisitos, repetibilidade e uso independente continuam desconhecidos. A forma selvagem não causa apagão total de memória: Miku recorda o episódio, embora não consiga reagir/controlar-se durante ele.
+
+Fonte: [[Temporada 2/Capítulo 7 - Sol Ardente]]

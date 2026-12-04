@@ -42,3 +42,11 @@ Cenas individuais e história detalhada do vínculo não registradas.
 Miku procura o amparo de Fernanda antes da manifestação de Érebo. Depois tenta confortá-la quando Fernanda reconhece as chamas de Mekuia. As duas reconhecem a volta de Snaymi pelo BIOCOLOR mesmo separadas por quilômetros e se reúnem ao lado dele. [[Fernanda/04 - Relacionamentos/Fernanda - Miku]]
 
 Fonte de continuidade [[Temporada 2/Capítulo 4 - Dimensão Paralela]]
+
+
+<!-- t2-cap7-fernanda-relationship -->
+## Atualização — capítulo 7 da 2ª temporada
+
+Quando Miku fere Snaymi fora de controle, Fernanda corre para ajudar e não culpa Miku. Reafirma que ela continua sendo sua amiga e integrante do grupo. O abraço conjunto com Snaymi e Fernanda encerra o capítulo com pertencimento e amizade, sem romance entre as duas.
+
+[[Temporada 2/Capítulo 7 - Sol Ardente]]

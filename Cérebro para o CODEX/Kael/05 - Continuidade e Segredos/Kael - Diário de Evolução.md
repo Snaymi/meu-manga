@@ -32,3 +32,9 @@ Fonte: `E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt`, pá
 - **Registro:** Desafiou Snaymi em tom competitivo e ambos prometeram enfrentar-se no Torneio de Vaizel. A fala de ficar três vezes mais forte caso Snaymi retorne duas vezes mais forte é provocação, não medida oficial. Kael permanece em Vaizel enquanto Snaymi parte com Merlin, Meliodas, Fernanda e Miku.
 - **Autorização:** pedido explícito do autor para atualizar o Cérebro com os acontecimentos do capítulo.
 
+
+
+<!-- t2-cap7-kael-diary -->
+## 2026-12-04 — capítulo 7 da 2ª temporada
+
+Fonte: resumo canônico do autor e rota de 117 páginas; [[Temporada 2/Capítulo 7 - Sol Ardente]]. Registrei o treino cooperativo com Ryo, a velocidade máxima atual demonstrada, a derrota para Solas e o esgotamento temporário. Kael conheceu Escanor e descobriu que ele é mestre de Solas. A velocidade não recebeu número absoluto e a dificuldade temporária de gerar eletricidade não é perda permanente. Pedido explícito do autor para atualizar o Cérebro.

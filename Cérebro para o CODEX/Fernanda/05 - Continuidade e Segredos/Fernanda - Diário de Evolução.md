@@ -87,3 +87,9 @@ Fonte: resumo canônico de continuidade e páginas 001–090; [[Temporada 2/Cap�
 - **Registro:** Fernanda produziu diretamente de sua mana uma coluna contínua de chamas alaranjadas de quase 5 km, sem espada ou BIOCOLOR. A princípio não controlou a liberação. Com a orientação de Merlin e ao se tranquilizar vendo Snaymi seguro, desativou as chamas. Snaymi atravessou em forma base sem se ferir.
 - **Limites:** não definir consumo, duração, temperatura ou imunidade geral. As chamas azuis das cicatrizes permanecem fenômeno distinto. Fernanda compreende princípios de comunicação, mas não a executa.
 - **Autorização:** pedido explícito do autor para concluir a atualização do capítulo 6.
+
+
+<!-- t2-cap7-fernanda-diary -->
+## 2026-12-04 — capítulo 7 da 2ª temporada
+
+Fonte: resumo canônico do autor e rota de 117 páginas; [[Temporada 2/Capítulo 7 - Sol Ardente]]. Registrei o treino de dosagem do fogo, a alternativa de usar lembranças significativas na magia de comunicação e a ausência de contato com Riley. Acrescentei a reação não especificada das cicatrizes ao ver Miku, a queda do livro e o apoio dado a Snaymi e Miku. Não atribuí BIOCOLOR ou controle completo das chamas.

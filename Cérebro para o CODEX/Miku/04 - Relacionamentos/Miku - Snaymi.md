@@ -42,3 +42,11 @@ Consequências futuras do vínculo e origem exata não reveladas.
 Miku diz que quer Snaymi de volta e, depois que Elizabeth ameniza a paralisia provocada pelo terror, entra no combate para ajudar. Reconhece o retorno dele pela energia do BIOCOLOR e volta ao antigo campo de batalha. Ao fim, chora e segura sua mão com as duas mãos enquanto começa a restauração cardíaca.
 
 Fonte de continuidade [[Temporada 2/Capítulo 4 - Dimensão Paralela]]
+
+
+<!-- t2-cap7-snaymi-relationship -->
+## Atualização — capítulo 7 da 2ª temporada
+
+Miku Selvagem escolhe Snaymi por causa da energia de Érebo dentro dele e o fere sem discernir adequadamente a pessoa da energia desejada. Ao recuperar o controle, lembra-se do ocorrido e teme ter perdido seu lugar no grupo. Snaymi confirma que doeu, mas diz que está preocupado com ela; depois a acolhe com Fernanda. O vínculo permanece de amizade, sem romance.
+
+[[Temporada 2/Capítulo 7 - Sol Ardente]]

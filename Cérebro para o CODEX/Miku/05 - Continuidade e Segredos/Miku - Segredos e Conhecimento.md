@@ -35,3 +35,13 @@ O autor sabe que Miku inicialmente ficou com Snaymi pelo sabor da energia de Ér
 ## Captions nas artes
 
 As imagens trazem slogans como “magia infinita”, “um campo sem fim”, “minha verdadeira natureza não conhece limites” e “olhos que devoram a escuridão”. São inscrições dentro das ilustrações, não revelações narrativas confirmadas. Não atribuir esse conhecimento aos personagens nem converter em regras.
+
+
+<!-- t2-cap7-miku-knowledge -->
+## Capítulo 7 da 2ª temporada — memória e conhecimento
+
+Miku recorda o que fez durante Miku Selvagem e entende que feriu Snaymi. A perda de controle das ações não equivale a perda total de memória. Ela não aprendeu a controlar ou encerrar a condição sozinha e não recebe uma explicação completa do método de Merlin.
+
+Miku sabe que Merlin a conteve e a reverteu, mas não foi estabelecido que compreenda o mecanismo do Cubo Perfeito, a hipótese completa da absorção ou a seleção de alvos por Érebo. Merlin mantém para si a solução que pretende usar no futuro; o método não foi revelado neste capítulo.
+
+Fonte: [[Temporada 2/Capítulo 7 - Sol Ardente]]

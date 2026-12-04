@@ -46,3 +46,9 @@ Fonte: [[Temporada 2/Capítulo 5 - Explorando opções]] · [[Temporada 2/Refer�
 - Na forma base, a arte mostra camisa branca de mangas dobradas, colete escuro, gravata vermelha, calças claras e botas escuras. [[Temporada 2/Referências Visuais/Capítulo 4/Meliodas base.png]]
 - O resumo chama de **modo Berserk** a forma com trevas densas como armadura viva, marca expandida e olhos roxo-negativos. A arte anexada com esse aspecto é intitulada **Modo Assalto**. [[Temporada 2/Referências Visuais/Capítulo 4/Meliodas Assault mode.png]]
 - Na etapa final surgem grandes asas de trevas com reflexos roxo-negativos. [[Temporada 2/Capítulo 4 - Dimensão Paralela]]
+
+
+<!-- t2-cap7-meliodas -->
+## 2ª temporada, capítulo 7 — treino no Espelho de Cinzas
+
+Meliodas treina flexões sob a penalidade dimensional ao lado de Snaymi. Observa o experimento de Merlin com Miku, participa da comparação entre energia demoníaca e energia de Érebo e ajuda Merlin a posicionar-se com Snaymi para observar a escolha de alvo. Não luta contra Miku. Depois relata o incidente a Elizabeth, recebe uma repreensão por não ter ajudado mais e participa do alívio cômico após a cura dos braços de Snaymi. Termina próximo ao grupo. [[Temporada 2/Capítulo 7 - Sol Ardente]]

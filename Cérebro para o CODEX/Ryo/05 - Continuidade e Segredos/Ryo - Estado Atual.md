@@ -74,3 +74,11 @@ Fonte: [[Temporada 2/Capítulo 3 - Adaptação]].
 
 - Permaneceu em Vaizel. Na despedida, voltou a tratar Snaymi por “meu senhor”; Snaymi não explicou a origem e Meliodas demonstrou curiosidade. O capítulo não acrescenta a razão desse tratamento.
 
+
+
+<!-- t2-cap7-ryo-state -->
+## 2ª temporada, capítulo 7 — prova contra Solas
+
+Fonte: [[Temporada 2/Capítulo 7 - Sol Ardente]].
+
+Ryo acompanhou Solas, Kael e Layla até My Sweet Gluttony, conheceu Escanor e participou da prova contra Solas junto de Kael. Usou gelo para mobilidade, contenção, defesa e ataques coordenados. Preparou sua esfera máxima atual, com 500 m de raio e 1 km de diâmetro, após cerca de dois minutos. Solas venceu; Ryo terminou exausto e quase sem energia, mas consciente. A capa ficou dobrada perto de Layla, sem cena mostrando que foi recolhida.

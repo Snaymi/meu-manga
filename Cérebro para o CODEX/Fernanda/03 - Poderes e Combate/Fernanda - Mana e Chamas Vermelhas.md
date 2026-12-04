@@ -36,3 +36,13 @@ No Espelho de Cinzas, Fernanda manifesta diretamente sua própria mana em chamas
 Não foram estabelecidos consumo exato de mana, duração máxima, temperatura, largura, alcance máximo nem controle fino. Diferenciar sempre as chamas naturais alaranjadas das chamas azul-claras relacionadas às cicatrizes.
 
 Fonte: [[Temporada 2/Capítulo 6 - Outra Perspectiva]]
+
+
+<!-- t2-cap7-fire-dose-and-communication -->
+## Treino de dosagem e referência por lembrança — capítulo 7
+
+No Espelho de Cinzas, Fernanda treina reduzir a quantidade de mana usada nas chamas naturais. Consegue desenhar/corrigir círculos e inscrições, manifesta uma chama alaranjada muito pequena e a dissipa. Ainda precisa continuar treinando o controle fino.
+
+Merlin ensina que a essência de referência para a magia de comunicação pode vir de lembranças significativas de Riley: aparência, voz e sentimentos associados ao vínculo. Não é necessário obter um objeto. Essa referência não é alma completa, memória retirada nem energia vital. Fernanda não realiza uma transmissão bem-sucedida e a comunicação entre dimensões permanece não comprovada.
+
+Fonte: [[Temporada 2/Capítulo 7 - Sol Ardente]]

@@ -103,3 +103,11 @@ Fonte: [[Temporada 2/Capítulo 6 - Outra Perspectiva]].
 - Ao tentar manifestar suas chamas naturais sem a espada, libera mana própria em uma coluna alaranjada contínua de quase 5 km. O início é emocional e a intensidade não fica sob controle consciente.
 - Consegue desativar o fogo ao se tranquilizar, com orientação de Merlin. Snaymi atravessa as chamas em forma base, sem BIOCOLOR nem Assassin Mode, e não se fere; isso não prova imunidade geral ao fogo. A propriedade aparenta reconhecer amigos. Chamas naturais são diferentes do brilho azul-claro das cicatrizes.
 - Termina consciente e feliz no Espelho de Cinzas. Não foram medidos mana gasto, duração máxima ou temperatura. O vínculo com Snaymi continua sem namoro oficial.
+
+
+<!-- t2-cap7-fernanda-state -->
+## 2ª temporada, capítulo 7 — treino e incidente de Miku
+
+Fonte: [[Temporada 2/Capítulo 7 - Sol Ardente]].
+
+No Espelho de Cinzas, pratica reduzir a dosagem das próprias chamas alaranjadas, manifesta uma chama pequena e consegue dissipá-la. Merlin explica como usar lembranças significativas para fornecer a essência de referência no feitiço de comunicação; Fernanda ainda não completa contato com Riley e a comunicação entre dimensões não está provada. Ao ver Miku Selvagem ferir Snaymi, larga o livro, corre até eles e acolhe a amiga sem culpá-la. As cicatrizes reagem levemente, sem cor ou mecanismo estabelecidos. O livro cai perto do local e não há registro de que tenha sido recolhido. Seu vínculo amoroso com Snaymi continua não oficializado.

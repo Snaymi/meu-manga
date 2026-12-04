@@ -45,3 +45,11 @@ Fonte: [[Temporada 2/Capítulo 5 - Explorando opções]]
 A arte mostra traje violeta e preto com detalhes dourados, pele clara sobre os ombros e círculos mágicos violetas. As inscrições sobre Infinity pertencem à arte de referência.
 
 ![[Temporada 2/Referências Visuais/Capítulo 4/Merlin.png]]
+
+
+<!-- t2-cap7-merlin -->
+## 2ª temporada, capítulo 7 — observação e contenção de Miku
+
+No Espelho de Cinzas, Merlin observa a dificuldade de Miku sob a penalidade e pede que explique suas formas. Usa o Cubo Perfeito como contenção experimental; a penalidade dimensional permanece dentro dele. O cubo bloqueia, neste experimento, a absorção de energia negativa externa, mas não a transformação ou todos os poderes de Miku. Merlin desfaz a barreira voluntariamente, posiciona Meliodas e Snaymi para observar a escolha de alvo, contém Miku com correntes e reverte a condição com um toque mágico na testa. O nome e a mecânica desse encantamento não são revelados.
+
+Merlin admite a Elizabeth que o teste foi perigoso. Acredita que há uma forma simples de ajudar Miku e decide encontrá-la, mas não revela nem executa a solução. Acolhe Miku quando ela teme ferir os amigos. [[Temporada 2/Capítulo 7 - Sol Ardente]]

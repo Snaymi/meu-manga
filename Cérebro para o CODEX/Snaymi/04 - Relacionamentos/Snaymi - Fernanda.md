@@ -49,3 +49,11 @@ Fernanda explicou que não quis beijar Aki e que tentou ir atrás de Snaymi, mas
 ## Atualização — capítulo 6
 
 Snaymi incentiva Fernanda a manifestar as próprias chamas e, quando ela não consegue apagá-las, atravessa a coluna em forma base. O fogo não o fere e sua presença ajuda Fernanda a se tranquilizar. Não houve BIOCOLOR, Assassin Mode, beijo ou oficialização; o vínculo continua amoroso e recíproco. [[Temporada 2/Capítulo 6 - Outra Perspectiva]]
+
+
+<!-- t2-cap7-fernanda-relationship -->
+## Atualização — capítulo 7 da 2ª temporada
+
+Fernanda se preocupa com Snaymi quando Miku o fere, fica ao lado dele e ajuda a acolher Miku sem culpá-la. Após Elizabeth curar os braços, Snaymi e Fernanda confirmam a Miku que ela permanece no grupo e os três se abraçam. O episódio reforça o afeto e a confiança já estabelecidos; o namoro de Snaymi e Fernanda continua não oficializado.
+
+[[Temporada 2/Capítulo 7 - Sol Ardente]]
