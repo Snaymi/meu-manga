@@ -101,3 +101,12 @@ Acrescentei o estado crítico, a troca voluntária com Érebo, o retorno com BIO
 ## 2026-12-04 — capítulo 7 da 2ª temporada
 
 Fonte: resumo canônico do autor e rota de 117 páginas; [[Temporada 2/Capítulo 7 - Sol Ardente]]. Registrei a melhora sob a penalidade habitual após a recuperação anterior, o ataque involuntário de Miku Selvagem, a decisão de Snaymi de não revidar, a recuperação espontânea observada no antebraço esquerdo e a cura completa de Elizabeth. Acrescentei a confirmação autoral de que Snaymi não é mais 100% humano desde a ruptura do selo de Érebo do nível 5 para o 4; a causa/mecânica da recuperação permanece indefinida. Pedido explícito do autor.
+
+
+<!-- t2-cap8-snaymi-diary -->
+## 2026-12-07 — capítulo 8 da 2ª temporada
+
+- **Fonte:** rota ilustrada do capítulo 8; ficha [[Temporada 2/Capítulo 8 - Um Futuro Sombrio]].
+- **Registro:** ouviu sua versão futura dizer que Fernanda e Miku morreram por culpa dele e que a força atual não bastaria para a ameaça que se aproxima. Merlin realizou um ritual entre as duas versões; o futuro desapareceu e Snaymi confirmou a Miku que continua sendo ele. A natureza e os efeitos do ritual permanecem em aberto.
+- **Estado/limites:** recebeu o alerta de Riley e viaja com Fernanda e Miku para Sparrow. Não se conclui que recebeu memórias, energia ou habilidades do futuro.
+- **Autorização:** pedido explícito do autor para atualizar o capítulo concluído.

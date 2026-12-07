@@ -68,3 +68,9 @@ No Espelho de Cinzas, descansa do treino anterior, incentiva Fernanda e a observ
 ## 2ª temporada, capítulo 7 — Miku Selvagem e reencontro afetivo
 
 Treina com Meliodas sob a penalidade dimensional habitual e demonstra melhora física associada ao Zenkai. Miku Selvagem o escolhe devido à energia de Érebo, fere seus antebraços e é contida/revertida por Merlin. Snaymi não revida nem ativa BIOCOLOR ou Assassin Mode. Elizabeth nota recuperação espontânea começando no braço esquerdo e cura os dois. Fernanda e Snaymi acolhem Miku; os três reafirmam a amizade. [[Temporada 2/Capítulo 7 - Sol Ardente]]
+
+
+<!-- t2-cap8-snaymi-timeline -->
+## 2ª temporada, capítulo 8 — encontro com a versão futura
+
+Durante a estadia no Espelho de Cinzas, vê chegar um Snaymi encapuzado que diz ter 24 anos e vir de cinco anos à frente. A versão futura relata que Fernanda e Miku morreram por sua culpa e que voltou para evitar esse futuro, mas não descreve as mortes nem identifica a ameaça iminente. Merlin realiza um ritual com os dois; ambos se tornam luz, e o futuro desaparece. O Snaymi presente confirma a Miku que ainda é ele mesmo, sem confirmação de transferência de memória ou poder. Após receber o aviso de Riley sobre Sparrow, parte para lá com Fernanda e Miku. [[Temporada 2/Capítulo 8 - Um Futuro Sombrio]]

@@ -49,3 +49,9 @@ Zack conta a Chuck sobre o labirinto; os companheiros brincam que ele narrará c
 ## 2ª temporada, capítulo 6 — Outra Perspectiva
 
 Viaja a Sparrow com Riley, Brick e Lufa. Ajuda Riley a examinar uma amostra contaminada e contribui com hipóteses para localizar a origem da corrupção. Entrega a marreta presenteada por Snaymi para servir de objeto de referência à magia de comunicação; Riley transfere um vestígio energético associado a Zack para o cristal de seu cajado e os dois conversam à distância, na mesma dimensão. No subterrâneo, posiciona-se para proteger Riley enquanto ela fecha a fissura. Junto aos amigos, disfarça a ligação do grupo com Snaymi durante as perguntas de um desconhecido. Permanece em Sparrow para observar as plantações. [[Temporada 2/Capítulo 6 - Outra Perspectiva]]
+
+
+<!-- t2-cap8-zack-timeline -->
+## 2ª temporada, capítulo 8 — defesa de Riley
+
+Durante a ameaça do caçador em Sparrow, Zack tenta proteger Riley e desmaia, conforme o relato dela transmitido ao grupo. O capítulo não esclarece a causa nem mostra sua recuperação. [[Temporada 2/Capítulo 8 - Um Futuro Sombrio]]

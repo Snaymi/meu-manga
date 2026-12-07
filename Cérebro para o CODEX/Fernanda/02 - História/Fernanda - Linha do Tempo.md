@@ -64,3 +64,9 @@ No Espelho de Cinzas, estuda comunicação com Merlin e ouve que afinidades mág
 ## 2ª temporada, capítulo 7 — dosagem de fogo e lembranças para comunicação
 
 Treina reduzir a quantidade de mana usada nas chamas naturais, consegue produzir e dissipar uma chama pequena, e aprende com Merlin que lembranças significativas da aparência, voz e vínculo podem servir de essência de referência no feitiço de comunicação. Ainda não fala com Riley. Corre para ajudar Snaymi após Miku feri-lo e permanece ao lado da amiga, reafirmando seu pertencimento ao grupo. [[Temporada 2/Capítulo 7 - Sol Ardente]]
+
+
+<!-- t2-cap8-fernanda-timeline -->
+## 2ª temporada, capítulo 8 — comunicação e notícia do futuro
+
+No Espelho de Cinzas, pratica magia e tenta alcançar Riley. A versão futura de Snaymi afirma que Fernanda e Miku morreram em seu futuro por culpa dele; as circunstâncias não são informadas. Fernanda recebe o alerta de Riley sobre o caçador em Sparrow e parte para lá junto de Snaymi e Miku. [[Temporada 2/Capítulo 8 - Um Futuro Sombrio]]

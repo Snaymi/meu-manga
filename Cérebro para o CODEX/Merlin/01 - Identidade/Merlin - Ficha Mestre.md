@@ -53,3 +53,9 @@ A arte mostra traje violeta e preto com detalhes dourados, pele clara sobre os o
 No Espelho de Cinzas, Merlin observa a dificuldade de Miku sob a penalidade e pede que explique suas formas. Usa o Cubo Perfeito como contenção experimental; a penalidade dimensional permanece dentro dele. O cubo bloqueia, neste experimento, a absorção de energia negativa externa, mas não a transformação ou todos os poderes de Miku. Merlin desfaz a barreira voluntariamente, posiciona Meliodas e Snaymi para observar a escolha de alvo, contém Miku com correntes e reverte a condição com um toque mágico na testa. O nome e a mecânica desse encantamento não são revelados.
 
 Merlin admite a Elizabeth que o teste foi perigoso. Acredita que há uma forma simples de ajudar Miku e decide encontrá-la, mas não revela nem executa a solução. Acolhe Miku quando ela teme ferir os amigos. [[Temporada 2/Capítulo 7 - Sol Ardente]]
+
+
+<!-- t2-cap8-merlin -->
+## 2ª temporada, capítulo 8 — treino e ritual
+
+Merlin explica que a transformação humanoide completa sobrecarrega Miku com informações sensoriais e corporais e propõe treino gradual. Mais tarde realiza um ritual envolvendo Snaymi e sua versão futura; o efeito além do desaparecimento do visitante não é explicado. Parte para My Sweet Gluttony para procurar Escanor e diz que reencontrará o grupo em Liones. [[Temporada 2/Capítulo 8 - Um Futuro Sombrio]]

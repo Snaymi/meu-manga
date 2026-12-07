@@ -11,7 +11,7 @@ tags: [erebo, referencia-visual, meu-manga]
 
 # Guia visual — Érebo
 
-As cinco imagens anexadas foram copiadas para Imagens. Os nomes novos descrevem o conteúdo observado; os pixels foram preservados sem edição.
+A imagem da jaula fornecida nesta atualização foi adicionada à pasta Imagens, preservada sem edição.
 
 ## 1. Forma infantil, manifestação azul-negativa
 ![[Érebo/06 - Referências Visuais/Imagens/Érebo - Forma Infantil - Manifestação Azul Negativa.png]]
@@ -39,8 +39,10 @@ A arte apresenta ruínas, forma monstruosa, olhos azuis e a identidade de Érebo
 A arte retrata a mesma entidade em aparência luminosa e apresenta explicitamente essa forma como falsa divindade/espírito da luz. A ficha textual também confirma que a forma angelical é um disfarce enganoso: não representa uma versão boa ou purificada.
 
 ## Prisão na consciência
-A ficha descreve ruínas suspensas, plataformas, correntes, estruturas azul-negras e círculos rúnicos dourados como cenário da prisão de Érebo dentro da consciência de Snaymi. Nenhuma das cinco imagens fornecidas é identificada textualmente como esse cenário inteiro; use o ambiente apenas conforme a descrição da ficha, sem inventar uma localização física.
 
+![[Érebo/06 - Referências Visuais/Imagens/Prisão de Érebo na Consciência de Snaymi.png]]
+
+Esta imagem representa o cenário da jaula de Érebo dentro da consciência de Snaymi: ruínas suspensas, plataformas, correntes, estruturas azul-negras e círculos rúnicos dourados. A silhueta colossal da arte serve como referência da presença e da energia azul-negativa de Érebo. Na cena da jaula, Érebo mantém sua natureza de entidade azul-negativa, mas se manifesta na forma infantil semelhante à de Snaymi criança. A silhueta colossal não substitui essa aparência infantil; trata-se da forma de Érebo, não do corpo de Snaymi durante uma possessão. O cenário pertence à consciência e não é um local físico comum de Britânia.
 ## Possessão no Espelho de Cinzas
 
 ![[Temporada 2/Referências Visuais/Capítulo 4/Snaymi possuido por érebo.webp]]

@@ -55,3 +55,9 @@ Snaymi agora sabe diretamente por Fernanda que ela não quis beijar Aki e que Ak
 Snaymi percebe que Miku o ataca e sabe que ela o feriu sem intenção, mas Merlin não lhe dá uma explicação completa do experimento ou da seleção de alvos antes do ataque. Não escrever que ele conhece a hipótese de absorção de Merlin ou que compreende plenamente o papel da energia de Érebo. Ele sabe que o antebraço esquerdo começou a se recuperar espontaneamente e recebe a cura integral de Elizabeth.
 
 Fonte: [[Temporada 2/Capítulo 7 - Sol Ardente]]
+
+
+<!-- t2-cap8-snaymi-knowledge -->
+## 2ª temporada, capítulo 8
+
+Snaymi ouve diretamente da versão futura o relato de que Fernanda e Miku morreram por sua culpa e de que uma ameaça maior se aproxima. As circunstâncias das mortes e a identidade da ameaça não foram reveladas. Também recebe a mensagem de Riley sobre o caçador em Sparrow. A participação no ritual de Merlin não confirma que tenha herdado lembranças ou conhecimentos do futuro. [[Temporada 2/Capítulo 8 - Um Futuro Sombrio]]

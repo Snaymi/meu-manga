@@ -93,3 +93,12 @@ Fonte: resumo canônico de continuidade e páginas 001–090; [[Temporada 2/Cap�
 ## 2026-12-04 — capítulo 7 da 2ª temporada
 
 Fonte: resumo canônico do autor e rota de 117 páginas; [[Temporada 2/Capítulo 7 - Sol Ardente]]. Registrei o treino de dosagem do fogo, a alternativa de usar lembranças significativas na magia de comunicação e a ausência de contato com Riley. Acrescentei a reação não especificada das cicatrizes ao ver Miku, a queda do livro e o apoio dado a Snaymi e Miku. Não atribuí BIOCOLOR ou controle completo das chamas.
+
+
+<!-- t2-cap8-fernanda-diary -->
+## 2026-12-07 — capítulo 8 da 2ª temporada
+
+- **Fonte:** rota ilustrada do capítulo 8; [[Temporada 2/Capítulo 8 - Um Futuro Sombrio]].
+- **Registro:** tentou contato mágico com Riley e ouviu a declaração da versão futura de Snaymi sobre a morte futura de Fernanda e Miku, sem detalhes. Recebeu o alerta da crise em Sparrow e partiu para lá com Snaymi e Miku.
+- **Continuidade:** a comunicação não teve limites definidos; não inferir causa ou contexto das mortes relatadas.
+- **Autorização:** pedido explícito do autor para atualizar o capítulo concluído.

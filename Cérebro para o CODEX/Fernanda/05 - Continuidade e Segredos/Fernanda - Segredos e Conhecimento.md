@@ -51,3 +51,9 @@ Fernanda contou a Snaymi, em particular, que não quis beijar Aki e que Aki a se
 Fernanda sabe que pode usar lembranças próprias de Riley — aparência, voz e vínculo — como essência de referência para tentar a magia de comunicação. Ainda não executou a transmissão, portanto não sabe se o feitiço funciona entre dimensões. Vê a transformação de Miku, o ataque e a reversão, mas o capítulo não estabelece que tenha recebido de Merlin toda a explicação da seleção de alvos ou do mecanismo mágico. As cicatrizes dela reagem levemente ao incidente, sem causa definida.
 
 Fonte: [[Temporada 2/Capítulo 7 - Sol Ardente]]
+
+
+<!-- t2-cap8-fernanda-knowledge -->
+## 2ª temporada, capítulo 8
+
+Fernanda ouviu da versão futura de Snaymi que ela e Miku morreram por culpa dele naquela linha temporal, sem receber explicação das circunstâncias. Também soube por Riley que um caçador a descobriu como elfa e quer capturá-la. A mensagem não revela o nome do caçador. [[Temporada 2/Capítulo 8 - Um Futuro Sombrio]]

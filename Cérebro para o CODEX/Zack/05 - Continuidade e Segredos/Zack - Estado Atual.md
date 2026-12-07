@@ -74,3 +74,12 @@ Fonte: [[Temporada 2/Capítulo 6 - Outra Perspectiva]].
 - Entrega a marreta — presente de Snaymi e objeto sentimental — para o teste de comunicação. Riley transfere ao cristal do cajado um vestígio energético ligado à essência dele. Zack conversa com ela bidirecionalmente na mesma dimensão, mas não conjura nem domina a técnica.
 - Protege Riley durante o fechamento da fissura e colabora para ocultar a ligação do grupo com Snaymi quando Vorran pergunta por Érebo.
 - Permanece em Sparrow para acompanhar as plantações. Não sabe o nome ou o objetivo real do desconhecido; nenhuma notícia foi enviada a Snaymi.
+
+
+<!-- t2-cap8-zack-state -->
+## 2ª temporada, capítulo 8 — último estado relatado
+
+Fonte: [[Temporada 2/Capítulo 8 - Um Futuro Sombrio]].
+
+Segundo o alerta de Riley, Zack tentou protegê-la do caçador e desmaiou. A rota não mostra a causa do desmaio, a gravidade de qualquer possível ferimento ou sua recuperação. Seu último estado confirmado é em Sparrow; o capítulo não mostra o que ocorre após o desmaio.
+

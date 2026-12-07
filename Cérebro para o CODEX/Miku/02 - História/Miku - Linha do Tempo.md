@@ -67,3 +67,9 @@ No Espelho de Cinzas, acompanha a manifestação de fogo natural de Fernanda jun
 ## 2ª temporada, capítulo 7 — demonstração de Miku Selvagem
 
 Merlin explica a Miku as diferenças entre a forma parcial controlada, a transformação completa controlada em grande felino e a concentração de 100% no corpo humanoide, que causa perda de controle. Miku aceita demonstrar dentro do Cubo Perfeito. Em Miku Selvagem, ataca a barreira e depois escolhe Snaymi sob influência da energia de Érebo, ferindo seus antebraços. Merlin a prende com correntes e a reverte por toque mágico na testa. Elizabeth cura Snaymi. Miku recorda o episódio, teme deixar o grupo e é acolhida por Fernanda e Snaymi. Continua sem dominar a condição selvagem. [[Temporada 2/Capítulo 7 - Sol Ardente]]
+
+
+<!-- t2-cap8-miku-timeline -->
+## 2ª temporada, capítulo 8 — treino gradual da forma humanoide
+
+Merlin explica a sobrecarga sensorial e corporal associada à transformação humanoide completa de Miku e propõe progressão gradual. Miku manifesta traços parciais, mas o capítulo não confirma controle total. Ela ouve a declaração do Snaymi futuro sobre sua morte naquela linha temporal. Depois do ritual de Merlin, confirma que o Snaymi presente continua sendo ele mesmo e segue com ele e Fernanda para Sparrow. [[Temporada 2/Capítulo 8 - Um Futuro Sombrio]]

@@ -111,3 +111,11 @@ Fonte: [[Temporada 2/Capítulo 6 - Outra Perspectiva]].
 Fonte: [[Temporada 2/Capítulo 7 - Sol Ardente]].
 
 No Espelho de Cinzas, pratica reduzir a dosagem das próprias chamas alaranjadas, manifesta uma chama pequena e consegue dissipá-la. Merlin explica como usar lembranças significativas para fornecer a essência de referência no feitiço de comunicação; Fernanda ainda não completa contato com Riley e a comunicação entre dimensões não está provada. Ao ver Miku Selvagem ferir Snaymi, larga o livro, corre até eles e acolhe a amiga sem culpá-la. As cicatrizes reagem levemente, sem cor ou mecanismo estabelecidos. O livro cai perto do local e não há registro de que tenha sido recolhido. Seu vínculo amoroso com Snaymi continua não oficializado.
+
+
+<!-- t2-cap8-fernanda-state -->
+## 2ª temporada, capítulo 8 — treino, alerta e partida
+
+Fonte: [[Temporada 2/Capítulo 8 - Um Futuro Sombrio]].
+
+Continua praticando magia no Espelho de Cinzas e tenta estabelecer contato com Riley. Ouve o Snaymi futuro dizer que ela e Miku morreram por culpa dele, sem saber como ou por quê. Recebe a mensagem mágica de Riley sobre o caçador em Sparrow, a falha da magia de Riley, Zack desmaiado e Brick e Lufa em combate. Parte para Sparrow com Snaymi e Miku. O capítulo não confirma que a comunicação tenha limites ou alcance definidos.

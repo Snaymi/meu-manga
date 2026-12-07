@@ -50,3 +50,9 @@ Riley e Zack almoçaram juntos em Vaizel, conversaram por bastante tempo e ambos
 ## Atualização — capítulo 6
 
 Riley pede a Zack um objeto importante para testar a magia de comunicação, e ele entrega a marreta que Snaymi lhe deu. Riley transfere ao cristal do cajado um vestígio energético ligado à essência de Zack, permitindo que conversem à distância dentro da mesma dimensão. Mais tarde, enquanto ela sela a fissura, Zack se coloca à sua frente para protegê-la; Riley diz que sabia que podia continuar porque ele estava ali. A confiança, o cuidado e a admiração entre os dois se aprofundam. Não há confissão nem namoro oficial. [[Temporada 2/Capítulo 6 - Outra Perspectiva]]
+
+
+<!-- t2-cap8-riley-zack -->
+## Atualização — capítulo 8
+
+Riley relata que Zack tentou protegê-la do caçador e desmaiou. O gesto dá continuidade ao cuidado e à confiança entre os dois, mas o capítulo não mostra uma conversa posterior nem altera o estado da relação: os sentimentos continuam sem confissão aberta ou oficialização. [[Temporada 2/Capítulo 8 - Um Futuro Sombrio]]

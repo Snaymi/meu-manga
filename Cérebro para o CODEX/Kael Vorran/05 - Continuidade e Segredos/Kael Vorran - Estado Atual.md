@@ -23,3 +23,8 @@ Não há confronto ou ferimento narrado no capítulo 6. As habilidades profissio
 Os heróis ainda não sabem seu nome ou sua motivação pessoal. Vorran não identificou Snaymi como o receptáculo e não reconheceu Riley como elfa. Ele não obteve confirmação de que o quarteto conheça Érebo.
 
 [[Temporada 2/Capítulo 6 - Outra Perspectiva]] · [[Kael Vorran/05 - Continuidade e Segredos/Kael Vorran - Conhecimento e Segredos]]
+
+<!-- t2-cap8-vorran-state -->
+## Atualização após o capítulo 8
+
+Riley relata que o caçador que procurava Érebo descobriu que ela é uma elfa e quer capturá-la. O capítulo não mostra o encontro diretamente; a associação com o perseguidor de Sparrow apresentado no capítulo 6 é continuidade narrativa, e os personagens não dizem seu nome na mensagem. O confronto contra Brick e Lufa continua sem desfecho mostrado. Não há informação nova sobre a localização, os métodos usados para descobrir a raça de Riley ou as condições da encomenda. [[Temporada 2/Capítulo 8 - Um Futuro Sombrio]]

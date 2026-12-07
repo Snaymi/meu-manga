@@ -83,3 +83,12 @@ Fonte: resumo canônico e rota ilustrada, páginas 001–090; [[Temporada 2/Cap�
 ## 2026-12-04 — capítulo 7 da 2ª temporada
 
 Fonte: resumo canônico do autor, rota de 117 páginas e esclarecimento autoral incorporado ao dossiê; [[Temporada 2/Capítulo 7 - Sol Ardente]]. Registrei a distinção entre formas controladas e Miku Selvagem, o teste no Cubo Perfeito, a seleção de Snaymi pela energia de Érebo, a contenção/reversão por Merlin, os ferimentos e o acolhimento final. Miku se lembra do ocorrido, mas não controlou o próprio corpo durante a condição. Não atribuí apagão de memória, controle aprendido, rompimento do cubo ou romance com Snaymi/Fernanda.
+
+
+<!-- t2-cap8-miku-diary -->
+## 2026-12-07 — capítulo 8 da 2ª temporada
+
+- **Fonte:** rota ilustrada do capítulo 8; [[Temporada 2/Capítulo 8 - Um Futuro Sombrio]].
+- **Registro:** Merlin explicou a sobrecarga associada à transformação humanoide completa e propôs treino gradual. Miku mostrou traços parciais, sem confirmação de domínio total. Ouviu a versão futura de Snaymi dizer que ela morreu em seu futuro e, após o ritual, perguntou ao Snaymi atual se continuava sendo ele.
+- **Continuidade:** o mecanismo do ritual, eventual transferência e a progressão da forma continuam em aberto; a origem secreta de Miku não foi revelada.
+- **Autorização:** pedido explícito do autor para atualizar o capítulo concluído.

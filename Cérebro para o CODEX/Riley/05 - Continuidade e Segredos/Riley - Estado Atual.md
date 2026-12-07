@@ -84,3 +84,11 @@ Fonte: [[Temporada 2/Capítulo 6 - Outra Perspectiva]].
 - Conseguiu comunicação bidirecional de curta distância com Zack na mesma dimensão, usando um vestígio energético vinculado à marreta dele, armazenado no cristal do próprio cajado. Encerrou a transmissão voluntariamente. Ainda não houve comunicação entre dimensões.
 - A aura de um desconhecido causou-lhe náusea e repulsa. Ela e os amigos ainda não sabem que ele é Kael Vorran ou seu objetivo; Riley não foi identificada como elfa. Mantém o capuz e sua identidade protegida.
 - Permanece com o grupo em Sparrow para acompanhar a situação. Nome da criatura, destino do outro lado da fissura e solução agrícola seguem pendentes.
+
+
+<!-- t2-cap8-riley-state -->
+## 2ª temporada, capítulo 8 — alerta em Sparrow
+
+Fonte: [[Temporada 2/Capítulo 8 - Um Futuro Sombrio]].
+
+Permanece em Sparrow e avisa Fernanda e o grupo por uma comunicação mágica. Relata que o caçador que procurava Érebo descobriu que ela é uma elfa e quer levá-la. Zack tentou protegê-la e desmaiou; Brick e Lufa estão lutando contra o caçador. Riley declara que sua própria magia não funciona, sem explicar a causa. O capítulo não mostra o resultado do confronto nem identifica o caçador por nome. O capuz e a proteção da identidade continuam relevantes, mas agora o caçador conhece sua raça.

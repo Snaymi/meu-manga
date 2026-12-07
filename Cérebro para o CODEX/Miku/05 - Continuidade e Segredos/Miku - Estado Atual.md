@@ -104,3 +104,11 @@ Miku assiste à manifestação das chamas naturais de Fernanda ao lado de Snaymi
 Fonte: [[Temporada 2/Capítulo 7 - Sol Ardente]].
 
 Durante o treino no Espelho de Cinzas, Miku continua sob a penalidade habitual. Explica a Merlin que pode controlar a forma parcial e a transformação completa em grande felino, mas que concentrar 100% no corpo humanoide a torna selvagem e sem controle. Aceita o experimento por confiar em Merlin. Na forma selvagem, ataca e fere Snaymi; Merlin a contém e reverte a condição com um toque mágico na testa. Miku lembra-se do que ocorreu, embora não controlasse as ações durante a transformação. Depois, teme perder seu lugar no grupo; Snaymi e Fernanda a acolhem. Termina na forma base, sem proteção dimensional, com os tênis rasgados e ainda sem controlar a condição selvagem.
+
+
+<!-- t2-cap8-miku-state -->
+## 2ª temporada, capítulo 8 — treino e partida para Sparrow
+
+Fonte: [[Temporada 2/Capítulo 8 - Um Futuro Sombrio]].
+
+Merlin explica que concentrar toda a transformação no corpo humanoide sobrecarrega Miku com informações sensoriais e corporais e propõe treino gradual. A cena mostra sinais parciais felinos, sem domínio completo da forma. Miku ouve o Snaymi futuro relatar que ela morreu em sua linha temporal, participa do ritual de Merlin com ele e, ao final, pergunta ao Snaymi presente se ainda é ele. Ele confirma que sim; nenhum efeito de transferência foi estabelecido. Miku parte com Snaymi e Fernanda para Sparrow.

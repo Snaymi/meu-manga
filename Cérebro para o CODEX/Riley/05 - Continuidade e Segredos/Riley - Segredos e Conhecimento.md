@@ -46,3 +46,9 @@ Para a referência consolidada da entidade, consulte [[Érebo/00 - Central/Paine
 ## Conhecimento após o capítulo 6
 
 Riley sabe que um homem desconhecido perguntou ao grupo sobre Érebo e que sua aura lhe causou repulsa física. Não sabe que ele se chama Kael Vorran, que caça elfos ou que foi contratado pelos Seguidores de Érebo. Sua visão de aura não revelou pensamentos nem objetivos específicos. Ela não reconhece o nome Demogorgon para a criatura que perdeu o braço na fissura. O núcleo de Sparrow não teve contato com o grupo do Espelho de Cinzas. [[Temporada 2/Capítulo 6 - Outra Perspectiva]]
+
+
+<!-- t2-cap8-riley-knowledge -->
+## 2ª temporada, capítulo 8
+
+Riley sabe que o caçador que procurava Érebo a identificou como elfa e quer capturá-la. Ela transmite essa informação ao grupo, mas não fornece um nome na mensagem. Sua magia não funciona no momento do alerta; a causa permanece desconhecida. [[Temporada 2/Capítulo 8 - Um Futuro Sombrio]]

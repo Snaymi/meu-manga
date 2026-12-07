@@ -66,3 +66,11 @@ Fonte: [[Temporada 2/Capítulo 6 - Outra Perspectiva]].
 - Ainda com o limitador, arremessa o bastão a cerca de 8 km da praia. Depois comanda à distância sua expansão no fundo do mar. O limite de tamanho e o mecanismo do redemoinho não foram definidos.
 - Leva um Megalodon de cerca de 25 m e 1.000,112 kg ao banquete. Lufa vence a competição por 88 g. A rivalidade entre os dois é amistosa.
 - Participa do banquete para toda Sparrow. Permanece com o grupo na vila, onde a recuperação dos campos será acompanhada.
+
+
+<!-- t2-cap8-brick-state -->
+## 2ª temporada, capítulo 8 — luta em Sparrow
+
+Fonte: relato de Riley em [[Temporada 2/Capítulo 8 - Um Futuro Sombrio]].
+
+Brick está lutando contra o caçador em Sparrow quando Riley envia o alerta. O capítulo termina sem mostrar o resultado, ferimentos, uso do colar ou condição posterior de Brick.

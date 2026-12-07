@@ -52,3 +52,9 @@ Fonte: [[Temporada 2/Capítulo 5 - Explorando opções]] · [[Temporada 2/Refer�
 ## 2ª temporada, capítulo 7 — treino no Espelho de Cinzas
 
 Meliodas treina flexões sob a penalidade dimensional ao lado de Snaymi. Observa o experimento de Merlin com Miku, participa da comparação entre energia demoníaca e energia de Érebo e ajuda Merlin a posicionar-se com Snaymi para observar a escolha de alvo. Não luta contra Miku. Depois relata o incidente a Elizabeth, recebe uma repreensão por não ter ajudado mais e participa do alívio cômico após a cura dos braços de Snaymi. Termina próximo ao grupo. [[Temporada 2/Capítulo 7 - Sol Ardente]]
+
+
+<!-- t2-cap8-meliodas -->
+## 2ª temporada, capítulo 8 — partida para Liones
+
+Meliodas afirma que acontecimentos em Britannia precisam ser prevenidos e menciona Brick e Lufa, sem detalhar ali a ameaça. Depois segue para Liones com Zeldris. O capítulo não mostra a chegada nem esclarece se o plano mencionado se refere ao confronto em Sparrow. [[Temporada 2/Capítulo 8 - Um Futuro Sombrio]]

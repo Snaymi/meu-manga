@@ -123,3 +123,11 @@ Fonte: [[Temporada 2/Capítulo 6 - Outra Perspectiva]].
 Fonte: [[Temporada 2/Capítulo 7 - Sol Ardente]].
 
 No Espelho de Cinzas, permanece sob a penalidade dimensional habitual, sem BIOCOLOR e sem Assassin Mode. A melhora física desde o capítulo 5 permite-lhe ficar em pé, fazer flexões e caminhar com esforço. Miku Selvagem o escolhe por causa da energia de Érebo e o fere nos antebraços; Snaymi não a golpeia. Elizabeth observa o braço esquerdo começando a se recuperar e cura os dois braços por completo. Ao fim, ele sustenta parte do peso de Miku e a acolhe com Fernanda. A recuperação espontânea não foi explicada e não implica imortalidade.
+
+
+<!-- t2-cap8-snaymi-state -->
+## 2ª temporada, capítulo 8 — estado ao fim
+
+Fonte: [[Temporada 2/Capítulo 8 - Um Futuro Sombrio]].
+
+Após o ritual de Merlin com sua versão futura, Miku pergunta se ele ainda é ele mesmo; Snaymi responde que sim. Não foi confirmado se recebeu lembranças, energia ou habilidades do futuro. Sabe que a versão de 24 anos relatou a morte futura de Fernanda e Miku por culpa dele, sem explicar as circunstâncias, e afirmou que há uma ameaça para a qual a força atual ainda não basta. Recebe o alerta de Riley sobre o caçador em Sparrow e parte para lá com Fernanda e Miku. O resultado da viagem e a condição física de Snaymi após o ritual permanecem sem confirmação.

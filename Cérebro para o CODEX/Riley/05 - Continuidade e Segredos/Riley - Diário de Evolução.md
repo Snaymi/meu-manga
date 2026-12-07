@@ -68,3 +68,12 @@ Fonte: páginas 001–026 da rota E:/GitHub/Personal/meu-manga/2° temporada/Cap
 - **Registro:** Riley analisou a corrupção das raízes, manipulou mana ambiente para concluir CLOSE GATE e selou a fissura de Sparrow. Capturou amostras isoladas sem tocá-las diretamente. Realizou o primeiro teste de comunicação bidirecional com Zack, na mesma dimensão. Sua visão élfica provocou náusea diante da aura do desconhecido, sem revelar identidade ou motivos.
 - **Estado/limites:** os campos ainda precisam de acompanhamento; não houve chamada interdimensional. O quarteto não conhece Vorran nem o nome Demogorgon. Os sentimentos por Zack continuam sem confissão ou namoro oficial.
 - **Autorização:** pedido explícito do autor para concluir a atualização do capítulo 6.
+
+
+<!-- t2-cap8-riley-diary -->
+## 2026-12-07 — capítulo 8 da 2ª temporada
+
+- **Fonte:** mensagem de Riley na rota ilustrada; [[Temporada 2/Capítulo 8 - Um Futuro Sombrio]].
+- **Registro:** informou que o caçador ligado à busca por Érebo descobriu que ela é elfa e pretende capturá-la. Zack desmaiou ao tentar defendê-la; Brick e Lufa enfrentavam o homem. Riley comunicou que sua própria magia não funciona.
+- **Estado/limites:** o resultado do combate e a causa da falha não são mostrados. A mensagem não revela o nome do caçador.
+- **Autorização:** pedido explícito do autor para atualizar o capítulo concluído.

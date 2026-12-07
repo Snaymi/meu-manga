@@ -894,7 +894,7 @@ A regeneração não significa invulnerabilidade absoluta.
 
 # 21. A PRISÃO NA CONSCIÊNCIA
 
-**Referência oficial: `Conciência - selo - prisão de érebo - cenário.png`**
+**Referência visual oficial da jaula: `Érebo/06 - Referências Visuais/Imagens/Prisão de Érebo na Consciência de Snaymi.png`**
 
 A prisão de Érebo encontra-se representada dentro da consciência de Snaymi.
 
@@ -930,6 +930,8 @@ As estruturas douradas estão relacionadas à contenção mágica.
 ## 21.4. Regra visual
 
 O cenário representa um espaço ligado à consciência e à prisão.
+
+Na jaula, Érebo permanece a entidade azul-negativa, mas assume a forma infantil semelhante à de Snaymi criança. A silhueta colossal da referência expressa a presença e a energia de Érebo; na cena, sua aparência corporal é infantil. Essa forma é uma manifestação de Érebo, não o corpo de Snaymi possuído.
 
 Não deve ser tratado como um local físico comum de Britânia.
 
@@ -1143,9 +1145,9 @@ Características:
 
 ## 25.5. Prisão
 
-**Arquivo: `Conciência - selo - prisão de érebo - cenário.png`**
+**Arquivo de referência visual atual: `Érebo/06 - Referências Visuais/Imagens/Prisão de Érebo na Consciência de Snaymi.png`**
 
-Cenário da prisão mental e mágica.
+Representa o cenário da prisão mental e mágica, com Érebo na manifestação azul-negativa em sua forma infantil semelhante à de Snaymi criança.
 
 ## 25.6. Metamorfose
 

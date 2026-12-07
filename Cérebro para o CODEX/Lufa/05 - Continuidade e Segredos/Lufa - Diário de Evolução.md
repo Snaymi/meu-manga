@@ -36,3 +36,11 @@ System.Collections.Hashtable.Text
 - **Registro:** Lufa demonstrou Self-Scanning (raio de 2 km), caçou 81 criaturas e levou 80 para o banquete de Sparrow. Sua carga pesou 1.000,200 kg, vencendo Brick por 88 g. Também protegeu Snaymi ao negar saber de Érebo e confortou uma criança da vila.
 - **Limites:** não atribuí custo, duração ou recarga à nova técnica; a multiplicação continua limitada a 30 flechas por disparo. O futuro arco de memórias ainda não começou.
 - **Autorização:** pedido explícito do autor para concluir a atualização do capítulo 6.
+
+
+<!-- t2-cap8-lufa-diary -->
+## 2026-12-07 — capítulo 8 da 2ª temporada
+
+- **Fonte:** relato de Riley; [[Temporada 2/Capítulo 8 - Um Futuro Sombrio]].
+- **Registro:** Lufa luta contra o caçador em Sparrow junto de Brick. O resultado e o estado posterior não foram mostrados.
+- **Autorização:** pedido explícito do autor para atualizar o capítulo concluído.

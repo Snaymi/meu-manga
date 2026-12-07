@@ -26,3 +26,9 @@ Torcendo por Snaymi durante o duelo com Baruka, comemorou a vitória e despediu-
 ## 2ª temporada, capítulo 6 — Outra Perspectiva
 
 Viaja com Lufa, Riley e Zack até Sparrow. Para contribuir com o banquete, arremessa o bastão ao mar ainda usando o colar limitador, depois o remove e manifesta tatuagens móveis que reforçam defesa, saltos e ataques. Comanda remotamente a expansão do bastão no fundo do oceano, derrota um Megalodon de 25 m e retorna com o monstro armazenado. A massa medida por Riley é 1.000,112 kg; Lufa vence por 88 g. Brick e os companheiros ajudam a vila e ficam para acompanhar a recuperação agrícola. [[Temporada 2/Capítulo 6 - Outra Perspectiva]]
+
+
+<!-- t2-cap8-brick-timeline -->
+## 2ª temporada, capítulo 8 — confronto em Sparrow
+
+Riley relata que Brick e Lufa estão lutando contra o caçador que a ameaça. O capítulo não mostra desfecho nem estado físico posterior de Brick. [[Temporada 2/Capítulo 8 - Um Futuro Sombrio]]

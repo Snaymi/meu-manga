@@ -26,3 +26,9 @@ Acompanhou o combate contra Baruka. Após a vitória, recolheu o amuleto de Snay
 ## 2ª temporada, capítulo 6 — Outra Perspectiva
 
 Viaja com Riley, Brick e Zack até Sparrow. Usa Self-Scanning para localizar seres vivos num raio demonstrado de 2 km, caça 81 criaturas e leva 80 para o banquete, deixando a aranha gigante. Entrega 1.000,200 kg e vence Brick por 88 g. Acolhe o menino que esperava pela refeição e, durante o interrogatório de Vorran, disfarça a surpresa e nega saber de Érebo para proteger Snaymi. Permanece em Sparrow para observar a recuperação agrícola. Suas memórias seguem normais. [[Temporada 2/Capítulo 6 - Outra Perspectiva]]
+
+
+<!-- t2-cap8-lufa-timeline -->
+## 2ª temporada, capítulo 8 — confronto em Sparrow
+
+Riley relata que Lufa e Brick estão lutando contra o caçador que a ameaça. O resultado e o estado posterior de Lufa não aparecem. [[Temporada 2/Capítulo 8 - Um Futuro Sombrio]]

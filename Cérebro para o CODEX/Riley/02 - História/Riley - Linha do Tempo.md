@@ -51,3 +51,9 @@ Riley não participa presencialmente nas páginas 1–26. Snaymi relata que, dur
 ## 2ª temporada, capítulo 6 — Outra Perspectiva
 
 Chega a Sparrow com Brick, Lufa e Zack. Analisa as raízes contaminadas, divide uma amostra dentro de recipiente isolado e identifica filamentos que tentam reconectar os fragmentos. Manipula mana ambiente e usa CLOSE GATE para selar a fissura subterrânea; uma criatura perde o braço ao tentar atravessar. Guarda a amostra da raiz e o membro em recipientes separados. Testa com sucesso a comunicação bidirecional com Zack, sem contato visual e na mesma dimensão. Sente forte reação física diante da aura do homem depois revelado ao leitor como Kael Vorran, mas não conhece sua identidade ou objetivo. O grupo permanece em Sparrow para verificar a recuperação dos campos. [[Temporada 2/Capítulo 6 - Outra Perspectiva]]
+
+
+<!-- t2-cap8-riley-timeline -->
+## 2ª temporada, capítulo 8 — caçador em Sparrow
+
+Em Sparrow, alerta Fernanda e o grupo por comunicação mágica. Diz que o caçador que procurava Érebo descobriu sua identidade élfica e quer capturá-la. Zack desmaia ao tentar protegê-la; Brick e Lufa enfrentam o caçador. Riley relata que sua magia não funciona. O destino do confronto, o estado posterior de Zack e a causa da falha permanecem desconhecidos. [[Temporada 2/Capítulo 8 - Um Futuro Sombrio]]

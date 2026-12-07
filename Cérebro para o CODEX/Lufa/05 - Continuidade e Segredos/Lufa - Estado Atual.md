@@ -69,3 +69,11 @@ Fonte: [[Temporada 2/Capítulo 6 - Outra Perspectiva]].
 - A caça pesou 1.000,200 kg; venceu Brick por 88 g e manteve a invencibilidade na competição amistosa. A pesagem é do peso bruto dos animais.
 - Incentivou o banquete, acolheu carinhosamente o menino e protegeu Snaymi ao negar conhecer Érebo quando Vorran perguntou. Não sabe o nome ou a motivação do caçador.
 - Continua em Sparrow com Brick, Riley e Zack para acompanhar a recuperação das lavouras. As memórias de Snaymi estão normais; o arco futuro de perda de memória não começou.
+
+
+<!-- t2-cap8-lufa-state -->
+## 2ª temporada, capítulo 8 — luta em Sparrow
+
+Fonte: relato de Riley em [[Temporada 2/Capítulo 8 - Um Futuro Sombrio]].
+
+Lufa está lutando contra o caçador em Sparrow ao lado de Brick quando Riley envia o alerta. O capítulo termina antes do desfecho; não há confirmação de ferimentos ou de seu estado posterior.

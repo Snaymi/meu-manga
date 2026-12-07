@@ -46,3 +46,9 @@ Traje vermelho e preto com fivela dourada, cabelo escuro levantado e marca demon
 ## Links
 
 [[Zeldris/00 - Central/Painel - Zeldris]] · [[Zeldris/04 - Relacionamentos/Zeldris - Meliodas]] · [[Zeldris/99 - Fontes Originais/Fontes e Proveniência]] · [[Temporada 2/Capítulo 4 - Dimensão Paralela]]
+
+
+<!-- t2-cap8-zeldris -->
+## 2ª temporada, capítulo 8 — esfera e partida
+
+Uma esfera vermelha aparece associada à cena de Zeldris antes da chegada do Snaymi futuro; o capítulo não explica a mecânica nem estabelece que Zeldris tenha causado a viagem temporal. Ao final, segue com Meliodas para Liones. [[Temporada 2/Capítulo 8 - Um Futuro Sombrio]]

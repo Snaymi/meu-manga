@@ -48,3 +48,12 @@ Fonte: páginas ilustradas 001–093; [[Temporada 2/Capítulo 2 - O novo desconh
 - **Registro:** Zack auxiliou Riley na investigação de Sparrow, protegeu-a durante o fechamento da fissura e participou do primeiro teste bidirecional da comunicação. A marreta presenteada por Snaymi serviu como objeto de referência; não foi danificada.
 - **Limites:** Zack não aprendeu a conjurar comunicação; a habilidade permanece de Riley. Ele e os amigos não identificaram Kael Vorran e não informaram Snaymi sobre a ameaça.
 - **Autorização:** pedido explícito do autor para concluir a atualização do capítulo 6.
+
+
+<!-- t2-cap8-zack-diary -->
+## 2026-12-07 — capítulo 8 da 2ª temporada
+
+- **Fonte:** relato de Riley na rota; [[Temporada 2/Capítulo 8 - Um Futuro Sombrio]].
+- **Registro:** tentou proteger Riley do caçador e desmaiou. Estado e recuperação posteriores não foram mostrados.
+- **Continuidade:** não atribuir o desmaio a uma causa ou ferimento específico.
+- **Autorização:** pedido explícito do autor para atualizar o capítulo concluído.

@@ -35,3 +35,11 @@ System.Collections.Hashtable.Text
 - **Registro:** Brick removeu o colar para caçar no oceano, demonstrou marcas móveis em defesa, salto e ataque, e comando remoto de expansão do bastão. Abateu um Megalodon de aproximadamente 25 m, pesando 1.000,112 kg. Ele e Lufa mantiveram a rivalidade amigável.
 - **Limites:** o arremesso inicial de cerca de 8 km ocorreu com o colar; não defini mecanismo do redemoinho, tamanho máximo, custo ou duração das marcas.
 - **Autorização:** pedido explícito do autor para concluir a atualização do capítulo 6.
+
+
+<!-- t2-cap8-brick-diary -->
+## 2026-12-07 — capítulo 8 da 2ª temporada
+
+- **Fonte:** relato de Riley; [[Temporada 2/Capítulo 8 - Um Futuro Sombrio]].
+- **Registro:** Brick luta contra o caçador em Sparrow. Nenhum resultado, ferimento, remoção do colar ou desfecho foi mostrado.
+- **Autorização:** pedido explícito do autor para atualizar o capítulo concluído.

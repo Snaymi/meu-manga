@@ -45,3 +45,9 @@ Miku recorda o que fez durante Miku Selvagem e entende que feriu Snaymi. A perda
 Miku sabe que Merlin a conteve e a reverteu, mas não foi estabelecido que compreenda o mecanismo do Cubo Perfeito, a hipótese completa da absorção ou a seleção de alvos por Érebo. Merlin mantém para si a solução que pretende usar no futuro; o método não foi revelado neste capítulo.
 
 Fonte: [[Temporada 2/Capítulo 7 - Sol Ardente]]
+
+
+<!-- t2-cap8-miku-knowledge -->
+## 2ª temporada, capítulo 8
+
+Miku sabe que a versão futura de Snaymi afirma ter 24 anos, vir de cinco anos à frente e ter perdido Fernanda e Miku por culpa dele. Ela não conhece as circunstâncias nem a identidade da ameaça iminente. Depois do ritual de Merlin, pergunta ao Snaymi presente se ele ainda é ele; sua resposta é afirmativa. A origem de Miku permanece secreta e não foi discutida. [[Temporada 2/Capítulo 8 - Um Futuro Sombrio]]
