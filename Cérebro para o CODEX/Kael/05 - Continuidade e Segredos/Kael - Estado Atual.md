@@ -2,12 +2,13 @@
 id: kael-estado-atual
 personagem: Kael
 tipo: estado-atual
-status_canon: CANÔNICO ATÉ O CAPÍTULO 36
+status_canon: "CANÔNICO ATÉ O CAPÍTULO 36 DA 1ª TEMPORADA; EVENTOS DA 2ª TEMPORADA ATÉ O CAPÍTULO 9"
 fontes:
+  - "[[Temporada 2/Capítulo 9 - O Terror de um Caçador]]"
   - "E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt"
   - '[[Kael/99 - Fontes Originais/Ficha Canônica Consolidada - Kael.txt]]'
 tags: [kael, continuidade, meu-manga]
-revisado_em: 2026-11-27
+revisado_em: 2026-12-09
 ---
 
 # Estado atual — Kael
@@ -71,3 +72,8 @@ Fonte: [[Temporada 2/Capítulo 3 - Adaptação]].
 Fonte: [[Temporada 2/Capítulo 7 - Sol Ardente]].
 
 Kael acompanhou Solas, Ryo e Layla até My Sweet Gluttony e conheceu Escanor, o mestre de Solas e Pecado do Orgulho do Leão. Treinou junto de Ryo contra Solas: combinou eletricidade e combate físico, protegeu o tempo de preparação de Ryo e chegou à sua velocidade máxima atual numa investida que quase acertou Solas. A luta terminou com vitória de Solas. Kael ficou consciente, muito cansado e, naquele momento, não conseguia gerar eletricidade; isso não é perda permanente do poder.
+
+## 2ª temporada, capítulo 9 — treino e promessa de luta
+
+Fonte: [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]. Kael, o rival loiro de Snaymi, continua treinando individualmente próximo a uma árvore e aguarda a luta que Escanor lhe prometeu. Não participou do confronto de Liones e não há confirmação de que tenha ouvido a proposta de reino feita a Ryo. Não confundir com Kael Vorran, morto em Sparrow.
+

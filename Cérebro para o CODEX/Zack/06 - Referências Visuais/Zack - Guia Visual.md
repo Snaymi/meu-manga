@@ -45,3 +45,12 @@ Preservar cabelos castanhos curtos e, na versão principal de guerreiro, armadur
 ## Pijama — referência pendente
 
 Não há referência de pijama confirmada. A imagem encaminhada nesta atualização está intitulada “ZACK EM ROUPA COMUM” e permanece classificada como roupa civil, conforme a seção acima; não tratá-la como roupa de dormir.
+
+
+<!-- t2-cap9-zack-outfit -->
+## Capítulo 9 — armadura completa
+
+Referência de armadura azul-escura e prateada com detalhes dourados, capa/tabardo, marreta de guerra e escudo. A arte registra o conjunto visual, sem fixar condição física ou uso no capítulo. ![[Temporada 2/Referências Visuais/Capítulo 9/Zack set completo.png]]
+
+[[Temporada 2/Capítulo 9 - O Terror de um Caçador]]
+

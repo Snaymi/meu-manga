@@ -8,7 +8,7 @@ fontes:
   - "[[99 - Fontes Originais/Quem é Riley.txt]]"
   - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
 tags: [riley, meu-manga]
-revisado_em: 2026-12-02
+revisado_em: 2026-12-09
 ---
 
 # Estado Atual de Riley
@@ -92,3 +92,7 @@ Fonte: [[Temporada 2/Capítulo 6 - Outra Perspectiva]].
 Fonte: [[Temporada 2/Capítulo 8 - Um Futuro Sombrio]].
 
 Permanece em Sparrow e avisa Fernanda e o grupo por uma comunicação mágica. Relata que o caçador que procurava Érebo descobriu que ela é uma elfa e quer levá-la. Zack tentou protegê-la e desmaiou; Brick e Lufa estão lutando contra o caçador. Riley declara que sua própria magia não funciona, sem explicar a causa. O capítulo não mostra o resultado do confronto nem identifica o caçador por nome. O capuz e a proteção da identidade continuam relevantes, mas agora o caçador conhece sua raça.
+
+## 2ª temporada, capítulo 9 — resgatada em Sparrow
+
+Fonte: [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]. Vorran captura Riley e a amordaça na floresta. Snaymi a resgata sem novos danos durante o deslocamento, remove a mordaça e recupera seu cajado. Riley continua debilitada, com capuz novamente colocado diante dos civis, e permanece na área de evacuação com Brick e Zack. Reencontra Zack, que segura sua mão e afirma que a protegeria novamente; os dois não oficializam relacionamento. Riley aguarda notícias de Fernanda e pretende ajudar os companheiros; sua capacidade de cura ainda não foi demonstrada.

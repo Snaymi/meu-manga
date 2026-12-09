@@ -44,3 +44,7 @@ System.Collections.Hashtable.Text
 - **Fonte:** relato de Riley; [[Temporada 2/Capítulo 8 - Um Futuro Sombrio]].
 - **Registro:** Lufa luta contra o caçador em Sparrow junto de Brick. O resultado e o estado posterior não foram mostrados.
 - **Autorização:** pedido explícito do autor para atualizar o capítulo concluído.
+
+## 2026-12-09 — Capítulo 9 encerrado
+
+Fonte: [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]. Lufa protege Riley com uma mentira, é capturada e permanece inconsciente e presa por raízes no Mundo Invertido. O grupo parte para resgatá-la; a missão segue em aberto.

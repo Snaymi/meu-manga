@@ -5,7 +5,7 @@ tipo: registro-de-alteracoes
 status_canon: INICIALIZADO
 fontes:
   - '[[Temporada 2/Capítulo 5 - Explorando opções]]'
-revisado_em: 2026-12-01
+revisado_em: 2026-12-09
 tags: [erebo, continuidade, meu-manga]
 ---
 
@@ -38,3 +38,7 @@ Fonte: páginas 001–026 da rota H:/meu-manga/2° temporada/Capitulo 5 - Explor
 ## 2026-12-01 — capítulo 5 concluído
 
 Fonte: resumo canônico de continuidade e páginas 001–090; [[Temporada 2/Capítulo 5 - Explorando opções]]. Érebo manifesta-se à noite na barraca como uma versão infantil de Snaymi, perceptível somente por ele; Fernanda apenas ouve Snaymi falando com alguém que não percebe. Érebo não tenta possuir Snaymi nessa conversa. Durante o desequilíbrio do BIOCOLOR, há possível influência, mas não confirmação de possessão completa. O selo não é medido novamente e continua no último nível confirmado, 4. Merlin considera modificar o anel para comunicação sem possessão; o projeto não foi concluído nem testado. Atualização solicitada pelo autor.
+
+## 2026-12-09 — negociação sem execução
+
+Fonte: [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]. Érebo aceita verbalmente um pacto e uma possível redução do selo, mas continua preso; o pacto não entra em vigor e o selo nível 4 permanece o último confirmado.

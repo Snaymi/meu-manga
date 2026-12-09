@@ -7,7 +7,7 @@ fontes:
   - "[[99 - Fontes Originais/Quem é Snaymi.txt]]"
   - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
 tags: [snaymi, meu-manga]
-revisado_em: 2026-12-02
+revisado_em: 2026-12-09
 ---
 
 # Diário de Evolução
@@ -110,3 +110,7 @@ Fonte: resumo canônico do autor e rota de 117 páginas; [[Temporada 2/Capítulo
 - **Registro:** ouviu sua versão futura dizer que Fernanda e Miku morreram por culpa dele e que a força atual não bastaria para a ameaça que se aproxima. Merlin realizou um ritual entre as duas versões; o futuro desapareceu e Snaymi confirmou a Miku que continua sendo ele. A natureza e os efeitos do ritual permanecem em aberto.
 - **Estado/limites:** recebeu o alerta de Riley e viaja com Fernanda e Miku para Sparrow. Não se conclui que recebeu memórias, energia ou habilidades do futuro.
 - **Autorização:** pedido explícito do autor para atualizar o capítulo concluído.
+
+## 2026-12-09 — Capítulo 9 encerrado
+
+Fonte autoral: [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]. Snaymi recupera Brick, resgata Riley e, ciente do custo fatal da segunda extração, obtém de Vorran a informação necessária sobre Lufa; Vorran morre. O Snaymi original termina no Mundo Invertido com Fernanda e Miku, ainda em missão de resgate. Um clone consciente permanece ativo na planície de Liones; enquanto durar, o original tem 50% de poder físico e mágico, conforme confirmação autoral. A busca por Lufa, o pacto com Érebo e a proposta de reino continuam pendentes.

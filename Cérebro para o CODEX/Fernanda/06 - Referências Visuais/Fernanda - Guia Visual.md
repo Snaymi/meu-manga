@@ -65,3 +65,12 @@ As duas artes mostram o mesmo traje esportivo: top de treino sem mangas vinho-av
 No Espelho de Cinzas, Merlin troca a roupa de Fernanda para facilitar o movimento. O rabo de cavalo ruivo, o traje vermelho e preto, as botas e as cicatrizes se mantêm. Durante a possessão, o azul-negativo discreto apenas ilumina cicatrizes e pode coexistir com as chamas alaranjadas que Fernanda manifesta mais tarde. Na volta de Snaymi, as cicatrizes brilham em azul-claro e as chamas laranja ainda aparecem por instantes. No encerramento, fogo e brilho estão dissipados.
 
 Fonte de continuidade [[Temporada 2/Capítulo 4 - Dimensão Paralela]]
+
+
+<!-- t2-cap9-fernanda-outfit -->
+## Capítulo 9 — uniforme de combate
+
+A referência mostra uniforme ajustado preto e dourado, luvas, detalhes de proteção nas pernas e pedra violeta na cintura. As inscrições da arte sobre Guarda Real em treinamento e BIOCOLOR são rótulos visuais; não estabelecem promoção nem ativação de efeito na cena. ![[Temporada 2/Referências Visuais/Capítulo 9/Fernanda - uniforme novo.png]]
+
+[[Temporada 2/Capítulo 9 - O Terror de um Caçador]]
+

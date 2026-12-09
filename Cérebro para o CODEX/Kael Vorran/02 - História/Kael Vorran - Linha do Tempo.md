@@ -6,7 +6,7 @@ status_canon: CANÔNICO; PARCIAL
 fontes:
   - "[[Temporada 2/Capítulo 6 - Outra Perspectiva]]"
   - "[[Kael Vorran/99 - Fontes Originais/Fontes e Proveniência]]"
-revisado_em: 2026-12-02
+revisado_em: 2026-12-09
 tags: [kael-vorran, historia, meu-manga]
 ---
 
@@ -25,3 +25,7 @@ Nenhum confronto físico ou uso de poder foi mostrado. O paradeiro de Vorran dep
 ## 2ª temporada, capítulo 8 — alvo élfico em Sparrow
 
 A mensagem de Riley informa que o caçador ligado à busca por Érebo a identificou como elfa e quer capturá-la. A rota não mostra como ele descobriu a raça nem o encontro, e não confirma o resultado do confronto com Brick e Lufa. A continuidade associa o relato ao perseguidor de Sparrow introduzido no capítulo 6; os heróis ainda não pronunciam seu nome. [[Temporada 2/Capítulo 8 - Um Futuro Sombrio]]
+
+## 2ª temporada, capítulo 9 — fim em Sparrow
+
+Ataca Sparrow, deixa Brick sem consciência, fere Zack e captura Riley e Lufa. Transforma-se em Morto-Vivo Esquelético e enfrenta Snaymi. Após a segunda extração de consciência, volta à forma humana e morre; a podridão cessa antes da morte. [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]

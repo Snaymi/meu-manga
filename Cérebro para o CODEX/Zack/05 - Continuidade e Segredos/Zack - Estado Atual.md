@@ -8,7 +8,7 @@ fontes:
   - "[[99 - Fontes Originais/Ficha Canônica Consolidada - Zack.txt]]"
   - "[[99 - Fontes Originais/Quem é Zack - Ficha Preliminar.txt]]"
 tags: [zack, meu-manga]
-revisado_em: 2026-12-02
+revisado_em: 2026-12-09
 ---
 
 # Zack — Estado atual
@@ -83,3 +83,6 @@ Fonte: [[Temporada 2/Capítulo 8 - Um Futuro Sombrio]].
 
 Segundo o alerta de Riley, Zack tentou protegê-la do caçador e desmaiou. A rota não mostra a causa do desmaio, a gravidade de qualquer possível ferimento ou sua recuperação. Seu último estado confirmado é em Sparrow; o capítulo não mostra o que ocorre após o desmaio.
 
+## 2ª temporada, capítulo 9 — acordado e ferido em Sparrow
+
+Fonte: [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]. Zack desperta após o ataque, tenta levantar-se para buscar Riley e Lufa, mas permanece ferido. Snaymi agradece por ele ter resistido e pede que cuide de Riley até seu retorno. Zack reencontra Riley na área de evacuação, segura sua mão e diz que a protegeria de novo. Está consciente, ainda debilitado, com escudo e marreta recuperados. O afeto é recíproco, mas não há relacionamento oficialmente assumido.

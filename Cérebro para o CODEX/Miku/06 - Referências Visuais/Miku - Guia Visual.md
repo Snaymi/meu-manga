@@ -78,3 +78,12 @@ As duas artes mostram o mesmo conjunto preto e violeta: top esportivo curto com 
 Merlin encanta a roupa de treino para bloquear a penalidade dimensional. A roupa mantém as cores preta e roxa e os motivos de patas. As referências também mostram toalha e laço com sino na cauda. Na transformação parcial, orelhas, cauda e olhos dourados permanecem, com aura roxo-negra violeta, garras longas e marcas escuras. Os efeitos secundários passam de azul-negativo a azul-claro com o retorno de Snaymi. No encerramento, as manifestações energéticas se dissiparam.
 
 Fonte de continuidade [[Temporada 2/Capítulo 4 - Dimensão Paralela]]
+
+
+<!-- t2-cap9-miku-outfit -->
+## Capítulo 9 — figurino felino de combate
+
+A nova arte mostra traje preto e roxo com acabamento dourado, gemas violetas, punhos com pele e adornos dourados na cauda. A imagem não mostra BIOCOLOR ativo nem confirma transformação completa. ![[Temporada 2/Referências Visuais/Capítulo 9/Miku - figurino novo.png]]
+
+[[Temporada 2/Capítulo 9 - O Terror de um Caçador]]
+

@@ -6,7 +6,7 @@ status_canon: CANÔNICO; PENDENTE
 fontes:
   - "[[99 - Fontes Originais/Quem é Snaymi.txt]]"
 tags: [snaymi, meu-manga]
-revisado_em: 2026-11-28
+revisado_em: 2026-12-09
 ---
 
 # Érebo e Selo de Merlin
@@ -31,3 +31,7 @@ Para a referência consolidada da entidade, consulte [[Érebo/00 - Central/Paine
 Snaymi confirma que pode ceder voluntariamente o controle a Érebo. Ele concorda com cinco minutos e consegue manter uma contagem mental, com percepção incompleta do que ocorre durante a possessão. Érebo já estava ciente do plano. A devolução do controle ocorre na sequência da colisão ao fim da contagem. O coração havia sido retirado e destruído na possessão. A extensão das memórias de Snaymi e o estado exato do selo após a troca permanecem em aberto.
 
 Fonte de continuidade [[Temporada 2/Capítulo 4 - Dimensão Paralela]]
+
+## Capítulo 9 — pacto proposto e estado do selo
+
+No subconsciente, Érebo aceitou verbalmente a proposta de um pacto com até sessenta segundos de controle e a possibilidade de reduzir o selo ao nível 3. Nenhuma condição foi ativada neste capítulo: o selo nível 4 permanece o último nível confirmado, o anel de Merlin não foi usado e Érebo não assumiu o corpo. O uso de energia azul-negra por Snaymi não equivale a possessão. [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]

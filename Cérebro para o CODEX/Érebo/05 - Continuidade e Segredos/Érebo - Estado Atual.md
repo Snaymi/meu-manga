@@ -2,19 +2,25 @@
 id: erebo-estado-atual
 personagem: Érebo
 tipo: estado-atual
-status_canon: "ATUALIZADO ATÉ O FIM DO CAPÍTULO 5"
+status_canon: "ATUALIZADO ATÉ O FIM DO CAPÍTULO 9"
 fontes:
+  - "[[Temporada 2/Capítulo 9 - O Terror de um Caçador]]"
   - '[[Temporada 2/Capítulo 4 - Dimensão Paralela]]'
   - '[[Temporada 2/Capítulo 5 - Explorando opções]]'
   - "E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt"
   - '[[Érebo/99 - Fontes Originais/Ficha Canônica Consolidada - Érebo.txt]]'
 tags: [erebo, continuidade, meu-manga]
-revisado_em: 2026-12-01
+revisado_em: 2026-12-09
 ---
 
 # Estado atual — Érebo
 
-## Estado atualizado — encerramento do capítulo 5
+## Estado no encerramento do capítulo 9
+
+Érebo continua preso no subconsciente de Snaymi, em aparência infantil. Aceitou verbalmente uma proposta de pacto que permitiria a Snaymi assumir o controle por até sessenta segundos e a possibilidade de reduzir o selo ao nível 3; nenhuma mudança foi executada. O nível 4 continua sendo o último confirmado. Érebo não tomou o corpo, não usou o anel de Merlin nem recebeu transferência de controle. O uso de energia azul-negra por Snaymi não significa possessão.
+
+Fonte: [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]
+## Estado de Érebo no encerramento do capítulo 5 (histórico)
 
 Érebo continua selado dentro de Snaymi; o último nível confirmado do selo de Merlin continua sendo 4, sem nova medição. À noite, manifesta-se na barraca como uma versão infantil de Snaymi, perceptível apenas por Snaymi. Fernanda ouve Snaymi falando, mas não vê nem ouve Érebo. A entidade debocha do sofrimento dele e não tenta possuir seu corpo nessa conversa.
 
@@ -59,3 +65,11 @@ Fonte: `E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt`, pá
 - Não se liberta, não toma o corpo de Snaymi e não interfere na luta neste capítulo.
 - O capítulo não confirma alteração do selo, da prisão ou da relação entre ambos. O último nível confirmado do selo continua sendo 4.
 - Esta é uma observação narrativa de Érebo; não presumir que os personagens presentes conheçam a cena ou o que ela significa.
+
+## 2ª temporada, capítulo 9 — pacto não executado
+
+Fonte: [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]. Érebo permanece preso no subconsciente de Snaymi, em aparência infantil. Aceita verbalmente uma proposta de pacto com até sessenta segundos de controle e a possibilidade de redução do selo ao nível 3; nenhuma mudança é colocada em prática. O selo nível 4 continua como último nível confirmado. Não usa o anel de Merlin, não assume o corpo e não recebe transferência de controle. Energia azul-negra usada por Snaymi não significa possessão.
+
+
+
+

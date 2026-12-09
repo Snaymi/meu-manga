@@ -1,0 +1,988 @@
+MEU MANGÁ 2.0 | 2ª TEMPORADA
+CAPÍTULO 9: O TERROR DE UM CAÇADOR
+DOSSIÊ COMPLETO DE CONTINUIDADE
+Consolidado em 08/12/2026
+Estado: CAPÍTULO 9 OFICIALMENTE ENCERRADO. PRÓXIMO: CAPÍTULO 10.
+
+======================================================================
+0. COMO UTILIZAR ESTE ARQUIVO
+======================================================================
+
+Este documento consolida os acontecimentos do capítulo 9 em ordem de apresentação narrativa, incluindo as cenas que ocorrem simultaneamente em lugares diferentes, os diálogos decisivos, as ações, os figurinos, as condições físicas e emocionais dos personagens, as habilidades demonstradas e as revelações de bastidores confirmadas pelo autor.
+
+Não é uma reescrita integral do capítulo nem um roteiro de páginas. É uma referência para retomar a história em outro chat sem alterar o cânone. As falas entre aspas são trechos de diálogos preservados nas fontes ou nos registros anteriores; a prosa de ligação é uma síntese, não texto original do mangá.
+
+ORGANIZAÇÃO
+01. Contexto imediatamente anterior (capítulo 8).
+02. Abertura do capítulo 9: a tragédia de Sparrow.
+03. Uma proposta a Érebo.
+04. A fúria silenciosa.
+05. Ainda não terminamos.
+06. Ele é meu.
+07. Um morto-vivo tem medo de morrer?
+08. O medo da morte.
+09. A porta de casa.
+10. O chamado do Sol.
+11. Um rei sem coroa.
+12. O orgulho e sua aprendiz (primeira sequência).
+13. O aquecimento do Sol.
+14. A Ascensão Rubra.
+15. O orgulho e sua aprendiz (segunda sequência / ataque a Liones).
+16. A Ascensão Rubra contra o FIRE ZONE.
+17. O limite da Ascensão Rubra / FIM DO CAPÍTULO 9.
+18. Regras de poder e habilidades: referência consolidada.
+19. Personagens, aparências, vestimentas e relações.
+20. Estado exato dos núcleos e personagens no encerramento.
+21. Revelações oficiais de bastidores e spoilers futuros.
+22. Pontos em aberto e cuidados obrigatórios de continuidade.
+23. Fontes consultadas e limites deste dossiê.
+24. Guia de retomada do capítulo 10.
+
+REGRA CENTRAL: não confundir acontecimentos mostrados, informação conhecida por determinado personagem, descrição de card, confirmação posterior do autor e teoria de fã. As revelações de bastidores estão explicitamente identificadas. Se uma regra ainda não foi explicada, não inventar nome, custo, alcance, multiplicador, resultado ou limitação. Em caso de dúvida entre uma observação antiga e uma confirmação mais recente do autor, priorizar a confirmação mais recente.
+
+Na criação das próximas cenas, manter o foco em características físicas, roupas, gestos, expressões, movimentos, posicionamento, ambiente e diálogos naturais. Não transformar a descrição de movimentos em alteração retroativa do que ocorreu.
+
+IMPORTANTE: há dois trechos com o mesmo subtítulo “O orgulho e sua aprendiz”. O primeiro apresenta o confronto de Escanor e Solas contra Jamie, Rubus e Foros por volta das 08h. O segundo ocorre perto das 10h, revela Lufa através de um portal, mostra o ataque dos dez cubos a Liones e a chegada do clone de Snaymi. Ambos pertencem ao capítulo 9, em momentos diferentes.
+
+======================================================================
+01. CONTEXTO IMEDIATAMENTE ANTERIOR: O FINAL DO CAPÍTULO 8
+======================================================================
+
+A história se passa na continuidade alternativa de Nanatsu no Taizai criada pelo autor, após a história principal e durante a época de Os Quatro Cavaleiros do Apocalipse. Escanor está vivo; Ban continua imortal; Elaine voltou sem que o preço originalmente esperado fosse pago. Escanor e Merlin formam um casal. Essas diferenças são regras do mangá, não do cânone oficial da franquia.
+
+- Snaymi, Fernanda e Miku passaram quinze dias treinando no Espelho de Cinzas. Snaymi e Miku suportaram a penalidade dimensional habitual sem o alívio anteriormente concedido por Merlin. Fernanda aprimorou o controle de suas chamas naturais e estudou magia de comunicação, estabelecendo contato com Riley. O grupo de Sparrow permaneceu ajudando os agricultores durante esse intervalo.
+- O viajante misterioso revelou-se Snaymi de uma realidade futura, com 24 anos. O Snaymi presente possui 19 anos. A versão futura alertou Meliodas e os demais sobre a ameaça que levaria à morte de Brick e Lufa em seu futuro, além do perigo simultâneo em Liones.
+- Zeldris submeteu Snaymi à Esfera de Desespero. O jovem destruiu a esfera em apenas dez minutos, impulsionado pela vontade de salvar seus amigos. A ativação do BIOCOLOR repercutiu em Fernanda e Miku; não foi Assassin Mode.
+- Merlin realizou a união de corpo e alma das duas versões de Snaymi. Restou um único jovem com a aparência de 19 anos e as experiências acumuladas de cinco anos adicionais, inclusive lembranças e sofrimento da possessão de quatro anos por Érebo. Os fragmentos/entidades presentes nas duas versões também foram fundidos. A experiência foi dolorosa; Snaymi sofreu convulsões durante a assimilação. Merlin o protegeu dos impactos contra o chão, não da dor inerente à união.
+- Riley entrou em contato através da magia de comunicação. Sua voz desesperada informou que um caçador havia descoberto que ela era elfa, Zack havia desmaiado ao tentar protegê-la, Brick e Lufa estavam lutando e sua magia não funcionava. Fernanda e Miku ouviram, mas não conseguiram estabelecer uma resposta audível para Riley naquele momento. Snaymi posteriormente confirmou que também ouviu o pedido.
+- Snaymi recuperou a capacidade de se mover e levantou-se. Miku perguntou se ele ainda era ele mesmo; o rapaz sorriu e confirmou: “Sim... Eu estou aqui!”. A personalidade afetiva continuou presente, embora seu comportamento e suas capacidades tenham amadurecido.
+- Merlin concedeu novas roupas aos três, feitas de tecido especial de slime autorregenerativo. Essa propriedade não significa automaticamente resistência ilimitada ou proteção contra qualquer magia.
+- Antes da partida, Snaymi estalou os dedos com a mão direita. A sombra de Meliodas oscilou discretamente. Quando se despediram, Meliodas perguntou se se veriam em breve e Snaymi respondeu: “Muito antes do que você imagina.” O gesto permaneceu misterioso para o leitor até o ataque a Liones no capítulo 9.
+- Três portais foram abertos: Meliodas e Zeldris seguiram para Liones; Merlin partiu para a My Sweet Gluttony para buscar Escanor; Snaymi, Fernanda e Miku partiram para Sparrow. Os portais se fecharam após a travessia. O capítulo 8 terminou antes de mostrar a chegada a cada destino.
+
+Regras de bastidores já estabelecidas antes do capítulo 9: Snaymi adquiriu conhecimentos e técnicas a partir das experiências de sua versão futura. O Assassin Mode passou a ser voluntariamente ativável e desativável. A união não o tornou infalível nem apagou seus sentimentos. Ele continua amando e protegendo os companheiros, mas sua maturidade permite decisões mais calculadas. A promessa central é não deixar os amigos morrerem como ocorreu na realidade original.
+
+======================================================================
+02. ABERTURA DO CAPÍTULO 9: A TRAGÉDIA DE SPARROW
+======================================================================
+
+Local: Britânia, Vila Sparrow, 07:00 da manhã. A sequência começa depois de parte do confronto dos quatro aventureiros com Kael Vorran. O combate que os levou a esse estado não foi apresentado integralmente; não inventar uma coreografia anterior.
+
+02.1. A vila em destruição
+- A manhã iluminava os campos que haviam sido recuperados com o trabalho de Riley, Zack, Brick e Lufa nos últimos quinze dias. O contraste é a destruição: gritos, moradores tentando fugir ou ajudar feridos, paredes e cercas quebradas, telhados e estruturas desabando, madeira espalhada, carroças abandonadas e nuvens de poeira.
+- Os quatro aventureiros já conheciam a periculosidade do caçador. A situação não é um primeiro encontro pacífico; o ataque já aconteceu.
+
+02.2. A queda de Brick
+- Lufa está ajoelhada entre os destroços. Seus cabelos negros estão desordenados, suas roupas verdes e creme apresentam poeira e danos, e o arco está próximo de seu joelho direito.
+- Brick, o monge e amigo de infância de Lufa e Snaymi, está estendido no chão, com os braços relaxados e olhos fechados. Sua túnica está danificada. A ausência completa de reação assusta Lufa mais do que as lesões visíveis.
+- Ela sacode seu ombro, primeiro com cautela, depois com desespero. Chama por ele e implora para que acorde. Segura a roupa com ambas as mãos, chora e tenta recuperar um sorriso que não consegue sustentar.
+- Recorda a convivência e as disputas entre os dois, inclusive a promessa de que Brick venceria uma próxima competição. “Você ainda precisa ganhar de mim, seu idiota...” O grito por Brick expressa seu desespero.
+- Para os personagens naquele momento, sua condição parece gravíssima. NÃO declarar que Brick morreu. O capítulo explicará posteriormente que o corpo estava vivo e a consciência havia sido retirada.
+
+02.3. Riley e Zack
+- A poucos metros, Riley está exausta, com o capuz deslocado, deixando expostas as orelhas élficas. Seus cabelos verdes claros e os enfeites florais estão sujos. Segura seu cajado de Elaine, cujo cristal azul permanece intacto, mas não consegue produzir magia suficiente para reverter a situação.
+- Zack encontra-se inconsciente. Sua armadura prateada com detalhes dourados está deformada e danificada. O escudo azul-marinho com leão dourado e a grande marreta que recebeu de Snaymi estão no chão.
+- Riley se arrasta até ele, toca seu rosto e pede que acorde. Recorda que Zack se colocou diante dela para protegê-la. Aperta o cajado junto ao peito e pensa em Fernanda, sem saber se seu pedido de ajuda chegou ao destino.
+- A falha da magia de Riley é um fato observado. Sua causa exata não foi explicada neste capítulo.
+
+02.4. Kael Vorran: Morto-Vivo Esquelético
+- Não confundir Kael Vorran, o caçador, com Kael, o guerreiro loiro rival de Snaymi que treina com Ryo e Solas. São pessoas distintas.
+- Vorran surge em uma forma praticamente esquelética. O crânio cinzento expõe a mandíbula e os dentes; as órbitas escuras possuem pequenos brilhos carmesins. Conserva os cabelos longos prateados, movimentados pela energia necromântica. Vértebras, costelas e ossos dos braços ficam expostos, com poucos vestígios de tecido orgânico.
+- Seu manto escuro em tons negros e vinho está rasgado; a antiga pelagem e as correias de couro permanecem junto à estrutura esquelética. Fumaça negra escapa da mandíbula e das costelas; filamentos vermelhos e energia escura percorrem o corpo. Os movimentos produzem ruídos ósseos, “CLACK... CLACK...”.
+- A transformação não eliminou a inteligência, a capacidade de falar, os objetivos nem o raciocínio do caçador. Ele identifica Riley como uma elfa e se interessa por sua raridade.
+
+02.5. A flecha que jamais chegou
+- Lufa ergue-se para proteger os companheiros. Mesmo abalada, mantém sua precisão e aponta o arco para Vorran, gritando contra ele.
+- A flecha é disparada corretamente. Antes de chegar ao alvo, a madeira escurece e racha, as partes metálicas perdem a integridade e as penas se desfazem. O projétil apodrece no ar, sem atingir o caçador.
+- A técnica de precisão absoluta de Lufa não falhou: a trajetória estava correta. A flecha foi destruída pela podridão. Isso não significa que ela desaprendeu a acertar seus alvos.
+
+02.6. A rendição de Riley e a mentira de Lufa
+- Vorran exige que Riley o acompanhe, ameaçando matar os demais se ela recusar: “Venha comigo, elfa... Ou todos morrerão agora.”
+- Lufa tenta impedir que ela aceite. Riley volta a tentar usar o cajado; a magia não se sustenta. Tomada pelo medo de que os amigos sofram ainda mais por sua causa, Riley aceita acompanhá-lo. Trata-se de coerção, não de uma decisão livre ou de aliança com o caçador.
+- Lufa não quer deixá-la sozinha. Mente deliberadamente: afirma ser o receptáculo de Érebo, esperando que Vorran leve as duas juntas. Não entrega o verdadeiro segredo de Snaymi.
+- A declaração surpreende Riley. Lufa confirma que sua intenção é não abandoná-la. A mentira protege o verdadeiro receptáculo e procura manter as amigas juntas, mas produz uma consequência inesperada.
+
+02.7. Dois destinos diferentes
+- A busca pelo receptáculo foi uma encomenda dos Seguidores de Érebo; a captura da elfa era um interesse pessoal de Vorran. Os destinos dos reféns não precisam coincidir.
+- Vorran retira de uma bolsa uma pequena pedra mágica escura com inscrições avermelhadas e a esmaga. A energia forma um portal circular escuro com correntes de luz vermelha.
+- Dois tentáculos negros surgem pela passagem, envolvem os braços, o tronco e as pernas de Lufa, impedem sua postura de combate e a arremessam para o outro lado. Lufa se debate e grita por Riley. Riley tenta alcançá-la, mas o portal se fecha.
+- Vorran demonstra satisfação por acreditar que cumpriu a encomenda; pretende buscar a recompensa depois. A localização exata de Lufa ainda não é revelada nessa abertura.
+
+02.8. A captura de Riley
+- Outros tentáculos negros prendem Riley pela cintura/tronco e pelos braços. Ela perde o cajado, que cai no chão da vila. É suspensa acima do terreno e tenta se libertar, mas a pressão dificulta sua respiração.
+- Vorran deixa Brick e Zack caídos e caminha pelas ruas destruídas levando a elfa. Riley chora, chama pelos companheiros e pensa na possibilidade de Fernanda ter ouvido sua mensagem.
+- O caçador alcança a floresta próxima aos campos de Sparrow. Seu objetivo imediato é levar Riley consigo. Nessa abertura ainda não foi apresentada a mordaça; ela estará presente quando o resgate começar.
+- A cena termina com a situação em aberto: Brick sem reação, Zack inconsciente, Lufa levada por um portal e Riley cativa. Snaymi, Fernanda e Miku ainda não chegaram à vila nesta parte.
+
+======================================================================
+03. UMA PROPOSTA A ÉREBO
+======================================================================
+
+03.1. Travessia do portal criado por Merlin
+- Enquanto Vorran se afasta de Sparrow, Snaymi, Fernanda e Miku atravessam a passagem dimensional. Correntes e partículas violetas iluminam suas novas vestimentas. O sobretudo de Snaymi se movimenta; a cauda de Miku produz o som “Tlim... Tlim...”; Fernanda mantém uma mão próxima à empunhadura da espada, preocupada com Riley.
+- Fernanda e Miku notam Snaymi imóvel, com os olhos fechados, braços relaxados e expressão séria. Não demonstra sofrimento. Sua consciência está em seu subconsciente durante a travessia. Não foi estabelecida a relação temporal entre realidade e subconsciente.
+
+03.2. A prisão no subconsciente
+- Espaço escuro e silencioso, sem céu ou vento, com uma superfície negra sob os pés e a gigantesca jaula ao longe. Snaymi mantém o novo sobretudo, gola de pelagem castanha, mãos nos bolsos e olhar âmbar. Seus passos ecoam. Ele foi até Érebo por vontade própria, não arrastado por uma crise.
+- Érebo usa a aparência infantil de Snaymi: cabelos castanhos desalinhados, túnica simples remendada da infância na aldeia, pés descalços, olhos âmbar vazios, sorriso inquietante. Está sentado de pernas cruzadas.
+- Érebo reconhece a chegada: “Você demorou. Hehehehe...”. Snaymi diz que ambos sabem o que está prestes a acontecer. Érebo provoca: “Seus amiguinhos vão morrer! Hihihihihi!”. Espera irritação, ameaça ou desespero.
+- Snaymi permanece tranquilo. “Érebo... Quer se divertir?” A entidade perde o sorriso por instantes, aproxima-se das grades e aceita a possibilidade. Snaymi pede que ela própria proponha um pacto, sabendo que gosta de criar as condições e decidir o que recebe.
+- Érebo reconhece que Snaymi mudou: “Você tá bem diferente...”, “Gostei.” Em vez de implorar, ameaçar ou tentar forçar ajuda, Snaymi conduz uma negociação baseada no interesse da entidade por diversão e destruição.
+
+03.3. A proposta de sessenta segundos
+- Érebo oferece: a cada vinte e quatro horas, Snaymi PODERÁ entregar voluntariamente o controle do corpo por UM MINUTO (sessenta segundos), quando desejar. Durante esse período, Érebo quer liberdade de ação.
+- Antes que Snaymi termine de explicar as restrições, Érebo imita suas reclamações, revira os olhos e faz uma expressão de birra infantil: não machucar os amigos, não machucar pessoas inocentes. Aceita essas condições, afirmando que existem outras maneiras de se divertir.
+- Snaymi aceita. O acordo não impõe uma possessão automática diária, nem uma entrega obrigatória do corpo. A decisão de usar o minuto é de Snaymi.
+- Érebo fica genuinamente surpreso pela facilidade da negociação e acrescenta uma exigência.
+
+03.4. O selo de nível 3
+- Érebo ergue três dedos e pede que o selo seja reduzido ao nível 3. Snaymi pergunta o que isso mudaria.
+- A entidade explica que sua presença passaria a emanar diretamente do corpo do receptáculo, mesmo sem agir voluntariamente e continuando dentro da prisão. Pessoas próximas poderiam sentir essa presença. Seu interesse declarado é provocar terror e observar o medo alheio.
+- Snaymi pensa no anel que Merlin vinha preparando no Espelho de Cinzas, um acessório destinado a lidar com a presença de Érebo. Ele conhece a finalidade do objeto e não revela essa informação à entidade. O funcionamento exato, a posse atual do anel e o grau de supressão que oferece não são demonstrados.
+- Snaymi concorda novamente. Érebo pergunta “Fácil assim?” e conclui: “Você ficou muito mais interessante!”. Snaymi responde “Que bom.”
+- Ao se afastar, diz: “Quando chegar a hora, volto aqui.” Érebo ri e comemora: “PERFEITO!!!”.
+- ATENÇÃO: as condições foram aceitas verbalmente. Não houve transferência de controle, redução efetiva do selo, liberação de Érebo nem ativação do pacto. O último nível confirmado continua sendo 4. A regra sobrenatural dos pactos foi explicada posteriormente pelo autor (seção 21).
+
+03.5. Chegada a Sparrow
+- Snaymi abre os olhos âmbar. “Chegamos.” Os três atravessam a saída do portal. É a primeira vez em quinze dias que voltam ao verdadeiro céu de Britânia. A penalidade dimensional deixa de pressionar Snaymi e Miku.
+- Encontram as construções danificadas, portas quebradas, telhados parcialmente desabados, moradores feridos e poeira. Fernanda chama Riley e Lufa sem resposta. As orelhas de Miku se movimentam, tentando captar os sons ao redor.
+- Snaymi identifica primeiro o escudo azul-marinho com o leão dourado e a grande marreta de Zack. O guerreiro está desacordado, com a armadura danificada. A poucos metros está Brick, imóvel, com a túnica de monge destruída.
+- Fernanda leva as mãos à boca; Miku abaixa as orelhas. Snaymi observa os amigos caídos e a ausência das duas companheiras, sério e silencioso. Nenhuma morte é confirmada nessa cena.
+
+======================================================================
+04. A FÚRIA SILENCIOSA
+======================================================================
+
+04.1. Zack desperta
+- Miku corre até Zack e ajoelha-se ao lado dele. Percebe sinais de respiração e pequenos movimentos dos dedos e das pálpebras. Grita que está vivo. Zack desperta, inicialmente com a visão turva, reconhece Miku e tenta entender o que aconteceu.
+- Sua primeira preocupação é Riley, depois Lufa. A dor o impede de levantar normalmente. Ao reconhecer Snaymi, pergunta: “Chefe...? É você...?”.
+- Fernanda permanece junto de Brick, tenta despertá-lo, mas não obtém reação. Snaymi observa as consequências do ataque, de costas para Zack. O cabelo esconde parcialmente seus olhos. Seus braços estão relaxados e as mãos inicialmente abertas.
+- Snaymi questiona a injustiça do acontecimento: “O que foi que essa vila fez...?”, cita Brick, Zack, Riley e Lufa, e pergunta “O que a gente fez pra receber isso em troca...?”. Fernanda percebe a mudança de expressão.
+- Zack tenta se arrastar até ele, mesmo ferido. A armadura raspa no chão. Miku o segura antes que caia de rosto. Ele pede desculpas repetidamente, chora e diz: “Eu não consegui proteger ninguém, chefe...”. Miku pede que permaneça quieto e tenta confortá-lo.
+
+04.2. A coluna azul-negra
+- A revolta de Snaymi se manifesta como energia azul-escura, quase negra. Filamentos negativos surgem ao redor de suas botas. As pedras vibram, a poeira se afasta e as extremidades de seu sobretudo são projetadas para trás.
+- Uma gigantesca coluna de energia sobe acima das construções, alcança o céu e se espalha horizontalmente por quilômetros. Os moradores observam assustados. Fernanda protege o rosto; Miku protege Zack e percebe a natureza negativa daquela energia.
+- Snaymi permanece consciente, lúcido e capaz de reconhecer os aliados. A fúria é real, mas não representa perda de controle, Assassin Mode, BIOCOLOR nem possessão de Érebo.
+- Bastidor já confirmado pelo autor: a coluna é a energia de Érebo sendo utilizada pelo próprio Snaymi para localizar Riley e tentar localizar Lufa. A finalidade é estratégica e coexistente com sua indignação. Não se confirmou que tenha conseguido localizar Lufa nesse momento.
+
+04.3. O diagnóstico de Brick
+- Snaymi se ajoelha diante do monge e repousa a palma da mão DIREITA sobre seu peito. Fecha os olhos e se concentra.
+- Graças às experiências recebidas na união, consegue reconhecer a condição: Brick está vivo, mas sua consciência foi retirada e levada pelo caçador. Não é morte, nem um simples desmaio. O mecanismo utilizado por Vorran para retirar a consciência ainda não foi explicado.
+- Snaymi diz: “Aguenta mais um pouquinho, Brick...”. A solução será demonstrada na sequência seguinte.
+
+04.4. A esperança de Zack e a divisão de responsabilidades
+- Snaymi vira-se para Zack: “Eu encontrei a Riley.” Zack tenta novamente levantar-se, mas Snaymi o orienta a permanecer ali. “Você vai cuidar dela. Quando eu trouxer ela de volta, vai precisar de você.”
+- Zack deixa de insistir em levantar. Chora de alívio e esperança. O líder não o responsabiliza por ter sido derrotado e lhe dá uma razão concreta para esperar a volta de Riley.
+- Snaymi distribui as tarefas: Fernanda cuida de Brick e Zack; Miku retira da vila todos os civis que ainda estiverem em perigo; ele vai resgatar Riley. “Conto com vocês.”
+- Miku acomoda Zack sentado, apoiado numa estrutura danificada, e começa a orientar a retirada dos moradores. Fernanda ergue o monge com um braço sustentando as costas e outro sob as pernas, protegendo a cabeça. Essa ação demonstra capacidade física, mas não estabelece multiplicador de força.
+- Antes de partir, Snaymi chama Zack e diz: “Obrigado por aguentar, Zack.” O guerreiro entende que não foi culpado por seu fracasso e chora.
+- Snaymi desaparece da frente dos companheiros com grande deslocamento de ar e poeira, seguindo rumo à floresta. Não foi definido se o deslocamento foi exclusivamente velocidade física ou uma técnica adicional. Miku acompanha sua direção com o olhar.
+
+======================================================================
+05. AINDA NÃO TERMINAMOS
+======================================================================
+
+05.1. Vorran na floresta
+- O caçador caminha em Morto-Vivo Esquelético. A vegetação ao redor deteriora-se: folhas escurecem, flores murcham, plantas rasteiras apodrecem e árvores apresentam manchas. A aura necromântica possui efeitos observáveis sobre materiais e seres vegetais.
+- Riley está amordaçada, suspensa pelos dois tentáculos negros diretamente conectados a Vorran, com os braços presos e dificuldade para respirar. Continua exausta e assustada.
+- A coluna azul-negra de Sparrow escurece parte da floresta. Vorran observa o céu e, ao voltar a olhar para a estrada, encontra Snaymi diante dele. O jovem não está ofegante, não demonstra cansaço aparente nem assume uma postura de combate. Riley o reconhece e chora de esperança.
+
+05.2. A análise do caçador
+- Snaymi examina a aparência esquelética, a deterioração das plantas e as conexões dos tentáculos. “Podridão... Morto-vivo, é...?”. Conclui que os tentáculos estão diretamente ligados ao caçador.
+- Pergunta se Vorran absorveu a consciência de um monge. O inimigo tenta questionar sua chegada, mas Snaymi se aproxima com velocidade que ele não acompanha: “Eu te fiz uma pergunta... Responda.”
+- Nem a pele nem a roupa de Snaymi se deterioram nessa aproximação. Ainda não foi explicada a causa específica dessa resistência antes da manifestação visível das chamas na luta. Não atribuir imunidade universal.
+
+05.3. Retorno violento e resgate cuidadoso
+- Snaymi agarra as vértebras do pescoço de Vorran com a mão DIREITA e corre de volta para Sparrow, arrastando o corpo do caçador pelo terreno. Terra, raízes e pedras são deslocadas. O adversário não consegue oferecer resistência significativa durante o transporte.
+- O rapaz controla a trajetória de modo a não fazer Riley atingir os obstáculos; ela não sofre danos adicionais nesse deslocamento. Essa prioridade distingue a força usada contra o inimigo do cuidado com a companheira.
+- Ao chegar à vila, Fernanda já acomodou Brick próximo de Zack, e Miku está terminando de orientar os moradores. Snaymi interrompe a corrida, o corpo de Vorran atinge o chão.
+- Com a mão ESQUERDA aberta e os dedos unidos, corta os dois tentáculos que mantinham Riley presa. Solta o pescoço do caçador e ampara a garota com os dois braços, sustentando suas pernas e costas antes que caia.
+- Aparece próximo dos companheiros, acomoda-a sentada e retira a mordaça. Riley respira profundamente, reconhece Fernanda, Miku e Zack consciente. Fernanda a abraça pelos ombros. Zack chama seu nome, emocionado.
+- Antes que Riley termine de chamá-lo, Snaymi parte novamente. Sua missão ainda não foi concluída.
+
+05.4. Recuperando a consciência de Brick
+- Vorran está caído, com ossos rachados e manto sujo. A regeneração necromântica começa a reparar os danos. Ele se espanta por Snaymi não apodrecer ao se aproximar.
+- Snaymi retorna, posiciona a bota ao lado da cabeça do caçador e diz: “Ainda não terminamos.”
+- Manifesta chamas DOURADAS nos dedos da mão DIREITA e chamas AZUL-NEGRAS nos dedos da mão ESQUERDA. As duas palmas são colocadas nas laterais do crânio de Vorran. O inimigo reage com dor e tenta segurar seus pulsos.
+- Uma pequena esfera branca sai pela boca do caçador: trata-se da consciência original de Brick, não de uma nova cor de energia pertencente a Snaymi. O jovem interrompe as chamas, segura a esfera com a mão direita e retorna ao monge.
+- Uma mão sustenta a região lateral do rosto de Brick enquanto a outra conduz a esfera até sua boca. A consciência retorna ao corpo. Os dedos começam a se mover, a respiração se torna perceptível e os olhos se abrem.
+- Brick reconhece o amigo: “S-Snaymi...?”. Snaymi apresenta um breve sorriso, repousa uma mão em seu ombro e responde: “Bem-vindo de volta... Irmão.”
+- Fernanda, Zack e Riley se emocionam. Riley segura o braço de Zack. Miku conclui a retirada dos últimos civis da área de confronto e retorna.
+- Brick NÃO foi ressuscitado. Seu corpo sempre esteve vivo; a consciência foi recuperada. Seus ferimentos físicos permanecem e sua recuperação ainda exige cuidados.
+
+05.5. A próxima prioridade
+- Snaymi levanta, perde o sorriso, abre e fecha a mão e anuncia: “Hora de acabar com isso...”. Fernanda e Miku ficam impressionadas com o resgate.
+- Riley está segura com os companheiros; Zack está consciente; Brick recuperou a consciência; civis foram afastados da área de perigo. Lufa continua desaparecida. Vorran ainda está vivo e transformado, regenerando-se. O duelo principal começará a seguir.
+
+======================================================================
+06. ELE É MEU
+======================================================================
+
+- Vorran realinha parte dos ossos, levanta-se e ameaça Snaymi furiosamente. Sua energia necromântica continua deteriorando o ambiente, inclusive a madeira de uma carroça próxima.
+- Fernanda desembainha a espada e manifesta pequenas chamas alaranjadas. Chama Miku, que se posiciona ao seu lado com os joelhos flexionados e energia violeta nos braços. As duas estão prontas para proteger Brick, Zack e Riley. Não foi apresentada transformação de Miku nessa cena.
+- Snaymi coloca uma mão sobre o ombro de cada uma: “Não... Ele é meu.” Explica que a podridão seria um problema grave para elas e não quer expô-las àquela energia desnecessariamente. Acrescenta: “Ele tornou isso pessoal. 💢”. O maxilar tensionado e o punho fechado demonstram sua fúria, mas não uma perda de controle.
+- A energia azul-negra que estava espalhada pelo céu converge novamente em direção a Snaymi. Correntes negativas descem, envolvem o jovem e retornam integralmente ao seu corpo. A luz natural volta a iluminar Sparrow. Riley fica surpresa por descobrir que toda aquela manifestação pertencia a ele. Vorran reconhece a origem da escuridão que observou na floresta.
+- Fernanda apaga as chamas, embainha a espada e concorda em permanecer com Miku junto dos feridos. Snaymi agradece e caminha rumo ao caçador.
+- Riley está preocupada: sabe que sua própria magia falhou, que as flechas de Lufa não conseguiam atingir o inimigo e que Brick foi derrotado. Não quer que Snaymi sofra o mesmo destino. Ela ainda não conhece a história da união nem toda a evolução ocorrida durante os quinze dias.
+- Miku se agacha diante da elfa e diz que Snaymi está muito diferente. “Acho que você vai entender daqui a pouquinho! 😊”. Fernanda recorda a Esfera de Desespero, a união, o sofrimento das convulsões e a confirmação de que ele continuava sendo ele mesmo. Coloca a mão no ombro de Riley e sorri: “Ele é o nosso milagre. 🥰”. Miku concorda.
+- Zack pergunta se Riley está bem e começa a dizer quanto temeu perdê-la. Ela segura uma de suas mãos entre as suas, com lágrimas: “Eu tô aqui, Zack... Tô aqui...”. O vínculo amoroso se fortalece, mas não há namoro oficializado.
+- Brick tenta erguer o tronco, sente dores e volta a deitar-se. Reclama que o corpo está desmoronando. Miku comenta que ele tomou uma surra feia. Brick responde ironicamente: “Obrigado pela informação, Miku...”. O grupo consegue rir pela primeira vez depois da tragédia.
+- Riley pretende tentar curar Zack e Brick. Fernanda oferece ajuda. O resultado da magia não foi demonstrado naquele momento; não confirmar cura completa ou a recuperação do cajado nessa sequência.
+- Snaymi passa pelas ruínas e observa Vorran a poucos metros. O caçador está parcialmente regenerado, com aura vermelha e negra, fumaça e podridão ativas. Uma folha seca se desfaz ao aproximar-se dele. Snaymi está de mãos nuas, olhos âmbar, postura relaxada, sem transformação visível.
+- A sequência termina antes do primeiro golpe do duelo. O objetivo permanece salvar Lufa e impedir que Vorran volte a ameaçar os companheiros.
+
+======================================================================
+07. UM MORTO-VIVO TEM MEDO DE MORRER?
+======================================================================
+
+07.1. As chamas de Érebo
+- Vorran exige a devolução da elfa. Riley se assusta, segura a mão de Zack e Fernanda se coloca à sua frente. Snaymi responde simplesmente: “Me obrigue.”
+- A podridão se espalha pelo terreno. Riley reconhece a magia que destruiu as flechas de Lufa. Snaymi ergue a mão direita, manifesta chamas azul-negras e pergunta se o caçador se considera podre: “Vou te mostrar algo realmente podre...”.
+- As chamas negras com contornos azuis escuros envolvem o corpo inteiro de Snaymi sem danificar sua roupa ou cabelos. Os olhos continuam âmbar. Miku reconhece a energia pura de Érebo, mas tranquiliza Fernanda: “É o Snaymi mesmo, Fê.”
+- Quando a podridão chega às chamas junto à bota do jovem, recua. Esse efeito volta a ser observado mais tarde. É uma interação comprovada entre as manifestações de energia, não uma explicação universal para resistência a qualquer magia.
+- Snaymi chama Vorran de “caveira”. Quando ele tenta apresentar o próprio nome, Snaymi aproxima-se tão rapidamente que ele não acompanha o movimento e interrompe: “Eu não ligo.” O caçador recua dois passos por instinto.
+- Brick, mesmo debilitado, insiste em assistir à luta e Fernanda pede que permaneça quieto.
+
+07.2. Informações sobre Lufa e Riley
+- Snaymi pergunta onde está Lufa. Vorran a chama de receptáculo de Érebo. Riley explica aos amigos que Lufa mentiu para tentar acompanhá-la. Brick fica espantado e preocupado com a amiga de infância.
+- Vorran confirma que entregou Lufa aos Seguidores de Érebo. Pretende buscar a recompensa depois. Não revela o local em que os seguidores estão.
+- Questionado sobre Riley, o caçador esclarece seu interesse comercial: uma elfa é uma raridade que vale dinheiro, viva ou morta. A revelação assusta Riley, que se responsabiliza pelo ataque à vila.
+- Fernanda responde: “Não foi você quem fez isso com a vila. Foi ele.” Miku afirma que Riley não é um objeto para ser vendido. Brick reforça que a culpa é do caçador. Zack declara: “Eu faria tudo de novo pra proteger você... Tudo de novo.”
+- Nenhum dos companheiros culpa Riley pela própria existência ou por ser elfa. O vínculo entre os personagens permanece central.
+
+07.3. A primeira manifestação enganosa
+- Durante o diálogo, dois tentáculos sombrios de Vorran surgem atrás da figura de Snaymi, contornando os destroços. Prendem a região do tronco/braços e as pernas e partem a figura em duas.
+- Fernanda se assusta, a espada quase escapa; Miku tenta alertar Snaymi; Riley, Zack e Brick ficam horrorizados. Vorran acredita ter vencido.
+- Entretanto, não há sangue nem órgãos. As duas partes se desfazem em chamas azul-negras, que queimam os próprios tentáculos.
+- O verdadeiro Snaymi aparece intacto atrás do caçador, continuando o raciocínio sobre a entrega de Lufa aos seguidores e a intenção de vender Riley. Miku grita de alívio, Fernanda reclama do susto, Brick ri apesar das dores.
+- A natureza completa da técnica e o momento da troca ainda não foram mostrados. Bastidor posterior: essas figuras só aparecem mediante invocação das chamas azul-negras; Snaymi consegue ouvir e enxergar através delas e trocar de lugar quando quiser. Não confundir automaticamente com o clone consciente de Liones.
+
+07.4. O primeiro soco e a revelação do receptáculo
+- Snaymi acerta um soco com o punho DIREITO na lateral do crânio de Vorran. A estrutura óssea racha e o caçador é projetado contra uma parede robusta de pedra, que também racha. O corpo fica parcialmente preso à construção.
+- Brick e Zack ficam impressionados com a diferença de força. Fernanda demonstra orgulho e Miku comenta que aconteceram muitas coisas durante os quinze dias.
+- Snaymi pergunta: “E se eu te dissesse... Que o verdadeiro Érebo tá bem aqui?”. Exige a localização dos seguidores.
+- Vorran se recusa a revelar seus clientes. Zack percebe que Snaymi continua conversando porque precisa das informações sobre Lufa. A intenção do protagonista não é prolongar a luta por diversão.
+- Snaymi aproxima-se com uma mão no bolso. A podridão recua diante das chamas novamente. Faz uma pergunta que encerra a sequência: “Um morto-vivo... tem medo de morrer?”. Os dedos do caçador param, as órbitas oscilam, e não há resposta imediata.
+
+======================================================================
+08. O MEDO DA MORTE
+======================================================================
+
+08.1. O caçador sente medo
+- Vorran percebe que está tremendo involuntariamente. Questiona como pode ter medo daquele rapaz. Reage com agressividade, explode a parede com sua energia necromântica e investe contra outra figura de Snaymi, que permanece com as mãos nos bolsos.
+- A mão esquelética atravessa o peito da figura sem encontrar carne, sangue ou resistência. Outra tentativa de agarrar o ombro também atravessa as chamas. A aparência humana se recompõe. Os companheiros já não sabem identificar qual figura é verdadeira.
+- O falso Snaymi fala: “Você não tá em posição de decidir nada aqui...”. A figura perde completamente a forma humana e se transforma em chamas azul-negras que envolvem Vorran. Sua energia necromântica começa a desaparecer/ficar instável, os arcos vermelhos enfraquecem. Riley percebe a redução energética.
+- O verdadeiro Snaymi está sentado tranquilamente no telhado de uma residência parcialmente destruída, uma perna pendente, outra flexionada, antebraço sobre o joelho. Não apresenta chamas ao redor do corpo nem sinais aparentes de cansaço. Os amigos não viram quando mudou de posição.
+- O efeito observado das chamas é o enfraquecimento da manifestação necromântica. Não foi estabelecido se elas absorvem, anulam ou simplesmente sobrepujam todas as formas de magia; não inventar regra geral.
+
+08.2. Fim do Morto-Vivo Esquelético
+- Vorran cai de joelhos. As chamas se desfazem e sua transformação termina. Ele retorna à forma humana: pele, músculos, cabelos prateados, cicatriz e olhos avermelhados. A podridão para, a fumaça desaparece e ele apresenta tremores, respiração irregular e extrema debilidade.
+- Snaymi desce do telhado, flexiona os joelhos ao aterrissar e caminha até ele. “Se você não vai me dizer... Eu vou arrancar de você.”
+- Novamente manifesta chamas douradas nos dedos DIREITOS e azul-negras nos ESQUERDOS, coloca ambas as mãos sobre a cabeça do caçador e realiza uma extração dolorosa. Dessa vez, obtém informações sobre os Seguidores de Érebo, a entrega de Lufa e seu destino. Não extrai outra esfera de consciência como a de Brick.
+- Durante o procedimento, Miku deixa de sorrir e abaixa as orelhas; Fernanda observa séria; Brick está preocupado; Riley desvia o olhar, incomodada; Zack segura sua mão. Não declarar que todos aprovaram a decisão, nem que houve uma condenação verbal explícita.
+- Vorran cai sem respiração ou energia. Sua morte é definitivamente confirmada. O confronto com o caçador está encerrado.
+- Snaymi sabia que a segunda aplicação da técnica seria fatal (confirmação posterior do autor). Considerou necessário obter o paradeiro de Lufa porque Vorran não revelaria a informação voluntariamente. O primeiro uso permite sobrevivência, mas não garante segurança; o segundo é fatal conforme a regra apresentada. Não atribuir nome, mecanismo exato, intervalo de recuperação ou outras exceções à técnica.
+- Snaymi não comemora a morte. Observa o corpo, respira e relaxa os ombros. O comportamento descontraído habitual retorna diante dos amigos.
+
+08.3. O retorno da personalidade habitual
+- Fernanda corre até ele, examina o peito, os braços e o interior do sobretudo para procurar ferimentos. Dá um tapa leve nele e reclama: “Seu bobo... Não faz mais aquilo na minha frente!”. Esclarece que se refere a ser partido ao meio. Snaymi ri, confirma que está bem e reage ao susto da amiga.
+- Miku fica extremamente animada. As orelhas se erguem, a cauda e os acessórios se agitam, e ela imita os deslocamentos e golpes com onomatopeias “VUSH!”, “SLAPH!”, “BOOOOM!”. Pede que Snaymi a ensine, especialmente porque também quer “fazer VUSH”. Fernanda e Snaymi gargalham.
+- Riley agradece. Snaymi repousa a mão sobre seus cabelos verdes e responde: “Mas eu vim. E você tá aqui.” A elfa se sente acolhida.
+- Snaymi diz que está feliz por ver todos bem. Brick ironiza: “Bem é uma palavra meio forte...”. Todos ainda estão feridos ou debilitados, embora fora do perigo imediato.
+- Brick pergunta sobre Lufa. Snaymi confirma que descobriu onde ela está e promete procurar a arqueira imediatamente.
+- Brick quer acompanhá-lo, tenta levantar-se e sente dor. “Irmão... Como é que eu vou acompanhar você desse jeito?”. Snaymi responde: “Você não vai. Você tá só o trapo! Hehehehehe!”. O monge tenta demonstrar força, sente nova dor e provoca risadas.
+- Snaymi percebe a preocupação genuína do amigo, ajoelha-se e coloca uma mão sobre seu ombro: “Relaxa... Eu vou trazer ela de volta! 😁😁”.
+- Resultado: Vorran morto, Riley resgatada, Brick consciente, Zack consciente, localização geral de Lufa conhecida por Snaymi. Não houve uso confirmado do BIOCOLOR, Assassin Mode ou pacto. O resgate de Lufa não começou fisicamente nessa sequência.
+
+======================================================================
+09. A PORTA DE CASA
+======================================================================
+
+09.1. Área de evacuação de Sparrow
+- Após o fim do confronto, os moradores se reúnem numa área aberta próxima aos campos. Os feridos recebem auxílio. Zack repousa sob uma árvore com a armadura danificada; seu escudo e marreta foram recuperados. Brick está sentado na grama, com as pernas estendidas e dificuldade de movimento.
+- Riley recuperou o cajado presenteado por Elaine. Diante dos civis, voltou a usar o capuz verde-escuro para ocultar as características élficas. Verifica a condição de Zack.
+- Snaymi reconhece que há muito a explicar, mas prioriza Lufa. Brick estende o punho: “Conto com você!”. Snaymi retribui o cumprimento, “Hehehehe... SEMPRE! 😁”. Dessa vez, Brick aceita permanecer para se recuperar.
+- Riley pede a Fernanda que a mantenha informada durante a missão através da magia de comunicação. Fernanda promete entrar em contato. Nenhuma nova comunicação é efetivamente realizada nessa parte.
+- Miku reclama brincando que Snaymi fez tudo sozinho e não sobrou ninguém para ela bater. Quer mostrar a força que desenvolveu durante os treinamentos. Brick demonstra curiosidade e propõe ver suas capacidades quando estiver recuperado. Miku concorda. Não houve luta entre ambos nem romance oficializado.
+
+09.2. A revelação do destino de Lufa
+- Snaymi informa que Lufa foi enviada ao Mundo Invertido e que os Seguidores de Érebo estão lá. Riley recorda a missão do capítulo 6: raízes e energia corrompiam o solo, impedindo o crescimento das plantações; os quatro encontraram a passagem subterrânea, enfrentaram uma criatura e Riley a fechou através de Close Gate.
+- Riley teme o que a energia corruptora poderia fazer com os amigos dentro da dimensão. Snaymi explica que é um lugar hostil, mas acredita que sobreviverão: “É só não tocar nas plantas de lá.”
+- Não foi estabelecido por qual experiência ele conhece tão bem aquele lugar, se a versão futura o visitou ou como funciona a corrupção. O Mundo Invertido utiliza inspiração ambiental de Stranger Things, mas possui regras próprias no mangá.
+- Riley continua sem compreender tudo que ocorreu durante o treinamento; Fernanda afirma que é uma história longa e promete explicá-la. Zack, Brick e Riley permanecem na área de evacuação; Snaymi, Fernanda e Miku partem.
+
+09.3. O túnel subterrâneo
+- Passam pelos campos onde ainda existem mudas verdes, apesar da destruição recente. Fernanda observa os resultados do trabalho dos companheiros.
+- Entram no túnel conhecido do capítulo 6. O ambiente é frio, escuro, úmido, com terra, raízes, pedras e gotas d'água. As pupilas de Miku se ajustam à escuridão; as orelhas permanecem atentas. Fernanda produz uma chama natural alaranjada na palma DIREITA para iluminar o caminho.
+- Miku brinca chamando-a de “Lanterna Fê!”. Snaymi diz que é útil, e Fernanda fica corada. A chama é uma utilização prática de sua magia, sem necessidade de usar a espada.
+- Miku sente uma energia negativa incomum adiante. O grupo se aproxima da fissura.
+
+09.4. A passagem reconhece Snaymi
+- A magia Close Gate havia mantido a passagem selada durante todos aqueles dias. Não estava aberta antes da chegada do trio.
+- Snaymi brinca: “Não faria muito sentido pros Seguidores de Érebo se o próprio Érebo não conseguisse abrir a porta de casa, né?”. A expressão “porta de casa” é uma brincadeira, conforme confirmação do autor; não prova que Érebo tenha nascido no Mundo Invertido.
+- Sem tocar, atacar ou pronunciar encantamento, aproxima-se da marca. Filamentos azul-negros surgem e a fissura se abre lentamente até permitir a passagem. A porta reconhece a presença do receptáculo de Érebo. Não significa que Close Gate seja fraco ou que Snaymi possa abrir qualquer portal.
+- Do outro lado: ar frio, cheiro estranho, ambiente escuro e acinzentado, raízes negras retorcidas e orgânicas, partículas claras semelhantes a cinzas. Miku percebe a grande concentração de energia negativa; sua cauda para de balançar.
+- Snaymi reitera que não devem tocar nas plantas. Fernanda apaga sua chama e permanece à DIREITA dele, mão próxima à espada; Miku fica à ESQUERDA, orelhas erguidas. “Fiquem perto.” Os três atravessam a abertura.
+- A cena termina na travessia. O portal continua visível e luminoso no túnel. Não foi mostrado se posteriormente se fechou, nem um encontro do trio com Lufa ou com os seguidores.
+
+======================================================================
+10. O CHAMADO DO SOL
+======================================================================
+
+Local: arredores da My Sweet Gluttony, durante a manhã, em paralelo à entrada do trio no Mundo Invertido.
+
+- A clareira apresenta as consequências dos quinze dias de treinamento: crateras, pedras fragmentadas, árvores parcialmente queimadas e formações de gelo que ainda persistem.
+- Solas, de cabelo vermelho-alaranjado, sobretudo branco com forro vermelho e manoplas, provoca Kael: pergunta se estão prontos para apanhar novamente. O guerreiro loiro, de jaqueta escura com símbolos de relâmpago dourados e crucifixo/pendente, afirma que acertará o rosto dela naquele dia. Solas responde que ele diz isso todos os dias.
+- Ryo, usando camisa creme, observa tranquilamente e comenta que sequer começaram. Seu sobretudo azul-marinho de gola de pelagem está junto de Layla, que assiste de uma rocha e ri. A garota conserva seu vestido rosa floral, blusa creme e cabelos rosados presos por fitas.
+- Escanor está em sua forma diurna, musculoso, com cabelos alaranjados, bigode e túnica dourada. Observa o treinamento orgulhosamente.
+- Merlin surge por um portal violeta antes que o treino comece. “Chegou a hora.” Escanor compreende, responde “Sim, minha lady” e pergunta se Solas está pronta. Ela afirma que pode se aquecer durante a missão.
+- Kael reclama da interrupção, insiste que ia acertar Solas. Escanor promete: “Quando retornarmos, eu mesmo lutarei com você.” O jovem sente medo físico, sua expressão trava e surge suor/tremor, mas a vontade de enfrentar o Pecado do Orgulho prevalece. Comemora: “FINALMENTEEEEEEEE!!!”.
+- Ryo, com seu humor seco, comenta: “Você vai morrer.” Layla pergunta se Kael ouviu. Solas comemora que finalmente poderá ver Kael apanhar de seu mestre. Kael exige que Escanor não volte atrás e ele confirma.
+- Escanor afaga a cabeça de Solas com a mão direita. O gesto demonstra carinho e orgulho pelo vínculo entre mestre e aprendiz. Merlin sorri. A relação amorosa de Merlin e Escanor permanece natural e recíproca.
+- Merlin diz que o capitão está esperando. Solas informa aos demais que irão em missão a Liones, sem detalhar a ameaça. Provoca Kael perguntando se já está com saudade; ele responde irritado “VAI LOGO, INFERNO!!!”. Layla deseja boa sorte e Ryo recomenda cuidado.
+- Merlin, Escanor e Solas atravessam o portal. Kael permanece empolgado com a futura luta. Ryo pergunta se está mesmo feliz e repete que acha que ele vai morrer. Isso é humor, não previsão de morte.
+- Kael decide continuar seu treinamento individual próximo a uma grande árvore da extremidade da clareira. Seu objetivo de enfrentar Snaymi no Torneio de Vaizel permanece.
+- Ryo diz que quer testar alguma coisa. Pede que Layla se afaste um pouco. Ela leva o sobretudo dele e se senta numa formação rochosa mais distante. Ryo ocupa o centro da clareira, cruza as pernas, apoia as mãos nos joelhos, endireita a coluna, relaxa os ombros, respira e fecha os olhos.
+- Nenhuma técnica, gelo ou encantamento aparece nessa cena. Confirmação de bastidores: Ryo está desenvolvendo uma nova habilidade envolvendo gelo. Não revelar seu efeito sem o autor.
+
+======================================================================
+11. UM REI SEM COROA
+======================================================================
+
+Local: estrada de terra próxima à My Sweet Gluttony. A manhã está tranquila, com árvores, formações rochosas, canto de pássaros e vento suave. O encontro ocorre enquanto Ryo medita e Kael prepara seu treino individual.
+
+11.1. Alex e Teo
+- Alex é um guerreiro robusto, musculoso, com características CANINAS. Cabelos castanhos volumosos e desalinhados, grandes orelhas marrons com interior claro, olhos âmbar naturalmente afiados, cauda longa e volumosa. Usa túnica negra de mangas curtas, acabamentos dourados na gola e nas pequenas proteções dos ombros, correias de couro pelo tronco, braçadeiras, luvas sem dedos, dois cintos com bolsas e painéis escuros dourados, calças largas e botas reforçadas. Não possui aparência inocente; é um combatente forte e expressivo.
+- Teo é um diplomata errante adulto, de pele morena, cabelo negro curto e cacheado, barba aparada e pequeno bigode, olhos castanhos observadores. Usa túnica longa escura bordada com desenhos florais dourados, fechos metálicos, camisa creme de mangas dobradas, manto marrom com forro vermelho, broche circular dourado e corrente fina, cintos e bolsas para documentos e instrumentos de escrita, bolsa lateral presa por correia, calças marrons e botas. Cicatrizes antigas estão visíveis nos antebraços; marcas do passado compartilhado com Alex.
+- Alex é impaciente e reclama que visitaram várias cidades sem encontrar o homem que procuram. Teo mantém a calma, explica que muitas pessoas desejam agradecê-lo e critica a impaciência do companheiro. As orelhas e a cauda de Alex expressam sua irritação.
+- Teo afirma que a libertação realizada em Rosewell foi considerada crime pelas leis de Britânia, que não permitem interferência daquela maneira no mercado de escravos. Alex já está cansado da explicação e tapa as orelhas. Teo responde que não teria de repeti-la se o guerreiro se lembrasse. A jurisdição, a aplicação concreta das leis e qualquer mandado contra Snaymi não foram estabelecidos. Não confundir justiça moral com legalidade no mundo ficcional.
+
+11.2. O reencontro com Layla
+- A poucos metros da estrada, Layla está sentada numa grande pedra, com os pés balançando e o sobretudo dobrado de Ryo ao lado. Observa o irmão meditando e Kael a certa distância.
+- Alex percebe os cabelos rosados e acha que já viu aquela menina. Teo observa o rosto e se aproxima educadamente. Ryo abre discretamente um dos olhos, analisa os desconhecidos e, não percebendo hostilidade, permanece sentado, mas passa a ouvir toda a conversa.
+- Teo pergunta se já se conhecem. Alex inclina uma orelha e observa com curiosidade. Layla finalmente reconhece os dois: “VOCÊS ESTAVAM EM ROSEWELL!!!”. O guerreiro bate na própria testa e a cauda se agita de alegria; Teo abandona a expressão reservada e sorri.
+- Layla apresenta orgulhosamente o irmão: Ryo. Alex demonstra felicidade genuína por ela ter reencontrado sua família. Os três compartilham a memória de terem sido mantidos em cativeiro, tratados como mercadorias, junto de dezenas de outras pessoas em Rosewell.
+- Naquela época Alex não tinha as roupas atuais de guerreiro; Teo não possuía a liberdade de exercer sua atividade diplomática; Layla estava separada de Ryo. Um homem mascarado os libertou sem pedir recompensa ou revelar a identidade. “Dessa vez, não havia correntes.”
+
+11.3. O homem mascarado e a lealdade de Ryo
+- Teo pergunta se Layla descobriu algo sobre o libertador. Alex explica que procuram o homem há algum tempo, em várias cidades, conversando com viajantes, comerciantes e outras pessoas libertadas.
+- Layla sabe que foi Snaymi. Conhece seu rosto, seu nome e a lealdade de Ryo a ele. Entretanto, hesita em revelar essa informação, desvia os olhos e aperta as mãos sobre o colo. Não revela a identidade.
+- Ryo se aproxima e se coloca naturalmente ao lado da irmã, sem ameaçar os visitantes. “Olá. Podemos ajudá-los?”. Alex e Teo se apresentam, Layla explica a ligação com Rosewell, e Ryo confirma que conhece o responsável pelo resgate.
+- Ryo se refere a Snaymi como “meu senhor”. Os dois homens ficam surpresos. Alex pergunta animadamente quem ele é; sua cauda balança intensamente. Ryo responde: “Não.” A cauda para, as orelhas abaixam e Alex perde o sorriso.
+- Ryo explica que, se o homem estava mascarado, certamente tinha motivo para preservar a identidade. Não cabe a Ryo divulgar o segredo para duas pessoas que acabou de conhecer sem consultar Snaymi. Não os acusa de má intenção; apenas respeita a decisão do libertador.
+- Teo compreende, admira a lealdade do jovem e afirma que seria preocupante se ele entregasse uma informação tão importante sem hesitar. Alex, ainda frustrado, aceita a justificativa.
+
+11.4. Um objetivo maior
+- Ryo pergunta o que desejam de seu senhor. Teo ajeita a bolsa e anuncia seriamente: “Queremos fundar um reino.”
+- Explica que a liberdade recuperada lhes permitiu escolher os próprios caminhos e que desejam construir algo que represente essa oportunidade. Alex afirma que não querem voltar à vida de cativeiro.
+- Ryo pergunta se precisam da ajuda de seu senhor para construir o reino. Teo começa a responder, mas Alex avança um passo, mãos na cintura, orelhas erguidas e cauda agitada: “QUEREMOS QUE ELE SEJA NOSSO REI!”.
+- Layla fica surpresa. Teo mantém uma expressão séria, confirmando que não se trata de brincadeira. Ryo fecha os olhos brevemente e esboça um pequeno sorriso.
+- A cena termina exatamente nessa proposta. Ryo não respondeu verbalmente; não revelou a identidade; Snaymi não recebeu a proposta. O reino não existe oficialmente, não possui nome, território, estrutura política, população ou recursos definidos. Não existe rainha confirmada.
+- A ideia de Snaymi tornar-se rei é uma possibilidade real confirmada pelo autor, mas não foi aceita definitivamente. Mesmo que aconteça, suas aventuras e o Torneio de Vaizel continuarão.
+- Kael permanece distante, dedicado ao próprio treinamento; não foi estabelecido que tenha ouvido a conversa. Ryo interrompeu a meditação para atender os visitantes; não revelou a nova habilidade de gelo.
+
+======================================================================
+12. O ORGULHO E SUA APRENDIZ (PRIMEIRA SEQUÊNCIA)
+======================================================================
+
+Local: planície rochosa a alguns quilômetros das muralhas de Liones, aproximadamente 08:00 da manhã. Meliodas e Zeldris interceptam três adversários antes que avancem ao reino. Elizabeth permanece encarregada da proteção de Liones e dos civis.
+
+12.1. Os três adversários
+- Jamie, “O Vassalo Poderoso”, ocupa a posição central. Tem pele clara, cabelos azul-prateados pontiagudos, olhos violetas, marcas arcanas geométricas violetas na testa e distribuídas pelo rosto, pescoço, braços e dedos, além de marcas vermelho-escuras sob os olhos. Veste túnica cinza-clara de gola alta, gema vermelha, manto preto com bordados dourados/violetas, correntes e gema violeta. Partículas arcanas aparecem próximas de suas mãos. Sua postura é fria, sarcástica, observadora e calculista.
+- Foros, “A Ascensão Rubra”, apresenta cabelos negros de comprimento médio com pontas carmesins, olhos vermelhos, máscara rígida de metal negro com detalhes prateados cobrindo a metade inferior do rosto, pelagem escura nos ombros, manto negro rasgado com forro vermelho, manoplas com garras, marca tribal no abdômen, cintos e correntes, calças escuras e botas altas. Demonstra entusiasmo pelo combate.
+- Rubus, “O Louco das Correntes”, é enorme e musculoso, de pele esbranquiçada/acinzentada, cabelo branco selvagem, marcas negras e vermelhas pelo corpo e rosto, região dos olhos escura com brilhos vermelhos, sorriso maníaco. Possui correntes presas ao corpo, orelhas, pescoço, tronco, braços, cintura e pernas, além de um anel próximo ao queixo. O tronco está descoberto. Fala sobre “almas interessantes”.
+- Jamie aparenta coordenar o confronto. Autoriza os outros dois a fazerem sua “bagunça”. Isso não confirma uma hierarquia idêntica entre todos, especialmente porque Foros posteriormente demonstra interesses próprios.
+
+12.2. A chegada de Escanor, Merlin e Solas
+- Meliodas confirma a Zeldris que Elizabeth protege o reino. Zeldris considera que os dois poderão agir sem se preocupar diretamente com os civis naquele campo.
+- Antes do primeiro golpe, Merlin abre um portal. Escanor surge gargalhando em sua forma diurna. Meliodas imediatamente sorri e cumprimenta o velho companheiro. Solas também cumprimenta o capitão com entusiasmo.
+- Jamie fica irritado porque estão sendo ignorados; Rubus e Foros se divertem com a situação. Zeldris demonstra cansaço diante das brincadeiras.
+- Escanor pergunta onde estão os inimigos poderosos mencionados por Merlin. Meliodas aponta os três. Escanor repete: “Perdão, capitão... Onde?”. Merlin precisa indicar novamente os adversários. Meliodas e Solas gargalham; Jamie fica cada vez mais irritado.
+- Escanor pergunta a opinião da aprendiz. Solas imita seu gesto de apoiar a mão sob o queixo e responde: “Um ótimo aquecimento antes do treinamento?”. Escanor concorda. Os olhos de Solas encontram os de Foros.
+- Escanor sugere que Meliodas vá tomar chá com Elizabeth enquanto ele e Solas cuidam da situação. O capitão brinca que poderia aceitar; Merlin repreende: “CAPITÃO!!!”. Meliodas decide permanecer como espectador.
+- Escanor aproxima-se de Merlin e repousa delicadamente os dedos sob seu queixo. Promete tomar chá com ela depois do confronto, chamando-a de “minha lady”. A maga relaxa e sorri. Meliodas provoca o casal; Zeldris continua impaciente.
+
+12.3. Mestre e aprendiz contra os três
+- Meliodas, Merlin e Zeldris permanecem observando. Zeldris estabelece que interferirão se a situação sair do controle. Não são espectadores indiferentes ao risco.
+- Escanor e Solas caminham até os três adversários. As manoplas de Solas batem e produzem chamas. Escanor: “Lembre-se de se divertir, Solas.” Ela responde animadamente: “SIM, MESTRE!!!”. Jamie manifesta suas marcas violetas, Rubus movimenta as correntes e Foros prepara a postura de combate.
+- O confronto começa como 3 contra 2: Jamie, Rubus e Foros frente a Escanor e Solas. A partir da sequência seguinte, Solas enfrenta Foros, enquanto Escanor lida com Rubus e Jamie.
+
+======================================================================
+13. O AQUECIMENTO DO SOL
+======================================================================
+
+13.1. Escanor contra as correntes de Rubus
+- Solas e Foros avançam simultaneamente. Suas manoplas colidem e produzem uma onda de impacto. Ambas sorriem e entendem que não se trata de um treino amigável com regras de segurança.
+- Rubus enfrenta Escanor. O Pecado do Orgulho é ligeiramente mais alto. O inimigo lança correntes que envolvem braços, tronco, cintura e pernas de Escanor, imobilizando-o, e começa a extrair sua ENERGIA VITAL através dos elos.
+- Escanor permite a aproximação e não demonstra desconforto aparente. Quando Rubus comemora a energia absorvida, Escanor pergunta tranquilamente: “Disse alguma coisa, meu caro?”. A quantidade absorvida e o efeito a longo prazo não foram especificados.
+- O calor de Escanor percorre as correntes. Elas passam do vermelho-escuro ao laranja incandescente e liberam fumaça. Rubus tenta manter a absorção, mas Escanor contrai os músculos dos ombros, peito e braços, rompendo os elos superaquecidos.
+- “Isso estava começando a incomodar minhas vestimentas.” Escanor aproxima-se e prepara um peteleco com o dedo médio e o polegar da mão direita. Pede licença. Atinge a testa de Rubus com o movimento simples e o arremessa vários metros contra uma formação rochosa, que racha.
+- Rubus não morreu nem foi derrotado definitivamente. Mais tarde conseguirá se levantar. Não houve demonstração integral das demais propriedades descritas em seu card.
+
+13.2. Jamie e o cubo negro
+- Jamie abandona parte da irritação e demonstra interesse pela superioridade física de Escanor. Manifesta círculos arcanos violetas e um cubo negro com inscrições violetas acima do Pecado do Orgulho.
+- A estrutura despenca; Escanor ergue apenas a palma DIREITA para sustentá-la, mantendo o braço esquerdo relaxado ao lado do corpo.
+- Progressão de dimensões e massa apresentada no texto:
+  * 5 metros de largura: 1 tonelada (1.000 kg).
+  * 8 metros de largura: 2 toneladas (2.000 kg).
+  * 10 metros de largura: 4 toneladas (4.000 kg).
+  * 15 metros de largura: 8 toneladas (8.000 kg).
+- A cada ampliação descrita, o peso duplica. O solo racha e cede sob as botas de Escanor, mas ele continua sustentando tudo com uma mão. Não foi apresentado o limite máximo do cubo nem a massa máxima suportável pelo guerreiro.
+- O poder diurno de Escanor continua crescendo, pois ainda são aproximadamente 08h. Ele não utilizou The One. Não criar níveis numéricos para o Sunshine.
+
+13.3. Solas contra Foros: os resultados do treino
+- Ambas pressionam os antebraços uma contra a outra: o direito de Solas e o esquerdo de Foros. Nenhuma cede naquele instante. Elogiam mutuamente a força e mostram entusiasmo.
+- Solas rotaciona o corpo e acerta um gancho flamejante com a mão ESQUERDA na região inferior da máscara de Foros, fazendo-a perder contato com o chão.
+- Gira sobre a bota esquerda e utiliza a perna DIREITA envolvida em fogo em um chute. Foros cruza as manoplas em X para se defender, mas é arremessada.
+- Solas usa uma explosão de chamas para impulsionar-se e perseguir Foros imediatamente, antes que a adversária recupere a postura.
+- Meliodas e Merlin observam a evolução de Solas em velocidade, precisão e encadeamento dos movimentos, reconhecendo o trabalho de Escanor como mestre. Zeldris permanece atento.
+- Não houve ainda uso do FIRE ZONE nem ativação explícita de uma nova marcha de Foros. A frente de Escanor termina essa sequência com o cubo de oito toneladas sustentado; o estado de Rubus após o peteleco permanece em aberto até a próxima atualização dessa frente.
+
+======================================================================
+14. A ASCENSÃO RUBRA
+======================================================================
+
+14.1. Trinta socos consecutivos
+- Foros atinge a parede rochosa e abre uma cratera. Solas freia a poucos metros, as botas deslizam, afasta as pernas, flexiona os joelhos e ergue as manoplas. Seus cabelos e o sobretudo branco estão agitados pela corrida e pelo calor.
+- Solas lança socos contra o ar. Cada movimento projeta um punho flamejante rumo à cratera. Alterna os braços, gira os ombros e quadris, aumenta o ritmo até realizar TRINTA socos consecutivos. Alguns atingem Foros diretamente; outros destroem a parede e as regiões ao redor. Não considerar os trinta como acertos diretos garantidos.
+- A parede fica repleta de cavidades e rachaduras, com poeira e pequenas chamas nos fragmentos. Solas para, respira brevemente, coloca uma mão na cintura e grita: “VAI SAIR DAÍ OU NÃO?!”.
+- Foros está sentada na maior cratera, costas apoiadas na rocha, uma perna estendida e outra parcialmente flexionada. Cabelos desordenados, manto espalhado, proteções e roupas danificadas, ferimentos nos braços, abdômen e pernas. Mantém os olhos fechados. Solas pergunta se já acabou.
+
+14.2. Segunda Marcha
+- Foros abre um olho carmesim e pronuncia “Segunda... Marcha.” Uma pulsação rubra atravessa todo o corpo. Os ferimentos se fecham, as marcas desaparecem e a respiração se estabiliza. A exaustão some. A força, velocidade e resistência superam as capacidades demonstradas no início.
+- Cada ferimento recebido contribui para seu crescimento, e cada marcha libera uma parcela maior das capacidades. O número total de marchas, duração, custo e permanência dos ganhos ainda não foram apresentados.
+- Foros levanta, movimenta o pescoço e flexiona os dedos. “Minha vez.” O chão explode sob suas botas, e a guerreira percorre a distância em uma linha carmesim.
+- Solas não acompanha perfeitamente a arrancada; tenta desviar por reflexo, mas recebe um soco na bochecha. Sua cabeça e cabelos são projetados para o lado. O corpo derrapa vários metros mantendo as botas em contato com o terreno e deixa marcas profundas. Surge um hematoma avermelhado e uma gota de sangue no canto da boca. O lado da bochecha não foi especificado.
+- Foros observa a própria mão, fascina-se pelo poder adquirido e grita “FAZ DE NOVO! FAZ DE NOVO!!!”. Quer que Solas continue oferecendo resistência.
+
+14.3. Os olhos flamejantes de Solas
+- Solas recupera a postura lentamente. Seus cabelos sombreiam os olhos. O sorriso surge aos poucos; pequenas labaredas aparecem entre os dedos e próximas aos ombros.
+- Dois brilhos alaranjados em forma de pequenas chamas tornam-se visíveis nos olhos dourados. Ela ergue a cabeça, limpa o sangue com o polegar e gargalha, demonstrando enorme satisfação: “AGORA SIM!!!”. Bate as manoplas e envolve os punhos em fogo.
+- Não existe nome oficial para esse estado dos olhos. Não é a ativação do FIRE ZONE. A manifestação de fogo intensificado permanece distinta da técnica que será utilizada depois.
+
+14.4. Fogo contra carmesim
+- As duas avançam e colidem, iniciando uma troca de golpes em curta distância. Solas tenta um soco direito; Foros desvia e responde com um gancho que a aprendiz bloqueia com o antebraço esquerdo. Foros agarra o braço de Solas e a atinge com uma joelhada no abdômen. Solas segura a adversária e responde com uma cabeçada. Ambas recuam por instantes, gargalham e voltam à luta.
+- Foros desfere dois socos; Solas desvia do primeiro, bloqueia o segundo com a manopla direita e acerta um chute lateral nas costelas da adversária. Foros recupera a base rapidamente, passa sob outro soco flamejante e responde com um chute ascendente que ergue Solas parcialmente.
+- Solas gira no ar e aplica um chute descendente com a perna ESQUERDA; Foros cruza os braços e o solo racha sob suas botas. Solas aterrissa e produz uma explosão de fogo à queima-roupa diante do abdômen de Foros. A guerreira carmesim é lançada, mas retorna atravessando a fumaça e gritando “MAIS!”.
+- Ambas trocam punhos, cotoveladas, joelhadas, chutes e bloqueios, recebem danos e demonstram prazer pela intensidade da batalha.
+
+14.5. Terceira Marcha
+- As duas entrelaçam os dedos e pressionam as palmas/manoplas em uma disputa de força bruta. Os rostos ficam próximos, as roupas cobertas de poeira, os corpos com escoriações e a respiração intensa. O terreno começa a ceder.
+- Solas intensifica as chamas até envolver todo o corpo, com os brilhos flamejantes nos olhos cada vez maiores. Começa a empurrar Foros para trás. Está vencendo aquela disputa de força.
+- Foros pronuncia “Terceira... Marcha.” Uma nova pulsação carmesim afasta parte das chamas; os ferimentos desaparecem, a respiração se estabiliza e a musculatura se tensiona. A pressão aumenta. Agora são as botas de Solas que deslizam para trás.
+- Foros grita “ME DÁ MAIS!!!”, satisfeita. Solas percebe que a evolução está relacionada aos ferimentos, mas fica ainda mais animada.
+- A aprendiz adapta sua estratégia: deixa de resistir frontalmente, flexiona os joelhos, rola sobre as costas ainda segurando as mãos da adversária e utiliza o impulso de Foros para projetá-la por cima. Solta-a, completa a cambalhota e se levanta. Foros gira no ar, aterrissa nas botas e derrapa, apoiando uma mão no chão para recuperar a postura.
+- Não declarar superioridade absoluta de uma sobre a outra por essa situação. Foros demonstrou vantagem de força na Terceira Marcha, mas Solas conseguiu responder utilizando técnica.
+
+14.6. Duas linhas de destruição
+- A batalha volta a acelerar. Uma linha alaranjada e outra rubra atravessam a planície, colidem em diversos lugares, erguem-se brevemente no ar e retornam ao solo. Rochas se fragmentam, pequenas crateras aparecem e as gargalhadas das duas ecoam.
+- Zeldris observa o padrão: os trinta punhos flamejantes, a Segunda Marcha, o salto de velocidade e a Terceira Marcha que inverteu a disputa física. Pergunta se Foros se fortalece quanto mais dano recebe. Merlin concorda e acrescenta que as marchas também restauram os ferimentos. Não sabem até onde pode evoluir.
+- Meliodas comenta: “Que trabalhão ela vai dar... Hehehehe! 😅”. A luta continua, sem vencedora. A situação de Jamie, Escanor e Rubus não é atualizada nesta sequência.
+
+======================================================================
+15. O ORGULHO E SUA APRENDIZ (SEGUNDA SEQUÊNCIA)
+======================================================================
+
+Local: planície próxima a Liones, perto das 10h. A luta entre Solas e Foros prossegue, com Foros ainda na Terceira Marcha. O cubo de Jamie cresceu para aproximadamente 200 METROS de largura, projetando uma sombra sobre grande parte da planície. Escanor ainda o sustenta com a mão direita; o braço esquerdo está relaxado, e o terreno afundou sob suas botas. Seu poder continua aumentando com a aproximação do meio-dia.
+
+15.1. O falso receptáculo é identificado
+- Um portal se abre ao lado de Jamie. Um servo dos Seguidores de Érebo inclina a cabeça e anuncia: “Capturamos o receptáculo de Érebo!”. Meliodas abandona a expressão descontraída, preocupado com Snaymi; Merlin e Zeldris também ficam atentos.
+- A abertura permite ver uma região do Mundo Invertido, com raízes negras e partículas claras. Uma mulher inconsciente está suspensa por raízes que envolvem braços, pernas e tronco. Cabelos negros desordenados, roupas verdes e creme danificadas. É Lufa.
+- Merlin identifica uma das amigas de Snaymi e Meliodas reconhece Lufa. Jamie examina a arqueira; as marcas arcanas de sua testa brilham brevemente. Conclui: “Esse não é o nosso senhor.”
+- Repreende o servo pela falha. Apesar de perceber que Lufa não é o receptáculo, decide mantê-la porque ela mencionou Érebo e provavelmente possui informações relevantes. Ordena que Foros e Rubus retornem.
+- Confirmação de bastidores: Jamie conhece os poderes de Érebo e já viu inúmeros fragmentos, por isso reconhece que Lufa não é o verdadeiro receptáculo. Não foi confirmado que conheça previamente o rosto de Snaymi, que possua os fragmentos ou que tenha reunido todos eles.
+- Lufa permanece inconsciente e aprisionada. A manipulação de memórias antecipada pelo autor ainda NÃO foi mostrada.
+
+15.2. Rubus interrompe a luta e Foros recusa a retirada
+- Rubus consegue se levantar junto à formação rochosa, movimenta o pescoço e deixa pedras caírem dos ombros. Ao ouvir Jamie, decide interromper a luta das duas guerreiras.
+- Lança correntes que prendem os braços e as pernas de Solas, interrompendo seu movimento. Solas protesta, e Foros fica surpresa. Nenhuma das duas pretendia encerrar o confronto.
+- Enquanto isso, Escanor chama Jamie: “Você esqueceu seu brinquedo.” Flexiona os joelhos e arremessa com um único movimento o cubo de 200 metros em direção ao feiticeiro. Jamie observa tranquilamente e estala os dedos; o cubo desaparece completamente. Merlin percebe algo estranho na manifestação.
+- Foros atravessa o campo em uma linha rubra, com uma expressão de irritação que substitui o entusiasmo. Surge diante de Rubus e acerta seu rosto com um soco. O homem derrapa vários metros, mas permanece de pé.
+- Foros ameaça: “Da próxima vez que você me interromper... Eu te mato.” Exige que ele solte Solas. Quando Rubus pergunta se ela não vai embora, responde: “Eu não sou amiga de vocês! Tenho meu próprio objetivo!”. Manda-o sair.
+- Rubus não insiste; solta as correntes e atravessa o portal. Foros permanece na planície. Meliodas e Zeldris ficam surpresos com a independência dela. Merlin começa a olhar para o céu na direção de Liones.
+- Solas movimenta os ombros e os dedos, feliz por estar livre. Pergunta animada se Foros não está com os vilões. A guerreira não quer discutir e pede que não percam o foco. As duas recuperam as posturas de combate e sorriem.
+- Foros não declarou ser aliada dos heróis nem se tornou oficialmente integrante do grupo. Seu objetivo de encontrar o libertador de Rosewell pertence aos bastidores já confirmados, ainda não foi explicado por ela aos personagens nessa cena.
+
+15.3. O presente de Jamie
+- Antes de desaparecer, Jamie avisa que deixou um presente aos Pecados Capitais e quer verificar se fazem jus à lenda. O portal se fecha após sua retirada e a de Rubus.
+- Merlin reconhece manifestações mágicas no céu em direção a Liones e grita pelo capitão. Estala os dedos, teletransportando a si mesma, Meliodas, Zeldris e Escanor para o centro do reino.
+- Acima de Liones, a mais de dez quilômetros de altura, dez estruturas negras com inscrições violetas despencam. O narrador esclarece que o cubo original foi dividido em dez construções independentes, cada uma pesando 50 toneladas. Total: 500 toneladas.
+- Não atribuir retroativamente o peso de 500 toneladas ao cubo original de 200 metros sem confirmação. Não foram especificadas as dimensões individuais das dez estruturas nem uma regra de conservação de massa para a magia de Jamie.
+- Os moradores entram em pânico. Meliodas pergunta se Merlin pode criar uma barreira. A maga explica que as runas anulam qualquer magia de defesa. A magia de teletransporte, os ataques físicos e o corte de Zeldris continuam utilizáveis; não se trata de anulação universal de todas as magias.
+- Escanor demonstra repulsa ao ataque contra os civis: “Que atitude desprezível...”.
+
+15.4. A proteção do reino
+- Escanor salta com força extraordinária, alcança quatro cubos e os destrói em pleno ar através de sucessivos golpes. Os fragmentos perdem sua forma e se dissipam em partículas mágicas.
+- Meliodas salta e destrói outros três cubos, mudando sua trajetória e interceptando as manifestações antes que atinjam as construções.
+- Merlin teletransporta grupos inteiros de moradores para regiões seguras, incluindo crianças, idosos e famílias. Orienta-os a manterem a calma. Não tenta bloquear os cubos com magia defensiva depois de identificar as runas.
+- Zeldris invoca sua espada demoníaca, salta até uma estrutura acima da área residencial e a corta. As duas partes perdem a integridade mágica e se desfazem. Oito das dez construções foram destruídas; restam duas.
+- Elizabeth está em outra região do reino, auxiliando os últimos moradores, quando vê os cubos restantes. Um ameaça residências; o outro, uma praça ainda ocupada por civis. Grita para que corram.
+- Solas surge como uma linha alaranjada acima das construções, cabelos projetados para trás e olhos flamejantes. Atinge uma das estruturas com o punho DIREITO envolvido em fogo, alterando sua trajetória e lançando-a para uma região afastada. Ela DESVIA um cubo de 50 toneladas, não o destrói. Não estava usando o FIRE ZONE nessa intervenção.
+
+15.5. Elizabeth, a criança e a sombra de Meliodas
+- O último cubo projeta sua sombra sobre a praça. Uma criança está paralisada pelo medo. Elizabeth corre em sua direção, ajoelha-se e envolve-a com os dois braços, protegendo-a com o próprio corpo.
+- Meliodas vê o perigo, grita “ELIZABEEEEEEETH!!!” e corre em alta velocidade para alcançar a estrutura. Ergue ambas as mãos.
+- Nesse instante sua sombra oscila. Filamentos de energia azul-negra surgem do chão. Primeiro uma mão emerge, depois os cabelos castanhos, o rosto, a gola de pelagem e o sobretudo negro de Snaymi.
+- Uma manifestação de Snaymi materializa-se diretamente ao lado de Meliodas. Não há tempo para cumprimentos. Ambos erguem as mãos e interceptam simultaneamente o último cubo. A onda de pressão faz o solo ceder; os joelhos do jovem flexionam, seus braços tremem. Ele reclama: “CACETE!!! ISSO É PESADO!!!”. Meliodas também exerce grande esforço.
+- A descida é interrompida. Elizabeth percebe que ambos a protegeram e fica surpresa ao reconhecer Snaymi. Escanor chega e coloca uma de suas mãos sob a estrutura; Zeldris também ajuda. Escanor assume a sustentação, ergue e arremessa o cubo para uma região distante e desabitada. O último cubo foi interceptado e desviado, não destruído.
+- Elizabeth verifica a criança, que está bem. Meliodas abraça Elizabeth e certifica-se de que ela não está ferida. Merlin verifica a situação.
+- Resultado oficial deste ataque específico: dez cubos neutralizados, OITO destruídos e DOIS desviados; ZERO pessoas mortas e ZERO feridas. Não estender essa ausência de vítimas a toda a destruição de Sparrow ou ao capítulo inteiro.
+
+15.6. O retorno do SNAP do capítulo 8
+- A manifestação de Snaymi movimenta os ombros e alonga os braços, reclamando de dor/esforço. Meliodas pergunta como chegou ali. Snaymi coça a parte posterior da cabeça, sorri constrangido e ri.
+- Meliodas recorda o estalo de dedos, a oscilação de sua sombra e a frase “Muito antes do que você imagina” durante a despedida do capítulo 8. Percebe a conexão.
+- O autor confirmou depois que a manifestação emergiu em resposta ao estado emocional de Meliodas. Não é necessário inventar um mecanismo de detecção específico, uma lista de emoções, uma consciência compartilhada ou uma ordem telepática do original.
+
+15.7. A luta chega à praça
+- Solas e Foros reaparecem em Liones. Solas derrapa com os antebraços cruzados depois de bloquear um golpe; Foros aterrissa diante dela ainda na Terceira Marcha. Ambas continuam gargalhando e se enfrentam no meio da praça.
+- Meliodas percebe que precisam tirá-las dali. Zeldris comenta: “Inacreditável...”. Snaymi observa a dupla e reconhece Solas. Escanor pergunta ao capitão quem é o rapaz. Meliodas responde “Um amigo! 😁”. Snaymi e Escanor se cumprimentam cordialmente. É o primeiro encontro mostrado entre Escanor e essa manifestação, não um encontro confirmado com o original.
+
+15.8. “Eu não sou o Snaymi verdadeiro.”
+- A manifestação chama Meliodas e esclarece que não é o verdadeiro Snaymi. Abre e fecha a mão, mostrando filamentos azul-negros e afirmando que ainda está entendendo a nova habilidade.
+- Meliodas reage: “Legal! 😁”. Merlin fica intrigada, lembra que o rapaz acabou de dizer que não é o original; Meliodas confirma que ouviu, gargalhando. Snaymi ri também. Zeldris conclui: “São mesmo amigos...”.
+- Este CLONE possui força física, fala, expressões, interação com o ambiente e consciência própria (confirmada depois pelo autor). O verdadeiro Snaymi permanece no Mundo Invertido. Desde a aparição do clone, o original está com 50% de seu poder físico e mágico. Não presumir que esse clone funciona exatamente como as figuras flamejantes usadas contra Vorran.
+
+15.9. Perfect Cube e retorno à planície
+- Merlin finalmente interrompe a luta: “Já chega.” Estala os dedos e cria um Perfect Cube translúcido ao redor de Solas e Foros. As duas interrompem o deslocamento ao encontrarem a parede da barreira.
+- Merlin explica que podem continuar lutando desde que não destruam o reino. Foros aceita: “Hihihi... Justo!”. Solas concorda.
+- A maga teletransporta o Perfect Cube intacto, as duas guerreiras, Escanor, Meliodas, Zeldris, o clone de Snaymi e a si mesma de volta à planície rochosa. Elizabeth permanece em Liones para auxiliar os moradores.
+- Meliodas fica satisfeito com o local sem casas ou civis. Escanor cruza os braços, Zeldris observa, Snaymi demonstra curiosidade. Solas e Foros trocam olhares e sorriem dentro do Perfect Cube.
+- A cena termina com o cubo ainda intacto e a batalha temporariamente interrompida. A remoção da barreira só é confirmada na sequência seguinte.
+
+======================================================================
+16. A ASCENSÃO RUBRA CONTRA O FIRE ZONE
+======================================================================
+
+16.1. Informações entre o clone e os Pecados Capitais
+- Merlin desfaz o Perfect Cube e Solas/Foros retomam imediatamente o confronto. As linhas rubra e alaranjada cruzam a planície, onde restam pequenos incêndios entre as rochas e crateras.
+- Meliodas pergunta ao clone onde está o verdadeiro Snaymi. Ele confirma: dentro do Mundo Invertido, em busca de Lufa. Merlin informa que viu a arqueira através de um portal, quando os inimigos receberam a notícia da suposta captura do receptáculo.
+- Merlin alerta sobre o rapaz de cabelo azul-prateado com marcas arcanas pelo corpo (Jamie) e os cubos com inscrições capazes de anular encantamentos defensivos. O clone observa a mão, pensa sobre a informação e agradece. NÃO foi demonstrado que tenha transmitido instantaneamente esses dados ao verdadeiro Snaymi.
+- O clone observa Foros, reconhece algo familiar nos cabelos negros com pontas vermelhas, na máscara e na aparência da guerreira. Pergunta a Merlin se sabe o nome dela. A maga não sabe. Ele não consegue associá-la a uma lembrança específica, mas pretende perguntar depois.
+- Meliodas sugere que converse com ela. Snaymi responde: “Mas deixa ela e a Solas se divertirem um pouquinho mais.” Escanor aprova, orgulhoso; Merlin reage com um pequeno sorriso/suspiro. Zeldris permanece atento.
+- Bastidor importante: Foros foi libertada por Snaymi mascarado em Rosewell. Ela não conhece sua identidade. O clone apenas sente familiaridade, sem reconhecimento completo. Esse reencontro não foi desenvolvido em diálogo até o fim do capítulo.
+
+16.2. A Quarta Marcha
+- A batalha chega a um momento de desgaste. Solas e Foros afastam-se após um bloqueio e uma explosão. Nenhuma avança imediatamente. Solas está ofegante, joelhos flexionados, hematomas e escoriações no corpo, marca do soco na bochecha, sobretudo coberto de poeira e danificado. Ainda sorri.
+- Foros também está ferida e cansada, cabelos desordenados, máscara marcada pelos impactos e escoriações/hematomas em regiões expostas. As correntes da cintura se movimentam com sua respiração.
+- Foros ergue as mãos e anuncia “Quarta... MARCHA!!!”. Uma pulsação carmesim atravessa seu corpo, dispersa a poeira e restaura os ferimentos, hematomas e escoriações. A respiração volta ao normal e a exaustão desaparece. Força e velocidade aumentam novamente.
+- Os observadores ficam impressionados. Merlin conta a quarta marcha, Meliodas comenta que ela não cansa, o clone considera interessante. Escanor não interfere.
+
+16.3. A superioridade de Foros
+- Solas cospe um pouco de sangue, limpa o canto da boca e sorri. Foros flexiona os joelhos e desaparece de sua posição. Surge a poucos centímetros atrás de Solas, as duas posicionadas de costas uma para a outra. Solas não acompanha perfeitamente o deslocamento.
+- Foros pergunta por cima do ombro: “Ainda consegue acompanhar, né?”. Solas fecha os olhos, respira, sorri e intensifica o brilho flamejante: “CLARO!!!”.
+- Ambas giram e colidem os punhos DIREITOS. A força de Foros empurra o braço de Solas para trás. Solas abandona a disputa direta, desvia o punho, agarra o antebraço adversário e tenta aproveitar seu impulso para desequilibrá-la, como fizera antes.
+- Foros finca as duas botas no chão, impede a manobra, segura o braço de Solas, inverte o movimento e a ergue. O sobretudo branco se projeta para cima. Solas é arremessada de costas contra o terreno, abrindo uma extensa cratera.
+- Meliodas e o clone ficam impressionados; Zeldris nota o aumento da diferença de força. Merlin olha para Escanor, que permanece confiante, sabendo que Solas ainda dispõe de recursos.
+- Foros está de pé sobre Solas, que permanece deitada no fundo da cratera. Provoca: “TÁ FICANDO MAIS LENTA!!!”. Ergue o punho direito e prepara um soco descendente em direção ao rosto da adversária.
+
+16.4. FIRE ZONE: concentração integral das chamas
+- Solas pronuncia, enquanto o punho está descendo: “...Fire... ...Zone...”. Todas as chamas presentes no campo de batalha começam a convergir em direção a ela: focos de incêndio nas crateras, fogo deixado pelos punhos flamejantes, labaredas entre as rochas.
+- O FIRE ZONE ainda não está completo quando Foros vai atingi-la. Solas ergue a mão DIREITA e segura o punho da adversária. A pressão atravessa o braço, aprofunda a cratera e faz o membro tremer. Solas cerra os dentes. Foros tenta pressionar ainda mais.
+- As últimas correntes de fogo atingem Solas. Os incêndios externos se extinguem, as grandes labaredas desaparecem e o ambiente conserva apenas rochas escurecidas, fumaça residual e marcas de destruição. O fogo passa a ficar concentrado em uma fina camada alaranjada, uniforme e intensa, que reveste braços, ombros, tronco, pernas e vestimentas.
+- O princípio é o mesmo demonstrado no capítulo 7: recolher o fogo do ambiente e concentrá-lo, eliminando desperdícios narrativamente descritos. Não afirmar custo energético zero, eficiência termodinâmica literal ou que todos os incêndios anteriores foram produzidos deliberadamente como preparação da técnica.
+- Fumaça começa a surgir na manopla de Foros. Ela sente calor e tenta retirar a mão: “Quente... Quente...!”. Solas segura com mais força. Foros tenta pressionar novamente, mas Solas já não afunda no terreno.
+- Solas flexiona o braço direito, afasta o punho do rosto, apoia a mão ESQUERDA no chão, ergue o tronco, firma as duas botas e se levanta, ainda segurando a adversária.
+- Os ferimentos de Solas continuam presentes: hematoma, escoriações e sangue seco. O FIRE ZONE NÃO possui efeito de cura demonstrado. Foros havia se revitalizado com a Quarta Marcha; agora sente a diferença do calor concentrado.
+- Merlin reconhece a técnica, Meliodas e Snaymi ficam impressionados, Zeldris observa os focos de incêndio extintos, e Escanor demonstra profundo orgulho pela aprendiz.
+- Solas encara Foros, sorri e pergunta: “Quantas ‘marchas’ você... ainda tem? 🔥”. A batalha permanece em aberto. Não existe vencedora nem confirmação de uma Quinta Marcha completa nessa sequência.
+
+======================================================================
+17. O LIMITE DA ASCENSÃO RUBRA / FIM DO CAPÍTULO 9
+======================================================================
+
+Esta é a última sequência do capítulo. O verdadeiro Snaymi continua no Mundo Invertido; todas as ações de Snaymi na planície pertencem ao clone consciente.
+
+17.1. O FIRE ZONE completo e o perigo do contato
+- O silêncio ocupa a cratera. Solas está de pé, segurando o punho de Foros, envolvida pela fina camada alaranjada. Não existem grandes labaredas espalhadas, explosões involuntárias ou focos de fogo externos. A técnica está completa.
+- Foros demonstra inquietação pela primeira vez nessa etapa. Solas solta lentamente seu punho. A adversária recua alguns centímetros e ergue as manoplas. A temperatura ao redor de Solas aumenta; o ar apresenta distorções térmicas e uma gota de suor escorre sob a máscara de Foros.
+- Solas desaparece de sua posição e surge ao lado DIREITO da adversária: “Bem... aqui...”. Foros vira o rosto, surpreendida. Intercepta o punho DIREITO de Solas com ambas as mãos por reflexo. O impacto empurra seus braços e pressiona suas botas contra o terreno.
+- O calor atravessa as proteções; chamas surgem nas mãos e se espalham pelas extremidades das luvas. Foros sente ardência e é obrigada a soltar: “Não consigo tocar nela!!!”.
+- Meliodas percebe a mudança. Merlin observa que, além do poder ofensivo concentrado, o simples contato tornou-se extremamente perigoso. Zeldris identifica a perda da vantagem nos agarrões. O clone de Snaymi nota que mesmo bloquear os golpes causa ferimentos. Escanor elogia: “Muito bem, Solas!”.
+
+17.2. A defesa transforma-se em abertura
+- Assim que Foros afasta as mãos, Solas segura brevemente um dos ombros e aplica uma joelhada DIREITA no abdômen. O impacto dobra o tronco de Foros, provoca perda de equilíbrio e uma queimadura severa. A guerreira recua dois passos, cambaleia e tenta recuperar o fôlego com uma mão sobre o abdômen.
+- Foros fica impressionada: ainda está na Quarta Marcha, estado em que anteriormente surpreendera Solas, vencera a colisão de punhos e a arremessara ao chão. Agora não acompanhou o movimento e perdeu aquela vantagem.
+
+17.3. O chão derrete
+- Solas caminha em direção à adversária. “Tap... Tssssssss...” A superfície rochosa fica incandescente e derrete sob as botas. As marcas deixadas possuem contornos alaranjados e pequenas quantidades de material fundido.
+- Não é um ataque deliberado ao chão; é uma consequência do contato com a camada térmica concentrada. Não há temperatura numérica estabelecida, nem propriedade comprovada de destruir qualquer matéria instantaneamente.
+- Meliodas chama a atenção de Merlin para o terreno. Ela considera impressionante a concentração térmica. O clone comenta: “Dá pra perceber quem treinou ela. Hehehehe!”. Escanor responde: “Naturalmente, meu jovem!”. Zeldris suspira: “Agora existem dois...”. Meliodas gargalha, Merlin sorri.
+
+17.4. Velocidade contra percepção e a finta
+- Foros recupera a postura apesar da queimadura no abdômen. Intensifica a energia rubra nas pernas e passa a circular ao redor de Solas, mudando de direção repetidamente, aparecendo à esquerda e à direita para tentar confundir sua percepção.
+- Solas permanece no lugar, braços relaxados, mas seus olhos acompanham os deslocamentos da adversária. As pequenas chamas visíveis nos olhos movem-se junto das pupilas. Foros percebe que está sendo acompanhada e aumenta a velocidade.
+- A aprendiz ergue o punho direito como se fosse atacar. Foros prepara a esquiva, mas o soco é uma finta. Solas flexiona o braço DIREITO, gira o tronco e atinge a região da máscara que protege o nariz de Foros com uma cotovelada.
+- O impacto desloca parcialmente a máscara; o calor atravessa o metal, causando queimadura. Uma pequena quantidade de sangue escorre por baixo da proteção. Foros recua, pressiona o rosto e perde a base. Seu joelho direito atinge o chão; depois, apoia a outra perna. Fica ajoelhada, uma mão no rosto e outra no terreno, respirando irregularmente.
+- Solas continua em pé, envolvida pela camada de fogo, olhando de cima com um sorriso. Meliodas elogia a maneira como a enganou; Merlin reconhece a finta; Zeldris analisa a percepção da guerreira; Snaymi comenta que Solas é muito boa nisso.
+- Escanor acaricia o bigode e declara: “Minha aprendiz jamais dependeu exclusivamente de sua força física.” Merlin pergunta se está satisfeito; ele responde “Extremamente, minha lady!”.
+
+17.5. A tentativa da Quinta Marcha e a rachadura
+- Foros observa as queimaduras nos dedos e no abdômen. Os ferimentos são mais graves que os das etapas anteriores. Mesmo ajoelhada, começa a rir e tenta prosseguir. Solas pergunta se ainda há mais.
+- Foros aperta os punhos, reúne filamentos rubros e começa a tentar liberar a próxima marcha, esperando recuperar os ferimentos e ampliar suas capacidades novamente.
+- Antes de conseguir completar a ativação, uma pequena rachadura surge na pele de seu antebraço. Ela NÃO foi provocada por um golpe recente de Solas. A energia rubra oscila. Foros examina a mão e percebe a anormalidade, irritada: “Agora não...!!!”.
+- Zeldris descruza os braços, atento. O clone de Snaymi perde o sorriso, observa a rachadura e a energia instável: “Ela ainda nem mudou de marcha...”. Meliodas questiona se o problema está no corpo dela. Merlin interpreta que o aumento de poder parece estar excedendo aquilo que o corpo consegue suportar.
+- Escanor deixa de sorrir. Os espectadores reconhecem a gravidade da situação. Foros insiste, tenta levantar-se e reúne energia novamente: “NÃO AGORA!!!”, “QUINTA!!! MAR...”. A rachadura volta a aparecer.
+- ATENÇÃO: a Quinta Marcha não foi completada. A rachadura é o primeiro sinal evidente de um limite corporal nessa tentativa. Não foi definido se ela morreria, perderia o controle, explodiria, ficaria incapacitada, se recuperaria ou conseguiria algum dia dominar a Quinta Marcha. Também não foi estabelecido se existe uma Sexta Marcha ou qual é o limite absoluto.
+
+17.6. A intervenção de Snaymi e Escanor
+- Antes que Foros conclua a palavra “Marcha”, duas figuras surgem entre as guerreiras. O clone de Snaymi está de frente para Foros, com o sobretudo negro e dourado movimentando-se e pequenas oscilações azul-negras desaparecendo próximas às botas. Estende um braço lateralmente e diz seriamente: “Chega!”. Não ataca a guerreira.
+- Escanor posiciona-se diante de Solas, ergue uma das mãos em sinal de que deve parar e diz: “É o suficiente, minha cara.” Sua expressão é firme, sem raiva ou decepção. Solas o reconhece e permanece imóvel: “Mestre...?”.
+- Foros ainda está ajoelhada, a energia rubra oscila ao redor de seu corpo. Ergue o rosto e seus olhos carmesins encontram os olhos âmbar do clone de Snaymi. A sensação de familiaridade do rapaz permanece, mas sua atenção está voltada para a rachadura no antebraço da guerreira.
+- Meliodas solta o ar, Merlin observa Foros e Zeldris volta a cruzar os braços. O ambiente que antes era preenchido por explosões e gargalhadas finalmente fica em silêncio. O vento passa entre as quatro figuras.
+- O fogo de Solas ainda está ativo; Foros continua na Quarta Marcha. A Quinta Marcha foi interrompida. Não houve declaração de vencedora oficial, rendição, cura, conversa sobre Rosewell ou desativação confirmada das habilidades.
+
+ENCERRAMENTO EXATO:
+“O fogo encontrou seu adversário.”
+“A Ascensão Rubra encontrou seu limite.”
+MEU MANGÁ 2.0 • 2ª TEMPORADA
+O TERROR DE UM CAÇADOR
+FIM DO CAPÍTULO 9
+Continua no capítulo 10...
+
+A última imagem narrativa deve preservar Escanor diante de Solas, o clone de Snaymi diante de Foros, a guerreira carmesim ajoelhada e a aprendiz envolvida pelo FIRE ZONE. A situação dos outros núcleos não foi atualizada depois disso.
+
+======================================================================
+18. REGRAS DE PODER E HABILIDADES: REFERÊNCIA CONSOLIDADA
+======================================================================
+
+Esta seção reúne as regras demonstradas no capítulo e as confirmações de bastidores indispensáveis à interpretação das cenas. Detalhes ainda não revelados devem permanecer em aberto.
+
+18.1. SNAYMI: A UNIÃO E AS TRÊS MANIFESTAÇÕES DE ENERGIA
+- O verdadeiro Snaymi mantém a idade/aparência de 19 anos. A união com a versão futura lhe concedeu cinco anos adicionais de experiências, conhecimentos, memórias e evolução. Durante quatro desses anos, Érebo utilizou seu corpo. Snaymi aprendeu a reproduzir parte das capacidades observadas nesse período, de sua própria maneira. Não domina necessariamente todas as habilidades de Érebo.
+- DOURADO: energia própria de Snaymi. A manifestação dourada não exige a presença ativa de Érebo.
+- AZUL-NEGRO: energia de Érebo utilizada por Snaymi. Sua manifestação não significa automaticamente possessão, descontrole, Assassin Mode, BIOCOLOR ou ativação do pacto. Na luta contra Vorran, Miku reconheceu explicitamente a energia pura de Érebo, embora fosse Snaymi quem controlava as ações.
+- AZUL-CLARO: manifestação associada à estabilização energética pelo dourado de Snaymi, de acordo com a mecânica do BIOCOLOR anteriormente estabelecida. A formulação do autor nesta conversa repetiu “dourada” ao explicar o equilíbrio; deve-se preservar a explicação anterior da estabilização da energia de Érebo com a própria energia dourada, sem inventar uma alteração. Não concluir que toda manifestação azul-clara exige o BIOCOLOR completo.
+- As chamas douradas e azul-negras aparecem simultaneamente nas extrações efetuadas contra Vorran. Isso não foi identificado como BIOCOLOR.
+- O jovem pode usar capacidades de Érebo enquanto permanece consciente, com os olhos âmbar e a personalidade habitual. A diferença entre fonte da energia e controle do corpo é fundamental.
+- Érebo ainda é a existência mais poderosa do universo. Antes do capítulo 9, o autor explicou que o Snaymi presente, com a experiência futura, consegue enfrentar Érebo quase de frente com seu dourado; não iguala automaticamente o poder da entidade. Apenas Érebo pode destruir Érebo, conforme a regra anterior. A ressonância de Fernanda e Miku permite que elas o atinjam diretamente; não confundir atingir, enfrentar e destruir.
+
+18.2. EXPANSÃO E RECOLHIMENTO DA ENERGIA NEGATIVA
+- Primeira demonstração relevante: A fúria silenciosa. Coluna azul-negra que alcança o céu e se espalha horizontalmente por quilômetros. A expansão é consciente e intencional, usada para localizar Riley e tentar localizar Lufa.
+- Snaymi realmente localizou Riley antes de sair de Sparrow. Lufa não foi encontrada por essa expansão, pelo menos não há confirmação narrativa disso; o destino dela foi obtido posteriormente pelas informações retiradas de Vorran.
+- Em “Ele é meu”, a energia espalhada volta integralmente ao corpo de Snaymi. A luz natural retorna. Não presumir que todo gasto mágico possa ser revertido, que não exista custo ou que a energia funcione como um radar universal.
+- Alcance máximo, precisão, filtros, condições de detecção, influência de outras dimensões e custo ainda não foram apresentados.
+
+18.3. CHAMAS AZUL-NEGRAS E FIGURAS USADAS CONTRA VORRAN
+- Quando Snaymi invoca as chamas azul-negras, pode produzir figuras com sua aparência. Confirmação do autor: ele consegue enxergar, ouvir e trocar de lugar com elas quando quiser.
+- A figura pode ser atravessada, cortada ou desfeita sem produzir sangue ou ferimento corporal convencional. As chamas podem recompor a aparência ou perder a forma e envolver o inimigo.
+- A podridão de Vorran recua ao entrar em contato com as chamas. Os tentáculos foram queimados por uma figura desfeita. A energia necromântica enfraqueceu quando Vorran ficou envolvido por elas.
+- Não foi confirmado se as chamas são capazes de consumir ou anular toda magia. Não foi explicado por que a podridão não afetou Snaymi quando ele se aproximou antes de manifestá-las visivelmente.
+- Não se sabe a quantidade máxima de figuras, alcance, duração, custo, se possuem consciência independente ou se a fala é controlada remotamente. Não misturar automaticamente essas manifestações com o clone consciente surgido da sombra de Meliodas.
+
+18.4. EXTRAÇÃO DE CONSCIÊNCIA E INFORMAÇÕES
+- Aparência do procedimento: chamas douradas nos dedos da mão direita; azul-negras nos da esquerda; as duas mãos entram em contato com as regiões laterais da cabeça do alvo.
+- Primeira aplicação em Vorran: recupera a consciência de Brick, representada por uma esfera branca, e permite devolver essa consciência ao corpo vivo do monge. Vorran sobrevive ao primeiro uso.
+- Segunda aplicação em Vorran: extrai as informações necessárias à busca de Lufa. O caçador morre, após ter retornado à forma humana.
+- Regra confirmada: uma aplicação permite que o alvo sobreviva; duas são fatais. Isso não significa que o primeiro uso seja garantidamente seguro para qualquer pessoa. Snaymi sabia que a segunda aplicação seria fatal e considerou-a necessária para encontrar Lufa.
+- Nome da técnica, origem exata, possibilidade de outras aplicações, intervalo de recuperação, limites de informação obtida e mecanismo da morte permanecem desconhecidos. Não chamar de ressurreição, leitura mental ilimitada ou roubo de alma sem confirmação.
+
+18.5. A MARCA NA SOMBRA E O CLONE CONSCIENTE
+- Origem narrativa: SNAP de Snaymi na sombra de Meliodas no capítulo 8. O autor já havia explicado nos bastidores que a técnica nasceu da união, utilizando as sombras de Érebo para marcar uma sombra e sua energia dourada para aparecer nela.
+- Demonstração no capítulo 9: uma manifestação com a aparência de Snaymi emerge diretamente da sombra de Meliodas quando Elizabeth e uma criança estão em perigo. O autor confirmou que o gatilho foi o ESTADO EMOCIONAL de Meliodas.
+- O clone fala, interage fisicamente, utiliza força, apresenta gestos, expressões, comportamento familiar e capacidade de raciocínio. Sabe que não é o verdadeiro Snaymi. Possui CONSCIÊNCIA PRÓPRIA. Não é simplesmente um corpo vazio controlado remotamente.
+- CUSTO CONFIRMADO: a cada clone, o poder de Snaymi cai 50%, tanto físico quanto mágico. Com o único clone consciente confirmado em atividade na planície, o verdadeiro Snaymi está no Mundo Invertido com 50% de suas capacidades.
+- Não extrapolar a fórmula para dois ou mais clones (o autor não especificou se é metade do restante, uma divisão diferente ou outra regra). Não presumir que o clone receba exatamente metade do poder original em todas as circunstâncias, que os dois possuam todas as mesmas técnicas, que toda figura flamejante tenha esse custo ou que exista um número máximo específico.
+- A força do clone permitiu auxiliar Meliodas a interceptar um cubo de cinquenta toneladas; demonstrou esforço e reclamou dos braços. Isso não permite calcular a força máxima do verdadeiro Snaymi, nem concluir que sozinho sustentou cinquenta toneladas.
+- O clone conhece o objetivo e o local geral do original, mas não foi confirmado que as novas informações adquiridas por ele sejam imediatamente acessíveis ao verdadeiro Snaymi. Ele recebe o aviso de Merlin sobre Jamie e sente familiaridade com Foros.
+- Não definidos: duração, distância máxima, quantidade de marcas, regras de remoção, retorno do poder ao original, comunicação entre consciências, compartilhamento de lembranças/ferimentos, possibilidade de troca de lugar com esse clone, quais emoções ativam a marca e se a emergência é automática.
+- No fim do capítulo, o clone está ativo. Nenhuma dissipação ou recombinação foi mostrada. O original não pode aparecer na planície sem que o autor estabeleça uma nova ação.
+
+18.6. ASSASSIN MODE, BIOCOLOR E ZENKAI
+- Assassin Mode: originalmente involuntário. A versão futura aprendeu a ativar e desativar voluntariamente, conhecimento herdado pelo presente após a união. Preservar as propriedades anteriores enquanto o autor não as alterar: visão sem cores, supressão emocional, foco em ameaças e pontos vitais, não é um multiplicador intrínseco de força. O grau em que atualmente reconhece aliados durante o modo ainda não foi confirmado.
+- BIOCOLOR: voluntário, associado ao equilíbrio das energias, ressonância com Fernanda e Miku, possibilidade de comunicar intenções a ambas e melhorar suas condições físicas. A ativação pelas duas pertence a um futuro ainda distante, conforme explicado anteriormente pelo autor.
+- Zenkai: evolução após recuperação do organismo diante de danos/limites. Como Snaymi ficou muito mais forte, é mais difícil levá-lo a seu limite. Não afirmar que a capacidade deixou de existir ou perdeu eficácia automaticamente.
+- Nenhum desses três estados/processos foi explicitamente ativado durante o duelo de Vorran. A fúria silenciosa é ação consciente, não um Assassin Mode disfarçado. A melhora de Snaymi após a união não exige manter o BIOCOLOR ativo permanentemente.
+
+18.7. ÉREBO, O SELO E O PACTO
+- Último nível de selo efetivamente confirmado: nível 4. A proposta de redução ao nível 3 foi aceita, mas ainda NÃO executada. Nível 3 permitiria emanação passiva da presença de Érebo diretamente do corpo de Snaymi, mesmo com a entidade aprisionada.
+- Pacto proposto: uma possibilidade de sessenta segundos de controle a cada vinte e quatro horas, quando Snaymi quiser. Não machucar amigos de Snaymi e pessoas inocentes. Não é possessão automática nem obrigação de usar diariamente.
+- O autor confirmou que Érebo criou a dinâmica dos pactos e deu vida aos demônios. Violar um pacto produz consequência severa, conhecida pela entidade. Érebo não pode simplesmente quebrá-lo unilateralmente; as duas partes podem estabelecer um novo acordo. A penalidade exata não foi revelada.
+- A existência do anel de Merlin destinado a lidar com a presença de Érebo torna a negociação compreensível, mas não estabelece como ele funciona, se anula completamente a aura, se já foi entregue ou se será suficiente.
+- Durante todo o capítulo 9, Snaymi não cedeu o controle ao novo pacto e não reduziu o selo em cena. Não confundir uso das chamas negativas, abertura do portal ou manifestação de clone com possessão.
+- Érebo foi criado por Caos e antecede a raça demoníaca, conforme mitologia anterior do autor. A entidade foi fragmentada. A parte presente em Snaymi é a mais poderosa; não deseja necessariamente reunir todas as outras partes. Jamie já viu inúmeros fragmentos. A ligação direta com uma dimensão é o PURGATÓRIO, não o Mundo Invertido (ver seção 21).
+
+18.8. KAEL VORRAN: MORTO-VIVO ESQUELÉTICO
+- Transformação em estrutura esquelética com energia necromântica negra e carmesim, fumaça, regeneração e podridão. A inteligência permanece ativa.
+- Deterioração observada: flecha em pleno voo, madeira, folhas, flores e demais vegetação. A habilidade de Lufa não falha na precisão; o projétil é destruído antes de atingir o alvo.
+- Tentáculos negros conectados ao caçador podem capturar e suspender Riley, exercer pressão e prender figuras de Snaymi. Outros tentáculos surgem pelo portal para levar Lufa. Não confirmar que os dois grupos sejam exatamente a mesma técnica/origem.
+- Possui capacidade de retirar e levar a consciência de Brick. O mecanismo não é explicado.
+- Regenera ossos danificados após ser arrastado, mas não demonstra imortalidade absoluta. As chamas de Érebo fazem a podridão recuar e enfraquecem sua manifestação necromântica.
+- Retorna à forma humana antes da segunda extração e morre definitivamente. O personagem não permanece ocultamente vivo ou em regeneração sem nova decisão autoral.
+
+18.9. JAMIE: CONSTRUÇÕES ARCANAS E FRAGMENTOS
+- Marcas violetas associadas às manifestações mágicas; postura analítica, calculista e sarcástica. Conhece os poderes de Érebo e já viu inúmeros fragmentos, o que permite reconhecer Lufa como falso receptáculo.
+- Cubos negros com inscrições violetas. Progressão mostrada: 5m/1t, 8m/2t, 10m/4t, 15m/8t. Depois cresce para aproximadamente 200m de largura; massa dessa estrutura maior não especificada. A manifestação desaparece após estalo de Jamie e é dividida em dez estruturas de 50t cada para o ataque a Liones.
+- Runas anulam magia de DEFESA. Não significam nulificação universal da magia: teletransporte de Merlin funciona, ataques destroem cubos e Zeldris corta um deles.
+- As estruturas destruídas se dissipam quando perdem a integridade mágica. Duas foram desviadas para longe, e não há relato de impacto posterior. Não foi especificado limite de tamanho, massa, quantidade, alcance, custo ou método de deslocamento.
+- O servo o trata como senhor; ele chama Érebo de “nosso senhor”. Identidade dos demais membros da organização, posição exata de Jamie e história dos fragmentos não foram reveladas.
+
+18.10. RUBUS: CORRENTES
+- Demonstrado no capítulo: correntes prendem membros e tronco, absorvem energia vital através dos elos e podem ser liberadas à vontade. Escanor aquece e rompe os elos. Rubus sobrevive ao peteleco e posteriormente é golpeado por Foros, permanecendo de pé. Retorna pelo portal com Jamie.
+- Descrições de CARD, não demonstrações completas nesta luta: “Domínio das Correntes Absolutas”, correntes de origem desconhecida descritas como capazes de ignorar resistência, selar habilidades, distorcer espaço e aprisionar alma; “Cárcere da Consciência”, ilusão mental ligada aos piores medos; “Ruptura de Limites”, remoção temporária das restrições físicas com instabilidade mental. O card também indica força monstruosa, regeneração acelerada, resistência, velocidade e mente imprevisível/estratégica.
+- Não concluir que Rubus aprisionou a alma de Escanor, selou Sunshine, utilizou as outras técnicas ou reteve toda energia vital absorvida. O card não prova que seja invencível e não substitui o resultado observado na narrativa.
+
+18.11. FOROS: CRESCIMENTO PELA DOR E MARCHAS
+- Habilidade central do card e da narrativa: quanto mais ferimentos recebe, maior é o poder que pode alcançar. As marchas liberam parcelas superiores de capacidades e restauram condições físicas.
+- Estado inicial: grande força, velocidade, resistência, habilidade de combate e entusiasmo. Não foi necessário estabelecer se o estado inicial é formalmente chamado Primeira Marcha.
+- SEGUNDA MARCHA: após a saraivada de trinta punhos flamejantes, recuperação dos ferimentos e exaustão; força, velocidade e resistência aumentam. Surpreende Solas e atinge sua bochecha.
+- TERCEIRA MARCHA: durante a disputa de mãos entrelaçadas, restaura os danos e inverte a vantagem de força bruta. Solas responde utilizando o impulso de Foros. A luta prossegue.
+- QUARTA MARCHA: após o desgaste acumulado, recuperação completa dos ferimentos observados e da exaustão. Salto considerável de força e velocidade. Foros se desloca atrás de Solas, vence a colisão direta de punhos, impede a manobra de desequilíbrio e arremessa a adversária ao chão.
+- FIRE ZONE reverte a vantagem demonstrada: Foros não consegue manter contato sem sofrer calor intenso; Solas acompanha seus deslocamentos e a atinge novamente. Foros recebe queimaduras nas mãos, abdômen e região do rosto, fica ajoelhada e tenta uma nova marcha.
+- QUINTA MARCHA: tentativa interrompida ANTES de completar. A pele do antebraço apresenta rachadura e a energia rubra oscila, sem golpe recente causar essa lesão. Merlin interpreta que o poder está começando a exceder a tolerância do corpo. Clone de Snaymi e Escanor interrompem a batalha.
+- Ao encerrar o capítulo, Foros continua na Quarta Marcha, com os novos ferimentos causados pelo FIRE ZONE. Não está plenamente curada após esses últimos ataques. A Quinta Marcha não pode ser considerada desbloqueada ou usada com sucesso.
+- Não conhecidos: número máximo de marchas, requisitos exatos, multiplicadores, duração, perda/manutenção de poder após combate, recuperação da mana, possibilidade de treinamento para suportar níveis maiores, natureza da rachadura e consequência da ativação completa da Quinta Marcha.
+- Crescimento pela Dor não é o mesmo mecanismo do Zenkai de Snaymi. A semelhança temática não equivale a identidade de regras.
+
+18.12. SOLAS: FOGO, CONTROLE E FIRE ZONE
+- Solas é aprendiz de Escanor desde a infância. Seu estilo combina força física, velocidade, combate com manoplas, precisão, esquivas, fintas e manipulação de chamas. Adora adversários resistentes e batalhas intensas. Não deve ser escrita como incapaz de raciocinar por gostar de lutar.
+- Demonstrou punhos flamejantes projetados à distância: trinta socos consecutivos. Nem todos atingiram Foros diretamente. Utiliza fogo para intensificar golpes, explosões próximas e impulsos de deslocamento.
+- Olhos dourados com brilhos alaranjados em forma de chamas aparecem após receber o soco da Segunda Marcha. Ainda não foi dado nome oficial a esse estado, nem confirmado que seja uma transformação independente. Não confundir os olhos flamejantes e o corpo coberto de grandes chamas com FIRE ZONE.
+- FIRE ZONE: recolhe todo o fogo presente ao alcance na região e concentra-o no corpo, em uma camada fina, uniforme e intensa de energia alaranjada. Os incêndios externos se extinguem. O princípio foi apresentado no capítulo 7 no treinamento com Ryo e Kael, e reaparece no capítulo 9 diante da Quarta Marcha de Foros.
+- Ativação leva algum tempo para recolher as chamas; Solas precisou segurar o punho adversário antes da concentração terminar. A técnica completa permitiu reverter a pressão, levantar-se, acompanhar a velocidade de Foros e causar grande dano térmico por contato.
+- Bloquear ou agarrar Solas durante o FIRE ZONE pode provocar queimaduras, mesmo se o impacto físico for interrompido. As manoplas de Foros fumegaram, as mãos e regiões atingidas foram queimadas. O terreno rochoso derrete sob as botas de Solas sem que ela ataque diretamente o chão.
+- O FIRE ZONE NÃO cura os ferimentos. Hematoma na bochecha, escoriações e sangue seco de Solas continuam visíveis até o fim. O desgaste físico ainda importa. Não declarar que a técnica elimina todo custo mágico ou físico, torna Solas imune a qualquer dano ou supera todos os níveis possíveis de Foros.
+- Alcance máximo, duração, reservas necessárias, temperatura numérica e capacidade de absorver outras fontes (por exemplo, o Sunshine de Escanor) não foram demonstrados nesta luta. O autor não confirmou que ela tenha planejado cada incêndio como combustível.
+- Solas apresentou grande vantagem na etapa final, mas não houve vencedora oficial. Ela está de pé, ferida, FIRE ZONE ativo, obedecendo à intervenção de Escanor no encerramento.
+
+18.13. ESCANOR, MELIODAS, ZELDRIS, MERLIN E ELIZABETH
+- Escanor: Sunshine preservado na continuidade do autor, com particularidades diurnas/noturnas já estabelecidas. Às 08h e perto das 10h está na forma diurna e sua força aumenta à medida que o meio-dia se aproxima. Não atribuir números de poder ou ativação de The One. Rompe correntes incandescentes, arremessa Rubus com peteleco, sustenta e lança cubo de 200m, destrói quatro cubos de 50t e desvia o último após a ajuda coletiva. O peso exato do cubo grande não foi especificado.
+- Meliodas: mantém a personalidade descontraída diante dos amigos, mas torna-se sério quando percebe risco para Snaymi, Liones ou Elizabeth. Destrói três cubos e ajuda a interceptar o último. A oscilação de sua sombra decorre da marca anterior e do estado emocional que desencadeia o clone. Não foi mostrada transformação demoníaca nesse combate.
+- Zeldris: observador atento e direto; identifica padrões de evolução de Foros e riscos de sua tentativa de Quinta Marcha. Invoca espada demoníaca para destruir um cubo e ajuda no último. Não atribuir técnicas específicas não nomeadas.
+- Merlin: teletransporte coletivo e evacuação de civis; identifica runas antidefesa; utiliza Perfect Cube para conter Solas e Foros na praça e transportá-las à planície; posteriormente desfaz a barreira. O Perfect Cube não foi usado para bloquear os cubos de Jamie, justamente pela propriedade antidefesa. Merlin não é onisciente: não conhece inicialmente o nome de Foros, não domina o mecanismo do clone nem as marchas por completo.
+- Elizabeth: protege Liones e os civis, corre até a criança e a abraça para protegê-la, permanece no reino depois do ataque para auxiliar os moradores. Não sofreu ferimentos nessa ação. Não foi necessário que usasse magia de cura ou barreira para neutralizar os cubos.
+
+18.14. COMUNICAÇÃO, CLOSE GATE E OUTRAS REGRAS ANTERIORES IMPORTANTES
+- A comunicação mágica de Fernanda e Riley pode utilizar objeto significativo OU lembrança significativa, conforme capítulo 8. Riley solicita notícias do resgate; Fernanda promete manter contato. O diálogo não demonstra ainda uma nova comunicação efetiva.
+- Close Gate de Riley permaneceu fechando a fissura durante os quinze dias. A presença do verdadeiro receptáculo provoca sua abertura. Não atribuir o fenômeno à execução do pacto ou à redução do selo.
+- Miku consome energia negativa do ambiente. Possui transformação parcial humanoide e transformação completa felina gigante, que controla. Forçar todo o poder da transformação completa dentro da forma humanoide pode provocar sobrecarga sensorial e instintiva, levando ao estado selvagem. No capítulo 9 ela ainda não voltou a esse estado; o autor anunciou que ocorrerá depois.
+- Fernanda possui chamas naturais e utiliza a espada em combate. Na vila manifesta chamas e se prepara para proteger os amigos, mas não luta diretamente contra Vorran. No túnel usa pequena chama para iluminação. Não inventar novo poder físico ou mágico que ainda não demonstrou.
+- Riley recuperou seu cajado de Elaine e pode voltar a utilizar magia conforme as próximas cenas determinarem. A falha durante a luta com Vorran não foi explicada e o sucesso de uma tentativa de cura posterior não foi mostrado.
+- Ryo está desenvolvendo uma nova habilidade de gelo. Nenhum efeito ou nome foi apresentado neste capítulo.
+
+======================================================================
+19. PERSONAGENS, APARÊNCIAS, VESTIMENTAS E RELAÇÕES
+======================================================================
+
+Aparência consistente deve ser preservada em futuras páginas. As roupas podem sofrer danos e ser restauradas conforme suas propriedades, sem alteração arbitrária de cor, anatomia, lado de acessórios ou identidade dos personagens.
+
+19.1. SNAYMI (ORIGINAL E CLONE)
+- Protagonista, 19 anos de aparência, aproximadamente 1,79m, cabelo castanho, olhos âmbar. A versão presente mantém sua aparência após a união; não recebeu automaticamente a barba e as cicatrizes do viajante de 24 anos.
+- Traje recebido de Merlin: sobretudo longo negro/castanho-escuro aberto, até a região das panturrilhas, forro vinho-escuro, gola volumosa de pelagem castanha, gola estruturada, pequenos painéis nos ombros com detalhes prateados e dourados, ornamentos heráldicos/flor-de-lis e punhos geométricos dourados. Túnica interna azul-marinho com região cinza no peito e linhas douradas. Cinto marrom largo com fivela metálica retangular, calças largas escuras com detalhes nas barras, botas altas marrons com amarrações. Mãos descobertas; gesto frequente de mantê-las nos bolsos.
+- Na vila: sério diante de Vorran, olhos âmbar, controle consciente; breves sorrisos em momentos de resgate; volta a rir e brincar com os amigos. A mudança psicológica não elimina afeto, preocupação ou humor.
+- O clone de Liones apresenta a mesma aparência, roupa, expressões e hábitos, mas possui consciência própria. Não confundir as duas localizações. Quando o clone observa Foros, a familiaridade é apenas parcial.
+- Fernanda: amor mútuo e ainda sem relacionamento oficialmente assumido. Miku: vínculo afetivo profundo de amizade e família do grupo. Brick e Lufa: amigos de infância há mais de quinze anos. Zack: chama Snaymi de “chefe” e demonstra admiração. Riley: confia e recebe carinho protetor. Ryo: considera-o seu senhor, por gratidão ao resgate de Layla. Alex, Teo e Foros procuram o libertador mascarado sem conhecer a identidade.
+
+19.2. FERNANDA
+- Jovem ruiva de aproximadamente 18 anos, cabelos longos e volumosos presos em rabo de cavalo alto, tranças laterais, olhos âmbar, cicatrizes relacionadas aos acontecimentos anteriores. A aparência e os traços emocionais devem permanecer reconhecíveis.
+- Novo traje: uniforme de combate preto/azul-marinho/cinza, detalhes dourados; gola alta, ombreiras angulares com ornamentos florais/heráldicos, placas sobrepostas no peito, linhas e fechos dourados; luvas negras e braçadeiras angulares, cinto de fivela dourada, gema violeta próxima ao quadril esquerdo, painéis laterais azul-marinho com flor-de-lis, calças escuras com tiras nas coxas, proteções de pernas e botas negras. Tecido autorregenerativo de slime, como o dos demais do trio.
+- Neste capítulo: ajuda os feridos, carrega Brick cuidadosamente, protege Riley, prepara-se para lutar ao lado de Miku e aceita a decisão de Snaymi. Expressa confiança com “Ele é o nosso milagre”. Preocupa-se intensamente quando a figura de Snaymi é partida, examina o amigo depois do combate e o chama de “seu bobo”.
+- No Mundo Invertido, entra à direita de Snaymi, mão próxima à espada. Ainda não demonstrou todos os resultados do treinamento. Não oficializar romance, casamento ou posição de rainha por causa da proposta de Alex e Teo.
+
+19.3. MIKU
+- Não humana, de características FELINAS: cabelos longos negros com reflexos violetas, olhos dourados, orelhas e cauda de felina, pequenas presas. Não confundir com Alex, que possui características caninas.
+- Novo traje: preto/violeta/dourado, ajustado e em camadas, gola alta, ornamentos angulares, gemas violetas próximas às clavículas e quadris, pelagem escura nas regiões apropriadas, pequeno pingente no peito, parte do abdômen exposta, luvas, shorts e painéis assimétricos, meias acima dos joelhos com losangos dourados, botas negras. Adornos florais e guizo junto à orelha; anéis dourados e pendentes na cauda, incluindo pequenas esferas, guizo e borla violeta. Sons “Tlim” acompanham seus movimentos conforme o figurino.
+- Expressões especialmente visuais: orelhas erguidas quando atenta ou alegre, abaixadas no medo e tristeza; cauda agitada na empolgação ou imóvel em momentos de tensão. Não usar tais sinais como substituição mecânica de toda emoção.
+- Em Sparrow, percebe Zack vivo, impede que ele se machuque tentando levantar, evacua os civis, reconhece a energia de Érebo e defende Riley. Imita as técnicas de Snaymi com “VUSH” e quer demonstrar o próprio treinamento. Combina com Brick que mostrará sua força futuramente.
+- No túnel ajusta a visão à escuridão e detecta energia negativa. Entra no Mundo Invertido à esquerda de Snaymi. A perda de controle anunciada pelo autor ainda não ocorreu.
+
+19.4. LUFA
+- Arqueira humana, aproximadamente 18 anos, cabelos negros longos/volumosos, olhos castanho-dourados, roupas verdes e creme com detalhes dourados e florais; arco e aljava. Precisão absoluta; amiga de infância de Brick e Snaymi.
+- No início do capítulo, devastada pelo estado imóvel de Brick, insiste em despertá-lo, recordando suas competições. Tenta atacar Vorran, mas a flecha apodrece antes de chegar. Mente dizendo ser o receptáculo para não abandonar Riley.
+- É levada através do portal por tentáculos. Última aparição direta: inconsciente, suspensa por raízes negras que envolvem braços, pernas e tronco no Mundo Invertido, roupas verdes e creme danificadas, cabelos desordenados.
+- Jamie sabe que ela não é receptáculo e decide mantê-la pela informação que pode possuir. Não houve resgate nem conversa com Snaymi. Seu arco não teve recuperação confirmada. A manipulação das memórias é spoiler futuro, não condição atual confirmada.
+
+19.5. BRICK
+- Monge humano robusto, aproximadamente 20 anos, túnica em vermelho/laranja e calças creme; utiliza contas/limitadores e bastão, possui tatuagens mágicas móveis. Amigo de infância de Snaymi e Lufa. Humor competitivo e ironia mesmo quando está ferido.
+- No início está imóvel porque a consciência foi retirada. Snaymi recupera a essência branca e a devolve ao corpo vivo. Brick desperta, mas não recupera imediatamente a condição física. Tenta assistir à luta e depois acompanhar o resgate de Lufa, porém sente dores e não consegue levantar-se normalmente.
+- Última posição: área de evacuação de Sparrow, sentado na grama com pernas estendidas, junto de Riley e Zack. Confia a missão de Lufa a Snaymi com cumprimento de punhos. Pretende ver a força de Miku quando se recuperar. Não afirmar cura integral, recuperação do bastão ou relacionamento já oficializado.
+
+19.6. RILEY
+- Elfa de cabelos verde-claros, olhos verdes, orelhas pontudas, enfeites florais e capuz verde-escuro para esconder suas características diante do público. Usa cajado com cristal azul recebido de Elaine.
+- Exausta na abertura, falha ao tentar manifestar magia e decide render-se para proteger os amigos. Capturada por Vorran, amordaçada na floresta, suspensa pelos tentáculos. Snaymi resgata-a sem novos danos durante o deslocamento e remove a mordaça.
+- Descobre que o interesse do caçador era vender uma raridade, viva ou morta. Os companheiros rejeitam qualquer culpa dela pelo ataque. Zack declara que a protegeria de novo. Riley chora de alívio e segura sua mão.
+- Última posição: área de evacuação de Sparrow com Zack e Brick. Cajado recuperado; capuz novamente colocado. Solicita notícias a Fernanda. A capacidade de curar os companheiros após o ocorrido ainda não foi efetivamente demonstrada.
+
+19.7. ZACK
+- Guerreiro humano, aproximadamente 17 anos, cabelos castanhos, armadura prateada com detalhes dourados, escudo azul-marinho com símbolo de leão dourado e marreta recebida de Snaymi. Especialista defensivo. Irmão de Samantha (referência anterior).
+- Inconsciente no início, desperta com Miku, tenta levantar-se para procurar Riley e Lufa, sente culpa pela derrota. Snaymi agradece por ter aguentado e lhe atribui a tarefa de cuidar de Riley quando retornar.
+- Reencontra Riley, segura a mão dela, afirma que faria tudo novamente para protegê-la. Não oficializar o relacionamento antes do autor. Ao fim permanece ferido, na área de evacuação, com equipamento recuperado.
+
+19.8. ALEX, TEO, RYO, LAYLA E KAEL
+- Alex: guerreiro canino musculoso, cabelos castanhos desalinhados, olhos âmbar afiados, grandes orelhas marrons e cauda volumosa. Túnica negra dourada de mangas curtas, correias, braçadeiras, luvas sem dedos, cintos, bolsas e botas altas. Não reintroduzir pelagem de ombros removida no card atualizado. Livre da escravidão, procura o homem mascarado. Impaciente e espontâneo; cauda e orelhas expressam emoções.
+- Teo: diplomata errante, pele morena, cabelos negros curtos e cacheados, barba/bigode aparados, olhos castanhos, cicatrizes antigas nos antebraços. Túnica escura de bordados dourados florais, camisa creme, manto marrom de forro vermelho, broche e corrente, bolsas de documentos. Calmo e respeitoso; utiliza lógica e argumentação. Junto de Alex, quer fundar um reino e oferecer a coroa ao libertador.
+- Ryo: jovem de aproximadamente 20 anos, cabelo azul-escuro, olhos azuis, postura reservada, camisa creme com amarrações, colete e correias escuras, calças de combate. Sobretudo azul-marinho com pelagem clara permanece dobrado junto de Layla na clareira. Gelo, humor seco e proteção constante da irmã. Chama Snaymi de “meu senhor” e não revela sua identidade sem autorização. Nova habilidade em desenvolvimento, sem revelação.
+- Layla: aproximadamente 14 anos, cabelos longos rosados, fitas escuras nas mechas laterais, olhos rosados, vestido rosa floral, blusa creme de mangas bufantes e botas marrons. Irmã mais nova de Ryo. Não é uma combatente nesse núcleo. Reconhece Alex e Teo de Rosewell e sabe a identidade do libertador, mas não a revela.
+- Kael (o LOIRO, não Vorran): rival de Snaymi, aproximadamente 19 anos, cabelo loiro, olhos dourados, jaqueta escura com detalhes de relâmpagos dourados, pendente/crucifixo. Competitivo e explosivo. Continua treinando para Vaizel e recebeu promessa de uma luta futura com Escanor. Não esteve no confronto de Liones; não confirmar que tenha ouvido a proposta de Alex e Teo.
+
+19.9. SOLAS, FOROS, JAMIE E RUBUS
+- Solas: cabelo vermelho-alaranjado, olhos dourados com brilhos flamejantes nas etapas mais intensas, sobretudo branco com forro vermelho, roupas de combate escuras, manoplas com inscrições e botas. No encerramento: cabelo desalinhado, roupa coberta de poeira e desgaste, hematoma na bochecha, escoriações e sangue seco; fina camada alaranjada do FIRE ZONE ativa. Está de pé e imóvel diante de Escanor. Não curar o corpo por efeito retroativo da técnica.
+- Foros: cabelo negro de comprimento médio com pontas carmesins, olhos vermelhos, máscara metálica negra cobrindo a parte inferior do rosto, pelagem escura nos ombros, manto negro/vermelho, manoplas com garras, marca tribal abdominal, correntes e cintos, calças e botas escuras. No encerramento: máscara parcialmente deslocada na região nasal, queimaduras e sangue sob a máscara, ferimentos nas mãos/abdômen e rachadura no antebraço, energia rubra oscilante. Está ajoelhada na Quarta Marcha, diante do clone de Snaymi. Não desmascarar por acidente antes da continuação.
+- Jamie: aparência arcana descrita em 12.1. Retirou-se pelo portal após identificar Lufa e desencadear o ataque. Frio, calculista e leal a seu senhor; possui conhecimento dos fragmentos de Érebo. Não teve derrota ou morte confirmada.
+- Rubus: gigante musculoso pálido/acinzentado, cabelo branco, marcas escuras/vermelhas, correntes. Sorri e demonstra prazer pelo caos. Sobreviveu ao peteleco de Escanor e ao soco de Foros. Retornou pelo portal. Não confirmar cura completa ou que seus poderes máximos tenham sido usados.
+- Kael Vorran: caçador de cabelos prateados e olhos avermelhados, cicatriz facial e manto escuro; transformou-se em Morto-Vivo Esquelético durante a maior parte do combate. Retornou à forma humana e morreu após segunda extração. Não está no grupo de Jamie no fim do capítulo.
+
+19.10. OS PECADOS CAPITAIS E ELIZABETH
+- Meliodas: cabelo loiro, olhos verdes, aparência jovem, capitão e amigo de Snaymi, comportamento descontraído alternado com seriedade diante de perigo real. Reconhece o clone como amigo mesmo após a revelação. No fim está na planície.
+- Zeldris: cabelo negro, postura séria, espada demoníaca. Irmão de Meliodas, cooperando na proteção de Liones. No fim está na planície, braços cruzados.
+- Merlin: cabelos escuros, olhos dourados, postura elegante e analítica; magia violeta e gestos de estalar dedos. Namorada de Escanor nesta continuidade. No fim observa Foros e a instabilidade da marcha.
+- Escanor: forma diurna musculosa, cabelos e bigode alaranjados, olhos azuis, túnica dourada com braços expostos. Orgulhoso durante o dia, carinhoso com Merlin (chama-a de “minha lady”) e protetor de Solas. No fim está diante da aprendiz, com uma mão erguida em sinal de parada. Não confundir esta postura com raiva ou decepção.
+- Elizabeth: cabelos longos prateados, comportamento acolhedor/protetor, esposa de Meliodas. Permanece em Liones auxiliando os moradores após o ataque; não retornou à planície.
+
+======================================================================
+20. ESTADO EXATO DOS NÚCLEOS E PERSONAGENS NO ENCERRAMENTO
+======================================================================
+
+20.1. PLANÍCIE ROCHOSA PRÓXIMA DE LIONES
+- Horário: depois dos acontecimentos apresentados perto das 10h da manhã; não houve nova indicação exata de hora. Não avançar automaticamente ao meio-dia.
+- Solas: FIRE ZONE completo ainda ativo. Ferida, de pé, imóvel diante de Escanor. Olhos flamejantes, camada fina alaranjada. Não venceu oficialmente, não se declarou derrotada, não desativou a técnica em cena.
+- Foros: Quarta Marcha, ajoelhada e ferida; energia rubra instável, rachadura no antebraço; tentativa de Quinta Marcha interrompida antes de completar. Máscara permanece no rosto, parcialmente deslocada. Encarando o clone de Snaymi. Não conhece a identidade do libertador.
+- Clone de Snaymi: ativo, de frente para Foros, braço estendido lateralmente, expressão séria, olhos âmbar. Sente familiaridade, mas não recordou a ligação com Rosewell. Sabe das advertências de Merlin sobre os cubos de Jamie. Ainda não iniciou conversa com Foros.
+- Escanor: diante de Solas, mão indicando a interrupção; firme e orgulhoso, sem irritação ou decepção. Continua na forma diurna. Chá prometido a Merlin ainda não mostrado.
+- Meliodas: observador, aliviado com a intervenção, após resgatar Elizabeth. Zeldris: braços cruzados. Merlin: observa atentamente Foros. Perfect Cube já foi desfeito antes dessa etapa do combate; NÃO existe barreira envolvendo as quatro figuras no fim.
+- Ambiente: planície rochosa marcada por crateras, rachaduras, pedras quebradas e material fundido nas pegadas de Solas. Os incêndios anteriores foram recolhidos pelo FIRE ZONE. O silêncio substituiu os impactos e gargalhadas. Vento atravessa o espaço entre os personagens.
+
+20.2. MUNDO INVERTIDO
+- Verdadeiro Snaymi: entrou pelo portal subterrâneo de Sparrow com Fernanda e Miku e está em missão de resgate de Lufa. Desde a materialização do clone de Liones, possui 50% do poder físico e mágico. Não foi mostrado recebendo os conhecimentos novos do clone nem encontrando Jamie ou Rubus. Não foi mostrado deixando essa dimensão.
+- Fernanda: acompanha o verdadeiro Snaymi, mão próxima da espada durante a entrada; não demonstrou todo o resultado do treinamento. Ainda precisa entrar em contato com Riley conforme prometeu.
+- Miku: acompanha o verdadeiro Snaymi, orelhas atentas; sentiu enorme energia negativa. Não entrou em modo selvagem neste capítulo. O método de Snaymi para trazê-la de volta está reservado para o próximo conflito.
+- Lufa: inconsciente e aprisionada por raízes na última aparição direta; os seguidores a mantêm por acreditar que possui informações. Jamie já sabe que não é o receptáculo. Não foi libertada, não foi mostrado que sofreu a extração de memórias, não reconheceu nem deixou de reconhecer Snaymi em cena.
+- Jamie e Rubus: retornaram pelo portal. Não houve atualização do que fizeram depois da retirada, além de informações prévias sobre Lufa. Outros membros da organização não foram individualmente identificados.
+- Portal: a passagem subterrânea abriu ao reconhecer o receptáculo e permaneceu visível na última cena do túnel. Não confirmar se continuou aberta até o fim do capítulo. Não introduzir regras da Netflix como mitologia automática do mangá.
+
+20.3. SPARROW
+- Vorran: morto de forma confirmada, já em forma humana. A podridão associada à transformação cessou antes da morte.
+- Riley: resgatada e com cajado recuperado; capuz em uso diante dos civis; ainda debilitada, cuida de Zack e pretende auxiliar os amigos. Aguarda contato de Fernanda.
+- Zack: consciente, ferido, sob uma árvore da área de evacuação; escudo e marreta recuperados. Reencontro com Riley ocorreu. Ainda não foi mostrada recuperação total.
+- Brick: consciência recuperada, vivo, sentado na grama; debilitado e impossibilitado de acompanhar Snaymi. Confia o resgate de Lufa ao amigo. Tenta manter humor habitual.
+- Civis: evacuados das áreas de perigo do confronto; feridos recebem auxílio. Parte da vila sofreu destruição; algumas plantações recuperadas continuam crescendo. Não existe balanço oficial completo de vítimas de Sparrow, nem confirmação de reconstrução finalizada.
+
+20.4. LIONES
+- Ataque dos dez cubos neutralizado. Oito estruturas destruídas e duas desviadas; zero mortos e zero feridos NESSE ataque. Elizabeth e a criança estão bem. Elizabeth permanece no reino auxiliando os moradores. Cavaleiros e população precisam continuar a organização/assistência.
+- Merlin, Meliodas, Zeldris, Escanor e o clone não estão mais na praça: retornaram para a planície, junto de Solas e Foros.
+
+20.5. MY SWEET GLUTTONY E ARREDORES
+- Ryo: interrompeu a meditação para conversar com Alex e Teo; permaneceu junto de Layla, recebeu a proposta de fundar um reino e oferecer a coroa a seu senhor. Última reação: sorriso silencioso. Não respondeu verbalmente nem revelou a identidade de Snaymi.
+- Layla: junto do irmão, surpresa pela proposta, conhece Alex e Teo de Rosewell. Conserva a identidade de Snaymi em segredo.
+- Alex e Teo: propõem que Snaymi seja rei sem saber seu nome/rosto. A busca pelo libertador continua. Não existem fundação efetiva, nome, território ou decisão do futuro governante.
+- Kael loiro: em treinamento individual próximo a uma grande árvore; aguarda a prometida luta com Escanor. Não sabe necessariamente das revelações sobre Snaymi ou do projeto do reino.
+
+20.6. SUBCONSCIENTE DE SNAYMI
+- Érebo continua na prisão, com aparência infantil. Pacto aceito verbalmente, ainda não colocado em prática. Selo nível 4 continua sendo o último confirmado. O anel de Merlin não foi utilizado em cena. Não houve transferência de controle corporal após a negociação.
+
+======================================================================
+21. REVELAÇÕES OFICIAIS DE BASTIDORES E SPOILERS FUTUROS
+======================================================================
+
+ATENÇÃO: esta seção não descreve somente fatos já conhecidos pelo leitor. São respostas diretas e antecipações confirmadas pelo autor durante a conversa. NÃO entregar essas informações a personagens que ainda não as descobriram. NÃO converter eventos futuros em acontecimentos já ocorridos.
+
+21.1. Primeira rodada de dez respostas sobre o capítulo 9
+1) PACTO: existe uma consequência severa para quem quebra o acordo. Érebo inventou essa dinâmica e conhece suas regras; também deu vida aos demônios. O pacto não pode ser quebrado unilateralmente, mas as partes podem alcançar novo acordo. A consequência específica não foi revelada.
+2) FÚRIA SILENCIOSA: a energia azul-negra foi espalhada intencionalmente para localizar Riley e tentar encontrar Lufa. A fúria de Snaymi estava presente, sem perda de controle.
+3) FIGURAS DE CHAMAS: Snaymi pode ouvir, enxergar e trocar de lugar com elas quando quiser. Só aparecem quando ele invoca as chamas negras azuladas. Não foi confirmada consciência própria ou custo igual ao do clone de Liones.
+4) MORTE DE VORRAN: Snaymi sabia que morreria na segunda extração. Precisava da informação, porque Vorran não revelaria o paradeiro de Lufa. “1 vez é possivel sobreviver, duas não...” (formulação do autor). A morte foi consequência da técnica, conhecida antecipadamente pelo protagonista.
+5) LUFA: os Seguidores de Érebo vão investigar sua mente e retirar tudo que envolve Érebo, inclusive Snaymi, de sua memória. O autor explicou: “ela vai lembrar de tudo, menos de Snaymi”. Isso NÃO significa amnésia total, nem foi mostrado até o fim do capítulo. As memórias dos outros amigos permanecem segundo essa premissa; não determinar automaticamente cada detalhe, recordação indireta, reação ou possibilidade de recuperação.
+6) MUNDO INVERTIDO/PURGATÓRIO: “porta de casa” foi uma brincadeira, porque os seguidores se encontram no Mundo Invertido. O lugar com ligação direta a Érebo é o PURGATÓRIO. A natureza dessa ligação ainda está reservada. Não afirmar que Érebo nasceu no Purgatório, criou-o ou ficou preso lá.
+7) MIKU: perderá o controle novamente. Snaymi sabe exatamente como trazê-la de volta e vai fazê-lo. Não foi revelado o gatilho, método ou o papel de Fernanda. Não antecipar a transformação antes que o autor a escreva.
+8) LIONES: os Seguidores de Érebo procuravam o receptáculo no reino. Ao receberem a notícia da captura da suposta receptáculo, Lufa, os principais seguidores recuariam para o Mundo Invertido, deixando aliados poderosos para enfrentar os Pecados Capitais. Isso não estabelece um plano único e perfeitamente coordenado entre Vorran e todos os atacantes. No capítulo, Jamie e Rubus efetivamente retornam; Foros recusa-se a acompanhá-los, possui interesses próprios; o ataque dos cubos foi apresentado. Não inventar outros aliados ou confrontos já concluídos.
+9) RYO: a meditação está relacionada ao desenvolvimento de uma nova habilidade envolvendo GELO. Seu funcionamento permanece não revelado.
+10) REINO: existe a possibilidade real de Snaymi se tornar rei. Isso não impedirá a continuação das aventuras nem o Torneio de Vaizel. Não existe aceitação ou coroação confirmada.
+
+21.2. Segunda rodada de cinco respostas após o resgate de Liones
+1) O clone de Snaymi que apareceu diante de Meliodas possui consciência própria.
+2) Desde sua aparição, o verdadeiro Snaymi está com 50% do poder no Mundo Invertido. A cada clone, seu poder cai 50%, seja físico ou mágico. Não calcular fórmula de múltiplos clones ou poderes exatos do clone sem nova confirmação.
+3) A aparição do clone foi desencadeada pelo estado emocional de Meliodas. Não determinar se existe um gatilho automático universal ou como a marca distingue as emoções.
+4) Jamie reconhece os poderes de Érebo porque já viu inúmeros fragmentos. Isso explica por que identificou Lufa como falso receptáculo.
+5) FOROS FOI LIBERTADA POR SNAYMI EM ROSEWELL. Ela não sabe quem é Snaymi porque ele estava mascarado naquele dia. Esta informação é definitiva. Não confundir a familiaridade sentida pelo clone com um reconhecimento já concluído por qualquer um dos dois.
+
+21.3. Outros esclarecimentos do autor durante o capítulo
+- Energia azul-negra = Snaymi usando energia de Érebo. Energia dourada = Snaymi usando sua própria energia. Azul-clara = manifestação estabilizada pelo dourado conforme regra anterior. Boa parte das habilidades usadas por Érebo durante os quatro anos de possessão foi aprendida por Snaymi através da união.
+- Snaymi recebeu tanto a evolução física quanto habilidades novas/intensificadas e conhecimentos do futuro. Não há declaração de que tenha aprendido tudo ou se tornado superior a Érebo.
+- A maturidade psicológica permite que Snaymi não repita os erros de impulsividade anteriores. Isso não significa ausência de emoções, imortalidade, onisciência ou que suas decisões sejam infalíveis.
+- A situação de Lufa e Miku será desenvolvida depois. O autor tinha antecipado cenas de conflito emocional, participação mais intensa de Fernanda, nova perda de controle de Miku e o resgate da arqueira. Até o encerramento oficial, esses eventos ainda aguardam desenvolvimento.
+- Planejamentos anteriores sobre o relacionamento de Snaymi/Fernanda e Riley/Zack, um futuro par de Lufa e aproximações futuras de Miku e Brick não oficializam relacionamentos no capítulo 9. Não antecipar a evolução sem a orientação do autor.
+
+======================================================================
+22. PONTOS EM ABERTO E CUIDADOS OBRIGATÓRIOS DE CONTINUIDADE
+======================================================================
+
+22.1. Mistérios de poderes
+- Consequência exata da quebra de pacto, condições de execução e interrupção antes dos sessenta segundos, forma de reduzir o selo, funcionamento e entrega do anel de Merlin.
+- Limites da expansão sensorial azul-negra; origem da resistência de Snaymi à podridão sem chamas visíveis; regras de consumo de energia pelas chamas; relação entre as figuras flamejantes e o clone de sombra.
+- Mecânica das múltiplas cópias, consciência compartilhada ou não, transferência de conhecimento, recombinação, duração, alcance, consequências de destruir um clone, proporção do poder de cada manifestação.
+- Método de retirada/recuperação de consciência e extração de informações, risco do primeiro uso e natureza da fatalidade da segunda aplicação. Não transformar a técnica em cura ou leitura mental sem limite.
+- Mecanismo da falha mágica de Riley durante o ataque, efetiva cura dos feridos de Sparrow, condição de seus poderes após o resgate.
+- Limites das construções de Jamie e suas runas, verdadeiro potencial das correntes de Rubus, identificação dos fragmentos de Érebo e objetivo completo dos seguidores.
+- Quantidade máxima de marchas de Foros, duração e permanência dos ganhos, recuperação de reservas mágicas, consequência de completar a Quinta Marcha e possibilidade de superar o limite físico com treinamento.
+- Nome/efeito dos olhos flamejantes de Solas, limites do FIRE ZONE, consumo de mana e duração, possibilidade de recolher fontes diferentes de fogo. Nenhuma vencedora oficial.
+- Nova técnica de gelo de Ryo; prometida luta entre Kael loiro e Escanor; preparação de Vaizel.
+
+22.2. Mistérios de trama
+- Resgate de Lufa ainda precisa ocorrer. Quando e como os seguidores irão remover as lembranças relacionadas a Érebo/Snaymi? Quais serão as consequências do reencontro? Não decidir essas questões antes de o autor escrever.
+- A conversa entre clone de Snaymi e Foros ainda não aconteceu. Ambos ainda não conectaram a ligação com Rosewell. Não presumir gratidão, aliança, romance, hostilidade ou adesão ao projeto de reino.
+- Alex e Teo ainda não descobriram o nome do libertador, e Ryo não deu resposta verbal à proposta. Snaymi ainda não recebeu a oferta de coroa. Não criar reino, nome, leis, território, sistema político ou rainha sem autorização.
+- Relação profunda de Érebo com o Purgatório, sua história com Caos e os demais fragmentos ainda precisa ser revelada. “Porta de casa” não é pista literal sobre origem dimensional.
+- O ataque a Liones terminou sem mortos e feridos nesse episódio, mas não elimina a ameaça dos seguidores. O futuro do reino e eventuais outros adversários dependem da continuação.
+
+22.3. Erros que não devem ser cometidos ao continuar
+- Não ressuscitar Vorran por confundir sua transformação com imortalidade. Ele morreu em forma humana.
+- Não tratar Brick como morto ou ressuscitado. Foi sua consciência que retornou; corpo sempre vivo.
+- Não afirmar que a precisão absoluta de Lufa falhou. A flecha apodreceu no caminho correto.
+- Não confundir Kael loiro com Kael Vorran. O primeiro está vivo e treinando; o segundo morreu em Sparrow.
+- Não confundir o Snaymi original (Mundo Invertido, 50% de poder) com seu clone consciente (planície, diante de Foros).
+- Não confirmar que o clone transmitiu imediatamente a advertência sobre Jamie ao original.
+- Não fazer Érebo assumir o corpo, reduzir o selo ou executar o pacto retroativamente. Uso de energia azul-negra não equivale a possessão.
+- Não declarar BIOCOLOR ou Assassin Mode ativos em cenas que não os apresentam. Não confundir o FIRE ZONE com cura, ou olhos flamejantes com uma transformação nomeada.
+- Não dizer que Foros completou a Quinta Marcha, perdeu permanentemente seu poder ou alcançou o limite máximo definitivo. Ela tentou ativar e foi interrompida.
+- Não considerar Solas plenamente recuperada ou vencedora oficial. Mantém ferimentos, FIRE ZONE ativo e vantagem na etapa final, mas combate interrompido.
+- Não manter o Perfect Cube na cena final. Merlin já o desfez antes da Quarta Marcha. O cenário é novamente a planície aberta.
+- Não trazer Elizabeth de volta à planície sem nova ação. Ela permaneceu em Liones.
+- Não confundir a retirada de Jamie/Rubus com morte ou derrota definitiva. Foros ficou por escolha própria, sem lealdade estabelecida a eles.
+- Não estender as cinquenta toneladas de cada cubo à massa original de 200 metros, nem calcular força máxima dos personagens com base na interceptação conjunta.
+- Não transformar “nenhuma pessoa morreu/ficou ferida” no ataque a Liones em ausência de feridos em Sparrow ou durante toda a batalha entre guerreiras.
+- Não alterar as roupas novas de slime ou acessórios dos três protagonistas sem ação narrativa. Preservar a distinção das cores e a aparência original, em especial o olho âmbar de Snaymi sem transformação, o cabelo ruivo de Fernanda, as orelhas/cauda felinas de Miku e as características caninas de Alex.
+- Não escrever diálogos caricatos que reduzam cada personagem a uma única característica. Solas e Foros gostam de lutar, mas têm inteligência e interesses; Escanor é orgulhoso e também protetor; Merlin analisa sem ser onisciente; Meliodas alterna humor e seriedade; Zeldris demonstra atenção; Ryo é leal e protege Layla; Snaymi conserva o carinho pelos companheiros.
+
+======================================================================
+23. FONTES CONSULTADAS E LIMITES DESTE DOSSIÊ
+======================================================================
+
+Base principal: textos do capítulo 9 enviados pelo autor ao longo da conversa, arquivos TXT de cenas e esclarecimentos diretos sobre as habilidades e o planejamento. As referências a Nanatsu no Taizai, Black Clover e Stranger Things que aparecem nas cenas anteriores são inspirações de caracterização/ambientação; não constituem novas regras deste mangá. Não foi necessário pesquisar fontes externas para compilar o capítulo particular do autor.
+
+Arquivos de cenas disponíveis e consultados:
+- Texto colado(20261207-142204).txt: A fúria silenciosa.
+- Texto colado(20261207-145721).txt: Ainda não terminamos.
+- Texto colado(20261207-151940).txt: Ele é meu.
+- Texto colado(20261207-154642).txt: Um morto-vivo tem medo de morrer?
+- Texto colado(20261207-175304).txt: O medo da morte.
+- Texto colado(20261207-182731).txt: A porta de casa.
+- Texto colado(20261207-185922).txt: O chamado do Sol.
+- Texto colado(20261207-213717).txt: O orgulho e sua aprendiz (primeira sequência).
+- Texto colado(20261208-174905).txt: O aquecimento do Sol.
+- Texto colado(20261208-193314).txt: A Ascensão Rubra.
+- Texto colado(20261208-203251).txt: O orgulho e sua aprendiz (segunda sequência).
+- Texto colado(20261208-211539).txt: A Ascensão Rubra contra o FIRE ZONE.
+
+Cenas compartilhadas diretamente no histórico da conversa, incorporadas à consolidação:
+- Abertura: O Terror de um Caçador (07h em Sparrow, queda de Brick, sequestros de Lufa e Riley). O texto integral dessa abertura não foi recuperado como arquivo separado na compilação; a seção 02 utiliza os registros detalhados de continuidade e os trechos preservados. Foi realizada tentativa de recuperar o original, sem retorno do texto completo. Não utilizar essa seção como transcrição literal de todos os parágrafos da abertura.
+- Uma proposta a Érebo.
+- Um rei sem coroa.
+- O limite da Ascensão Rubra (encerramento oficial do capítulo 9).
+- Esclarecimentos do autor sobre as cores da energia, as dez perguntas de bastidores e as cinco respostas sobre o clone, Jamie e Foros.
+
+Referência de capítulos anteriores: Meu_Manga_2.0_T2_Capitulo_08_Resumo_de_Continuidade.txt e registros de continuidade dos capítulos 5, 6 e 7. Utilizados para preservar conexões já estabelecidas, não para criar eventos adicionais no capítulo 9.
+
+Os cards de Jamie, Foros e Rubus foram discutidos na sequência do aquecimento do Sol. As descrições de técnicas ainda não demonstradas foram mantidas separadas na seção 18.10 e demais referências pertinentes. Textos de cards não devem prevalecer sobre acontecimentos narrados ou novas confirmações do autor.
+
+Este é um dossiê de continuidade detalhado, não a versão integral diagramada, ilustrada ou palavra por palavra do capítulo. A síntese preserva a sequência de acontecimentos, regras, diálogos essenciais e situações finais, com as limitações explicitadas acima. Não foram criadas novas cenas, teorias tratadas como fatos ou definições de poder sem confirmação.
+
+======================================================================
+24. GUIA DE RETOMADA DO CAPÍTULO 10
+======================================================================
+
+TEXTO CURTO PARA CONTEXTUALIZAR UM NOVO CHAT:
+
+“Estamos escrevendo/reagindo ao Meu Mangá 2.0, 2ª temporada. O capítulo 9, O Terror de um Caçador, terminou oficialmente em O limite da Ascensão Rubra. Na planície rochosa próxima a Liones, Escanor interrompe Solas e o clone consciente de Snaymi interrompe Foros antes que ela complete a Quinta Marcha, pois apareceu uma rachadura no antebraço e sua energia ficou instável. Solas está ferida, de pé, FIRE ZONE ainda ativo. Foros está ferida, ajoelhada, na Quarta Marcha; não completou a quinta. Não houve vencedora oficial nem conversa entre Foros e Snaymi. O clone está diante dela, sério, sentindo familiaridade, mas ainda não a reconheceu como a pessoa que libertou em Rosewell. Foros ainda não sabe quem ele é. Escanor está diante da aprendiz, firme, com a mão sinalizando parada. Meliodas, Zeldris e Merlin observam. Elizabeth ficou em Liones após o ataque neutralizado dos dez cubos de Jamie. O verdadeiro Snaymi está no Mundo Invertido com Fernanda e Miku, em busca de Lufa, com 50% de seu poder físico e mágico enquanto o clone está ativo. Lufa foi vista inconsciente e suspensa por raízes; Jamie descobriu que não é receptáculo, mas quer informações. Jamie e Rubus retornaram pelo portal. Em Sparrow, Vorran morreu, Riley foi resgatada, Zack está consciente e Brick recuperou a consciência, porém os três continuam debilitados. Alex e Teo propuseram a Ryo fundar um reino e fazer do libertador mascarado seu rei; Snaymi desconhece a proposta. Ryo desenvolve uma nova habilidade de gelo, ainda não revelada; Kael loiro treina e recebeu promessa de lutar com Escanor. O pacto de sessenta segundos com Érebo e o selo de nível 3 foram aceitos verbalmente, mas não executados. O selo permanece no último nível confirmado, 4. Respeitar as regras e os spoilers separados deste dossiê. Não antecipar a remoção das memórias de Lufa ou a transformação selvagem de Miku antes de serem escritos. Preservar características físicas, roupas, expressões, movimentos, ambiente, naturalidade dos diálogos e continuidade.”
+
+FIM DO DOSSIÊ DO CAPÍTULO 9.
+PRÓXIMO CAPÍTULO: 10.

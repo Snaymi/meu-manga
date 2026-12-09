@@ -7,7 +7,7 @@ fontes:
   - "[[99 - Fontes Originais/Quem é Riley.txt]]"
   - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
 tags: [riley, meu-manga]
-revisado_em: 2026-12-02
+revisado_em: 2026-12-09
 ---
 
 # Diário de Evolução
@@ -77,3 +77,7 @@ Fonte: páginas 001–026 da rota E:/GitHub/Personal/meu-manga/2° temporada/Cap
 - **Registro:** informou que o caçador ligado à busca por Érebo descobriu que ela é elfa e pretende capturá-la. Zack desmaiou ao tentar defendê-la; Brick e Lufa enfrentavam o homem. Riley comunicou que sua própria magia não funciona.
 - **Estado/limites:** o resultado do combate e a causa da falha não são mostrados. A mensagem não revela o nome do caçador.
 - **Autorização:** pedido explícito do autor para atualizar o capítulo concluído.
+
+## 2026-12-09 — Capítulo 9 encerrado
+
+Fonte: [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]. Riley é capturada por Vorran, resgatada por Snaymi e reencontra Zack na evacuação de Sparrow. Continua debilitada; a relação com Zack não foi oficializada.

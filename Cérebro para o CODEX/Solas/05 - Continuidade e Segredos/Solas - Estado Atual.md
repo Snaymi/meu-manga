@@ -2,12 +2,13 @@
 id: solas-estado-atual
 personagem: Solas
 tipo: estado-de-continuidade
-status_canon: CANÔNICO ATÉ O CAPÍTULO 36
+status_canon: "CANÔNICO ATÉ O CAPÍTULO 36 DA 1ª TEMPORADA; EVENTOS DA 2ª TEMPORADA ATÉ O CAPÍTULO 9"
 fontes:
+  - "[[Temporada 2/Capítulo 9 - O Terror de um Caçador]]"
   - "E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt"
   - '[[Solas/99 - Fontes Originais/Ficha Canônica Consolidada - Solas.txt]]'
 tags: [solas, continuidade, meu-manga]
-revisado_em: 2026-11-12
+revisado_em: 2026-12-09
 ---
 
 # Estado atual — Solas
@@ -47,3 +48,8 @@ Fonte: [[Temporada 2/Capítulo 7 - Sol Ardente]].
 - Venceu a prova de combate contra Ryo e Kael juntos. A cooperação, a velocidade atual de Kael e a esfera máxima atual de Ryo criaram dificuldade real. O capítulo não mostra nenhum ataque ofensivo direto dos dois acertando o corpo de Solas.
 - Usou voluntariamente FIRE ZONE para recolher o fogo ao alcance e romper de dentro para fora a esfera de gelo. Terminou cansada e ofegante; o casaco tinha marcas de desgaste e as runas das manoplas perderam brilho. A técnica ficou desativada.
 - Escanor observou que Solas tende a prolongar os combates porque gosta de lutar. Isso pode ser perigoso contra adversários mais duráveis; não atribuir outras fraquezas sem confirmação.
+
+## 2ª temporada, capítulo 9 — combate interrompido
+
+Fonte: [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]. Solas enfrenta Foros e usa o FIRE ZONE completo, concentrando as chamas numa camada alaranjada que torna o contato perigoso e derrete o terreno sob suas botas. A técnica não cura seus ferimentos. No encerramento está de pé e ferida, com hematoma, escoriações, sangue seco e roupa coberta de poeira/desgaste; FIRE ZONE segue ativo. Escanor sinaliza a interrupção. Não há vencedora oficial, rendição ou desativação confirmada.
+

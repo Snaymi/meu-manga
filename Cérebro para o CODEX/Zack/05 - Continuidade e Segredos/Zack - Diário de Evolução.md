@@ -7,7 +7,7 @@ fontes:
   - "[[99 - Fontes Originais/Ficha Canônica Consolidada - Zack.txt]]"
   - "[[99 - Fontes Originais/Quem é Zack - Ficha Preliminar.txt]]"
 tags: [zack, meu-manga]
-revisado_em: 2026-12-02
+revisado_em: 2026-12-09
 ---
 
 # Zack — Diário de evolução da ficha
@@ -57,3 +57,7 @@ Fonte: páginas ilustradas 001–093; [[Temporada 2/Capítulo 2 - O novo desconh
 - **Registro:** tentou proteger Riley do caçador e desmaiou. Estado e recuperação posteriores não foram mostrados.
 - **Continuidade:** não atribuir o desmaio a uma causa ou ferimento específico.
 - **Autorização:** pedido explícito do autor para atualizar o capítulo concluído.
+
+## 2026-12-09 — Capítulo 9 encerrado
+
+Fonte: [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]. Zack sobrevive ao ataque, desperta ainda ferido, reencontra Riley e permanece com ela na evacuação de Sparrow. O sentimento recíproco não se tornou relacionamento oficial.

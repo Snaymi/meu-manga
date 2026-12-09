@@ -53,3 +53,12 @@ A ficha diz que Riley costuma esconder as orelhas élficas com capuz quando prec
 A imagem de descanso mostra Riley com roupa clara de mangas compridas, laços verdes e ornamentos florais em verde e dourado. Os cabelos verdes e uma orelha pontuda aparecem visíveis. O ambiente de quarto e a pose não definem um acontecimento específico nem indicam que essa roupa seja usada em toda ocasião de descanso.
 
 ![Riley em roupa de descanso — referência visual](Imagens/Riley%20de%20pijama.png)
+
+
+<!-- t2-cap9-riley-outfit -->
+## Capítulo 9 — capa verde com capuz
+
+Referência de capa verde com capuz, blusa clara, conjunto verde em camadas, couro, botas e cajado com cristal. O capuz cobre as orelhas. ![[Temporada 2/Referências Visuais/Capítulo 9/Riley com capuz.png]]
+
+[[Temporada 2/Capítulo 9 - O Terror de um Caçador]]
+

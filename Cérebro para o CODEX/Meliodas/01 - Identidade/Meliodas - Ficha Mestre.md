@@ -2,13 +2,13 @@
 id: meliodas-ficha-mestre
 personagem: Meliodas
 tipo: ficha-mestre
-status_canon: "ATUALIZADO ATÉ O FIM DO CAPÍTULO 5"
+status_canon: "ATUALIZADO ATÉ O FIM DO CAPÍTULO 9"
 fontes:
   - "[[Temporada 2/Capítulo 3 - Adaptação]]"
   - "[[Temporada 2/Capítulo 4 - Dimensão Paralela]]"
   - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
   - "[[Temporada 2/Referências Visuais/Capítulo 4 - Roupas]]"
-revisado_em: 2026-12-01
+revisado_em: 2026-12-09
 tags: [meliodas, meu-manga]
 ---
 
@@ -58,3 +58,9 @@ Meliodas treina flexões sob a penalidade dimensional ao lado de Snaymi. Observa
 ## 2ª temporada, capítulo 8 — partida para Liones
 
 Meliodas afirma que acontecimentos em Britannia precisam ser prevenidos e menciona Brick e Lufa, sem detalhar ali a ameaça. Depois segue para Liones com Zeldris. O capítulo não mostra a chegada nem esclarece se o plano mencionado se refere ao confronto em Sparrow. [[Temporada 2/Capítulo 8 - Um Futuro Sombrio]]
+
+<!-- t2-cap9-meliodas -->
+## 2ª temporada, capítulo 9 — defesa de Liones e interrupção do combate
+
+Meliodas participa da defesa de Liones ao lado de Zeldris. Destrói três dos cubos de Jamie e ajuda a neutralizar outro; durante a crise, resgata Elizabeth. O capítulo não mostra transformação demoníaca dele nesse confronto. Depois, retorna à planície rochosa e observa o encerramento da luta entre Solas e Foros, aliviado com a intervenção. Não há vencedor oficial. [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]
+

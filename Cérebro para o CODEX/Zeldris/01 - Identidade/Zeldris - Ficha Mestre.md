@@ -2,12 +2,12 @@
 id: zeldris-ficha-mestre
 personagem: Zeldris
 tipo: ficha
-status_canon: "ATUALIZADO ATÉ O FIM DO CAPÍTULO 5"
+status_canon: "ATUALIZADO ATÉ O FIM DO CAPÍTULO 9"
 fontes:
   - "[[Zeldris/99 - Fontes Originais/Fontes e Proveniência]]"
   - "[[Temporada 2/Capítulo 4 - Dimensão Paralela]]"
   - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
-revisado_em: 2026-12-01
+revisado_em: 2026-12-09
 tags: [zeldris, meu-manga]
 ---
 
@@ -52,3 +52,9 @@ Traje vermelho e preto com fivela dourada, cabelo escuro levantado e marca demon
 ## 2ª temporada, capítulo 8 — esfera e partida
 
 Uma esfera vermelha aparece associada à cena de Zeldris antes da chegada do Snaymi futuro; o capítulo não explica a mecânica nem estabelece que Zeldris tenha causado a viagem temporal. Ao final, segue com Meliodas para Liones. [[Temporada 2/Capítulo 8 - Um Futuro Sombrio]]
+
+<!-- t2-cap9-zeldris -->
+## 2ª temporada, capítulo 9 — defesa de Liones
+
+Zeldris protege Liones ao lado de Meliodas. Identifica padrões nas marchas de Foros e percebe o risco da tentativa de Quinta Marcha; na defesa contra os cubos de Jamie, invoca uma espada demoníaca para destruir um deles e ajuda na neutralização de outro. Não lhe é atribuída técnica específica não nomeada. Ao fim, está na planície rochosa, de braços cruzados, observando o combate interrompido. [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]
+

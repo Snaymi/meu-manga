@@ -8,7 +8,7 @@ fontes:
   - "[[99 - Fontes Originais/Ficha Canônica Consolidada - Zack.txt]]"
   - "[[99 - Fontes Originais/Quem é Zack - Ficha Preliminar.txt]]"
 tags: [zack, meu-manga]
-revisado_em: 2026-12-02
+revisado_em: 2026-12-09
 ---
 
 # Zack — Linha do tempo conhecida
@@ -55,3 +55,7 @@ Viaja a Sparrow com Riley, Brick e Lufa. Ajuda Riley a examinar uma amostra cont
 ## 2ª temporada, capítulo 8 — defesa de Riley
 
 Durante a ameaça do caçador em Sparrow, Zack tenta proteger Riley e desmaia, conforme o relato dela transmitido ao grupo. O capítulo não esclarece a causa nem mostra sua recuperação. [[Temporada 2/Capítulo 8 - Um Futuro Sombrio]]
+
+## 2ª temporada, capítulo 9 — defesa e reencontro com Riley
+
+Após desmaiar defendendo Riley, desperta em Sparrow ainda ferido e tenta levantar-se para procurar Riley e Lufa. Snaymi pede que cuide de Riley. Mais tarde, reencontra-a na evacuação, segura sua mão e reafirma que a protegeria novamente. Escudo e marreta estão recuperados, mas a condição física plena não foi mostrada. [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]

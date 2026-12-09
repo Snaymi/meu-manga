@@ -43,3 +43,7 @@ System.Collections.Hashtable.Text
 - **Fonte:** relato de Riley; [[Temporada 2/Capítulo 8 - Um Futuro Sombrio]].
 - **Registro:** Brick luta contra o caçador em Sparrow. Nenhum resultado, ferimento, remoção do colar ou desfecho foi mostrado.
 - **Autorização:** pedido explícito do autor para atualizar o capítulo concluído.
+
+## 2026-12-09 — Capítulo 9 encerrado
+
+Fonte: [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]. A consciência de Brick é recuperada por Snaymi; ele desperta, mas continua fisicamente debilitado e não pode acompanhar a busca por Lufa.

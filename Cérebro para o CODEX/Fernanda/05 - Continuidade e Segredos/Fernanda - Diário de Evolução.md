@@ -7,7 +7,7 @@ fontes:
   - "[[99 - Fontes Originais/Fernanda - Ficha Canônica Consolidada.txt]]"
   - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
 tags: [fernanda, meu-manga]
-revisado_em: 2026-12-02
+revisado_em: 2026-12-09
 ---
 
 # Diário de Evolução
@@ -102,3 +102,7 @@ Fonte: resumo canônico do autor e rota de 117 páginas; [[Temporada 2/Capítulo
 - **Registro:** tentou contato mágico com Riley e ouviu a declaração da versão futura de Snaymi sobre a morte futura de Fernanda e Miku, sem detalhes. Recebeu o alerta da crise em Sparrow e partiu para lá com Snaymi e Miku.
 - **Continuidade:** a comunicação não teve limites definidos; não inferir causa ou contexto das mortes relatadas.
 - **Autorização:** pedido explícito do autor para atualizar o capítulo concluído.
+
+## 2026-12-09 — Capítulo 9 encerrado
+
+Fonte: [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]. Fernanda auxilia os feridos, ampara Brick e Riley em Sparrow e acompanha Snaymi e Miku ao Mundo Invertido para buscar Lufa. A preocupação e o carinho por Snaymi continuam evidentes, mas a relação não foi oficialmente assumida.

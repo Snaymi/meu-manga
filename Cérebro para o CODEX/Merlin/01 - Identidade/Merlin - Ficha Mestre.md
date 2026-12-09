@@ -2,13 +2,13 @@
 id: merlin-ficha-mestre
 personagem: Merlin
 tipo: ficha-mestre
-status_canon: "ATUALIZADO ATÉ O FIM DO CAPÍTULO 5"
+status_canon: "ATUALIZADO ATÉ O FIM DO CAPÍTULO 9"
 fontes:
   - "[[Temporada 2/Capítulo 3 - Adaptação]]"
   - "[[Temporada 2/Capítulo 4 - Dimensão Paralela]]"
   - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
   - "[[Temporada 2/Referências Visuais/Capítulo 4 - Roupas]]"
-revisado_em: 2026-12-01
+revisado_em: 2026-12-09
 tags: [merlin, meu-manga]
 ---
 
@@ -59,3 +59,9 @@ Merlin admite a Elizabeth que o teste foi perigoso. Acredita que há uma forma s
 ## 2ª temporada, capítulo 8 — treino e ritual
 
 Merlin explica que a transformação humanoide completa sobrecarrega Miku com informações sensoriais e corporais e propõe treino gradual. Mais tarde realiza um ritual envolvendo Snaymi e sua versão futura; o efeito além do desaparecimento do visitante não é explicado. Parte para My Sweet Gluttony para procurar Escanor e diz que reencontrará o grupo em Liones. [[Temporada 2/Capítulo 8 - Um Futuro Sombrio]]
+
+<!-- t2-cap9-merlin -->
+## 2ª temporada, capítulo 9 — evacuação e contenção
+
+Merlin identifica as runas antidefesa dos cubos de Jamie e não tenta bloqueá-los com o Cubo Perfeito. Teletransporta civis para fora da área de risco e leva Solas e Foros, contidas pela barreira, à planície rochosa; desfaz o Cubo Perfeito antes da etapa final do combate. Observa as marchas de Foros e interpreta a rachadura no antebraço e a oscilação da energia como sinais de que a Quinta Marcha excede a tolerância do corpo. No fim, acompanha Foros atentamente na planície. Elizabeth permanece em Liones. [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]
+

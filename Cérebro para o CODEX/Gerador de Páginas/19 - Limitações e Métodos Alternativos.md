@@ -1,0 +1,20 @@
+---
+id: protocolo-19-limitacoes-e-metodos-alternativos
+tipo: protocolo-producao
+agente: gerador-de-paginas
+status: ATIVO
+versao: 1.1
+revisado_em: 2026-12-08
+tags: [producao-manga, protocolo, gerador]
+---
+
+# Limitações e Métodos Alternativos
+
+Confirme capacidade atual da ferramenta antes de prometer proporção, resolução, múltiplas referências, texto, máscaras, sementes ou edição localizada. Registre a experiência que sustenta cada afirmação. Limites anteriores são observações, não garantias futuras.
+
+Fluxos possíveis, sujeitos a suporte e autorização: página inteira em uma geração; página com referência geométrica; painéis/grupos separados e montagem externa. Compare fidelidade, risco de inconsistência e requisitos. Não instalar ferramenta ou editar configuração. Se texto renderizado for falho, composição tipográfica externa só quando autorizada e sempre mantendo literalidade. Se nenhum fluxo atende, relate bloqueio e peça decisão; não degrade roteiro ou identidade em silêncio.
+
+## Versão 1.1 — Capacidade e evidência
+Capacidades e limites são associados à ferramenta/sessão/data testada. Cinco referências permanece observação provisória, não limite universal. Mantenha separados: método comprovado, método proposto e método não testado. Nesta versão, não houve novo teste de máscaras, edição localizada, composição externa, geração em grupos, letreiramento separado ou referências geométricas visuais.
+
+Compare conceitualmente fidelidade, consistência, chamadas e trabalho operacional, mas não apresente hipótese como capacidade existente. Não gerar testes fora do escopo; pedir decisão somente se falta de capacidade bloquear requisito essencial.

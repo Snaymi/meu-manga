@@ -1,0 +1,35 @@
+---
+id: protocolo-02-hierarquia-canonica
+tipo: protocolo-producao
+agente: compartilhado
+status: ATIVO
+versao: 1.1
+revisado_em: 2026-12-08
+tags: [producao-manga, protocolo, protocolo]
+---
+
+# Hierarquia Canônica
+
+## História
+1. Correção autoral explícita mais recente.
+2. Roteiro autorizado atual.
+3. Continuidade canônica consolidada e fontes de cronologia.
+4. Storyboards/páginas aprovados compatíveis com as anteriores.
+5. Escolha artística local que não acrescente nem contradiga fatos.
+
+## Aparência
+1. Correção visual recente do autor.
+2. Forma, estado e roupa definidos para a cena.
+3. Ficha canônica/guia visual.
+4. Referência específica de aparência/roupa/objeto.
+5. Página anterior compatível.
+6. Inferência mínima apenas em detalhe não essencial.
+
+Use a fonte mais específica e atual. Arte de personagem orienta visual, mas frases promocionais/eventos não se tornam automaticamente canônicos. Confira conteúdo, não apenas nome do arquivo. Não use fandom/memória de adaptações como fonte. Se não houver resolução inequívoca, registre o conflito e pergunte ao autor.
+
+## Versão 1.1 — Identidade da fonte
+Identifique cada fonte narrativa por temporada, capítulo, trecho, caminho/nome, versão/data, primeira e última frase narrativa, intervalo autorizado e identificador do anexo/conversa. Calcule SHA-256 quando os bytes estiverem acessíveis; para texto colado, registre identificador da mensagem/anexo e as frases de limite. Nome de arquivo igual não prova conteúdo igual.
+
+Não misture versões silenciosamente. Diferencie narração, diálogo, pensamento, SFX, cartela, observação editorial, restrição de continuidade, referência externa e informação ainda proibida. Notas editoriais podem orientar a representação, mas não se tornam automaticamente fala ou acontecimento. Registro incompleto de autorização não prova que ela não existiu; use a solicitação direta do autor como autorização dentro do escopo.
+
+História: correção autoral explícita mais recente > roteiro autorizado identificado > continuidade canônica consolidada > storyboard/páginas compatíveis > escolha artística local. Aparência: correção visual autoral > forma/figurino definido para a cena > ficha/guia canônico > referência visual associada ao ID > página anterior compatível > inferência neutra não essencial.

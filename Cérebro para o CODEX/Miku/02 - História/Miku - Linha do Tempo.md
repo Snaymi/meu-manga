@@ -8,7 +8,7 @@ fontes:
   - "[[99 - Fontes Originais/Quem é miku.txt]]"
   - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
 tags: [miku, meu-manga]
-revisado_em: 2026-12-02
+revisado_em: 2026-12-09
 ---
 
 # Linha do Tempo
@@ -73,3 +73,7 @@ Merlin explica a Miku as diferenças entre a forma parcial controlada, a transfo
 ## 2ª temporada, capítulo 8 — treino gradual da forma humanoide
 
 Merlin explica a sobrecarga sensorial e corporal associada à transformação humanoide completa de Miku e propõe progressão gradual. Miku manifesta traços parciais, mas o capítulo não confirma controle total. Ela ouve a declaração do Snaymi futuro sobre sua morte naquela linha temporal. Depois do ritual de Merlin, confirma que o Snaymi presente continua sendo ele mesmo e segue com ele e Fernanda para Sparrow. [[Temporada 2/Capítulo 8 - Um Futuro Sombrio]]
+
+## 2ª temporada, capítulo 9 — evacuação e busca por Lufa
+
+Percebe Zack vivo e o impede de se levantar ferido, participa da evacuação de civis em Sparrow, reconhece energia de Érebo e defende Riley. No túnel, adapta a visão e detecta energia negativa; acompanha Snaymi e Fernanda ao Mundo Invertido para procurar Lufa. Não perde o controle nem entra em modo selvagem neste capítulo. [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]

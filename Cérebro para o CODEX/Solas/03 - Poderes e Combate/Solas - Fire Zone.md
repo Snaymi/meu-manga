@@ -40,3 +40,7 @@ FIRE ZONE é uma técnica voluntária dominada. Solas pode recolher todo fogo qu
 No treino, Solas reuniu as chamas do campo, concentrou-as junto ao corpo e atravessou uma esfera de gelo com 500 m de raio e 1 km de diâmetro, liberando o fogo por dentro. A esfera se rompeu, mas água, vapor e fragmentos permaneceram. Alcance, custo, temperatura, duração e capacidade máxima continuam sem medidas canônicas.
 
 Fonte: [[Temporada 2/Capítulo 7 - Sol Ardente]]
+
+## Demonstração ampliada — capítulo 9
+
+Durante a luta contra Foros, Solas completa o FIRE ZONE depois de reunir as chamas existentes no campo numa camada alaranjada, uniforme e intensa sobre o corpo e as roupas. O contato torna-se perigoso: Foros sofre queimaduras ao bloquear/segurar seus golpes; o terreno rochoso derrete sob as botas de Solas. A cena demonstra concentração térmica e dano por contato, sem temperatura numérica, custo zero, dano instantâneo universal ou limite máximo estabelecido. O FIRE ZONE não cura os ferimentos de Solas. No fim, continua ativo e a luta é interrompida antes de qualquer vencedora oficial. [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]

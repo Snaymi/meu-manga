@@ -38,3 +38,12 @@ A imagem apresenta Lufa com os pais como referência visual familiar. O pai morr
 - Diferenciar traje casual, traje de arqueira e aparência infantil.
 - O arco é comum e personalizado; efeitos de energia pertencem a Lufa.
 - A referência familiar não significa que ambos os pais estejam vivos no presente.
+
+
+<!-- t2-cap9-lufa-outfit -->
+## Capítulo 9 — traje de caçadora
+
+Referência de roupa em camadas verdes e marrons, proteção leve de couro, braceletes, botas, arco e aljava. Não implica uso de habilidades durante o capítulo. ![[Temporada 2/Referências Visuais/Capítulo 9/LUFA.png]]
+
+[[Temporada 2/Capítulo 9 - O Terror de um Caçador]]
+

@@ -1,0 +1,20 @@
+---
+id: protocolo-05-figurinos-e-equipamentos
+tipo: protocolo-producao
+agente: gerador-de-paginas
+status: ATIVO
+versao: 1.1
+revisado_em: 2026-12-08
+tags: [producao-manga, protocolo, gerador]
+---
+
+# Figurinos e Equipamentos
+
+Para cada personagem/painel, compare roupa e equipamento com o estado indicado: corte, cor, camada, fechamento, calçado, acessório, arma, mão que segura, dano e presença/ausência. Distingua forma base de transformação e roupa habitual de figurino deste capítulo. Não mova equipamento entre pessoas nem altere armas por conveniência.
+
+Evite clipping entre corpo, roupa, cabelo, arma e ambiente; verifique funcionalidade física sem redesenhar figurino. Elemento que não consta fica de fora, salvo preenchimento neutro e não canônico permitido. Roupa rasgada, retirada ou ensanguentada só com instrução narrativa.
+
+## Versão 1.1 — Inventário por peça
+Quando roupa ou equipamento afeta continuidade, valide peça por peça: proprietário, camada/tipo, cor, aparência, referência, localização corporal, condição e estado (vestida, empunhada, carregada, guardada, removida, danificada, destruída ou deixada). Registre separadamente se está visível, parcialmente visível ou ocultada pela câmera. Ocultação não remove a peça.
+
+Uma peça não some, reaparece, muda de cor/desenho ou passa a outro personagem sem transição autorizada. Luz pode mudar aparência tonal, mas não autoriza alterar o desenho. Consulte guia vigente diretamente; não propague erro da página anterior. Se item essencial está encoberto, valide continuidade pelo estado e enquadramento, não declare ausência.

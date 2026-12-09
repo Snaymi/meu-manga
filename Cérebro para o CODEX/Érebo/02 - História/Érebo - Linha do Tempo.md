@@ -2,13 +2,14 @@
 id: erebo-linha-do-tempo
 personagem: Érebo
 tipo: linha-do-tempo
-status_canon: CANÔNICO ATÉ O CAPÍTULO 5 DA SEGUNDA TEMPORADA
+status_canon: "CANÔNICO ATÉ O CAPÍTULO 9 DA SEGUNDA TEMPORADA"
 fontes:
+  - "[[Temporada 2/Capítulo 9 - O Terror de um Caçador]]"
   - '[[Temporada 2/Capítulo 4 - Dimensão Paralela]]'
   - "E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt"
   - '[[Érebo/99 - Fontes Originais/Ficha Canônica Consolidada - Érebo.txt]]'
 tags: [erebo, historia, cronologia, meu-manga]
-revisado_em: 2026-12-01
+revisado_em: 2026-12-09
 ---
 
 # Linha do tempo — Érebo
@@ -64,3 +65,8 @@ Merlin e Meliodas revelam a Snaymi, Fernanda e Miku que CAOS criou Érebo. Melio
 ## Segunda temporada, capítulo 5
 
 Érebo manifesta-se na barraca de Snaymi sob a aparência infantil de seu receptáculo; apenas Snaymi consegue vê-lo e ouvi-lo. A entidade debocha dele e a manifestação desaparece quando Snaymi deixa de lhe dar atenção, sem tentativa de possessão. Mais tarde, durante o desequilíbrio do BIOCOLOR, há sinais de possível influência de Érebo, mas não se confirma controle completo do corpo. O Assassin Mode termina depois que Merlin intensifica a penalidade e Snaymi entra em colapso. Não há nova medição do selo nem alteração confirmada de seu nível. Merlin considera ajustar o anel para comunicação direta; o plano ainda não foi testado. [[Temporada 2/Capítulo 5 - Explorando opções]]
+
+## 2ª temporada, capítulo 9 — proposta de pacto
+
+No subconsciente de Snaymi, recebe uma proposta de pacto que permitiria até sessenta segundos de controle e uma redução do selo ao nível 3. Aceita verbalmente, mas o acordo não é executado. Permanece preso, sem assumir o corpo; o nível 4 é o último selo confirmado. [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]
+

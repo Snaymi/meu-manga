@@ -39,3 +39,7 @@ Snaymi cedeu o controle conscientemente para uma investigação de cinco minutos
 - Não afirmar que Snaymi morreu na invasão da aldeia.
 - Não tratar a regeneração de Snaymi como intenção consciente de protegê-lo.
 - A entidade não está completamente livre no estado atual.
+
+## Capítulo 9 — proposta ainda não ativada
+
+A proposta aceita verbalmente por Érebo previa até 60 segundos de controle e a possibilidade de reduzir o selo ao nível 3. Não foi executada: o nível 4 continua sendo o último nível confirmado, o anel de Merlin não foi usado e não houve transferência de controle corporal. [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]

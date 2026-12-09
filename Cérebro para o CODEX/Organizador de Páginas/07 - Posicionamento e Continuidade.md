@@ -1,0 +1,20 @@
+---
+id: protocolo-07-posicionamento-e-continuidade
+tipo: protocolo-producao
+agente: organizador-de-paginas
+status: ATIVO
+versao: 1.1
+revisado_em: 2026-12-08
+tags: [producao-manga, protocolo, organizador]
+---
+
+# Posicionamento e Continuidade
+
+Mapeie pontos fixos, eixo, lados, distância, profundidade e movimento. Por quadro: localização visual, orientação corporal, direção do movimento, quem vê quem, mãos ocupadas, objetos e quem entra/sai por qual borda. Diferencie lado da imagem de lado anatômico.
+
+Registre estado inicial e deltas autorizados de posição, forma, roupa, objetos, dano, efeitos e ambiente. A ação seguinte parte do estado anterior salvo transição explícita. Verifique eixo de 180°, perspectiva, escala, mão/arma e contatos. Não duplique para indicar simultaneidade sem roteiro e marcação temporal clara. Feche com estados finais e ponte seguinte. Estado de produção não atualiza o Cérebro.
+
+## Versão 1.1 — Estado e lateralidade
+Mapa global: pontos fixos; posição física; distância relativa; profundidade; orientação do corpo/rosto/olhos; eixo; direção de câmera e movimento; personagens fora de quadro; objetos e mãos ocupados. Distingua direita/esquerda anatômica de direita/esquerda da imagem. Evite medidas absolutas sem fonte; relações como “ao alcance do braço” são válidas.
+
+Por painel, registre estado de entrada → ação → alteração autorizada → estado de saída → elementos que permanecem/proibidos. Sem transição explícita, o painel herda o estado anterior. Mantenha frentes simultâneas em mapas separados e alinhe o tempo. Feche a página com estado final transferível para a próxima.

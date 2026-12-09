@@ -8,7 +8,7 @@ fontes:
   - "[[99 - Fontes Originais/Quem é Snaymi.txt]]"
   - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
 tags: [snaymi, meu-manga]
-revisado_em: 2026-12-02
+revisado_em: 2026-12-09
 ---
 
 # Linha do Tempo
@@ -74,3 +74,13 @@ Treina com Meliodas sob a penalidade dimensional habitual e demonstra melhora f�
 ## 2ª temporada, capítulo 8 — encontro com a versão futura
 
 Durante a estadia no Espelho de Cinzas, vê chegar um Snaymi encapuzado que diz ter 24 anos e vir de cinco anos à frente. A versão futura relata que Fernanda e Miku morreram por sua culpa e que voltou para evitar esse futuro, mas não descreve as mortes nem identifica a ameaça iminente. Merlin realiza um ritual com os dois; ambos se tornam luz, e o futuro desaparece. O Snaymi presente confirma a Miku que ainda é ele mesmo, sem confirmação de transferência de memória ou poder. Após receber o aviso de Riley sobre Sparrow, parte para lá com Fernanda e Miku. [[Temporada 2/Capítulo 8 - Um Futuro Sombrio]]
+
+## 2ª temporada, capítulo 9 — Sparrow, separação dos núcleos e encerramento
+
+Retorna a Sparrow, restaura a consciência de Brick e resgata Riley. Interroga/usa extração de consciência em Kael Vorran; sabendo que a segunda extração seria fatal para si, obtém a informação necessária sobre Lufa. Vorran volta à forma humana e morre. Snaymi termina vivo no Mundo Invertido com Fernanda e Miku, ainda em busca de Lufa.
+
+Um clone consciente de Snaymi surge em Liones e depois interrompe a luta de Foros na planície. O clone e o original permanecem em locais diferentes. Confirmação autoral: enquanto o clone está ativo, o original tem 50% do poder físico e mágico; não está estabelecida uma fórmula para cópias adicionais. No encerramento, o clone está diante de Foros, com familiaridade parcial ainda sem reconhecimento da ligação de Rosewell. [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]
+
+### Esclarecimento autoral sobre a união do capítulo 8
+
+A união das versões de 19 e 24 anos integrou também experiências e memórias da versão futura, inclusive as lembranças da possessão por Érebo; a aparência continua sendo a de 19 anos. Esta confirmação posterior esclarece a dúvida registrada no fim do capítulo 8, sem transformar Snaymi em onisciente nem afirmar que recebeu todas as capacidades futuras. Fonte: [[Temporada 2/Capítulo 9 - O Terror de um Caçador]].

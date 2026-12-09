@@ -8,7 +8,7 @@ fontes:
   - '[[Solas/99 - Fontes Originais/Ficha Canônica Consolidada - Solas.txt]]'
   - '[[Solas/99 - Fontes Originais/Ficha Canônica Preliminar - Solas - Arquivo anterior.txt]]'
 tags: [solas, meu-manga]
-revisado_em: 2026-11-12
+revisado_em: 2026-12-09
 ---
 
 # Linha do tempo de Solas
@@ -41,3 +41,7 @@ Retornou perseguindo Cassian e Feron; derrotou Feron com um soco que rompeu sua 
 ## 2ª temporada, capítulo 7 — reencontro e prova com Escanor
 
 Solas levou Kael, Ryo e Layla à nova My Sweet Gluttony, reencontrou Escanor e o chamou de mestre. Na manhã seguinte, venceu a prova simultânea contra Kael e Ryo usando fogo e FIRE ZONE contra a esfera de gelo de Ryo. Terminou cansada e com desgaste no casaco/manoplas. Kael, Ryo e Layla agora sabem que Escanor é seu mestre; não receberam toda a história da infância. [[Temporada 2/Capítulo 7 - Sol Ardente]]
+
+## 2ª temporada, capítulo 9 — FIRE ZONE contra a Ascensão Rubra
+
+Solas enfrenta Foros após a chegada de Escanor, Merlin, Meliodas e Zeldris à planície próxima de Liones. A luta progride contra as Marchas da adversária. Solas completa o FIRE ZONE, reúne as chamas dispersas numa camada térmica concentrada, causa queimaduras pelo contato e acompanha as fintas de Foros. Escanor interrompe o confronto quando Foros tenta iniciar a Quinta Marcha e uma rachadura aparece no antebraço dela. Solas termina ferida, de pé, com FIRE ZONE ainda ativo; não há vencedora oficial. [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]

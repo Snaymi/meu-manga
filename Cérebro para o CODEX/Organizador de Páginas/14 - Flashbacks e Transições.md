@@ -1,0 +1,16 @@
+---
+id: protocolo-14-flashbacks-e-transicoes
+tipo: protocolo-producao
+agente: organizador-de-paginas
+status: ATIVO
+versao: 1.1
+revisado_em: 2026-12-08
+tags: [producao-manga, protocolo, organizador]
+---
+
+# Flashbacks e Transições
+
+Marque época e lugar, gatilho, início/fim do flashback e retorno. Use convenção visual aprovada — moldura, tom, legenda, roupa — e não dependa só da cor. Não invente memória nem atribua a testemunha informação que não recebeu. Na transição, declare ligação por ação, objeto, som ou luz, ordem e mudança de mapa/estado. Evite que transição pareça quadro simultâneo ou evento novo.
+
+## Versão 1.1 — Limites da fonte
+Marque transição temporal/espacial, evento que encerra a cena anterior e estado que inicia a seguinte. Não use observação editorial como narração de transição sem autorização. Mudança de câmera não implica mudança de lugar; mudança de lugar/tempo deve ser legível e alimentar o ledger de estado.

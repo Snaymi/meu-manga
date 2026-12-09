@@ -8,7 +8,7 @@ fontes:
   - "[[99 - Fontes Originais/Fernanda - Ficha Canônica Consolidada.txt]]"
   - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
 tags: [fernanda, meu-manga]
-revisado_em: 2026-12-02
+revisado_em: 2026-12-09
 ---
 
 # Linha do Tempo
@@ -70,3 +70,7 @@ Treina reduzir a quantidade de mana usada nas chamas naturais, consegue produzir
 ## 2ª temporada, capítulo 8 — comunicação e notícia do futuro
 
 No Espelho de Cinzas, pratica magia e tenta alcançar Riley. A versão futura de Snaymi afirma que Fernanda e Miku morreram em seu futuro por culpa dele; as circunstâncias não são informadas. Fernanda recebe o alerta de Riley sobre o caçador em Sparrow e parte para lá junto de Snaymi e Miku. [[Temporada 2/Capítulo 8 - Um Futuro Sombrio]]
+
+## 2ª temporada, capítulo 9 — Sparrow e Mundo Invertido
+
+Ajuda os feridos da vila, carrega Brick com cuidado e protege Riley durante a crise com Vorran. Depois parte com Snaymi e Miku pelo portal para o Mundo Invertido, em busca de Lufa. Preocupa-se com Snaymi durante a luta e, após reencontrá-lo, examina-o e o chama de “seu bobo”. Permanece no Mundo Invertido no encerramento; não há relacionamento oficial nem resgate de Lufa ainda. [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]

@@ -9,7 +9,7 @@ fontes:
   - "E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt"
   - "[[99 - Fontes Originais/Quem é miku.txt]]"
 tags: [miku, meu-manga]
-revisado_em: 2026-12-02
+revisado_em: 2026-12-09
 ---
 
 # Estado Atual de Miku
@@ -112,3 +112,7 @@ Durante o treino no Espelho de Cinzas, Miku continua sob a penalidade habitual. 
 Fonte: [[Temporada 2/Capítulo 8 - Um Futuro Sombrio]].
 
 Merlin explica que concentrar toda a transformação no corpo humanoide sobrecarrega Miku com informações sensoriais e corporais e propõe treino gradual. A cena mostra sinais parciais felinos, sem domínio completo da forma. Miku ouve o Snaymi futuro relatar que ela morreu em sua linha temporal, participa do ritual de Merlin com ele e, ao final, pergunta ao Snaymi presente se ainda é ele. Ele confirma que sim; nenhum efeito de transferência foi estabelecido. Miku parte com Snaymi e Fernanda para Sparrow.
+
+## 2ª temporada, capítulo 9 — estado no encerramento
+
+Fonte: [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]. Em Sparrow, Miku percebe Zack vivo, impede que ele se machuque ao tentar levantar, ajuda a evacuar civis, reconhece energia de Érebo e defende Riley. No túnel, ajusta a visão à escuridão e percebe energia negativa. Entra no Mundo Invertido à esquerda de Snaymi, com Fernanda, para procurar Lufa. Termina nesse núcleo, sem modo selvagem; a perda de controle futura anunciada pelo autor ainda não aconteceu. Seu figurino de combate preto/violeta/dourado é referência deste capítulo.

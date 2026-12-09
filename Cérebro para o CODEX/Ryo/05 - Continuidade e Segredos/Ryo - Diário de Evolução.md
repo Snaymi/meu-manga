@@ -42,3 +42,8 @@ Fonte: `E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt`, pá
 ## 2026-12-04 — capítulo 7 da 2ª temporada
 
 Fonte: resumo canônico do autor e rota de 117 páginas; [[Temporada 2/Capítulo 7 - Sol Ardente]]. Registrei o combate cooperativo com Kael, o preparo de dois minutos e a esfera de gelo com 500 m de raio/1 km de diâmetro, além da exaustão final. A informação de que a esfera pode ser usada duas vezes descansado e quase o leva ao desmaio foi mantida como confirmação técnica do autor, não como cena repetida. Pedido explícito do autor para atualizar o Cérebro.
+
+## 2026-12-09 — proposta de reino
+
+Fonte: [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]. Ryo ouve de [[Alex/01 - Identidade/Alex - Ficha Mestre|Alex]] e [[Teo/01 - Identidade/Teo - Ficha Mestre|Teo]] uma proposta para fundar um reino e coroar o libertador mascarado. Não dá resposta e preserva a identidade de Snaymi; a proposta não cria compromisso formal nem retira sua autonomia.
+

@@ -7,7 +7,7 @@ fontes:
   - "[[99 - Fontes Originais/Quem é miku.txt]]"
   - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
 tags: [miku, meu-manga]
-revisado_em: 2026-12-02
+revisado_em: 2026-12-09
 ---
 
 # Diário de Evolução
@@ -92,3 +92,7 @@ Fonte: resumo canônico do autor, rota de 117 páginas e esclarecimento autoral 
 - **Registro:** Merlin explicou a sobrecarga associada à transformação humanoide completa e propôs treino gradual. Miku mostrou traços parciais, sem confirmação de domínio total. Ouviu a versão futura de Snaymi dizer que ela morreu em seu futuro e, após o ritual, perguntou ao Snaymi atual se continuava sendo ele.
 - **Continuidade:** o mecanismo do ritual, eventual transferência e a progressão da forma continuam em aberto; a origem secreta de Miku não foi revelada.
 - **Autorização:** pedido explícito do autor para atualizar o capítulo concluído.
+
+## 2026-12-09 — Capítulo 9 encerrado
+
+Fonte: [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]. Miku auxilia a evacuação de Sparrow, protege Riley e segue com Snaymi e Fernanda ao Mundo Invertido. O modo selvagem não ocorre neste capítulo, apesar da antecipação futura do autor.

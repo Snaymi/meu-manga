@@ -7,7 +7,7 @@ fontes:
   - "E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt"
   - "[[Brick/99 - Fontes Originais/Ficha Canônica Consolidada - Brick.txt]]"
 tags: [brick, continuidade]
-revisado_em: 2026-12-02
+revisado_em: 2026-12-09
 ---
 
 # Estado atual — Brick
@@ -74,3 +74,7 @@ Fonte: [[Temporada 2/Capítulo 6 - Outra Perspectiva]].
 Fonte: relato de Riley em [[Temporada 2/Capítulo 8 - Um Futuro Sombrio]].
 
 Brick está lutando contra o caçador em Sparrow quando Riley envia o alerta. O capítulo termina sem mostrar o resultado, ferimentos, uso do colar ou condição posterior de Brick.
+
+## 2ª temporada, capítulo 9 — consciência restaurada, corpo debilitado
+
+Fonte: [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]. No início, Brick está imóvel porque sua consciência foi retirada, embora o corpo permaneça vivo. Snaymi recupera a essência branca e a devolve ao corpo; Brick desperta, mas continua com dor e não consegue se levantar normalmente nem acompanhar a busca por Lufa. Termina sentado na grama da área de evacuação de Sparrow, com as pernas estendidas, ao lado de Riley e Zack. Confia a missão de Lufa a Snaymi. Não há cura integral ou recuperação do bastão confirmada.

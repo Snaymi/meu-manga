@@ -2,12 +2,13 @@
 id: ryo-estado-atual
 personagem: Ryo
 tipo: estado-atual
-status_canon: CANÔNICO ATÉ O CAPÍTULO 36
+status_canon: "CANÔNICO ATÉ O CAPÍTULO 36 DA 1ª TEMPORADA; EVENTOS DA 2ª TEMPORADA ATÉ O CAPÍTULO 9"
 fontes:
+  - "[[Temporada 2/Capítulo 9 - O Terror de um Caçador]]"
   - "E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt"
   - '[[Ryo/99 - Fontes Originais/Ficha Canônica Consolidada - Ryo.txt]]'
 tags: [ryo, continuidade, meu-manga]
-revisado_em: 2026-11-27
+revisado_em: 2026-12-09
 ---
 
 # Estado atual — Ryo
@@ -82,3 +83,9 @@ Fonte: [[Temporada 2/Capítulo 3 - Adaptação]].
 Fonte: [[Temporada 2/Capítulo 7 - Sol Ardente]].
 
 Ryo acompanhou Solas, Kael e Layla até My Sweet Gluttony, conheceu Escanor e participou da prova contra Solas junto de Kael. Usou gelo para mobilidade, contenção, defesa e ataques coordenados. Preparou sua esfera máxima atual, com 500 m de raio e 1 km de diâmetro, após cerca de dois minutos. Solas venceu; Ryo terminou exausto e quase sem energia, mas consciente. A capa ficou dobrada perto de Layla, sem cena mostrando que foi recolhida.
+
+## 2ª temporada, capítulo 9 — proposta de [[Alex/01 - Identidade/Alex - Ficha Mestre|Alex]] e [[Teo/01 - Identidade/Teo - Ficha Mestre|Teo]]
+
+Fonte: [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]. Junto de Layla em My Sweet Gluttony, Ryo recebe de [[Alex/01 - Identidade/Alex - Ficha Mestre|Alex]] e [[Teo/01 - Identidade/Teo - Ficha Mestre|Teo]] a proposta de fundar um reino e oferecer a coroa ao libertador mascarado. Sua última reação é um sorriso silencioso; não responde verbalmente nem revela que Snaymi é o libertador. A lealdade continua sendo decisão pessoal de Ryo, que conserva vontade própria; nenhuma fundação, escolha de governante ou coroação ocorreu. Ryo continua desenvolvendo uma nova habilidade de gelo, ainda não revelada.
+
+

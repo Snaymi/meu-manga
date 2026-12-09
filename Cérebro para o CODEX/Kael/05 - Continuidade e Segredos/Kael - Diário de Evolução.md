@@ -38,3 +38,7 @@ Fonte: `E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt`, pá
 ## 2026-12-04 — capítulo 7 da 2ª temporada
 
 Fonte: resumo canônico do autor e rota de 117 páginas; [[Temporada 2/Capítulo 7 - Sol Ardente]]. Registrei o treino cooperativo com Ryo, a velocidade máxima atual demonstrada, a derrota para Solas e o esgotamento temporário. Kael conheceu Escanor e descobriu que ele é mestre de Solas. A velocidade não recebeu número absoluto e a dificuldade temporária de gerar eletricidade não é perda permanente. Pedido explícito do autor para atualizar o Cérebro.
+
+## 2026-12-09 — promessa de Escanor
+
+Fonte: [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]. Kael continua treinando para Vaizel e aguarda a luta prometida por Escanor; não participou do confronto em Liones. Este Kael é o rival loiro de Snaymi, não Kael Vorran.

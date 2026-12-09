@@ -2,11 +2,11 @@
 id: merlin-cubo-correntes-reversao
 personagem: Merlin
 tipo: tecnicas-observadas
-status_canon: DEMONSTRADAS; MECANISMOS PARCIAIS
+status_canon: "ATUALIZADO ATÉ O FIM DO CAPÍTULO 9"
 fontes:
   - "[[Temporada 2/Capítulo 7 - Sol Ardente]]"
 tags: [merlin, magia, miku]
-revisado_em: 2026-12-04
+revisado_em: 2026-12-09
 ---
 
 # Cubo, correntes e reversão
@@ -23,3 +23,9 @@ Com Miku contida, Merlin toca-lhe a testa e inicia uma reversão mágica. A aura
 Não confundir as correntes, o Cubo Perfeito, a reversão e o encantamento protetor dimensional.
 
 [[Temporada 2/Capítulo 7 - Sol Ardente]]
+
+<!-- t2-cap9-merlin-cubo -->
+## Uso do Cubo Perfeito no capítulo 9
+
+Merlin contém Solas e Foros com o Cubo Perfeito e transporta ambas à planície rochosa; depois desfaz a barreira, antes da Quarta Marcha. Os cubos de Jamie têm runas que anulam magia de defesa, então Merlin não usa o Cubo Perfeito para interceptar esse ataque. O texto não estabelece que essas runas anulem teletransporte ou toda forma de magia. [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]
+

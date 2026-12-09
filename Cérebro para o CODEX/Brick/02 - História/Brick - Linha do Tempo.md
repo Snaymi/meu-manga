@@ -32,3 +32,7 @@ Viaja com Lufa, Riley e Zack até Sparrow. Para contribuir com o banquete, arrem
 ## 2ª temporada, capítulo 8 — confronto em Sparrow
 
 Riley relata que Brick e Lufa estão lutando contra o caçador que a ameaça. O capítulo não mostra desfecho nem estado físico posterior de Brick. [[Temporada 2/Capítulo 8 - Um Futuro Sombrio]]
+
+## 2ª temporada, capítulo 9 — recuperação da consciência
+
+Após a luta contra Vorran, Brick permanece imóvel porque sua consciência foi retirada. Snaymi encontra e devolve a essência ao corpo vivo; Brick desperta ainda ferido e debilitado. Não consegue acompanhar o resgate de Lufa e confia essa tarefa a Snaymi. Fica na área de evacuação de Sparrow, sentado junto de Riley e Zack. [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]

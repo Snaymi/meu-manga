@@ -81,3 +81,12 @@ Na volta de Snaymi, as roupas já carregam as marcas do confronto e o ferimento 
 ![[Temporada 2/Referências Visuais/Capítulo 4/Snaymi possuido por érebo.webp]]
 
 Fonte de continuidade [[Temporada 2/Capítulo 4 - Dimensão Paralela]]
+
+
+<!-- t2-cap9-snaymi-outfit -->
+## Capítulo 9 — traje de aventureiro
+
+Referência nova: casaco comprido escuro com gola de pele, acabamentos dourados, cinto e botas altas. A imagem funciona como figurino e não mostra BIOCOLOR ativo. ![[Temporada 2/Referências Visuais/Capítulo 9/Snaymi nova roupa.png]]
+
+[[Temporada 2/Capítulo 9 - O Terror de um Caçador]]
+

@@ -37,3 +37,7 @@ Fonte: `E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt`, pá
 ## 2026-12-04 — capítulo 7 da 2ª temporada
 
 Fonte: resumo canônico do autor e rota de 117 páginas; [[Temporada 2/Capítulo 7 - Sol Ardente]]. Registrei o reencontro com Escanor, a prova em que Solas vence Kael e Ryo, o uso dominado de FIRE ZONE e o desgaste ao fim. Incluí a fraqueza que Escanor identificou e que o autor confirmou: Solas tende a alongar as lutas por gostar de combater. Atualizei o conhecimento: Kael, Ryo e Layla agora presenciaram a relação de mestre e aprendiz; a história completa não foi revelada. Pedido explícito do autor para atualizar o Cérebro.
+
+## 2026-12-09 — combate com Foros
+
+Fonte: [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]. Solas demonstra o FIRE ZONE completo contra Foros; a técnica concentra o fogo e torna o contato perigoso, sem curar os ferimentos. Escanor interrompe a luta antes de Foros completar a Quinta Marcha. Não há vencedora declarada.

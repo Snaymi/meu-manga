@@ -8,7 +8,7 @@ fontes:
   - "[[99 - Fontes Originais/Quem é Riley.txt]]"
   - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
 tags: [riley, meu-manga]
-revisado_em: 2026-12-02
+revisado_em: 2026-12-09
 ---
 
 # Linha do Tempo
@@ -57,3 +57,7 @@ Chega a Sparrow com Brick, Lufa e Zack. Analisa as raízes contaminadas, divide 
 ## 2ª temporada, capítulo 8 — caçador em Sparrow
 
 Em Sparrow, alerta Fernanda e o grupo por comunicação mágica. Diz que o caçador que procurava Érebo descobriu sua identidade élfica e quer capturá-la. Zack desmaia ao tentar protegê-la; Brick e Lufa enfrentam o caçador. Riley relata que sua magia não funciona. O destino do confronto, o estado posterior de Zack e a causa da falha permanecem desconhecidos. [[Temporada 2/Capítulo 8 - Um Futuro Sombrio]]
+
+## 2ª temporada, capítulo 9 — captura e resgate
+
+Vorran captura Riley, amordaça-a e a suspende por tentáculos na floresta. Snaymi a resgata e retira a mordaça; o deslocamento não lhe causa novos danos, e o cajado é recuperado. Na evacuação, Riley reencontra Zack e segura sua mão. Termina debilitada em Sparrow, com o capuz em uso, sem cura dos companheiros demonstrada. [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]

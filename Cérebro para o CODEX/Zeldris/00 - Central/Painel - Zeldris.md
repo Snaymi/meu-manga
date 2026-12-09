@@ -2,11 +2,11 @@
 id: painel-zeldris
 personagem: Zeldris
 tipo: painel
-status_canon: "CANÔNICO ATÉ O CAPÍTULO 4 DA SEGUNDA TEMPORADA"
+status_canon: "ATUALIZADO ATÉ O FIM DO CAPÍTULO 9"
 fontes:
   - "Pedido do autor e arte de referência fornecida em 2026-11-27"
   - "[[Temporada 2/Capítulo 4 - Dimensão Paralela]]"
-revisado_em: 2026-11-28
+revisado_em: 2026-12-09
 tags: [zeldris, meu-manga]
 ---
 
@@ -14,8 +14,7 @@ tags: [zeldris, meu-manga]
 
 ## Leitura rápida
 
-Zeldris é o atual Rei dos Demônios e irmão de Meliodas. Participou da investigação de Érebo no Espelho de Cinzas. Demonstrou Berserk Controlado, Nebulosa Onírica e Chamas do Purgatório. Termina o capítulo 4 ferido, consciente e próximo de Snaymi enquanto Elizabeth inicia a restauração cardíaca.
-
+Zeldris é o atual Rei dos Demônios e irmão de Meliodas. Participou da defesa de Liones contra os cubos de Jamie e acompanhou a luta de Solas e Foros na planície rochosa. Identificou os padrões das marchas de Foros, destruiu um cubo e ajudou a neutralizar outro. O confronto foi interrompido antes da Quinta Marcha; não houve vencedora oficial.
 ## Navegação
 
 - [[Zeldris/01 - Identidade/Zeldris - Ficha Mestre]]
@@ -23,3 +22,5 @@ Zeldris é o atual Rei dos Demônios e irmão de Meliodas. Participou da investi
 - [[Zeldris/06 - Referências Visuais/Zeldris - Guia Visual]]
 - [[Zeldris/99 - Fontes Originais/Fontes e Proveniência]]
 - [[Temporada 2/Capítulo 4 - Dimensão Paralela]]
+- [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]
+

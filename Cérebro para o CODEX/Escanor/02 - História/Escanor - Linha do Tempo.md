@@ -6,7 +6,7 @@ status_canon: CANÔNICO
 fontes:
   - "[[Temporada 2/Capítulo 7 - Sol Ardente]]"
 tags: [escanor, cronologia, meu-manga]
-revisado_em: 2026-12-04
+revisado_em: 2026-12-09
 ---
 
 # Escanor — linha do tempo
@@ -21,3 +21,7 @@ Conhece e treina Solas desde a infância. Deu a ela suas manoplas rúnicas. A hi
 - Protege Layla dos detritos, comenta a luta e avalia os três combatentes. Não participa como adversário.
 - Reconhece a evolução de Solas ao vê-la usar FIRE ZONE. Conhecia e indicou o caminho para a técnica, mas ainda não tinha visto a versão dominada.
 - Ao fim, está com o grupo perto do campo de treino; o capítulo não mostra um combate pessoal de Escanor nem define o destino posterior dos visitantes.
+
+## 2ª temporada, capítulo 9 — confronto próximo de Liones
+
+Chega à planície em forma diurna com Merlin, a pedido de Meliodas/Zeldris, e enfrenta Rubus enquanto Solas enfrenta Foros. Rompe correntes que começavam a absorver sua energia vital, sustenta o cubo de Jamie com a palma direita e o arremessa com um peteleco. No encerramento, ergue a mão diante de Solas para interromper a luta, sem raiva ou decepção. Não há vencedora oficial. [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]

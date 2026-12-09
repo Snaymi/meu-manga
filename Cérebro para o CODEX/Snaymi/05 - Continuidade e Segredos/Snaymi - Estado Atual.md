@@ -9,7 +9,7 @@ fontes:
   - "E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt"
   - "[[99 - Fontes Originais/Quem é Snaymi.txt]]"
 tags: [snaymi, meu-manga]
-revisado_em: 2026-12-02
+revisado_em: 2026-12-09
 ---
 
 # Estado Atual de Snaymi
@@ -131,3 +131,13 @@ No Espelho de Cinzas, permanece sob a penalidade dimensional habitual, sem BIOCO
 Fonte: [[Temporada 2/Capítulo 8 - Um Futuro Sombrio]].
 
 Após o ritual de Merlin com sua versão futura, Miku pergunta se ele ainda é ele mesmo; Snaymi responde que sim. Não foi confirmado se recebeu lembranças, energia ou habilidades do futuro. Sabe que a versão de 24 anos relatou a morte futura de Fernanda e Miku por culpa dele, sem explicar as circunstâncias, e afirmou que há uma ameaça para a qual a força atual ainda não basta. Recebe o alerta de Riley sobre o caçador em Sparrow e parte para lá com Fernanda e Miku. O resultado da viagem e a condição física de Snaymi após o ritual permanecem sem confirmação.
+
+## 2ª temporada, capítulo 9 — estado no encerramento
+
+Fonte: [[Temporada 2/Capítulo 9 - O Terror de um Caçador]] e resumo de continuidade do autor.
+
+O Snaymi original está no Mundo Invertido com Fernanda e Miku, procurando Lufa. A última aparição de Lufa mostra-a inconsciente e presa por raízes; o resgate ainda não ocorreu. Enquanto o clone consciente permanece ativo em Liones/na planície, a confirmação autoral fixa o poder físico e mágico do original em 50%; não extrapolar essa proporção para múltiplos clones. O clone é uma consciência própria, não uma extensão a ser confundida com a localização do original.
+
+Em Sparrow, Snaymi devolveu a consciência a Brick, resgatou Riley e matou Kael Vorran depois de realizar a segunda extração, sabendo que a técnica lhe seria fatal. Ao fim do capítulo ele está vivo no Mundo Invertido, sem que a fonte estabeleça aqui um mecanismo novo de retorno. Érebo permanece preso no subconsciente. O pacto de até 60 segundos e a redução do selo para nível 3 foram aceitos verbalmente, mas não executados; nível 4 segue como último nível confirmado. Não houve transferência de controle corporal.
+
+Não registrar coroação, reino fundado, romance oficial ou resgate de Lufa como concluídos.

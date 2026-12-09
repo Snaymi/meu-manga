@@ -34,3 +34,8 @@ tags: [layla, meu-manga]
 ## 2ª temporada, capítulo 7 — viagem e treino de Ryo
 
 Viaja com Ryo, Solas e Kael até My Sweet Gluttony e conhece Escanor. Durante a prova entre Solas, Ryo e Kael, observa e torce pelo irmão, permanecendo segura sob a proteção prometida por Escanor. Não luta nem usa magia. [[Temporada 2/Capítulo 7 - Sol Ardente]]
+
+## 2ª temporada, capítulo 9 — reencontro com [[Alex/01 - Identidade/Alex - Ficha Mestre|Alex]] e [[Teo/01 - Identidade/Teo - Ficha Mestre|Teo]]
+
+Permanece ao lado de Ryo em My Sweet Gluttony e reencontra [[Alex/01 - Identidade/Alex - Ficha Mestre|Alex]] e [[Teo/01 - Identidade/Teo - Ficha Mestre|Teo]], conhecidos de Rosewell. Ouve a proposta de fundar um reino e oferecer a coroa ao libertador mascarado; surpreende-se e guarda a identidade de Snaymi. Não luta nem manifesta magia. [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]
+

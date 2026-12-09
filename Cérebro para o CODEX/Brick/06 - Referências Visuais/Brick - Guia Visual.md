@@ -44,3 +44,12 @@ A fonte escrita identifica esta imagem como o antigo mestre de Brick: um monge e
 - Tatuagens e cruz na testa só aparecem após a retirada do colar.
 - O bastão é vermelho-escuro com extremidades douradas e pode alterar o tamanho.
 - Efeitos visuais adicionais não estabelecem automaticamente novos poderes.
+
+
+<!-- t2-cap9-brick-outfit -->
+## Capítulo 9 — traje de monge guerreiro
+
+Referência de túnica e faixas vermelho-alaranjadas, calças claras, contas no pescoço, botas e bastão mutável. O colar limitador está visível; a arte não determina se será removido na cena. ![[Temporada 2/Referências Visuais/Capítulo 9/BRICK.png]]
+
+[[Temporada 2/Capítulo 9 - O Terror de um Caçador]]
+

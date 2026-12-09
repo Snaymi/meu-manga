@@ -40,3 +40,8 @@ A atualização nomeia o local e registra sua aparência. Não acrescenta motivo
 ## 2026-12-04 — capítulo 7 da 2ª temporada
 
 Fonte: resumo canônico do autor e rota de 117 páginas; [[Temporada 2/Capítulo 7 - Sol Ardente]]. Registrei a viagem com Ryo, o encontro com Escanor, a proteção dele durante o treino e a participação de Layla como observadora que incentiva o irmão. Ela termina ilesa. O dossiê do capítulo lista 14 anos, enquanto a ficha mestre registra 15; a diferença permanece pendente e não alterei a identidade sem confirmação. Pedido explícito do autor para atualizar o Cérebro.
+
+## 2026-12-09 — proposta de reino
+
+Fonte: [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]. Layla ouve a proposta de [[Alex/01 - Identidade/Alex - Ficha Mestre|Alex]] e [[Teo/01 - Identidade/Teo - Ficha Mestre|Teo]] junto de Ryo e mantém em segredo a identidade do libertador mascarado. Não há mudança em seu desejo de permanecer com o irmão.
+

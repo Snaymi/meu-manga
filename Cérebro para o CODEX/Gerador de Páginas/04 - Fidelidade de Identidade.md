@@ -1,0 +1,20 @@
+---
+id: protocolo-04-fidelidade-de-identidade
+tipo: protocolo-producao
+agente: gerador-de-paginas
+status: ATIVO
+versao: 1.1
+revisado_em: 2026-12-08
+tags: [producao-manga, protocolo, gerador]
+---
+
+# Fidelidade de Identidade
+
+Use IDs únicos e fontes atuais. Compare rosto, espécie, corpo, cabelo/olhos, orelhas/cauda/chifres, marcas/cicatrizes, forma, silhueta e escala. Preserve diferenças entre personagens homônimos, versões, estados e figurinos. Por exemplo, Kael rival e Kael Vorran são pessoas diferentes; não use arte/nome abreviado sem ID.
+
+Reforce traços que distinguem o personagem em cada bloco do prompt onde possa haver troca. Não use descrição genérica como substituto de referência. Traço ausente ou desconhecido permanece desconhecido. Não adicione acessório, roupa, habilidade ou aura com base em fandom. Se imagem não permite identificar um elemento, marque não verificado.
+
+## Versão 1.1 — Identidade bloqueada
+Para cada ID, compare somente características confirmadas: raça/espécie, idade aparente, proporções/corpo, altura relativa, pele, face, olhos, cabelo, orelhas, cauda, chifres, marcas, cicatrizes, silhueta e forma. Separe traços invariáveis, dependentes de forma, temporários, desconhecidos e proibidos. Não invente o ausente nem transfira atributo entre personagens.
+
+Associe explicitamente descrição, personagem, figurino e referência. Em painéis de risco de confusão, reforce apenas os traços distintivos visíveis. Arte gerada anterior não substitui fonte canônica. Se enquadramento/qualidade não permite verificar um requisito, registre NÃO VERIFICÁVEL.

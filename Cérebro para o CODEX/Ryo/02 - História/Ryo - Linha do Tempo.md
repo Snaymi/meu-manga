@@ -7,7 +7,7 @@ fontes:
   - "E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt"
   - '[[Ryo/99 - Fontes Originais/Ficha Canônica Consolidada - Ryo.txt]]'
 tags: [ryo, meu-manga]
-revisado_em: 2026-11-12
+revisado_em: 2026-12-09
 ---
 
 # Linha do tempo de Ryo
@@ -45,3 +45,8 @@ Acompanhou o desfecho do combate de Snaymi, manteve o tratamento “meu senhor�
 ## 2ª temporada, capítulo 7 — My Sweet Gluttony e prova de treino
 
 Viaja com Solas, Kael e Layla, conhece Escanor e confia a segurança da irmã a ele. Na prova contra Solas, coordena ataques de gelo com Kael e prepara sua esfera de 500 m de raio, após aproximadamente dois minutos. Solas vence; Ryo termina exausto. [[Temporada 2/Capítulo 7 - Sol Ardente]]
+
+## 2ª temporada, capítulo 9 — uma coroa sem resposta
+
+Ryo interrompe a meditação para conversar com [[Alex/01 - Identidade/Alex - Ficha Mestre|Alex]] e [[Teo/01 - Identidade/Teo - Ficha Mestre|Teo]], permanecendo junto de Layla. Eles propõem fundar um reino e oferecer a coroa ao homem mascarado que libertou Alex; Ryo reage com um sorriso, sem responder verbalmente nem revelar a identidade de Snaymi. Nenhum reino é fundado. Sua nova habilidade de gelo continua em desenvolvimento e sem explicação. [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]
+

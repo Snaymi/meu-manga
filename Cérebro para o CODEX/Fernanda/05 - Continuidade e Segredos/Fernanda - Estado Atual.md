@@ -9,7 +9,7 @@ fontes:
   - "E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt"
   - "[[99 - Fontes Originais/Fernanda - Ficha Canônica Consolidada.txt]]"
 tags: [fernanda, meu-manga]
-revisado_em: 2026-12-02
+revisado_em: 2026-12-09
 ---
 
 # Estado Atual de Fernanda
@@ -119,3 +119,7 @@ No Espelho de Cinzas, pratica reduzir a dosagem das próprias chamas alaranjadas
 Fonte: [[Temporada 2/Capítulo 8 - Um Futuro Sombrio]].
 
 Continua praticando magia no Espelho de Cinzas e tenta estabelecer contato com Riley. Ouve o Snaymi futuro dizer que ela e Miku morreram por culpa dele, sem saber como ou por quê. Recebe a mensagem mágica de Riley sobre o caçador em Sparrow, a falha da magia de Riley, Zack desmaiado e Brick e Lufa em combate. Parte para Sparrow com Snaymi e Miku. O capítulo não confirma que a comunicação tenha limites ou alcance definidos.
+
+## 2ª temporada, capítulo 9 — estado no encerramento
+
+Fonte: [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]. Em Sparrow, Fernanda auxilia os feridos, carrega Brick com cuidado, protege Riley e acolhe a volta de Snaymi. Entra no Mundo Invertido com Snaymi e Miku para buscar Lufa; ao fim está nesse núcleo, ainda sem demonstrar todos os resultados de seu treino. Riley permanece em Sparrow e aguarda notícias dela. O uniforme de combate preto e dourado é a roupa de referência deste capítulo; rótulos de arte não confirmam promoção nem ativação de BIOCOLOR. O amor por Snaymi permanece mútuo, mas sem relacionamento oficialmente assumido.

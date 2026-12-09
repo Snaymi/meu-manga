@@ -7,7 +7,7 @@ fontes:
   - "E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt"
   - "[[Lufa/99 - Fontes Originais/Ficha Canônica Consolidada - Lufa.txt]]"
 tags: [lufa, continuidade]
-revisado_em: 2026-12-02
+revisado_em: 2026-12-09
 ---
 
 # Estado atual — Lufa
@@ -77,3 +77,7 @@ Fonte: [[Temporada 2/Capítulo 6 - Outra Perspectiva]].
 Fonte: relato de Riley em [[Temporada 2/Capítulo 8 - Um Futuro Sombrio]].
 
 Lufa está lutando contra o caçador em Sparrow ao lado de Brick quando Riley envia o alerta. O capítulo termina antes do desfecho; não há confirmação de ferimentos ou de seu estado posterior.
+
+## 2ª temporada, capítulo 9 — capturada no Mundo Invertido
+
+Fonte: [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]. Para proteger Riley, Lufa afirma falsamente ser o receptáculo. Sua flecha apodrece antes de alcançar Vorran. É levada através de um portal e, na última aparição direta, está inconsciente e suspensa por raízes negras que prendem braços, pernas e tronco; roupas verdes/creme danificadas e cabelo desordenado. Jamie sabe que ela não é o receptáculo, mas decide mantê-la por acreditar que possui informações. Snaymi, Fernanda e Miku iniciam a busca. Lufa ainda não foi resgatada e a remoção de memórias anunciada pelo autor não ocorreu neste capítulo; não tratar como amnésica.

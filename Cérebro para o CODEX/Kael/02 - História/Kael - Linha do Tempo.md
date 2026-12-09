@@ -7,7 +7,7 @@ fontes:
   - "E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt"
   - '[[Kael/99 - Fontes Originais/Ficha Canônica Consolidada - Kael.txt]]'
 tags: [kael, historia, cronologia, meu-manga]
-revisado_em: 2026-11-12
+revisado_em: 2026-12-09
 ---
 
 # Linha do tempo — Kael
@@ -48,3 +48,7 @@ Acompanhou parte do combate de Snaymi por meio de descargas junto aos olhos e pe
 ## 2ª temporada, capítulo 7 — prova contra Solas
 
 Viaja com Solas, Ryo e Layla; conhece Escanor e descobre que ele é o mestre de Solas. Na prova, coopera com Ryo, usa eletricidade e alcança sua velocidade máxima atual numa investida que quase acerta Solas. O grupo é derrotado por Solas; Kael termina exausto, sem produzir eletricidade naquele momento, mas consciente. [[Temporada 2/Capítulo 7 - Sol Ardente]]
+
+## 2ª temporada, capítulo 9 — continua treinando
+
+É mostrado treinando sozinho perto de uma árvore e aguardando a luta prometida por Escanor. Não participa do combate contra Jamie, Rubus e Foros nem há confirmação de que saiba da proposta de reino. [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]

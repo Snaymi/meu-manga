@@ -2,10 +2,12 @@
 id: layla-estado-atual
 personagem: Layla
 tipo: estado-de-continuidade
-status_canon: ATÉ CAPÍTULO 35
+status_canon: "CANÔNICO ATÉ O CAPÍTULO 35 DA 1ª TEMPORADA; EVENTOS DA 2ª TEMPORADA ATÉ O CAPÍTULO 9"
 fontes:
+  - "[[Temporada 2/Capítulo 9 - O Terror de um Caçador]]"
   - '[[Layla/99 - Fontes Originais/Ficha Canônica Consolidada - Layla.txt]]'
 tags: [layla, continuidade, meu-manga]
+revisado_em: 2026-12-09
 ---
 
 # Estado atual — Layla
@@ -44,3 +46,9 @@ Fonte: [[Temporada 2/Capítulo 3 - Adaptação]].
 Fonte: [[Temporada 2/Capítulo 7 - Sol Ardente]].
 
 Layla viaja com o irmão Ryo, Solas e Kael até My Sweet Gluttony e conhece Escanor, que a recebe com gentileza. Durante a prova, permanece na área de observação sob proteção de Escanor. Incentiva os combatentes, demonstra preocupação com Ryo e não participa da luta nem manifesta magia. Termina ilesa, perto do irmão.
+
+## 2ª temporada, capítulo 9 — com Ryo em My Sweet Gluttony
+
+Fonte: [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]. Layla permanece com o irmão Ryo, reencontra [[Alex/01 - Identidade/Alex - Ficha Mestre|Alex]] e [[Teo/01 - Identidade/Teo - Ficha Mestre|Teo]], que conhece de Rosewell, e fica surpresa com a proposta de oferecer a coroa ao libertador mascarado. Ela conhece a identidade do libertador, mas não a revela. Não participa de combate neste núcleo. Mantém o desejo de ficar com Ryo; nenhuma decisão de reino altera sua autonomia ou a recuperação emocional em curso.
+
+
