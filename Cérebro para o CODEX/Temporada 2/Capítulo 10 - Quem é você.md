@@ -30,7 +30,7 @@ participantes:
   - Seguidores encapuzados não identificados
 fontes:
   - "H:/meu-manga/2° temporada/Resumo de capitulos/Meu_Manga_2.0_T2_Capitulo_10_Resumo_de_Continuidade.txt — compilado em 2026-12-09; SHA-256 949425C4B6F45EB66E323E59CA0085FBA497F7A62294B96465207958C5627C1E"
-  - "H:/meu-manga/2° temporada/Capitulo 10 - Quem é você/001.png–120.png — 119 PNGs presentes; página 046 ausente. Página 120 inspecionada para confirmar o ponto final."
+  - "H:/meu-manga/2° temporada/Capitulo 10 - Quem é você/001.png–120.png — 120 PNGs presentes, incluindo a página 046. Página 120 inspecionada para confirmar o ponto final."
   - "[[Temporada 2/Referências Visuais/Capítulo 10/Participantes e cenário]]"
 relacionados:
   - "[[Temporada 2/Capítulo 9 - O Terror de um Caçador]]"
