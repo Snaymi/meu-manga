@@ -2,12 +2,12 @@
 id: snaymi-lufa
 personagem: Snaymi
 tipo: relacionamento
-status_canon: CANÔNICO; PENDENTE
+status_canon: "CANÔNICO; RELAÇÃO ATUALIZADA NO CAPÍTULO 10"
 fontes:
   - "[[99 - Fontes Originais/Quem é Snaymi.txt]]"
   - "[[Lufa/99 - Fontes Originais/Ficha Canônica Consolidada - Lufa.txt]]"
 tags: [snaymi, lufa, relacionamento]
-revisado_em: 2026-12-02
+revisado_em: 2026-12-11
 ---
 
 # Snaymi e Lufa
@@ -37,3 +37,8 @@ Preservar tanto o amor atual quanto a ausência de compromisso formal. Não redu
 ## Atualização — capítulo 6
 
 Lufa permanece preocupada com a segurança de Snaymi durante a jornada em Sparrow, recorda sua personalidade e protege sua identidade quando Vorran pergunta por Érebo. Snaymi não aparece na missão nem recebe notícia do caçador neste capítulo. A relação permanece como já estabelecida, sem mudança romântica narrada ou perda de memória de Lufa. [[Temporada 2/Capítulo 6 - Outra Perspectiva]]
+
+<!-- t2-cap10-snaymi-lufa -->
+## Capítulo 10 — estado após a libertação
+
+Fonte: [[Temporada 2/Capítulo 10 - Quem é você]]. Lufa sobrevive ao choque do encantamento que a controlava, fica inconsciente e depois desperta com dor de cabeça. Reconhece Fernanda, mas não reconhece Snaymi e pergunta “Quem... é... você?”. O motivo autoral é registrado em [[Lufa/05 - Continuidade e Segredos/Lufa - Segredos e Conhecimento]]; não atribuir à personagem conhecimento sobre a causa, nem inferir extensão, duração ou recuperação das lembranças.

@@ -120,5 +120,5 @@ Para referências de aparência e roupa, consulte [[Temporada 2/Referências Vis
 - Rota para consulta: `H:/meu-manga/2° temporada/Capitulo 9 - O terror de um Caçador`. Foram encontrados 145 PNGs numerados entre 001 e 147, com arquivos 100.png e 103.png ausentes. A página 147 foi inspecionada visualmente e confirma “FIM DO CAPÍTULO 9” e “Continua no capítulo 10”; as demais páginas não foram reavaliadas visualmente nesta atualização.
 - Figurinos: [[Temporada 2/Referências Visuais/Capítulo 9/Participantes e figurinos]].
 
-**Próximo capítulo:** [[Temporada 2/Capítulo 10 - Preparação]].
+**Próximo capítulo:** [[Temporada 2/Capítulo 10 - Quem é você]].
 

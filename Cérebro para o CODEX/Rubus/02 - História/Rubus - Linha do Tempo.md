@@ -2,11 +2,11 @@
 id: rubus-linha-do-tempo
 personagem: Rubus
 tipo: cronologia
-status_canon: EVENTOS NARRADOS DO CAPÍTULO 9
+status_canon: "EVENTOS NARRADOS ATÉ CAPÍTULO 10"
 fontes:
   - '[[Temporada 2/Capítulo 9 - O Terror de um Caçador]]'
   - '[[Rubus/99 - Fontes Originais/Fontes e Proveniência]]'
-revisado_em: 2026-12-09
+revisado_em: 2026-12-11
 tags: [rubus, cronologia]
 ---
 
@@ -19,3 +19,8 @@ tags: [rubus, cronologia]
 - Sai pelo portal com Jamie. Não foram mostrados os poderes máximos, derrota final, morte ou estado depois da retirada.
 
 Fonte: [[Temporada 2/Capítulo 9 - O Terror de um Caçador]].
+
+<!-- t2-cap10-rubus-timeline -->
+## Capítulo 10 — confronto fatal com Fernanda
+
+Fonte: [[Temporada 2/Capítulo 10 - Quem é você]]. Rubus luta contra Fernanda na fortaleza do Mundo Invertido e consegue desarmá-la. Fernanda detona o fogo preparado e o acerta com um disparo flamejante concentrado pelo indicador; a cabeça de Rubus é destruída e o ataque atravessa o teto. A rota confirma sua morte. Nenhuma habilidade ou regeneração do cartão muda esse desfecho.

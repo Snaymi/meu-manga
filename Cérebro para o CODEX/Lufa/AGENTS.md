@@ -10,7 +10,7 @@ A fonte principal é a ficha consolidada do autor, atualizada em 10 de novembro 
 
 Lufa tem 18 anos, é humana, arqueira de precisão extraordinária e possui reserva normal de mana. Seu arco é comum e personalizado. A multiplicação está limitada a trinta flechas; o teleporte usa até quatro marcações separadas por no máximo cinquenta metros e custa muita energia; o disparo supersônico exige preparação.
 
-No estado atual, Lufa mantém suas memórias normalmente. A perda futura de lembranças relacionadas exclusivamente a Snaymi não aconteceu ainda e não deve alterar sua personalidade ou comportamento presentes.
+Até o capítulo 9, Lufa mantinha suas memórias normalmente. No capítulo 10, desperta reconhecendo Fernanda, mas não Snaymi. O autor confirmou que os Seguidores removeram lembranças relacionadas a Érebo, incluindo Snaymi. A causa individual, o escopo, a duração e a recuperação permanecem desconhecidos; não atribua à personagem conhecimento da causa nem altere outros aspectos de memória sem confirmação.
 
 ## Atualizações
 A ficha original está preservada em [[Lufa/99 - Fontes Originais/Ficha Canônica Consolidada - Lufa.txt]]. Registre mudanças confirmadas pelo autor em [[Lufa/05 - Continuidade e Segredos/Lufa - Diário de Evolução]] e atualize as notas derivadas sem apagar o histórico.

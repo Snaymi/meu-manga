@@ -2,11 +2,11 @@
 id: escanor-linha-do-tempo
 personagem: Escanor
 tipo: cronologia
-status_canon: CANÔNICO
+status_canon: "EVENTOS NARRADOS ATÉ CAPÍTULO 10"
 fontes:
   - "[[Temporada 2/Capítulo 7 - Sol Ardente]]"
 tags: [escanor, cronologia, meu-manga]
-revisado_em: 2026-12-09
+revisado_em: 2026-12-11
 ---
 
 # Escanor — linha do tempo
@@ -25,3 +25,8 @@ Conhece e treina Solas desde a infância. Deu a ela suas manoplas rúnicas. A hi
 ## 2ª temporada, capítulo 9 — confronto próximo de Liones
 
 Chega à planície em forma diurna com Merlin, a pedido de Meliodas/Zeldris, e enfrenta Rubus enquanto Solas enfrenta Foros. Rompe correntes que começavam a absorver sua energia vital, sustenta o cubo de Jamie com a palma direita e o arremessa com um peteleco. No encerramento, ergue a mão diante de Solas para interromper a luta, sem raiva ou decepção. Não há vencedora oficial. [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]
+
+<!-- t2-cap10-escanor-timeline -->
+## 2ª temporada, capítulo 10 — proteção e cuidado
+
+Fonte: [[Temporada 2/Capítulo 10 - Quem é você]]. Na planície perto de Liones, Escanor sinaliza a interrupção do confronto entre Solas e Foros quando a rachadura aparece durante a tentativa de iniciar a Quinta Marcha. Aceita cuidar temporariamente de Foros junto de Solas. Não há vencedora oficial nem confirmação de que a marcha tenha sido completada.

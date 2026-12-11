@@ -2,13 +2,13 @@
 id: meliodas-ficha-mestre
 personagem: Meliodas
 tipo: ficha-mestre
-status_canon: "ATUALIZADO ATÉ O FIM DO CAPÍTULO 9"
+status_canon: "PARTICIPAÇÃO REGISTRADA NO CAPÍTULO 10"
 fontes:
   - "[[Temporada 2/Capítulo 3 - Adaptação]]"
   - "[[Temporada 2/Capítulo 4 - Dimensão Paralela]]"
   - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
   - "[[Temporada 2/Referências Visuais/Capítulo 4 - Roupas]]"
-revisado_em: 2026-12-09
+revisado_em: 2026-12-11
 tags: [meliodas, meu-manga]
 ---
 
@@ -64,3 +64,7 @@ Meliodas afirma que acontecimentos em Britannia precisam ser prevenidos e mencio
 
 Meliodas participa da defesa de Liones ao lado de Zeldris. Destrói três dos cubos de Jamie e ajuda a neutralizar outro; durante a crise, resgata Elizabeth. O capítulo não mostra transformação demoníaca dele nesse confronto. Depois, retorna à planície rochosa e observa o encerramento da luta entre Solas e Foros, aliviado com a intervenção. Não há vencedor oficial. [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]
 
+<!-- t2-cap10-meliodas -->
+## 2ª temporada, capítulo 10 — presença na planície
+
+Fonte: [[Temporada 2/Capítulo 10 - Quem é você]]. Meliodas permanece na planície perto de Liones durante a conversa do clone de Snaymi com Foros, Solas e Escanor; a ficha não registra nova ação de combate ou mudança de poder para ele nesse capítulo.

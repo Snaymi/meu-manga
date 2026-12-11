@@ -2,14 +2,14 @@
 id: snaymi-estado-atual
 personagem: Snaymi
 tipo: continuidade
-status_canon: CANÔNICO; PENDENTE
+status_canon: "CANÔNICO; ESTADO ATUALIZADO NO CAPÍTULO 10"
 fontes:
   - "[[Temporada 2/Capítulo 4 - Dimensão Paralela]]"
   - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
   - "E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt"
   - "[[99 - Fontes Originais/Quem é Snaymi.txt]]"
 tags: [snaymi, meu-manga]
-revisado_em: 2026-12-09
+revisado_em: 2026-12-11
 ---
 
 # Estado Atual de Snaymi
@@ -141,3 +141,8 @@ O Snaymi original está no Mundo Invertido com Fernanda e Miku, procurando Lufa.
 Em Sparrow, Snaymi devolveu a consciência a Brick, resgatou Riley e matou Kael Vorran depois de realizar a segunda extração, sabendo que a técnica lhe seria fatal. Ao fim do capítulo ele está vivo no Mundo Invertido, sem que a fonte estabeleça aqui um mecanismo novo de retorno. Érebo permanece preso no subconsciente. O pacto de até 60 segundos e a redução do selo para nível 3 foram aceitos verbalmente, mas não executados; nível 4 segue como último nível confirmado. Não houve transferência de controle corporal.
 
 Não registrar coroação, reino fundado, romance oficial ou resgate de Lufa como concluídos.
+
+<!-- t2-cap10-snaymi-state -->
+## 2ª temporada, capítulo 10 — estado ao corte final
+
+Fonte: [[Temporada 2/Capítulo 10 - Quem é você]]. Snaymi está no salão da fortaleza no Mundo Invertido, sem clones ativos. O retorno dos clones devolveu ao original as experiências e informações que eles reuniram; a primeira dissolução e o retorno são mostrados em sequência, sem compartilhamento simultâneo de sentidos. O segundo clone foi criado depois do primeiro se desfazer, atacou o manipulador de Lufa e também se desfez. Snaymi redirecionou para si o choque que ameaçava Lufa usando energia dourada; termina com dor intensa, tremores e pressão na cabeça, fisicamente debilitado. Lufa sobrevive e desperta, mas não o reconhece. Miku permanece consciente na Forma Selvagem e oferece apoio. Não há resposta de Snaymi antes do corte.

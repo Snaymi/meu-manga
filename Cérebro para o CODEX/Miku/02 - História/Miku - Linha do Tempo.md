@@ -2,13 +2,13 @@
 id: miku-miku-linha-do-tempo
 personagem: Miku
 tipo: cronologia
-status_canon: CANÔNICO PRELIMINAR; PENDENTE
+status_canon: "EVENTOS NARRADOS ATÉ CAPÍTULO 10"
 fontes:
   - "E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt"
   - "[[99 - Fontes Originais/Quem é miku.txt]]"
   - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
 tags: [miku, meu-manga]
-revisado_em: 2026-12-09
+revisado_em: 2026-12-11
 ---
 
 # Linha do Tempo
@@ -77,3 +77,8 @@ Merlin explica a sobrecarga sensorial e corporal associada à transformação hu
 ## 2ª temporada, capítulo 9 — evacuação e busca por Lufa
 
 Percebe Zack vivo e o impede de se levantar ferido, participa da evacuação de civis em Sparrow, reconhece energia de Érebo e defende Riley. No túnel, adapta a visão e detecta energia negativa; acompanha Snaymi e Fernanda ao Mundo Invertido para procurar Lufa. Não perde o controle nem entra em modo selvagem neste capítulo. [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]
+
+<!-- t2-cap10-miku-timeline -->
+## 2ª temporada, capítulo 10 — Forma Selvagem
+
+Fonte: [[Temporada 2/Capítulo 10 - Quem é você]]. Depois do treino gradual, Miku alcança a Forma Selvagem 100% humanoide e permanece consciente, dirigindo suas ações. Combate os seguidores na fortaleza e deixa os trinta atacantes do salão fora de combate; o capítulo não confirma mortes individuais. A forma permanece ativa no corte final, quando ela oferece apoio a Snaymi. Isso atualiza o estado anterior, em que a transformação humanoide selvagem era incontrolável, mas não estabelece duração, domínio permanente, custo ou segurança em todas as situações.

@@ -6,7 +6,7 @@ status_canon: CANÔNICO; PENDENTE
 fontes:
   - "[[99 - Fontes Originais/Quem é Snaymi.txt]]"
 tags: [snaymi, meu-manga]
-revisado_em: 2026-11-25
+revisado_em: 2026-12-11
 ---
 
 # Mapa de Relacionamentos
@@ -34,3 +34,8 @@ Notas tratam do vínculo com Snaymi, não são biografias independentes. “Esta
 
 - [[04 - Relacionamentos/Snaymi - Fernanda]] — Mal-entendido sobre Aki resolvido após Fernanda explicar a rejeição; confiança reafirmada, sem namoro oficial.
 - [[Temporada 2/Capítulo 2 - O novo desconhecido]]
+
+<!-- t2-cap10-foros-map -->
+## Foros
+
+Foros reconhece no clone mascarado de Snaymi seu libertador de Rosewell. Ele confirma e pede que ela guarde segredo; não há aliança formal ou romance estabelecido. [[Snaymi/04 - Relacionamentos/Snaymi - Foros]]

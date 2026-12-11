@@ -43,3 +43,8 @@ Solas considera o grupo de Snaymi composto por amigos; sua vontade de duelar com
 
 <!-- t2-cap7-escanor-link -->
 - **Escanor:** seu mestre desde a infância; reencontro, admiração e confiança registrados em [[Solas/04 - Relacionamentos/Solas - Escanor]]. Kael, Ryo e Layla agora sabem do vínculo. [[Temporada 2/Capítulo 7 - Sol Ardente]]
+
+<!-- t2-cap10-foros-map -->
+## Foros
+
+O combate entre Solas e Foros permanece sem vencedora. Depois que FIRE ZONE é desativado, Solas aceita cuidar de Foros temporariamente junto de Escanor; não há vínculo formal de mestra e aprendiz ou romance confirmado. [[Solas/04 - Relacionamentos/Solas - Foros]]

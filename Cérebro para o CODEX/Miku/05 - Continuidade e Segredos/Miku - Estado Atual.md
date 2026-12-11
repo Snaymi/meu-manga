@@ -2,14 +2,14 @@
 id: miku-miku-estado-atual
 personagem: Miku
 tipo: continuidade
-status_canon: CANÔNICO PRELIMINAR; SEGREDO DO AUTOR; PENDENTE
+status_canon: "CANÔNICO; ESTADO ATUALIZADO NO CAPÍTULO 10"
 fontes:
   - "[[Temporada 2/Capítulo 4 - Dimensão Paralela]]"
   - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
   - "E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt"
   - "[[99 - Fontes Originais/Quem é miku.txt]]"
 tags: [miku, meu-manga]
-revisado_em: 2026-12-09
+revisado_em: 2026-12-11
 ---
 
 # Estado Atual de Miku
@@ -116,3 +116,8 @@ Merlin explica que concentrar toda a transformação no corpo humanoide sobrecar
 ## 2ª temporada, capítulo 9 — estado no encerramento
 
 Fonte: [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]. Em Sparrow, Miku percebe Zack vivo, impede que ele se machuque ao tentar levantar, ajuda a evacuar civis, reconhece energia de Érebo e defende Riley. No túnel, ajusta a visão à escuridão e percebe energia negativa. Entra no Mundo Invertido à esquerda de Snaymi, com Fernanda, para procurar Lufa. Termina nesse núcleo, sem modo selvagem; a perda de controle futura anunciada pelo autor ainda não aconteceu. Seu figurino de combate preto/violeta/dourado é referência deste capítulo.
+
+<!-- t2-cap10-miku-state -->
+## 2ª temporada, capítulo 10 — Forma Selvagem consciente
+
+Fonte: [[Temporada 2/Capítulo 10 - Quem é você]]. Miku progride gradualmente até a Forma Selvagem 100% humanoide e, nessa cena, permanece consciente, orienta as próprias ações e neutraliza os seguidores que atacam o grupo. No salão principal, os trinta seguidores ficam fora de combate; mortes individuais não são confirmadas. Miku ainda está transformada e consciente no corte final, e oferece as costas como apoio para Snaymi. A cena comprova controle consciente nesta ocorrência, sem estabelecer duração, controle permanente ou ausência de custo posterior.

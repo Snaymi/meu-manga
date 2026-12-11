@@ -2,12 +2,12 @@
 id: snaymi-diario-de-evolucao
 personagem: Snaymi
 tipo: registro
-status_canon: CANÔNICO; PENDENTE
+status_canon: "CANÔNICO; DIÁRIO ATUALIZADO ATÉ CAPÍTULO 10"
 fontes:
   - "[[99 - Fontes Originais/Quem é Snaymi.txt]]"
   - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
 tags: [snaymi, meu-manga]
-revisado_em: 2026-12-09
+revisado_em: 2026-12-11
 ---
 
 # Diário de Evolução
@@ -114,3 +114,8 @@ Fonte: resumo canônico do autor e rota de 117 páginas; [[Temporada 2/Capítulo
 ## 2026-12-09 — Capítulo 9 encerrado
 
 Fonte autoral: [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]. Snaymi recupera Brick, resgata Riley e, ciente do custo fatal da segunda extração, obtém de Vorran a informação necessária sobre Lufa; Vorran morre. O Snaymi original termina no Mundo Invertido com Fernanda e Miku, ainda em missão de resgate. Um clone consciente permanece ativo na planície de Liones; enquanto durar, o original tem 50% de poder físico e mágico, conforme confirmação autoral. A busca por Lufa, o pacto com Érebo e a proposta de reino continuam pendentes.
+
+<!-- t2-cap10-snaymi-diary -->
+## Capítulo 10 — informação, proteção e custo pessoal
+
+Fonte: [[Temporada 2/Capítulo 10 - Quem é você]]. Snaymi recebe memórias de clones após dissoluções voluntárias e usa energia dourada para redirecionar para si um choque mágico que poderia atingir Lufa. A ação protege Lufa, mas causa dor intensa, tremores e pressão na cabeça; ele termina fisicamente debilitado. A cena acrescenta uma aplicação específica da energia dourada, sem confirmar cura, absorção ilimitada, transferência de outros danos ou imunidade. Lufa desperta sem reconhecê-lo, sem resposta dele antes do corte.

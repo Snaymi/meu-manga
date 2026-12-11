@@ -2,12 +2,12 @@
 id: miku-miku-diario-de-evolucao
 personagem: Miku
 tipo: registro
-status_canon: CANÔNICO PRELIMINAR
+status_canon: "CANÔNICO; DIÁRIO ATUALIZADO ATÉ CAPÍTULO 10"
 fontes:
   - "[[99 - Fontes Originais/Quem é miku.txt]]"
   - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
 tags: [miku, meu-manga]
-revisado_em: 2026-12-09
+revisado_em: 2026-12-11
 ---
 
 # Diário de Evolução
@@ -96,3 +96,8 @@ Fonte: resumo canônico do autor, rota de 117 páginas e esclarecimento autoral 
 ## 2026-12-09 — Capítulo 9 encerrado
 
 Fonte: [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]. Miku auxilia a evacuação de Sparrow, protege Riley e segue com Snaymi e Fernanda ao Mundo Invertido. O modo selvagem não ocorre neste capítulo, apesar da antecipação futura do autor.
+
+<!-- t2-cap10-miku-diary -->
+## Capítulo 10 — primeiro controle consciente observado
+
+Fonte: [[Temporada 2/Capítulo 10 - Quem é você]]. Miku alcança a Forma Selvagem 100% humanoide, mantém consciência e dirige os próprios movimentos para enfrentar os seguidores da fortaleza. Os trinta atacantes no salão ficam fora de combate, sem confirmação de mortes individuais. Miku permanece transformada no final e oferece apoio a Snaymi. Registrar como avanço visto nessa ocorrência; duração, custo, estabilidade e repetibilidade continuam desconhecidos.

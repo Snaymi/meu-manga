@@ -2,11 +2,11 @@
 id: miku-miku-estados-e-transformacoes
 personagem: Miku
 tipo: poder
-status_canon: CANÔNICO PRELIMINAR; PENDENTE
+status_canon: "CANÔNICO PRELIMINAR; TRANSFORMAÇÃO ATUALIZADA NO CAPÍTULO 10"
 fontes:
   - "[[99 - Fontes Originais/Quem é miku.txt]]"
 tags: [miku, meu-manga]
-revisado_em: 2026-11-28
+revisado_em: 2026-12-11
 ---
 
 # Estados e Transformações
@@ -41,3 +41,8 @@ Merlin e Miku distinguem três condições:
 Na demonstração, a condição reduz drasticamente a dificuldade de sustentar o corpo sob a penalidade, sem removê-la. Os tênis rasgam por causa das garras dos pés. Merlin a reverte por meio de toque mágico na testa após prendê-la com correntes; nome, requisitos, repetibilidade e uso independente continuam desconhecidos. A forma selvagem não causa apagão total de memória: Miku recorda o episódio, embora não consiga reagir/controlar-se durante ele.
 
 Fonte: [[Temporada 2/Capítulo 7 - Sol Ardente]]
+
+<!-- t2-cap10-wild-form -->
+## Capítulo 10 — primeiro controle consciente observado
+
+Fonte: [[Temporada 2/Capítulo 10 - Quem é você]]. Miku alcança a Forma Selvagem 100% humanoide, mantém consciência e dirige os próprios movimentos para enfrentar os seguidores da fortaleza. Os trinta atacantes no salão ficam fora de combate, sem confirmação de mortes individuais. Miku permanece transformada no final e oferece apoio a Snaymi. Registrar como avanço visto nessa ocorrência; duração, custo, estabilidade e repetibilidade continuam desconhecidos.

@@ -36,3 +36,8 @@ Riley relata que Lufa e Brick estão lutando contra o caçador que a ameaça. O 
 ## 2ª temporada, capítulo 9 — captura e localização final
 
 Insiste em despertar Brick e recorda as competições de infância. Tenta deter Vorran com uma flecha, que apodrece no trajeto. Diz ser o receptáculo para não abandonar Riley e acaba capturada pelo portal. Jamie descobre que a afirmação é falsa, mas decide mantê-la para obter informações. A última aparição mostra Lufa inconsciente, presa por raízes negras no Mundo Invertido. Ainda não houve resgate nem retirada de memórias. [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]
+
+<!-- t2-cap10-lufa-timeline -->
+## 2ª temporada, capítulo 10 — resgate e lacuna de reconhecimento
+
+Fonte: [[Temporada 2/Capítulo 10 - Quem é você]]. Lufa permanece controlada por magia até Snaymi redirecionar para si o choque que poderia atingi-la. Ela sobrevive, fica inconsciente e desperta com dor de cabeça. Reconhece Fernanda, mas não reconhece Snaymi, perguntando “Quem... é... você?”. O capítulo termina sem mostrar a resposta ou qualquer recuperação de memória.

@@ -2,12 +2,12 @@
 id: fernanda-fernanda-diario-de-evolucao
 personagem: Fernanda
 tipo: registro
-status_canon: CANÔNICO
+status_canon: "CANÔNICO; DIÁRIO ATUALIZADO ATÉ CAPÍTULO 10"
 fontes:
   - "[[99 - Fontes Originais/Fernanda - Ficha Canônica Consolidada.txt]]"
   - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
 tags: [fernanda, meu-manga]
-revisado_em: 2026-12-09
+revisado_em: 2026-12-11
 ---
 
 # Diário de Evolução
@@ -106,3 +106,8 @@ Fonte: resumo canônico do autor e rota de 117 páginas; [[Temporada 2/Capítulo
 ## 2026-12-09 — Capítulo 9 encerrado
 
 Fonte: [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]. Fernanda auxilia os feridos, ampara Brick e Riley em Sparrow e acompanha Snaymi e Miku ao Mundo Invertido para buscar Lufa. A preocupação e o carinho por Snaymi continuam evidentes, mas a relação não foi oficialmente assumida.
+
+<!-- t2-cap10-fernanda-diary -->
+## Capítulo 10 — vitória sobre Rubus e amparo a Lufa
+
+Fonte: [[Temporada 2/Capítulo 10 - Quem é você]]. Fernanda protege Syrax durante a libertação e usa a Espada do Rei Caído e sua própria mana/fogo para derrotar Rubus. O desfecho exige quase toda a mana que ainda tinha e a deixa muito exausta; o capítulo não confirma mana zerada. Ao final, ampara Lufa quando ela desmaia e permanece ao lado dela no despertar. Esse feito não é atribuído ao BIOCOLOR nem a Snaymi.

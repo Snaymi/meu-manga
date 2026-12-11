@@ -2,13 +2,13 @@
 id: solas-estado-atual
 personagem: Solas
 tipo: estado-de-continuidade
-status_canon: "CANÔNICO ATÉ O CAPÍTULO 36 DA 1ª TEMPORADA; EVENTOS DA 2ª TEMPORADA ATÉ O CAPÍTULO 9"
+status_canon: "CANÔNICO; ESTADO ATUALIZADO NO CAPÍTULO 10"
 fontes:
   - "[[Temporada 2/Capítulo 9 - O Terror de um Caçador]]"
   - "E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt"
   - '[[Solas/99 - Fontes Originais/Ficha Canônica Consolidada - Solas.txt]]'
 tags: [solas, continuidade, meu-manga]
-revisado_em: 2026-12-09
+revisado_em: 2026-12-11
 ---
 
 # Estado atual — Solas
@@ -53,3 +53,7 @@ Fonte: [[Temporada 2/Capítulo 7 - Sol Ardente]].
 
 Fonte: [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]. Solas enfrenta Foros e usa o FIRE ZONE completo, concentrando as chamas numa camada alaranjada que torna o contato perigoso e derrete o terreno sob suas botas. A técnica não cura seus ferimentos. No encerramento está de pé e ferida, com hematoma, escoriações, sangue seco e roupa coberta de poeira/desgaste; FIRE ZONE segue ativo. Escanor sinaliza a interrupção. Não há vencedora oficial, rendição ou desativação confirmada.
 
+<!-- t2-cap10-solas-state -->
+## 2ª temporada, capítulo 10 — após a luta interrompida
+
+Fonte: [[Temporada 2/Capítulo 10 - Quem é você]]. Solas encerra voluntariamente FIRE ZONE perto de Liones. A desativação não cura seus ferimentos: ela e Foros seguem machucadas, e a rachadura dolorosa no antebraço de Foros permanece apesar do término das Marchas. Não há vencedora oficial nem conclusão da Quinta Marcha. Solas e Escanor aceitam cuidar temporariamente de Foros. A relação entre Solas e Foros demonstra entusiasmo e interesse de companhia, sem formalização como mestra e aprendiz.

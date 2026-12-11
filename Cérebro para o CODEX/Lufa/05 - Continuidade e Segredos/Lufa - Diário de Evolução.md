@@ -48,3 +48,8 @@ System.Collections.Hashtable.Text
 ## 2026-12-09 — Capítulo 9 encerrado
 
 Fonte: [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]. Lufa protege Riley com uma mentira, é capturada e permanece inconsciente e presa por raízes no Mundo Invertido. O grupo parte para resgatá-la; a missão segue em aberto.
+
+<!-- t2-cap10-lufa-diary -->
+## Capítulo 10 — memória, controle e despertar
+
+Fonte: [[Temporada 2/Capítulo 10 - Quem é você]]. Depois de ser encontrada sob controle mágico na fortaleza, Lufa é libertada quando Snaymi redireciona para si o choque do encantamento. Ela sobrevive e desperta com dor de cabeça. Reconhece Fernanda, mas não Snaymi; a pergunta dela encerra o capítulo. A causa e o escopo não são conhecidos por Lufa e ainda não foram explicados aos demais personagens. Não inferir que outras memórias, capacidades ou traços de personalidade foram alterados.

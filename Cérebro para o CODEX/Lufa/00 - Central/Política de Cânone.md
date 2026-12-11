@@ -15,7 +15,7 @@ tags: [lufa, meu-manga]
 - **Observação visual:** aparece nas referências de imagem, sem implicar automaticamente um evento ou habilidade.
 - **Texto gráfico:** slogans ou adornos em imagem não são falas canônicas por si sós.
 - **Pendente:** informação que a fonte não confirma.
-- **Segredo do autor:** acontecimento futuro reservado, ainda desconhecido pelos personagens.
+- **Segredo do autor:** informação reservada sobre acontecimentos ou causas ainda não conhecidos pelos personagens.
 
 ## Regras
 - A ficha mais recente abrange até o capítulo 35, página 41.
@@ -26,5 +26,5 @@ tags: [lufa, meu-manga]
 - Multiplicação atual: até 30 flechas. Teleporte: até 4 marcações e no máximo 50 metros entre elas, com alto custo energético.
 - Disparo supersônico é dominado, mas exige preparação.
 - A vitória contra Mwak e a poção de vigor físico são atuais e confirmadas.
-- A perda futura de memória envolve somente Snaymi, ainda não aconteceu e não pode ser antecipada.
-- Só alterar cânone após confirmação do autor; registrar no [[Lufa/05 - Continuidade e Segredos/Lufa - Diário de Evolução]].
+- No final do capítulo 10, Lufa reconhece Fernanda e não Snaymi. O autor confirmou a remoção de lembranças relacionadas a Érebo, incluindo Snaymi. Não inferir escopo, método, duração, recuperação ou conhecimento dos personagens além do que foi mostrado. A ficha-base previa também crises e recuperação gradual em momento futuro; esses detalhes não foram mostrados.
+- Só alterar cânone após confirmação do autor; registrar no [[Lufa/05 - Continuidade e Segredos/Lufa - Diário de Evolução]]. Fonte da atualização: [[Temporada 2/Capítulo 10 - Quem é você]].

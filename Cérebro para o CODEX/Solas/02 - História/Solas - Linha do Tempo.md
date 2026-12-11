@@ -2,13 +2,13 @@
 id: solas-linha-do-tempo
 personagem: Solas
 tipo: cronologia
-status_canon: CANÔNICO; PENDENTE; SEGREDO DO AUTOR
+status_canon: "EVENTOS NARRADOS ATÉ CAPÍTULO 10"
 fontes:
   - "E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt"
   - '[[Solas/99 - Fontes Originais/Ficha Canônica Consolidada - Solas.txt]]'
   - '[[Solas/99 - Fontes Originais/Ficha Canônica Preliminar - Solas - Arquivo anterior.txt]]'
 tags: [solas, meu-manga]
-revisado_em: 2026-12-09
+revisado_em: 2026-12-11
 ---
 
 # Linha do tempo de Solas
@@ -45,3 +45,8 @@ Solas levou Kael, Ryo e Layla à nova My Sweet Gluttony, reencontrou Escanor e o
 ## 2ª temporada, capítulo 9 — FIRE ZONE contra a Ascensão Rubra
 
 Solas enfrenta Foros após a chegada de Escanor, Merlin, Meliodas e Zeldris à planície próxima de Liones. A luta progride contra as Marchas da adversária. Solas completa o FIRE ZONE, reúne as chamas dispersas numa camada térmica concentrada, causa queimaduras pelo contato e acompanha as fintas de Foros. Escanor interrompe o confronto quando Foros tenta iniciar a Quinta Marcha e uma rachadura aparece no antebraço dela. Solas termina ferida, de pé, com FIRE ZONE ainda ativo; não há vencedora oficial. [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]
+
+<!-- t2-cap10-solas-timeline -->
+## 2ª temporada, capítulo 10 — FIRE ZONE encerrado
+
+Fonte: [[Temporada 2/Capítulo 10 - Quem é você]]. Após a interrupção da luta com Foros, Solas desativa FIRE ZONE voluntariamente. A camada de fogo termina, mas seus ferimentos permanecem. Ela aceita, junto de Escanor, cuidar de Foros. O confronto não tem vencedora oficial e a Quinta Marcha de Foros não se completa.

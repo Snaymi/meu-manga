@@ -2,14 +2,14 @@
 id: fernanda-fernanda-estado-atual
 personagem: Fernanda
 tipo: continuidade
-status_canon: CANÔNICO; PENDENTE
+status_canon: "CANÔNICO; ESTADO ATUALIZADO NO CAPÍTULO 10"
 fontes:
   - "[[Temporada 2/Capítulo 4 - Dimensão Paralela]]"
   - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
   - "E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt"
   - "[[99 - Fontes Originais/Fernanda - Ficha Canônica Consolidada.txt]]"
 tags: [fernanda, meu-manga]
-revisado_em: 2026-12-09
+revisado_em: 2026-12-11
 ---
 
 # Estado Atual de Fernanda
@@ -123,3 +123,8 @@ Continua praticando magia no Espelho de Cinzas e tenta estabelecer contato com R
 ## 2ª temporada, capítulo 9 — estado no encerramento
 
 Fonte: [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]. Em Sparrow, Fernanda auxilia os feridos, carrega Brick com cuidado, protege Riley e acolhe a volta de Snaymi. Entra no Mundo Invertido com Snaymi e Miku para buscar Lufa; ao fim está nesse núcleo, ainda sem demonstrar todos os resultados de seu treino. Riley permanece em Sparrow e aguarda notícias dela. O uniforme de combate preto e dourado é a roupa de referência deste capítulo; rótulos de arte não confirmam promoção nem ativação de BIOCOLOR. O amor por Snaymi permanece mútuo, mas sem relacionamento oficialmente assumido.
+
+<!-- t2-cap10-fernanda-state -->
+## 2ª temporada, capítulo 10 — confronto e resgate
+
+Fonte: [[Temporada 2/Capítulo 10 - Quem é você]]. Fernanda usa a Espada do Rei Caído para cortar as fixações das correntes de Syrax com precisão, sem ferir o dragão. Na fortaleza, combate Rubus e prepara duas bolas de fogo em órbita como defesa contra as correntes; isso não recebe nome de técnica e não constitui proteção absoluta. Depois de ser desarmada, detona as bolas preparadas e concentra quase toda a mana restante num disparo flamejante pelo indicador, que destrói a cabeça de Rubus e atravessa o teto. Rubus morre. Fernanda termina muito exausta, com pouca mana, e ajoelhada para amparar Lufa; a espada está no chão e não é mostrada recolhida. A vitória contra Rubus é dela, sem BIOCOLOR ou intervenção de Snaymi.

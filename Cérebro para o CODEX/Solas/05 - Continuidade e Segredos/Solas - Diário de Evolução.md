@@ -2,7 +2,7 @@
 id: solas-diario-evolucao
 personagem: Solas
 tipo: registro-de-alteracoes
-status_canon: INICIALIZADO
+status_canon: "CANÔNICO; DIÁRIO ATUALIZADO ATÉ CAPÍTULO 10"
 tags: [solas, continuidade, meu-manga]
 ---
 
@@ -41,3 +41,8 @@ Fonte: resumo canônico do autor e rota de 117 páginas; [[Temporada 2/Capítulo
 ## 2026-12-09 — combate com Foros
 
 Fonte: [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]. Solas demonstra o FIRE ZONE completo contra Foros; a técnica concentra o fogo e torna o contato perigoso, sem curar os ferimentos. Escanor interrompe a luta antes de Foros completar a Quinta Marcha. Não há vencedora declarada.
+
+<!-- t2-cap10-solas-diary -->
+## Capítulo 10 — desativação e cuidado temporário
+
+Fonte: [[Temporada 2/Capítulo 10 - Quem é você]]. Solas encerra voluntariamente FIRE ZONE depois da interrupção do combate. Os ferimentos continuam; a técnica não funciona como cura. Ela e Escanor aceitam cuidar de Foros por enquanto. A luta permanece sem vencedora e não há conclusão da Quinta Marcha.

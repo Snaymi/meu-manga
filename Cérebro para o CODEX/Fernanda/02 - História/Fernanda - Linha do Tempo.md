@@ -2,13 +2,13 @@
 id: fernanda-fernanda-linha-do-tempo
 personagem: Fernanda
 tipo: cronologia
-status_canon: CANÔNICO; PENDENTE
+status_canon: "EVENTOS NARRADOS ATÉ CAPÍTULO 10"
 fontes:
   - "E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt"
   - "[[99 - Fontes Originais/Fernanda - Ficha Canônica Consolidada.txt]]"
   - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
 tags: [fernanda, meu-manga]
-revisado_em: 2026-12-09
+revisado_em: 2026-12-11
 ---
 
 # Linha do Tempo
@@ -74,3 +74,8 @@ No Espelho de Cinzas, pratica magia e tenta alcançar Riley. A versão futura de
 ## 2ª temporada, capítulo 9 — Sparrow e Mundo Invertido
 
 Ajuda os feridos da vila, carrega Brick com cuidado e protege Riley durante a crise com Vorran. Depois parte com Snaymi e Miku pelo portal para o Mundo Invertido, em busca de Lufa. Preocupa-se com Snaymi durante a luta e, após reencontrá-lo, examina-o e o chama de “seu bobo”. Permanece no Mundo Invertido no encerramento; não há relacionamento oficial nem resgate de Lufa ainda. [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]
+
+<!-- t2-cap10-fernanda-timeline -->
+## 2ª temporada, capítulo 10 — Syrax, Rubus e Lufa
+
+Fonte: [[Temporada 2/Capítulo 10 - Quem é você]]. Corta as fixações das correntes de Syrax com a Espada do Rei Caído e mana flamejante, evitando atingir o dragão. Na fortaleza, enfrenta Rubus; prepara bolas de fogo que orbitam ao redor dela para conter as correntes, é desarmada, detona as bolas e usa um disparo flamejante concentrado pelo indicador. O ataque mata Rubus e atravessa o teto. No corte final, Fernanda ampara Lufa, que reconhece Fernanda, e está muito cansada, com pouca mana. A espada não é mostrada de volta às mãos dela.

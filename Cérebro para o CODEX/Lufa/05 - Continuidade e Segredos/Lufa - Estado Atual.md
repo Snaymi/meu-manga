@@ -2,12 +2,12 @@
 id: lufa-estado-atual
 personagem: Lufa
 tipo: estado-atual
-status_canon: CANÔNICO; PENDENTE
+status_canon: "CANÔNICO; ESTADO ATUALIZADO NO CAPÍTULO 10"
 fontes:
   - "E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt"
   - "[[Lufa/99 - Fontes Originais/Ficha Canônica Consolidada - Lufa.txt]]"
 tags: [lufa, continuidade]
-revisado_em: 2026-12-09
+revisado_em: 2026-12-11
 ---
 
 # Estado atual — Lufa
@@ -15,18 +15,18 @@ revisado_em: 2026-12-09
 > A ficha-base cobre a sétima arena até a página 41; o resumo completo do capítulo 35 atualiza a passagem para a oitava arena abaixo.
 
 - Lufa tem 18 anos, é humana e integra o grupo de Snaymi.
-- Mantém amizade profunda com Snaymi e Brick, construída por mais de quinze anos.
-- Continua apaixonada por Snaymi; ele também a ama profundamente. Não há namoro ou casamento formal confirmado.
-- É amiga de Fernanda e conhece os sentimentos dela por Snaymi. As duas se apoiam.
+- Antes do cativeiro, mantinha amizade profunda com Snaymi e Brick, construída por mais de quinze anos; o conhecimento e os sentimentos atuais de Lufa em relação a Snaymi não são esclarecidos após seu despertar no capítulo 10.
+- Até antes do capítulo 10, Lufa e Snaymi tinham sentimentos amorosos profundos; não há namoro ou casamento formal. Após o despertar, Lufa não o reconhece, e seus sentimentos atuais não foram mostrados.
+- Antes do capítulo 10, era amiga de Fernanda e sabia dos sentimentos dela por Snaymi. Ao despertar no final do capítulo 10, reconhece Fernanda; o alcance das outras lembranças não é conhecido.
 - Sua mãe continua na aldeia; seu pai morreu durante a invasão.
 - Venceu Mwak na sétima arena, terminou ilesa e recolheu uma poção de vigor físico.
 - Usa um arco comum personalizado e possui reserva normal de mana.
 - Multiplica até trinta flechas; teleporta-se entre até quatro marcações separadas por no máximo cinquenta metros, com alto custo energético.
 - Domina um disparo supersônico que exige preparação.
-- Mantém suas memórias normalmente e está emocionalmente estável.
+- Até o capítulo 9, mantém suas memórias e está emocionalmente estável; o estado após o despertar no capítulo 10 está registrado abaixo.
 
 ## Continuidade imediata
-A perda futura de lembranças sobre Snaymi não começou. Não mostrar confusão, lapsos ou mudanças de personalidade atribuíveis a esse arco.
+Esse era o estado anterior ao capítulo 10. No despertar após o resgate, Lufa não reconhece Snaymi; veja o registro do capítulo 10 e a nota de segredo autoral. Não antecipar causa, alcance ou recuperação além do que foi confirmado.
 
 ## Encerramento do capítulo 35 — estado anterior ao desfecho (histórico)
 
@@ -81,3 +81,8 @@ Lufa está lutando contra o caçador em Sparrow ao lado de Brick quando Riley en
 ## 2ª temporada, capítulo 9 — capturada no Mundo Invertido
 
 Fonte: [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]. Para proteger Riley, Lufa afirma falsamente ser o receptáculo. Sua flecha apodrece antes de alcançar Vorran. É levada através de um portal e, na última aparição direta, está inconsciente e suspensa por raízes negras que prendem braços, pernas e tronco; roupas verdes/creme danificadas e cabelo desordenado. Jamie sabe que ela não é o receptáculo, mas decide mantê-la por acreditar que possui informações. Snaymi, Fernanda e Miku iniciam a busca. Lufa ainda não foi resgatada e a remoção de memórias anunciada pelo autor não ocorreu neste capítulo; não tratar como amnésica.
+
+<!-- t2-cap10-lufa-state -->
+## 2ª temporada, capítulo 10 — resgate e reconhecimento
+
+Fonte: [[Temporada 2/Capítulo 10 - Quem é você]]. Snaymi e Fernanda chegam à fortaleza para resgatar Lufa. Ela está sob controle mágico, fisicamente solta e sem reconhecê-los durante o confronto. Snaymi impede que o choque da interrupção a atinja; Lufa fica inconsciente e depois desperta com dor de cabeça. Reconhece Fernanda, não reconhece Snaymi e pergunta “Quem... é... você?”. Não conhece ainda, na narrativa, a causa nem o alcance da lacuna de memória. A confirmação reservada do autor está em [[Lufa/05 - Continuidade e Segredos/Lufa - Segredos e Conhecimento]].

@@ -2,13 +2,13 @@
 id: snaymi-linha-do-tempo
 personagem: Snaymi
 tipo: nota
-status_canon: CANÔNICO; PENDENTE
+status_canon: "EVENTOS NARRADOS ATÉ CAPÍTULO 10"
 fontes:
   - "E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt"
   - "[[99 - Fontes Originais/Quem é Snaymi.txt]]"
   - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
 tags: [snaymi, meu-manga]
-revisado_em: 2026-12-09
+revisado_em: 2026-12-11
 ---
 
 # Linha do Tempo
@@ -84,3 +84,8 @@ Um clone consciente de Snaymi surge em Liones e depois interrompe a luta de Foro
 ### Esclarecimento autoral sobre a união do capítulo 8
 
 A união das versões de 19 e 24 anos integrou também experiências e memórias da versão futura, inclusive as lembranças da possessão por Érebo; a aparência continua sendo a de 19 anos. Esta confirmação posterior esclarece a dúvida registrada no fim do capítulo 8, sem transformar Snaymi em onisciente nem afirmar que recebeu todas as capacidades futuras. Fonte: [[Temporada 2/Capítulo 9 - O Terror de um Caçador]].
+
+<!-- t2-cap10-snaymi-timeline -->
+## 2ª temporada, capítulo 10 — retorno e desfecho
+
+Fonte: [[Temporada 2/Capítulo 10 - Quem é você]]. Um clone consciente permanece perto de Liones, conversa com Foros e se desfaz voluntariamente; Snaymi recebe as memórias no Mundo Invertido e sente leve enxaqueca. No núcleo da fortaleza, um primeiro clone descobre o risco de interromper o controle de Lufa sem proteção e se desfaz para informar o original. Um segundo clone é criado depois, ataca o manipulador encapuzado e se desfaz após a queda dele. A narrativa confirma a devolução das experiências no retorno; não confirma vários clones simultâneos ou sentidos compartilhados enquanto ativos. Snaymi redireciona o choque mágico que ameaçava Lufa para si, sofre dor intensa e a liberta do controle. No final, está debilitado ao lado de Lufa, que não o reconhece. [[Snaymi/03 - Poderes e Combate/Snaymi - Clones e retorno de memórias]]

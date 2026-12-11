@@ -2,11 +2,11 @@
 id: lufa-painel
 personagem: Lufa
 tipo: painel
-status_canon: CANÔNICO; PENDENTE; SEGREDO DO AUTOR
+status_canon: "CANÔNICO; ESTADO ATUALIZADO ATÉ O CAPÍTULO 10"
 fontes:
   - "[[Lufa/99 - Fontes Originais/Ficha Canônica Consolidada - Lufa.txt]]"
 tags: [lufa, meu-manga]
-revisado_em: 2026-12-02
+revisado_em: 2026-12-11
 ---
 
 # Cérebro narrativo — Lufa
@@ -24,17 +24,17 @@ revisado_em: 2026-12-02
 ## Leitura rápida
 Lufa é uma arqueira humana de 18 anos, extrovertida, alegre e carinhosa. Sonha viver aventuras e construir histórias memoráveis com seus amigos. Conhece Snaymi e Brick desde a infância; os três têm mais de quinze anos de convivência. Seu pai morreu na invasão da aldeia, e sua mãe, salva por Snaymi, continua lá.
 
-Lufa está apaixonada por Snaymi, que também tem por ela um vínculo amoroso profundo e único; ainda não há namoro ou casamento. Ela sabe que Fernanda também o ama, mas as duas são amigas e se apoiam.
+Até antes do capítulo 10, Lufa e Snaymi tinham um vínculo amoroso profundo, sem namoro ou casamento confirmado; ela sabia que Fernanda também o amava e as duas eram amigas. No corte do capítulo 10, Lufa reconhece Fernanda, mas não Snaymi. O que sente e recorda após despertar não foi mostrado.
 
 Sua precisão natural não depende de mana. Pode multiplicar flechas até trinta, teletransportar-se entre até quatro flechas marcadas dentro de cinquenta metros e usar um disparo supersônico que precisa ser preparado. No capítulo 35, venceu Mwak na sétima arena e recebeu uma poção de vigor físico.
 
-## Limites e segredo futuro
+## Limites e continuidade de memória
 - O arco é comum e personalizado; a magia pertence a Lufa.
 - Precisão não torna as flechas indestrutíveis nem ataques impossíveis de bloquear.
 - Teleporte custa muita energia; quantidade de ativações e duração das marcações não estão definidas.
 - O disparo supersônico não é instantâneo.
-- No presente ela mantém todas as memórias. A perda futura de lembranças relacionadas exclusivamente a Snaymi é segredo e não aconteceu ainda.
+- No final do capítulo 10, Lufa reconhece Fernanda e não reconhece Snaymi. O autor confirmou que os Seguidores removeram lembranças relacionadas a Érebo, incluindo Snaymi; método, escopo, duração e recuperação estão pendentes. Consulte [[Lufa/05 - Continuidade e Segredos/Lufa - Segredos e Conhecimento]].
 
-## Continuidade mais recente — capítulo 6
+## Continuidade mais recente — capítulo 10
 
-Em Sparrow, Lufa demonstrou Self-Scanning com raio de 2 km, levou 80 criaturas ao banquete e venceu Brick por 88 g. Consulte [[Temporada 2/Capítulo 6 - Outra Perspectiva]] e [[Lufa/03 - Poderes e Combate/Lufa - Self-Scanning]].
+Na fortaleza do Mundo Invertido, Lufa foi libertada do controle mágico e acordou com dor de cabeça. Reconheceu Fernanda, mas não Snaymi. As demais memórias e a recuperação não foram esclarecidas. Consulte [[Temporada 2/Capítulo 10 - Quem é você]] e [[Lufa/05 - Continuidade e Segredos/Lufa - Estado Atual]].

@@ -1,21 +1,20 @@
 # Segredos e conhecimento — Lufa
 
-## Conhecimento atual
-Lufa conhece a própria história, a morte do pai na invasão e o fato de sua mãe ter sobrevivido. Conhece Snaymi e Brick desde a infância, sabe da história compartilhada e da importância que tem para Snaymi.
+## Conhecimento anterior ao capítulo 10 — histórico
 
-Sabe que Fernanda também ama Snaymi. Apesar disso, reconhece Fernanda como amiga e não age contra ela.
+Até o fim do capítulo 9, Lufa conhecia Snaymi e Brick desde a infância e sabia da importância da história compartilhada. Sabia que Fernanda também amava Snaymi, reconhecia Fernanda como amiga e as duas se apoiavam. Lufa presenciou uma situação de intimidade entre Fernanda e Aki e a interpretou mal; o que viu exatamente e se foi esclarecido depois não estão detalhados. Não atribuir a Lufa conhecimento da tentativa de beijo sem consentimento nem da rejeição de Fernanda sem confirmação em cena. O distanciamento entre Snaymi e Fernanda está ligado a esse mal-entendido. Consulte [[Aki/05 - Continuidade e Segredos/Aki - Conhecimento e Pendências]].
+## Conhecimento narrativo ao final do capítulo 10
 
-Aki é amigo antigo de Fernanda. Lufa presenciou uma situação de intimidade entre os dois e a interpretou errado. O que viu exatamente, sua conclusão específica e se foi esclarecida depois não estão detalhados. Não atribuir a Lufa conhecimento da tentativa de beijo sem consentimento nem da rejeição de Fernanda sem confirmação em cena.
+Ao despertar, Lufa reconhece Fernanda, mas não reconhece Snaymi. Pergunta “Quem... é... você?”. O capítulo termina antes da resposta. Não há informação suficiente para concluir quais outras lembranças ou vínculos ela conserva. [[Temporada 2/Capítulo 10 - Quem é você]]
 
-O distanciamento entre Snaymi e Fernanda está ligado a esse mal-entendido. Consulte [[Aki/05 - Continuidade e Segredos/Aki - Conhecimento e Pendências]].
+## Informação autoral e evento do capítulo 10
 
-## Futuro reservado ao autor — não antecipar
-Em um acontecimento muito posterior, Lufa perderá as memórias relacionadas exclusivamente a Snaymi. A ficha afirma que ela enfrentará crises existenciais e recuperará essas lembranças gradualmente.
-
-Isso ainda não aconteceu. No estado atual, Lufa está emocionalmente estável e possui as memórias normalmente. Não introduzir sintomas, esquecimentos, confusão ao reconhecer Snaymi, reações estranhas ao nome dele ou crises antes de o autor iniciar esse arco.
+A ficha consolidada anterior reservava para um momento futuro uma perda de lembranças relacionada a Snaymi, com crises existenciais e recuperação gradual. No capítulo 10, a primeira manifestação narrativa é a falta de reconhecimento de Snaymi. O resumo de continuidade confirma, em bastidores, que os Seguidores removeram lembranças de Lufa relacionadas a Érebo, incluindo Snaymi. A relação exata entre essa confirmação e os detalhes futuros previstos na ficha-base não foi definida. Não antecipar crises ou recuperação gradual como fatos já ocorridos.
 
 ## O que permanece oculto ou desconhecido
-Não foram definidos a causa da perda de memória, o momento exato, eventual responsável, mecanismo de recuperação, duração total ou detalhes do impacto nos relacionamentos. Não inventar esses elementos.
+
+O grupo dos Seguidores é apontado pelo autor como responsável pela remoção, mas não há responsável individual ou método confirmado. Permanecem desconhecidos o escopo sobre outras pessoas, acontecimentos e habilidades, a duração, a reversibilidade e a possibilidade de recuperação. Não atribuir a lacuna ao choque redirecionado por Snaymi. Lufa não conhece a causa, salvo futura revelação em cena.
 
 ## Separação entre autor e personagem
-As informações futuras acima são conhecimento de bastidor do autor. Não são conhecimento atual de Lufa ou de seus companheiros.
+
+A informação sobre os Seguidores e a remoção relacionada a Érebo é conhecimento de bastidor do autor. Não é conhecimento atual de Lufa ou dos companheiros.

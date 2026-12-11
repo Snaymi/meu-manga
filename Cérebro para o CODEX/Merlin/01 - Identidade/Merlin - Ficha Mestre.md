@@ -2,13 +2,13 @@
 id: merlin-ficha-mestre
 personagem: Merlin
 tipo: ficha-mestre
-status_canon: "ATUALIZADO ATÉ O FIM DO CAPÍTULO 9"
+status_canon: "CANÔNICO; DESENVOLVIMENTO ATUALIZADO NO CAPÍTULO 10"
 fontes:
   - "[[Temporada 2/Capítulo 3 - Adaptação]]"
   - "[[Temporada 2/Capítulo 4 - Dimensão Paralela]]"
   - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
   - "[[Temporada 2/Referências Visuais/Capítulo 4 - Roupas]]"
-revisado_em: 2026-12-09
+revisado_em: 2026-12-11
 tags: [merlin, meu-manga]
 ---
 
@@ -65,3 +65,7 @@ Merlin explica que a transformação humanoide completa sobrecarrega Miku com in
 
 Merlin identifica as runas antidefesa dos cubos de Jamie e não tenta bloqueá-los com o Cubo Perfeito. Teletransporta civis para fora da área de risco e leva Solas e Foros, contidas pela barreira, à planície rochosa; desfaz o Cubo Perfeito antes da etapa final do combate. Observa as marchas de Foros e interpreta a rachadura no antebraço e a oscilação da energia como sinais de que a Quinta Marcha excede a tolerância do corpo. No fim, acompanha Foros atentamente na planície. Elizabeth permanece em Liones. [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]
 
+<!-- t2-cap10-merlin-ring -->
+## 2ª temporada, capítulo 10 — anel de contenção
+
+Fonte: [[Temporada 2/Capítulo 10 - Quem é você]]. Merlin confirma que o anel para lidar com a presença de Érebo está pronto e promete entregá-lo em Vaizel. O capítulo termina antes da entrega ou de qualquer teste. O pacto entre Snaymi e Érebo não é executado; o nível 4 continua sendo o último nível do selo confirmado.

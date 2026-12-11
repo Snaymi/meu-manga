@@ -2,10 +2,10 @@
 id: syrax-ficha-mestre
 personagem: Syrax
 tipo: ficha-mestre-inicial
-status_canon: "DADOS DOS CARDS AUTORAIS; APARIÇÃO PREVISTA; HABILIDADES NÃO DEMONSTRADAS"
+status_canon: "CARDS AUTORAIS E PRIMEIRA APARIÇÃO NARRATIVA; HABILIDADES NÃO DEMONSTRADAS"
 fontes:
   - "[[Temporada 2/Referências Visuais/Capítulo 10/Participantes e cenário]]"
-revisado_em: 2026-12-09
+revisado_em: 2026-12-11
 tags: [syrax, personagem, meu-manga]
 ---
 
@@ -40,9 +40,9 @@ Figura humanoide de aspecto dracônico, com olhos brancos e íris dracônicas, c
 
 Os cards não definem custo, alcance, duração, limites, condições de uso ou eficácia contra personagens específicos. As descrições não comprovam que Syrax use essas habilidades no capítulo 10.
 
-## Preparação do capítulo 10
+## Aparição no capítulo 10
 
-A aparição de Syrax está prevista para o capítulo 10, cujo ambiente principal será o Mundo Invertido. Ainda não estão definidos sua primeira cena, objetivo, posição em relação ao grupo ou relação com esse ambiente. [[Temporada 2/Capítulo 10 - Preparação]]
+Na narrativa, Syrax aparece como dragão negro adulto e fêmea, presa com correntes e focinheira num posto dos Seguidores de Érebo no Mundo Invertido. O grupo a liberta; ela rosna, recua após o aviso de Snaymi e voa para longe. Não é declarada aliada nem domesticada. A forma humanoide e as habilidades descritas nos cards não foram demonstradas. Consulte [[Syrax/02 - História/Syrax - Linha do Tempo]] e [[Syrax/05 - Continuidade e Segredos/Syrax - Estado Atual]].
 
 ## Referências visuais
 

@@ -1,0 +1,1034 @@
+MEU MANGÁ 2.0 | 2ª TEMPORADA
+CAPÍTULO 10: QUEM É VOCÊ?
+DOSSIÊ DE CONTINUIDADE — ACONTECIMENTOS, PODERES, PERSONAGENS E BASTIDORES
+Compilado em 09/12/2026 | Formato TXT, UTF-8
+
+======================================================================
+00. COMO UTILIZAR ESTE DOCUMENTO
+======================================================================
+
+Este arquivo serve como memória de trabalho para continuar Meu Mangá 2.0 a partir do capítulo 11. Preserva a história até a última fala de Lufa no capítulo 10. Não é uma continuação, nem uma reescrita do capítulo; é um resumo detalhado de continuidade.
+
+Hierarquia de informação:
+- NARRATIVA: acontecimentos que já ocorreram nas cenas apresentadas.
+- FICHA: características e habilidades descritas nos cards do autor, mesmo quando ainda não demonstradas em combate.
+- BASTIDORES: confirmações do autor em conversas fora da narrativa, inclusive spoilers. Não confundir com conhecimentos dos personagens.
+- PENDENTE: informação não demonstrada ou não definida. Não preencher com teorias de fã.
+
+Fontes: textos das cenas compartilhadas pelo autor, o arquivo "Texto colado(20261209-205121).txt" (encerramento do capítulo), cards do Mundo Invertido e de Syrax, registros de continuidade e esclarecimentos anteriores do autor. O dossiê do capítulo 9 foi utilizado para estabelecer o ponto de partida e evitar confusão entre o original e o clone.
+
+Limitação de recuperação: o texto integral das sequências "O verdadeiro receptáculo" e "O despertar da fera consciente" não estava disponível entre os arquivos/textos recuperados. Seus acontecimentos foram consolidados a partir dos registros detalhados dessas duas cenas, da reação contemporânea e das confirmações do encerramento. As duas seções estão identificadas como reconstruções resumidas. Não se inventaram falas intermediárias, detalhes de um plano ou golpes que não puderam ser confirmados. As outras seis sequências estão baseadas nos textos completos compartilhados na conversa. As repetições de "Além da realidade" e "Syrax, o Dragão Negro" com cards não representam acontecimentos duplicados.
+
+A consulta à internet é complementar e limitada às referências estéticas e à caracterização dos personagens de Nanatsu no Taizai. O cânone deste mangá é definido pelo autor, não pela cosmologia ou pelas regras das obras de inspiração. Ver seção 19.
+
+ÍNDICE
+01. Contexto imediatamente anterior ao capítulo 10
+02. Abertura: Quem é você?
+03. Até nos encontrarmos novamente
+04. Além da realidade
+05. Syrax, o Dragão Negro
+06. O verdadeiro receptáculo
+07. O despertar da fera consciente
+08. A disciplina do coração
+09. O preço de salvar uma amiga
+10. Encerramento exato e ponto de retomada
+11. Snaymi: poderes, energias, clones e limitações
+12. Fernanda: evolução, técnicas e desgaste
+13. Miku: transformações, domínio e estado final
+14. Foros e Solas: marchas, FIRE ZONE e nova convivência
+15. Syrax e o Mundo Invertido: fichas de referência
+16. Estado de todos os núcleos e personagens
+17. Bastidores confirmados pelo autor e questões pendentes
+18. Checklist de continuidade para o capítulo 11
+19. Referências consultadas e limites das fontes
+
+======================================================================
+01. CONTEXTO IMEDIATAMENTE ANTERIOR AO CAPÍTULO 10
+======================================================================
+
+1.1. O QUE ACONTECEU NO CAPÍTULO 9
+
+O conflito de Sparrow deixou o grupo separado. Kael Vorran, o caçador, atacou a vila, incapacitou Zack, deixou Brick em uma condição aparentemente morta e capturou Riley. Lufa mentiu afirmando conter Érebo para não abandonar a amiga, sendo enviada por portal aos Seguidores de Érebo. Seu verdadeiro objetivo era proteger os companheiros, não se aliar aos sequestradores.
+
+Snaymi, Fernanda e Miku chegaram depois de concluírem quinze dias de treinamento no Espelho de Cinzas. Snaymi já havia passado pela união com sua versão futura. O trio enfrentou a crise, recuperou Brick, resgatou Riley e obteve do caçador as informações necessárias sobre o paradeiro de Lufa. Vorran morreu no capítulo 9. Brick, Zack e Riley permaneceram no núcleo de Sparrow; não estão junto do trio dentro do Mundo Invertido.
+
+O objetivo imediato de Snaymi, Fernanda e Miku é resgatar Lufa e retirá-la da situação de perigo. Não é conquistar a dimensão, reunir os fragmentos de Érebo, enfrentar todos os inimigos por esporte ou explorar o multiverso naquele momento. Snaymi sabe o que considera necessário fazer, mas o autor esclareceu que ele não tem certeza se conseguirá. Está disposto a ir até o fim.
+
+Em outra frente, Jamie, Rubus e Foros encontraram Meliodas, Merlin, Zeldris, Escanor e Solas nos arredores de Liones. Jamie descobriu que Lufa não era o receptáculo procurado, mas decidiu mantê-la porque poderia conhecer informações sobre Érebo. Os principais antagonistas retornaram pelo portal, exceto Foros, que não se considerava amiga deles e desejava continuar seu confronto com Solas.
+
+Jamie direcionou dez cubos arcanos de cinquenta toneladas cada contra Liones; as inscrições anulavam magia defensiva. Os aliados neutralizaram os dez, sem mortos nem feridos naquele ataque específico. Um clone consciente de Snaymi surgiu da sombra de Meliodas quando o capitão estava desesperado com o risco para Elizabeth e uma criança. A marca havia sido deixada no capítulo 8 com um SNAP. O clone ajudou a sustentar o último cubo, foi apresentado a Escanor e permaneceu com os demais na planície. Durante sua existência, o original no Mundo Invertido tinha metade de seu poder físico e mágico.
+
+Solas e Foros lutaram por um longo período. Foros avançou pelas Segunda, Terceira e Quarta Marchas, recuperando ferimentos visíveis e aumentando as capacidades físicas. Solas ativou FIRE ZONE, passou a dominar a etapa final do combate e provocou queimaduras pelo contato com a camada de fogo. Foros tentou ativar a Quinta Marcha, mas uma rachadura surgiu em seu antebraço antes da conclusão. O clone de Snaymi e Escanor intervieram juntos. Escanor parou Solas; o clone impediu Foros de insistir. Nenhuma vencedora oficial foi declarada. No fim do capítulo 9, Solas ainda estava em FIRE ZONE; Foros ainda estava na Quarta Marcha.
+
+Em paralelo, Alex (guerreiro de traços caninos) e Teo (diplomata errante) encontraram Layla e Ryo próximos da My Sweet Gluttony. Alex, Teo e Layla haviam sido escravizados em Rosewell. Snaymi os libertou mascarado. Ryo, que conhece a identidade do libertador e o chama de seu senhor, recusou-se a revelá-la sem permissão. Alex e Teo pretendem fundar um reino e convidar o libertador para ser seu rei. Essa proposta ainda não foi apresentada a Snaymi. Ryo desenvolve uma nova habilidade de gelo; Kael, rival de Snaymi, está treinando. Nenhuma dessas frentes recebe desfecho próprio no capítulo 10.
+
+1.2. SNAYMI APÓS A UNIÃO
+
+Snaymi atual conserva a aparência de 19 anos. A versão futura tinha 24 anos e numerosas cicatrizes. A união de corpo e alma no capítulo 8 transferiu cinco anos de experiências, memórias, habilidades, conhecimento e sofrimento; não transferiu simplesmente a aparência física envelhecida. O jovem conhece a tragédia da linha temporal futura, incluindo o período de quatro anos em que Érebo possuiu seu corpo e destruiu pessoas e seu mundo. Deve-se distinguir os atos cometidos sob possessão de decisões conscientes do protagonista.
+
+O autor esclareceu antes do capítulo 10 que a versão futura viveu muitas experiências depois de recuperar a consciência. As cicatrizes não eram gratuitas. Snaymi agora possui conhecimentos amplos sobre magia, poderes, Érebo, dimensões, viagens e deslocamentos entre universos, além de experiência de combate. Nem tudo que sabe foi revelado ao leitor. Algumas habilidades surgiram da união e ainda estão sendo descobertas por ele, portanto conhecimento amplo não equivale a onisciência ou domínio automático de qualquer técnica.
+
+Existem outros universos em perigo: apocalipses zumbis, mundos devastados por Zamasu/Goku Black, mundos com dungeons semelhantes aos de Solo Leveling, realidades apocalípticas com mutantes alienígenas, entre outros. São possibilidades confirmadas pelo autor, não aventuras já narradas neste capítulo. Não afirmar que a versão futura visitou individualmente todos esses universos, nem criar datas, métodos de viagem ou cronologias entre franquias.
+
+Britânia continuará sendo a casa de Snaymi. Ele já considera proteger outras realidades, ligado à promessa que fez ao pai: "Dessa vez vou proteger TODOS". A prioridade do presente arco permanece Lufa.
+
+1.3. PACTO COM ÉREBO: ESTADO ANTES E DEPOIS DO CAPÍTULO
+
+No capítulo 9, Snaymi procurou Érebo no subconsciente por iniciativa própria e perguntou se queria se divertir. As condições aceitas verbalmente: Snaymi poderá ceder o controle de seu corpo por um minuto a cada vinte e quatro horas, quando decidir; Érebo terá liberdade de ação nesse período, sem machucar amigos do protagonista ou pessoas inocentes. A entidade também solicitou reduzir seu selo do nível 4 ao nível 3, permitindo que sua presença emanasse do corpo sem uma manifestação voluntária.
+
+O autor confirmou que pactos possuem consequências severas quando quebrados, conhecidas por Érebo, criador dessa dinâmica ligada à origem dos demônios. Não são simples promessas baseadas em confiança pessoal. Alterações exigem novo acordo das duas partes. A consequência exata não foi demonstrada.
+
+Snaymi aceitou a redução pensando no anel que Merlin preparava para lidar com a presença de Érebo, sem explicar o acessório à entidade. O pacto não foi executado no capítulo 9 nem no capítulo 10. O selo de nível 4 é o último nível confirmado. O anel não está ainda em sua posse.
+
+======================================================================
+02. ABERTURA: QUEM É VOCÊ?
+======================================================================
+
+Local: Britânia, planície rochosa nos arredores do Reino de Liones, imediatamente após a interrupção da batalha de Solas e Foros.
+
+2.1. A PLANÍCIE DEPOIS DA BATALHA
+
+O terreno tem inúmeras crateras, rochas fragmentadas e pequenas áreas incandescentes deixadas pelos passos de Solas durante o FIRE ZONE. O vento carrega poeira; explosões e colisões cessaram. Escanor está diante de sua aprendiz. O clone consciente de Snaymi está de frente para Foros, entre as guerreiras.
+
+Foros ainda está ajoelhada, energia rubra oscilante, rachadura no antebraço visível, queimaduras nas mãos e no abdômen, sangue escorrendo por baixo da máscara. Seus olhos carmesins demonstram irritação, pois ainda quer lutar. Snaymi observa especialmente a rachadura, não apenas os ferimentos visíveis.
+
+Ele adverte: "Você vai morrer se continuar desse jeito." Estende a mão direita para ajudá-la: "Vamos. Levanta daí." Foros observa a mão, contrai as sobrancelhas e dá um tapa para afastá-la (SLAP). Grita: "QUEM VOCÊ ACHA QUE É PRA ME DAR ORDENS?!" e insiste que ainda não terminou. Zeldris comenta que ela não tem juízo; Meliodas diz que ela o lembra de algumas pessoas. Merlin reage com ironia.
+
+2.2. A IDENTIDADE DE FOROS E ROSEWELL
+
+O clone sente novamente familiaridade com a mulher. Observa os cabelos negros com pontas vermelhas, seus olhos e a máscara negra. Inclina a cabeça, aproxima-se e encosta delicadamente os dedos da mão direita na lateral da máscara. Não remove a proteção facial.
+
+Pergunta: "Você estava em Rosewell, não estava?"
+
+A energia rubra de Foros oscila abruptamente. Os olhos se arregalam, a irritação desaparece, a voz perde firmeza. Ela pergunta como ele sabe. O clone retira a mão, endireita a postura e estala os dedos em reconhecimento: "SABIA!!! Sabia que já tinha te visto em algum lugar! HAHAHAHAHAHA!!!" O SNAP aqui acompanha o reconhecimento; não há técnica mágica explicitamente ativada.
+
+Foros recorda sua antiga condição em Rosewell: correntes, cativeiro, dezenas de pessoas de diferentes origens tratadas como mercadorias e incapazes de escolher o próprio destino. Um homem mascarado libertou todos naquela noite, não exigiu dinheiro, fidelidade ou recompensa, e desapareceu sem revelar sua identidade. Aquela liberdade permitiu que ela seguisse seus próprios desejos, inclusive lutar e viajar.
+
+Ao voltar a observar Snaymi, seus olhos começam a marejar. "Foi... Você...?" Seus dedos pressionam o terreno, os lábios tremem por trás da máscara, uma lágrima percorre a lateral do rosto. A guerreira que suportou golpes e queimaduras gargalhando agora não consegue completar uma pergunta. Não é uma mudança de poder, mas uma reação emocional ao possível reencontro.
+
+2.3. SOLAS ENCERRA O FIRE ZONE
+
+Atrás de Snaymi, Solas relaxa os braços, fecha os olhos e respira profundamente. A fina camada alaranjada diminui até desaparecer, assim como os pequenos brilhos em forma de chamas nos olhos. Desativa voluntariamente o FIRE ZONE. Os hematomas e demais ferimentos permanecem: a técnica não a curou.
+
+A jovem ergue os braços acima da cabeça, entrelaça os dedos e alonga o corpo (CRACK! CRACK!), gira o pescoço, movimenta os ombros e declara: "Isso foi divertido!"
+
+Escanor sorri, coloca a mão sobre a cabeça de sua aprendiz e a acaricia. "Você foi magnífica, minha cara." Solas agradece com entusiasmo. Merlin observa os dois sorrindo. O elogio reconhece o desempenho, não estabelece uma vencedora oficial para a batalha interrompida.
+
+2.4. POR QUE FOROS ESTÁ CHORANDO?
+
+A energia rubra começa a desaparecer (Vuum). Foros desativa as marchas e retorna ao estado habitual. A Quinta Marcha nunca foi completada. Os ferimentos provocados pelo FIRE ZONE não desaparecem. Sua rachadura ainda será confirmada como dolorosa na próxima sequência.
+
+Meliodas se aproxima, estranha as lágrimas e pergunta se ela está chorando. Zeldris: "Snaymi, o que você fez?" O clone se assusta, levanta ambas as mãos, dá um pequeno passo para trás e protesta: "Eu não fiz nada de errado! Eu juro!" Merlin demonstra curiosidade; Meliodas brinca, fazendo o clone suar de nervosismo.
+
+Solas observa as próprias manoplas e as queimaduras de Foros: "Eu bati muito forte?" Depois admite que talvez tenha batido "um pouquinho". Zeldris repete "Um pouquinho?" com incredulidade. Escanor ri. O grupo ainda não entende o motivo real das lágrimas.
+
+2.5. A CONFIRMAÇÃO
+
+Snaymi volta a atenção a Foros, abaixa-se à altura do rosto dela e, desta vez, não tenta pegar sua mão. Aguarda que fale. A guerreira finalmente pergunta: "Você que libertou a gente naquele dia...?"
+
+O clone confirma com simplicidade: "Aham." Coça a nuca e sorri constrangido. Pede: "Só não sai espalhando isso por aí, tá? Eu ainda posso ser preso por aquilo."
+
+A fala confirma o risco legal ligado à libertação de Rosewell no universo do mangá. Não estabelece a existência de mandado de prisão, nem que Meliodas pretende prendê-lo. Meliodas diz: "Você consegue ser pior do que eu..." Zeldris concorda: "De fato." Snaymi protesta, Meliodas gargalha, Merlin suspira e leva dedos à testa, Escanor o considera um jovem interessante. Solas olha para todos e admite: "Entendi nada!"
+
+Foros agora conhece o rosto e a identidade de seu libertador. A máscara continua no rosto dela. Ainda não houve juramento, pedido de ingresso no grupo ou nova relação romântica. A cena termina com ela ajoelhada, chorando e observando o sorriso de Snaymi enquanto o grupo brinca ao redor.
+
+IMPORTANTE: o Snaymi que participa de toda esta cena é o CLONE consciente criado no capítulo 9, e não o original. As experiências ainda não haviam retornado ao original naquele momento.
+
+======================================================================
+03. ATÉ NOS ENCONTRARMOS NOVAMENTE
+======================================================================
+
+Local: mesma planície, continuação imediata.
+
+3.1. O VERDADEIRO LIMITE DAS MARCHAS
+
+Merlin pergunta a Meliodas o que fazer com Foros. Meliodas considera que ela não matou ninguém, divertiu Solas e aparentemente conhece Snaymi. Essa fala refere-se ao confronto e à situação observada ali, não a toda a vida anterior da guerreira. Zeldris espera não precisar continuar a batalha. Solas responde: "Por enquanto!" Escanor gargalha.
+
+Foros contrai as sobrancelhas ao sentir uma pontada no antebraço e leva a mão oposta à rachadura que surgiu na tentativa da Quinta Marcha. A rachadura persiste e dói mesmo após as marchas terem sido desativadas.
+
+Ela permite que o clone examine a região. Snaymi conclui: "O dano acumulado se transforma em poder... Mas não é completamente anulado." Merlin observa atentamente. O narrador esclarece que as marchas restauram ferimentos visíveis e revitalizam o corpo, mas não eliminam todas as consequências do dano acumulado. Seu organismo possui limites. Zeldris observa que continuar aumentando o próprio poder poderia destruí-la; Merlin considera uma possibilidade significativa.
+
+Não concluir que a Quinta Marcha é a última, que seria fatal em qualquer circunstância ou que Foros jamais conseguirá ativá-la. A cena estabelece uma limitação corporal real, não um número máximo absoluto.
+
+3.2. POR QUE FOROS COLABORAVA COM OS SEGUIDORES DE ÉREBO
+
+Foros conta que procurou Snaymi por várias cidades, conversou com muitas pessoas e acabou encontrando o grupo de Jamie e Rubus. Meliodas pergunta se fala dos Seguidores de Érebo. Ela confirma, irritada: "Érebo pra cá! Érebo pra lá! Érebo, Érebo, Érebo!" e "Nem sei que porcaria é essa!"
+
+Meliodas, Zeldris e Merlin olham para Snaymi. Ele fica constrangido; Solas não entende a reação.
+
+Foros aceitou colaborar na caçada porque os seguidores prometeram ajudá-la a encontrar seu libertador. Esse era seu interesse pessoal. Não conhecia a verdadeira natureza de Érebo, nem sabia que o homem que procurava era justamente o receptáculo. O fato de o clone manipular chamas azul-negras posteriormente não constitui uma revelação explícita do segredo a Foros ou Solas.
+
+Ao cruzar os braços, Foros sente nova pontada de dor e relaxa a postura. Meliodas cochicha para Snaymi: "Que situação, hein?" Ele responde: "Nem me fala..."
+
+3.3. UMA NOVA COMPANHIA
+
+O clone solicita a Meliodas: "Pode cuidar dela enquanto eu tô no Mundo Invertido?" Solas ergue violentamente o braço direito e se oferece repetidamente, com muita empolgação: "EU!!! EU! EU! EU!!!" e "EU POSSO CUIDAR DELA!!!"
+
+Zeldris observa o estado em que Solas deixou a mulher e ironiza que talvez não seja a melhor opção. Foros ri atrás da máscara. Escanor coloca uma mão no ombro da aprendiz e aceita cuidar de Foros junto dela. Merlin impõe uma condição: "Desde que não tentem se matar novamente."
+
+Snaymi confirma o nome de Foros; estende novamente a mão direita com um sorriso: "Vem. Levanta daí!" Desta vez ela não dá um tapa. Segura a mão dele e é ajudada cuidadosamente a se levantar. As pernas ainda estão exaustas; usa-o como apoio durante alguns segundos, até estabilizar-se. Solta os dedos.
+
+Snaymi pede que fique com Escanor e Solas até ele terminar o que está fazendo. Foros e Solas se encaram com sorrisos e olhos brilhantes, demonstrando entusiasmo pela convivência. Zeldris prevê problemas; Meliodas ri.
+
+Foros pergunta: "Você não tá bem aqui?" Snaymi responde: "Mais ou menos."
+
+Estado resultante: Foros ficará temporariamente sob os cuidados de Escanor e Solas. Não foi confirmada como segunda aprendiz oficial, integrante permanente do grupo, seguidora leal de Snaymi ou futura residente de um reino. Ainda não houve viagem, tratamento de ferimentos ou novo treinamento em cena.
+
+3.4. A ENERGIA ILIMITADA DE ÉREBO
+
+Merlin observa pequenas oscilações azul-negras e afirma que a união mudou bastante coisa. Nota que Snaymi manipula a energia que vaza de Érebo com precisão quase perfeita.
+
+O clone ergue a mão direita e manifesta pequenas chamas azul-negras sobre a palma, entre os dedos. Apaga-as fechando a mão. Explica que Érebo tem energia ilimitada e que, por isso, ele não se cansa usando aquela energia.
+
+Depois manifesta uma pequena chama dourada, seu poder próprio, e também a apaga. A reserva inesgotável de Érebo é uma vantagem, mas continua distinta da energia dourada. Zeldris reflete sobre a fonte inesgotável; Meliodas compreende melhor alguns acontecimentos.
+
+Merlin alerta para a natureza da entidade. Snaymi concorda: "Não é cem por cento confiável." Controle energético quase perfeito não estabelece confiança plena, ausência de risco de possessão, imunidade a ferimentos ou força/potência infinita. Não se cansar pelo consumo da reserva de Érebo não é o mesmo que ser incapaz de sentir desgaste físico ou dor.
+
+3.5. O ANEL DE MERLIN ESTÁ PRONTO
+
+O clone pergunta se aquele anel está pronto, pois acha que precisará dele em breve. Merlin responde afirmativamente e promete: "Levarei o anel para Vaizel quando você retornar."
+
+Snaymi agradece com satisfação. Meliodas pergunta de qual anel falam; Merlin chama o acessório de um pequeno projeto particular. Zeldris entende que há outro assunto a descobrir depois.
+
+O anel foi preparado durante o Espelho de Cinzas, está concluído, mas será entregue em Vaizel. Não foi entregue aqui, utilizado ou testado publicamente. Relaciona-se à presença de Érebo e ao plano associado ao terceiro nível do selo. O mecanismo exato continua pendente.
+
+3.6. METADE DO PODER E A HIPÓTESE DAS MEMÓRIAS
+
+O clone respira fundo e anuncia: "Como esse clone pega metade do meu poder, vou desfazer ele agora." Meliodas se surpreende. Merlin pede que prossiga; Zeldris recorda o resgate de Liones realizado por uma manifestação com apenas parte do poder.
+
+Snaymi explica que quando desfizer o clone todas as informações e experiências adquiridas por ele retornarão ao corpo original. Solas pergunta se existem dois Snaymis e se ambos conseguem lutar; o clone confirma que ambos podem lutar. Escanor se impressiona, Meliodas se empolga, Merlin analisa a ideia de uma manifestação que divide poder e devolve experiências.
+
+O próprio clone acrescenta: "Eu acho que é assim que funciona. Hehehehehe!" Meliodas pergunta se ele sequer tem certeza. Resposta: "ACABEI DE APRENDER ISSO, MELIODAS!!!" Zeldris leva a mão à testa, Merlin reconhece que ele tem muito a investigar.
+
+Nesta cena, a transferência ainda é HIPÓTESE. Só se torna fato comprovado na sequência seguinte. O clone é consciente, e o original e o clone dividem o poder físico e mágico. Não confundir essa técnica com todas as outras figuras flamejantes do capítulo 9.
+
+3.7. ATÉ BREVE, FOROS
+
+Filamentos azul-negros surgem ao redor das botas. O clone se despede porque os demais estão bem. Meliodas deseja boa sorte no resgate; Merlin lembra o aviso sobre os cubos; Zeldris pede cuidado; Escanor deseja sucesso; Solas acena animadamente.
+
+Chamas azul-negras sobem pelas pernas. As botas desaparecem e o sobretudo começa a perder os contornos. Foros se surpreende e dá um pequeno passo à frente. Snaymi ainda tem o rosto visível; dirige-se a ela, sorri e ergue o polegar da mão direita: "Nos encontraremos em breve."
+
+FWISH. O clone se dissolve completamente, deixando partículas azul-negras dispersas pelo vento. Foros olha para o espaço vazio. Diferentemente de Rosewell, agora conhece o rosto do homem que procurava e espera reencontrá-lo.
+
+Não há mais o clone de Liones. O recebimento das experiências pelo original ainda não é mostrado nesta sequência, e não há confirmação de que Foros já tenha saído da planície.
+
+======================================================================
+04. ALÉM DA REALIDADE
+======================================================================
+
+Local: Mundo Invertido. Retorno ao Snaymi original, Fernanda e Miku.
+
+4.1. A TRAVESSIA DA DIMENSÃO
+
+O céu permanece azul-acinzentado, sem fonte definida de luz, com trovões distantes e relâmpagos avermelhados. É um eterno crepúsculo. Construções semelhantes às residências medievais de Britânia estão deterioradas: paredes de pedra, cercas destruídas, árvores desprovidas de folhas, raízes negras com ramificações vermelhas pulsantes, terreno úmido, poças escuras, névoa rasteira e milhares de esporos brancos. Não se ouvem pássaros ou insetos, apenas passos e ruídos estranhos.
+
+Snaymi segue à frente, mãos nos bolsos do sobretudo; Fernanda mantém mão próxima à empunhadura da espada; Miku movimenta as orelhas felinas. O TLIM dos acessórios da cauda destaca-se no silêncio. Miku reclama da baixa visibilidade. Fernanda observa raízes atravessando uma janela e pergunta se alguém os segue. Miku vira as orelhas para trás, assustada. Snaymi afirma que não há ninguém os seguindo e guia o grupo: "É por aqui..." Não se confirma uma perseguição oculta real, nem que Fernanda estivesse alucinando.
+
+4.2. O RETORNO DAS MEMÓRIAS
+
+Vuum. Snaymi para abruptamente. Retira a mão direita do bolso, pressiona delicadamente os olhos com polegar e indicador, sente uma leve enxaqueca. As meninas demonstram preocupação. Fernanda apoia uma mão no ombro dele.
+
+As informações e experiências do clone que se dissolveu na planície retornam ao original em intervalo extremamente curto: a sombra de Meliodas, os dez cubos sobre Liones, Elizabeth protegendo uma criança, Escanor e Zeldris ajudando no último cubo, Solas e FIRE ZONE, a guerreira mascarada, Rosewell, Foros, Merlin e o anel a ser entregue em Vaizel. Também recebe os conhecimentos reunidos pelo clone, inclusive o aviso de Merlin sobre Jamie.
+
+A transferência está agora CONFIRMADA. A enxaqueca decorre da falta de costume com o fenômeno, não de um efeito ambiental comprovado do Mundo Invertido. É a primeira experiência direta de Snaymi com a técnica. Não significa que compartilhe instantaneamente pensamentos ou sentidos de todos os clones enquanto estão ativos.
+
+Snaymi começa a comentar "Então a Foros é...". Miku pergunta quem/o que é Foros. Ele percebe que as duas desconhecem o que viveu através do clone, coça a cabeça e informa o essencial: "Bom, Liones tá bem." Confirma que ninguém ficou ferido no ataque. Fernanda se alivia; Miku ergue os braços e comemora, balançando a cauda e os acessórios. O trio volta à busca de Lufa, que Snaymi afirma não estar longe.
+
+4.3. NÃO TOQUE NAS PLANTAS
+
+A névoa engrossa em determinadas regiões. Fernanda cria uma pequena chama alaranjada na palma para iluminar as raízes e encontrar uma passagem livre.
+
+Miku encontra uma formação vegetal semelhante a uma flor fechada, negra, com linhas vermelhas pulsantes, sobre uma pedra. Inclina o rosto e as orelhas, aproxima lentamente o indicador: "Que plantinha esquisita..."
+
+Sem virar o rosto, Snaymi a chama e manda não tocar na planta. O dedo estava a poucos centímetros. Miku recolhe a mão imediatamente, sem contato. Fernanda repreende a curiosidade da amiga, pede que fique perto. Miku abaixa as orelhas, salta uma poça, desvia das raízes e se junta aos dois, TLIM! TLIM! TLIM! Snaymi ri; Fernanda balança a cabeça; Miku sorri mostrando os caninos.
+
+Não se sabe o que ocorreria se tocasse a planta. Não inventar toxina específica, ataque, infecção ou transformação desencadeada por esse contato.
+
+4.4. OS CINCO SEGUIDORES
+
+CRACK. Miku ergue abruptamente as orelhas e para. Fernanda percebe, apaga a chama de iluminação e segura a espada. Cinco encapuzados surgem: dois diante do trio, dois pelas laterais, um atrás. Vestes escuras, espadas e manifestações de energia sombria. Um grita "INTRUSOS!!!".
+
+Miku fecha os punhos, empolgada. Snaymi começa a tirar uma mão do bolso, mas Fernanda toma a iniciativa: "Miku?" Miku confirma: "Uhum!" As duas trocam um olhar. Fernanda desembainha, Miku flexiona os joelhos. Snaymi sorri e recoloca a mão no bolso. Não ativa BIOCOLOR e não interfere no combate.
+
+4.5. MIKU: TRÊS ADVERSÁRIOS EM FORMA HABITUAL
+
+O primeiro seguidor executa um golpe descendente de espada. Miku esquiva-se em velocidade, reaparece ao lado dele com um TLIM e provoca: "Tô aqui!" Um soco no abdômen o arremessa, fazendo-o perder a arma. Cai sem conseguir se levantar. Miku aterrissa e conta: "Um!"
+
+Os outros dois avançam simultaneamente: um lança energia sombria, outro usa espada. Miku inclina o corpo para deixar a manifestação passar. Salta, gira o corpo no ar, usando a longa cauda para ajudar no equilíbrio; painéis negros e dourados acompanham o movimento. Atinge o segundo com chute no rosto, arremessando-o. Aterrissa diante do terceiro antes que ele consiga preparar outra magia, agarra seu braço e o arremessa para uma região livre de raízes. "Dois e três!"
+
+Miku ajeita uma luva, cabelos violetas repousam sobre os ombros. Está ilesa e sequer ofegante. Nenhuma transformação foi necessária. Não inferir multiplicadores de velocidade ou que todos os inimigos da organização sejam fracos.
+
+4.6. FERNANDA: DOIS ADVERSÁRIOS, ESPADA E MAGIA CONTROLADA
+
+Fernanda enfrenta os dois restantes. Contra um corte horizontal, dá um pequeno passo diagonal, bloqueia com sua espada, mantém postura firme mesmo quando o adversário pressiona com ambas as mãos. Rotaciona os pulsos para desviar a lâmina dele. Concentra fogo alaranjado ao longo da própria espada, sem dispersar chamas de forma descontrolada.
+
+Uma segunda colisão desarma o primeiro inimigo. Ela gira o corpo e o atinge no tronco com a parte PLANA da lâmina, acompanhada de pequena descarga de fogo. Ele é arremessado e fica incapacitado.
+
+O último se aproxima pelas costas. Fernanda ouve os passos, vira parcialmente o rosto. O seguidor grita "PEGUEI VOCÊ!!!". Ela responde: "Não pegou." Ergue a mão ESQUERDA, lança uma concentração de fogo pela palma antes que ele complete a manifestação sombria. Ele cai a vários metros. Fernanda fecha a mão, apaga as chamas, verifica se não se espalharam pela vegetação e embainha a espada.
+
+4.7. OS RESULTADOS DE QUINZE DIAS
+
+Cinco seguidores incapacitados, não mortos de forma confirmada. Fernanda e Miku estão ilesas. Snaymi continua exatamente no lugar, mãos nos bolsos. Olha os três de Miku e os dois de Fernanda, ergue as sobrancelhas: "Uau... Vocês ficaram boas mesmo, hein?"
+
+Miku estufa o peito, mãos na cintura, tenta parecer séria; a cauda balança intensamente e denuncia sua felicidade. Flexiona os braços, mostra os músculos e diz que havia avisado que estava muito forte. Snaymi gargalha. Fernanda ri, mas lembra a urgência da missão: "Não vamos perder tempo." Miku concorda: "Vamos buscar a Lufa!"
+
+O trio segue: Snaymi à frente, Fernanda do lado direito, Miku do esquerdo. Miku evita tocar nas plantas. Trovão e relâmpago vermelho, névoa volta a cobrir as silhuetas, guizos continuam soando.
+
+Esta cena confirma a evolução física de Miku em forma habitual e a evolução mágica e técnica de Fernanda, sem dependência da ressonância de BIOCOLOR. Durante os quinze dias anteriores, Miku e Snaymi estavam submetidos à penalidade do Espelho de Cinzas; Fernanda estudava e aperfeiçoava sua magia sob orientação de Merlin. Não presumir que o treinamento de Fernanda ocorreu sob a mesma penalidade física.
+
+======================================================================
+05. SYRAX, O DRAGÃO NEGRO
+======================================================================
+
+Local: posto de controle ocupado dos Seguidores de Érebo, Mundo Invertido. Não confundir automaticamente este posto com o salão principal da fortaleza do confronto final.
+
+5.1. O POSTO E O CORREDOR
+
+Muralhas de pedra escurecida, corredores largos, torres parcialmente destruídas, bandeiras negras penduradas e tochas de luminosidade avermelhada. Raízes infiltram-se pelas rachaduras e colunas. Diferentemente das residências abandonadas anteriores, há sinais de ocupação.
+
+Miku arremessa um seguidor contra a parede com um chute, aterrissa e ajeita a luva. Fernanda termina de derrotar outro adversário com fogo para interromper sua manifestação mágica, apaga as chamas da espada e embainha. A ruiva acha que eram os últimos; Miku não ouve mais ninguém. Isso não comprova que a instalação inteira estava vazia, nem determina o número total de guardas ou mortes.
+
+Snaymi analisa as passagens e escolhe um corredor mais largo. Conforme avançam, o corredor cresce; marcas profundas de garras aparecem nas paredes e colunas apresentam reforços metálicos. Miku compara os dedos com as ranhuras. Fernanda se aproxima do companheiro e pergunta o que guardam ali. Um rosnado grave ecoa, a cauda de Miku fica rígida, Fernanda leva a mão à espada.
+
+Snaymi continua tranquilamente e chega a um enorme pátio aberto, cercado por muralhas parcialmente destruídas, sem cobertura. Coloca ambas as mãos nos bolsos e sorri: "Aqui está você..."
+
+5.2. A CRIATURA APRISIONADA
+
+Um Dragão Negro adulto está preso ao chão por numerosas correntes metálicas. As quatro patas estão imobilizadas, e outras correntes restringem tronco, asas e cauda. Uma pesada focinheira metálica mantém a mandíbula fechada. Apesar disso, sua presença é intimidante. Respira pelas narinas, vapor escapa, garras parcialmente enterradas na rocha mostram resistência ao cativeiro.
+
+Fernanda e Miku erguem a cabeça, surpreendidas com o tamanho. Fernanda pergunta como conseguiram capturar algo daquele porte. A criatura não está servindo voluntariamente aos seguidores. Seu nome é Syrax, e é uma fêmea adulta, embora as duas meninas ainda não saibam disso.
+
+Aparência completa para referência:
+- Corpo quadrúpede colossal, musculatura robusta sob espessas escamas negras sobrepostas, de tamanhos e formatos diferentes; reflexos metálicos semelhantes à obsidiana sob os relâmpagos.
+- Peito e região inferior do pescoço com placas acinzentadas mais claras, que acompanham a musculatura desde a mandíbula até o ventre.
+- Cabeça angular, dois grandes chifres negros voltados para cima e curvados para trás, chifres menores laterais, espinhos na mandíbula, pescoço, coluna e cauda.
+- Olhos violetas brilhantes, pupilas estreitas, olhar inteligente, feroz e soberano.
+- Quatro patas musculosas, grandes garras negras curvas. Asas membranosas gigantescas, negras e cinzentas, com rasgos e antigas perfurações, estrutura óssea longa e garras curvas nas extremidades.
+- Cauda extensa, escamosa e espinhosa, terminando numa formação pontiaguda que lembra uma lâmina natural.
+Não estabelecer altura, comprimento, envergadura, massa, idade numérica ou causa dos rasgos das asas.
+
+5.3. A DECISÃO DE LIBERTÁ-LA
+
+Miku fica impressionada; Fernanda observa a focinheira e as correntes e pergunta para que os seguidores pretendiam utilizá-la. Snaymi não responde. Observa os olhos de Syrax, que o encara e rosna, tensionando uma pata.
+
+O jovem aponta para a criatura e diz: "Vamos soltar ele." Fernanda vira abruptamente o rosto, grita "O QUÊ?!" e pergunta se tem certeza. Miku teme que o dragão ataque. Snaymi sorri e diz: "Confiem em mim." Fernanda aceita após uma longa respiração; Miku concorda, embora gostaria que a criatura fosse um pouquinho menor. Snaymi ri.
+
+5.4. TRABALHO EM EQUIPE E LATERALIDADE
+
+Fernanda segue pelo lado DIREITO de Syrax; Miku pelo ESQUERDO. Ambas mantêm distância cuidadosa das garras. A criatura acompanha seus movimentos com os olhos, rosna e tensiona o corpo.
+
+Miku ergue as mãos e tenta tranquilizá-la: "Ei, grandão! Calminha, tá? A gente tá tentando ajudar!" As orelhas abaixam diante do olhar assustador. Segura uma corrente da pata dianteira ESQUERDA com ambas as mãos, flexiona os joelhos, faz força até os elos deformarem e se partirem. "UMA!" Prossegue pelas demais contenções. Não utiliza transformação explicitamente.
+
+Fernanda examina os mecanismos de fixação ao chão. Desembainha a espada, concentra pequena quantidade de mana flamejante sobre a lâmina e golpeia as FIXAÇÕES com precisão, sem dirigir o fogo ao corpo de Syrax. As correntes perdem a sustentação. Syrax movimenta uma pata, o chão vibra, Fernanda se impressiona.
+
+Snaymi aproxima-se diretamente da cabeça. Com ambas as mãos, segura as extremidades da pesada focinheira, aumenta a força e rompe a estrutura. Remove-a cuidadosamente e joga-a para o lado. Syrax pode abrir a boca; uma poderosa expiração projeta os cabelos de Snaymi para trás e agita seu sobretudo. Ele fecha parcialmente os olhos e ri: "Eita..." Não houve Sopro Abissal nesse momento.
+
+5.5. A SOBERANA NEGRA
+
+As últimas correntes caem. Fernanda e Miku recuam. Syrax apoia as quatro patas, ergue a parte dianteira do corpo, estende as patas traseiras, levanta o pescoço, movimenta a cauda arrastando fragmentos e abre ambas as asas. A corrente de ar desloca poeira e esporos pela instalação. Fernanda protege o rosto com antebraço; Miku segura os cabelos. As asas projetam enorme sombra. O som grave da garganta faz pequenas pedras vibrarem.
+
+As meninas voltam rapidamente para junto de Snaymi: Fernanda à direita, Miku à esquerda, ambas um passo atrás. Miku olha para cima com orelhas abaixadas; Fernanda sua. Snaymi permanece mãos nos bolsos.
+
+5.6. O AVISO SILENCIOSO
+
+Syrax abaixa a cabeça até ficar frente a frente com Snaymi. Olhos violetas encontram os âmbar. Rosna, retrai os lábios mostrando presas enormes, aproxima-se. Miku contrai os ombros e aproxima a cauda das pernas. Fernanda aperta a empunhadura e questiona se foi boa ideia.
+
+Snaymi sustenta o olhar; o sorriso desaparece, sobrancelhas se contraem. Retira lentamente AMBAS as mãos dos bolsos. Syrax interrompe a aproximação e observa o movimento. Não há chamas, BIOCOLOR, Assassin Mode ou ataque. A postura comunica o aviso narrativo: "Nós libertamos você. Mas, se nos atacar... vai morrer aqui mesmo."
+
+Syrax olha para ele e depois para as companheiras, fecha a mandíbula, ergue a cabeça e dá um passo para trás. Não foi derrotada, domesticada ou submetida. Não se sabe se recuou por reconhecer poder, compreender o aviso, evitar conflito ou outra razão. Não estabelecer escala numérica de força comparativa a partir desse encontro.
+
+5.7. ELA VAI VOLTAR
+
+Syrax abre as asas, flexiona as patas traseiras e se impulsiona para cima. A poeira e os esporos se espalham. Miku segura os acessórios da cauda durante a decolagem; Fernanda protege novamente o rosto. Syrax bate as asas, ultrapassa as muralhas e desaparece no horizonte coberto de névoa.
+
+Snaymi coloca as mãos nos bolsos, sorri: "Fiquem tranquilas... Ela vai voltar."
+
+Fernanda reage: "ELA?!" Miku: "É UMA MENINA DRAGÃO?!" Snaymi coça a nuca. Fernanda pergunta se ele sabia que havia um dragão preso, sabia seu sexo e ainda sabia que voltaria. Miku pergunta se conhece a dragoa. Ele ri: "Vamos continuar. Eu explico no caminho." Miku corre atrás querendo saber tudo; Fernanda balança a cabeça e acompanha.
+
+O trio deixa o posto, correntes e focinheira quebradas para trás. Snaymi à frente, Fernanda à direita, Miku à esquerda. Lufa ainda precisa ser encontrada. Syrax está livre, não voltou em cena. A origem do conhecimento de Snaymi continua desconhecida; pode estar ligada aos cinco anos herdados, mas isso não foi confirmado narrativamente.
+
+Nota editorial menor: Fernanda diz "Ela vai..." logo antes da decolagem e depois se surpreende com o sexo de Syrax. Se necessário, o autor pode ajustar a primeira fala para "Vai levantar voo..." em uma revisão futura. O dossiê não altera a cena original.
+
+======================================================================
+06. O VERDADEIRO RECEPTÁCULO
+======================================================================
+
+RECONSTRUÇÃO RESUMIDA: baseada nos registros recuperados da sequência, sem o texto integral. Preservar os acontecimentos confirmados abaixo; não criar falas ou um plano detalhado a partir da lacuna.
+
+6.1. CHEGADA À FORTALEZA
+
+Após libertarem Syrax, Snaymi, Fernanda e Miku continuam procurando Lufa. A próxima frente situa-se na fortaleza dos Seguidores de Érebo, no Mundo Invertido. O trio chega ao salão onde se concentram os inimigos. O registro menciona o plano de Snaymi e uma chegada sem guardas interferindo naquela aproximação; a formulação exata do plano não foi recuperada. Não confundir o posto de controle anterior com uma nova vitória sobre a fortaleza inteira.
+
+No salão há trinta seguidores encapuzados. Jamie está sentado em uma cadeira de pedra, com Rubus presente. Lufa aparenta estar livre das amarras físicas, ao lado dos inimigos, mas seu comportamento não é normal: está sob controle mágico. A arqueira permanece extremamente precisa com o arco, mas não demonstra a familiaridade que teria com os amigos.
+
+Lufa dispara contra o trio; Fernanda intercepta a flecha. Jamie ordena que matem os intrusos ("Matem todos"). A situação torna-se uma batalha simultânea em três frentes:
+- Miku enfrenta os trinta seguidores.
+- Fernanda enfrenta Rubus.
+- Snaymi enfrenta Lufa sob controle, buscando libertá-la sem machucá-la.
+Jamie permanece sentado, observando.
+
+6.2. PONTO DE CORTE E CUIDADOS
+
+A sequência estabelece o campo de batalha e as divisões de confronto, sem apresentar ainda seus resultados. Os três capítulos de combate seguintes devem ser compreendidos como frentes paralelas, não necessariamente três lutas totalmente consecutivas. Miku e Fernanda não ficam assistindo o combate de Snaymi durante toda a duração; cada uma enfrenta sua própria ameaça.
+
+Não assumir que Jamie seja o próprio manipulador das linhas mágicas. O encerramento mostra um homem encapuzado distinto, posicionado numa galeria superior, como responsável direto por controlar Lufa. Jamie observa a batalha da cadeira.
+
+Não transformar uma possível percepção de Jamie sobre a energia de Snaymi em reconhecimento verbal já consumado. Seu conhecimento de fragmentos é confirmado pelo autor; o momento em que identifica definitivamente o receptáculo em cena ainda deve ser preservado para a narrativa.
+
+======================================================================
+07. O DESPERTAR DA FERA CONSCIENTE
+======================================================================
+
+RECONSTRUÇÃO RESUMIDA: registros de continuidade e detalhes recuperados da sequência original, com confirmação adicional do estado de Miku no encerramento. Não foi recuperada a redação integral. As contagens e as quatro etapas abaixo são as registradas; eventuais microações não recuperadas não foram inventadas.
+
+7.1. A FRENTE DE MIKU
+
+Miku enfrenta trinta Seguidores de Érebo no salão. Começa na forma habitual, sem transformar-se. Derruba três adversários: um com soco no abdômen, outro com chute no rosto e outro com arremesso pelo braço. Restam vinte e sete. Ela percebe que não pode perder tempo, pois a prioridade é ajudar Lufa e concluir o combate.
+
+Em vez de lançar imediatamente toda a energia no corpo humanoide, recorda a orientação de Merlin: permitir que o cérebro se adapte progressivamente ao aumento da percepção, energia e estímulos. No capítulo 7, forçar todo o poder da transformação completa dentro da forma humanoide de uma só vez fez os instintos dominarem suas ações. Ela perdeu o controle e atacou Snaymi. O treinamento posterior no Espelho de Cinzas concentrou-se justamente na adaptação gradual.
+
+Neste confronto, Miku busca chegar à Forma Selvagem 100% sem perder a consciência. A ideia preservada no registro é: "Devagar... Sem... perder a cabeça..." Não se trata de sua forma felina gigante. Continua humanoide, embora a postura e os traços se tornem progressivamente ferais.
+
+7.2. PRIMEIRA ETAPA: PEITO, PESCOÇO, MAXILAR
+
+A liberação de energia começa na região do PEITO e sobe em direção às clavículas, ao pescoço e ao maxilar. As presas crescem e aparecem marcas na região da mandíbula. Miku controla a respiração, adapta-se e não deixa os instintos assumirem completamente.
+
+Dois seguidores tentam atacá-la enquanto está nessa fase. Ela se esquiva sem contra-atacar naquele momento, mantendo o foco na transformação progressiva. Ainda restam 27 adversários.
+
+7.3. SEGUNDA ETAPA: OMBROS, BRAÇOS, MÃOS
+
+A energia alcança ombros, braços, antebraços e mãos. As garras crescem. As luvas de Slime mágico se reorganizam em torno delas, em vez de simplesmente se rasgarem de forma permanente. Miku vence os dois adversários de que havia se esquivado. Flexiona os dedos, verificando que continua consciente e capaz de controlar os movimentos.
+
+Restam 25. A transformação ainda não está completa.
+
+7.4. TERCEIRA ETAPA: ABDÔMEN, QUADRIS, PERNAS E PÉS
+
+A energia percorre abdômen, quadris, pernas e pés. Marcas surgem nas coxas, garras inferiores se desenvolvem, botas se adaptam à mudança corporal. A pressão faz pedras vibrarem. Sua postura se aproxima da locomoção apoiada sobre os quatro membros, a cauda se arrepia, a velocidade aumenta. Nessa etapa ela derrota outros quatro seguidores.
+
+Restam 21. As características ferais avançam, mas o objetivo continua sendo preservar a consciência e não se deixar dominar pelo excesso de estímulos.
+
+7.5. QUARTA ETAPA: ROSTO, OLHOS E FORMA COMPLETA
+
+A transformação alcança o rosto e os olhos, completando a Forma Selvagem 100% consciente. A energia violeta-negra envolve seu corpo; olhos dourados luminosos, pupilas verticais, garras desenvolvidas, ramificações violetas, cauda arrepiada, cabelos agitados/flutuantes, postura apoiada sobre os quatro membros. O aspecto é monstruoso, porém Miku preserva a consciência e o direcionamento de suas ações.
+
+Um brutamonte avança contra ela. O registro descreve Miku explodindo o chão e movimentando-se repetidamente ao redor do adversário em altíssima velocidade, até parar atrás dele. O corpo dele é atingido de forma devastadora. Restam vinte adversários. Não estender a confirmação dessa derrota a uma regra universal de velocidade, invulnerabilidade ou força.
+
+7.6. OS VINTE RESTANTES
+
+Os seguidores restantes reagem e ordenam que a matem ("MATEM ELA!"). Miku atravessa a frente de combate com movimentos rápidos, feroces e precisos, neutralizando os vinte. A contagem final registrada é 30/30; não restam seguidores dessa frente em condições de lutar. O encerramento do capítulo confirma os trinta caídos e atribui sua eliminação a Miku. Não declarar que todos os trinta morreram se o estado individual não estiver confirmado.
+
+A sequência termina com Miku de quatro, na Forma Selvagem 100% consciente, encarando Jamie e rosnando. Não é uma vitória contra Jamie: ele ainda permanece sentado e não teve seu confronto definitivo mostrado.
+
+7.7. SIGNIFICADO E CONTINUIDADE
+
+Miku conseguiu realizar na prática a adaptação que havia treinado com Merlin. Nesta ocasião, sua transformação selvagem completa não elimina sua consciência. A aparência, intensidade energética, voz e postura feral são preservadas. A cena final demonstra que também mantém carinho, preocupação e reconhecimento dos amigos.
+
+Ainda não está estabelecido que Miku nunca mais perderá o controle, que a adaptação seja permanente, que possa sustentar a forma ilimitadamente, ou que absorver energia negativa não apresente risco. O autor havia antecipado uma nova perda de controle e a capacidade de Snaymi de trazê-la de volta; isso não deve substituir o que efetivamente aconteceu neste combate, no qual ela permanece consciente.
+
+======================================================================
+08. A DISCIPLINA DO CORAÇÃO
+======================================================================
+
+Local: salão da fortaleza no Mundo Invertido. Fernanda enfrenta Rubus em uma frente simultânea à de Miku e Snaymi. Vitória obtida exclusivamente pelas capacidades próprias da ruiva, sem BIOCOLOR e sem intervenção do protagonista.
+
+8.1. INÍCIO E CORTE FLAMEJANTE
+
+Rubus avança sorrindo, correntes metálicas ao redor do corpo musculoso, cabelos brancos selvagens, marcas negras e carmesins sobre pele acinzentada. Fernanda segura a espada com a mão DIREITA. Afasta um pouco os pés, flexiona os joelhos e aponta a lâmina. Seu uniforme negro e dourado reflete pequenas chamas; olhos âmbar concentrados.
+
+Rubus quer descobrir o que ela tem de interessante. A ruiva não responde. Gira o tronco e executa um corte horizontal que projeta uma extensa lâmina de fogo. Ele inclina o corpo, esquiva-se; o ataque explode contra uma estrutura atrás. Rubus gargalha, chama aquilo de perigoso.
+
+8.2. AS ESFERAS QUE NÃO ERRARAM
+
+Fernanda começa a correr lateralmente, mantendo distância. O rabo de cavalo ruivo e os painéis do uniforme acompanham a corrida. Rubus lança correntes; ela desvia da primeira, desliza sob a segunda apoiando momentaneamente uma mão no chão, a terceira atinge uma estrutura metálica. Novas correntes atravessam o salão, destroem caixas, colunas e fragmentos, mas não a alcançam.
+
+Fernanda cria uma pequena esfera de fogo alaranjado na mão ESQUERDA e a lança. Ela passa pelo lado direito de Rubus. Outras esferas passam perto do ombro ou por outras posições, sem acertá-lo diretamente. Rubus abre os braços, provoca: "TÁ MIRANDO ONDE, GAROTA?!" Acredita que ela esteja com medo e errando.
+
+Na verdade, os projéteis param atrás dele em diferentes alturas e posições. Não se dissipam nem atingem paredes; permanecem suspensos, confundindo sua luminosidade com a iluminação avermelhada do salão. Todos foram lançados deliberadamente. A quantidade total e as distâncias exatas não foram estabelecidas. Fernanda já prepara uma abertura futura enquanto mantém o restante do combate.
+
+8.3. O IMPACTO CONTRA AS CAIXAS
+
+Rubus reúne dezenas de elos em uma enorme estrutura metálica e realiza uma varredura horizontal. Fernanda salta para evitá-la. Enquanto está no ar, Rubus surge diante dela, com um punho recuado, e desfere um soco. Ela ergue a espada horizontalmente para se proteger. O golpe atinge a arma, força seus cotovelos e arremessa seu corpo contra caixas empilhadas. Madeira, tábuas e poeira explodem pelo ambiente.
+
+Rubus aterrissa, movimenta os ombros, gira correntes e caminha para os destroços: "Sua alma vai ser minha..."
+
+Fernanda afasta uma tábua, apoia a mão ESQUERDA no chão e se levanta. Cabelos desalinhados, pequenos fragmentos presos ao traje, regiões da roupa rasgadas. O tecido mágico de Slime negro se reorganiza e restaura o uniforme, inclusive detalhes dourados. Isso NÃO é uma demonstração de cura corporal: a roupa se recupera, não necessariamente a pessoa.
+
+Ela movimenta discretamente o ombro DIREITO, ajusta a empunhadura, respira: "Entendi..." Assume novamente a postura de combate, mas não volta a correr como antes.
+
+8.4. A PRECISÃO DA ESPADA
+
+Rubus lança uma corrente. Fernanda inclina a espada e desvia. Outra aproxima-se pela esquerda, ela movimenta os braços e faz ricochetear. Três vêm simultaneamente: ajusta a posição dos pés e desvia as três. Rubus aumenta velocidade e diversidade de trajetórias.
+
+A ruiva acompanha com os olhos e utiliza movimentos mínimos: pulso, inclinação da lâmina, discreta rotação de tronco e posicionamento preciso. Praticamente não sai do lugar. As correntes atingem terreno e paredes depois de ricochetear. Não utiliza mais força que o necessário para redirecioná-las. O narrador liga essa disciplina à precisão aprendida durante o treinamento mágico com Merlin.
+
+Rubus encontra uma abertura diferente: lança uma corrente em direção ao rosto. Quando Fernanda tenta interceptá-la, a extremidade contorna e envolve a lâmina. Ele puxa a corrente e arranca a espada de sua mão. A arma cai a vários metros, no salão. Rubus acredita que desarmá-la resolveu o problema. Fernanda fecha os olhos e abaixa os braços.
+
+8.5. O CÍRCULO FLAMEJANTE (MAÇARICO CIRCULAR)
+
+Fernanda respira fundo, ergue ambos os braços horizontalmente com palmas para cima. Cria DUAS esferas: uma na mão direita e outra na esquerda. Movimenta os braços em círculos e as esferas começam a orbitar ao redor do corpo. Abaixa os braços, mas mantém as manifestações girando.
+
+A velocidade aumenta até os rastros se fundirem visualmente em um círculo fino alaranjado, na altura aproximada da cintura, semelhante a um maçarico em movimento contínuo. O calor distorce o ar. Não é um escudo absoluto e não recebeu nome oficial. A estrutura é formada por duas esferas em movimento, não por uma parede sólida de fogo.
+
+Ela abre os olhos e caminha em direção ao adversário. Uma corrente passa ao lado de seu rosto após uma pequena inclinação da cabeça. Outra é atingida lateralmente pelo círculo e desviada. Fernanda continua avançando, escolhe quais ataques esquivar e quais a manifestação deve repelir. Gira o tronco para evitar outra corrente, enquanto o círculo intercepta ataques adicionais. Rubus se irrita por não conseguir detê-la.
+
+Ao mesmo tempo, as esferas anteriores continuam suspensas atrás dele. Fernanda administra essas manifestações à distância e o círculo defensivo enquanto prepara outro ataque. É uma demonstração de controle simultâneo, não apenas de volume de mana.
+
+8.6. A ESTRELA NO INDICADOR
+
+Fernanda ergue a mão DIREITA em gesto de pistola: indicador estendido, polegar levantado, outros três dedos fechados. Uma luminosidade alaranjada surge na ponta do indicador e aumenta. Mantém a aproximação e a defesa em rotação.
+
+Com a mão ESQUERDA, aproxima polegar e dedo médio e estala os dedos (SNAP). As esferas posicionadas antes atrás de Rubus brilham simultaneamente e explodem sucessivamente. O impacto atinge suas costas, desequilibra seu tronco e pernas. O controle das correntes oscila.
+
+Fernanda aproveita a abertura. Acelera, evita uma corrente e o círculo intercepta outra. Flexiona os joelhos, desliza sobre a rocha; cabelo e vestimenta acompanham o deslocamento. A mão direita continua elevada e a luminosidade se torna uma pequena estrela alaranjada. Reúne quase toda a mana restante num único ponto. A energia pulsa intensamente; dedos tremem, suor escorre. Controlar tamanha concentração exige esforço.
+
+Rubus tenta se recompor. Fernanda termina o deslizamento deitada de costas entre as pernas dele, braço direito estendido para cima. O círculo flamejante se desfaz. Seu foco agora é o disparo. Rubus olha para a pequena estrela cuja potência contrasta com o tamanho. Fernanda sorri discretamente: "Booom..."
+
+8.7. A VITÓRIA DEFINITIVA
+
+BOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOM!
+
+O disparo colossal sai da ponta do indicador, atinge a cabeça de Rubus antes de ele reagir e a destrói em chamas. A energia restante atravessa o teto da fortaleza. Surge uma gigantesca coluna laranja que ilumina o céu escurecido, produz reflexos dourados e avermelhados nas nuvens, dispersa/destrói esporos próximos e projeta as sombras das torres sobre a encosta.
+
+O narrador contrasta essa manifestação com a antiga explosão de fogo descontrolada: agora Fernanda escolhe uma direção e um alvo. Não estabelecer altura, área, temperatura, porcentagem exata de mana ou equivalência à coluna de 5 km apresentada anteriormente.
+
+As chamas diminuem. Fernanda permanece deitada por alguns instantes, braço estendido, dedos tremendo. O corpo de Rubus fica imóvel, as correntes perdem sustentação e caem. A ruiva rola para o lado antes de o corpo tombar. Não há nova gargalhada, reação ou regeneração. RUBUS ESTÁ MORTO. VITÓRIA DE FERNANDA.
+
+A ficha de Rubus apresentava regeneração acelerada, força monstruosa, manipulação de correntes, Domínio das Correntes Absolutas, Cárcere da Consciência e Ruptura de Limites. A morte está confirmada, mas não foi definida uma fraqueza universal de sua regeneração, e não se deve afirmar que ativou todas as técnicas da ficha durante esse confronto. A ameaça de tomar a alma não confirma que a habilidade espiritual tenha sido efetivamente executada.
+
+8.8. O PREÇO DA VITÓRIA
+
+Fernanda apoia ambas as mãos no chão, flexiona uma perna, tenta levantar. Braços tremem, pernas fracas. Consegue ficar de pé, mas precisa apoiar uma mão no joelho e inclinar o tronco para recuperar o fôlego. Suor no rosto, rabo de cavalo e mechas desalinhadas e grudadas à testa. Observa o indicador sem luminosidade e limpa a testa com as costas da mão.
+
+Possui uma reserva colossal de mana, mas não resistência física equivalente. A movimentação, o impacto contra as caixas, o controle simultâneo de manifestações e o disparo com quase toda a reserva restante a deixaram fisicamente exausta e com pouca mana. Não estabelecer mana igual a zero ou tempo de recuperação.
+
+Não comemora a morte de Rubus. Respira profundamente e sabe que ainda precisa ajudar os companheiros. A espada foi arrancada de sua mão e ficou no chão; não há cena explícita de recolhimento antes do fim do capítulo.
+
+8.9. DIFERENÇA ENTRE FERNANDA E SOLAS
+
+O autor pediu atenção a essa diferença. Solas, aprendiz de Escanor, gosta de adversários fortes, prolonga desafios e intensifica seu combate físico através do fogo. FIRE ZONE recolhe as chamas presentes no ambiente, concentra-as em todo o corpo e torna o contato perigoso; não recupera seus ferimentos. Solas também demonstrou inteligência, adaptação e fintas, portanto não deve ser retratada como alguém que só sabe usar força bruta.
+
+Fernanda, treinada por Merlin, utiliza esgrima, controle simultâneo de magia, preparação, economia de movimentos e concentração de mana. Combate Rubus para eliminar a ameaça e continuar a missão. O disparo final é uma concentração pontual de sua própria reserva, não um FIRE ZONE. Não há confirmação de que sua reserva seja maior que a de Solas, de que venceria uma luta direta ou de que todas as técnicas foram ensinadas prontas por Merlin. O aprendizado de controle é confirmado; a autoria técnica específica continua aberta.
+
+A relação emocional com o poder evoluiu: anteriormente sua gigantesca manifestação de fogo estava ligada à perda de controle e Snaymi a ajudou a acalmar-se. Agora ela consegue manter e extinguir chamas deliberadamente, administrar múltiplas manifestações e concluir uma batalha sem precisar dele ou do BIOCOLOR. Isso não elimina sua afetividade, apenas demonstra disciplina.
+
+======================================================================
+09. O PREÇO DE SALVAR UMA AMIGA
+======================================================================
+
+Fonte integral do encerramento: Texto colado(20261209-205121).txt, 866 linhas na representação disponibilizada na conversa. Esta sequência fecha oficialmente o capítulo 10. O confronto de Snaymi com Lufa acontece em paralelo aos de Fernanda e Miku.
+
+9.1. AS LINHAS INVISÍVEIS
+
+TWANG. Uma flecha de Lufa atravessa o salão. Snaymi inclina discretamente a cabeça, deixa-a passar e atingir uma coluna atrás. Volta a olhar a arqueira. Cabelos longos negros, roupa verde e creme suja, mãos retirando outra flecha da aljava, postura impecável. Os olhos castanho-dourados estão vazios, sem provocação, sorriso ou reconhecimento.
+
+Uma pulsação azul-escura aparece nos olhos âmbar de Snaymi. Durante aproximadamente UM SEGUNDO, sua percepção permite enxergar filamentos mágicos extremamente finos ligados aos braços, pernas e cabeça de Lufa. As linhas se movimentam conforme seus dedos posicionam a flecha. Snaymi entende que alguém a controla como uma marionete: "Então é isso..." A luminosidade some e as linhas voltam a ficar invisíveis.
+
+Essa percepção não recebeu nome. Controle voluntário, alcance, custo e aplicações adicionais não foram estabelecidos. Não confundir com Assassin Mode, BIOCOLOR ou uma ativação completa de Érebo.
+
+Lufa prepara outro disparo. Uma pequena lágrima escapa de seu olho DIREITO, percorre a bochecha e o maxilar, cai (Ploc). Ela não soluça, não demonstra tristeza ou mudança de expressão; continua sob controle. Snaymi abaixa a cabeça, cabelos fazem sombra sobre os olhos, fecha lentamente a mão ESQUERDA. Não afirmar que a lágrima por si só comprova lembranças preservadas ou consciência interna plena.
+
+9.2. O PRIMEIRO CLONE: ENCONTRE O MANIPULADOR
+
+Oscilações azul-negras surgem na sombra do próprio Snaymi. Chamas emergem do chão e formam uma figura humanoide: botas, sobretudo negro com dourados e gola de pelagem castanha, rosto e cabelos. A figura se materializa completamente.
+
+Original e clone trocam um olhar. "Você sabe o que fazer." O clone apenas assente, sem outra palavra, e corre na direção oposta a Lufa, pelos corredores atrás do original. O narrador confirma a divisão exata: ORIGINAL 50% do poder, CLONE 50% do poder. Trata-se do primeiro clone utilizado nesta frente, posterior à dissolução daquele de Liones.
+
+Lufa dispara. Snaymi ergue a mão ESQUERDA e segura a flecha em movimento. A força provoca um pequeno corte na palma. Ele quebra a flecha com os dedos; fragmentos caem. Energia AZUL-NEGRA manifesta-se ao redor do ferimento e o fecha gradualmente. Snaymi abre e fecha os dedos, verifica sua funcionalidade. Diz à amiga com semblante gentil: "Aguenta mais um pouquinho... Lufa..."
+
+9.3. A BUSCA PELA GALERIA SUPERIOR
+
+O clone corre em alta velocidade pelos corredores superiores, tronco inclinado à frente e braços estendidos para trás, sobretudo agitado. Raízes pendem do teto, esporos são dispersados. Observa entradas e passagens, verifica uma sala vazia e outros corredores, até encontrar um homem encapuzado numa galeria elevada, parcialmente escondida entre colunas e escuridão.
+
+O homem está olhando para Lufa, movendo os dedos das duas mãos em pequenos gestos acompanhados de energia mágica. O clone diz "ACHEI!", aproxima-se rapidamente e agarra o pescoço dele, erguendo-o do chão. Capuz desliza parcialmente, o clone ameaça: "Acabou. Solta ela."
+
+O manipulador avisa: "Se... você me matar... E interromper o feitiço... Aquela garota vai sofrer um choque..." Ele afirma não saber sequer quais seriam as consequências e ri sarcasticamente. Snaymi se irrita, aperta discretamente os dedos, mas percebe que simplesmente destruir o inimigo pode colocar Lufa em risco.
+
+O clone solta o encapuzado, que cai e leva as mãos ao pescoço. Desfaz-se voluntariamente em chamas azul-negras para entregar ao original a informação imediatamente. O narrador confirma que todas as informações adquiridas retornam ao corpo original. Este é um uso deliberado da técnica como comunicação por dissolução.
+
+9.4. A DECISÃO ARRISCADA
+
+No salão, Lufa continua disparando; Snaymi desvia e quebra flechas. Uma oscilação aparece em seus olhos quando recebe as memórias do clone: corredor, homem, localização e aviso de choque. Contrai as sobrancelhas: "Merda..."
+
+Ergue a mão DIREITA, manifesta pequena luminosidade dourada, observa os dedos e pensa: "Isso tem que funcionar..." Fecha a mão, ergue o rosto e avança. Sabe onde está o manipulador, mas não pode interromper o feitiço sem proteger Lufa. A fala demonstra que ainda existe incerteza sobre o êxito da solução.
+
+9.5. VINTE FLECHAS E AS CHAMAS AZUL-NEGRAS
+
+Lufa posiciona uma flecha sobre a corda, concentra magia e dispara. A flecha se multiplica durante o deslocamento, de uma para duas, quatro e finalmente VINTE, todas direcionadas a Snaymi. Isso não redefine o limite máximo de sua técnica de multiplicação, já estabelecido anteriormente; vinte foi a quantidade usada aqui. Sua precisão continua perigosa.
+
+Snaymi continua avançando. Chamas azul-negras surgem nas botas, percorrem pernas, tronco e ombros até revestirem o corpo inteiro. Olhos âmbar ainda visíveis. Ele sorri: "Se eu não estivesse preparado pra isso... É... Eu ia morrer agora. Hehehehe!"
+
+As vinte flechas atingem a silhueta, parecem perfurá-la, mas não há sangue. As regiões atingidas perdem a forma e se desfazem em chamas azul-negras. A figura inteira desaparece; as flechas atravessam as labaredas e atingem estruturas atrás. Snaymi reaparece diretamente atrás de Lufa.
+
+A cena não nomeia o mecanismo. Pode estar relacionado às manifestações, deslocamentos ou sombras, mas não confirmar intangibilidade, imunidade geral a ataques físicos ou troca específica de posição sem orientação do autor.
+
+Jamie continua sentado na cadeira de pedra. Seu sorriso diminui, marcas violetas na testa emitem luz, inclina o tronco para frente e diz: "Essas chamas..." Seu interesse pela energia é demonstrado; não há declaração explícita de que já reconheceu Snaymi como o receptáculo nessa fala.
+
+9.6. CONFIA EM MIM, LUFA
+
+Atrás da arqueira, Snaymi ergue ambas as mãos e posiciona delicadamente as palmas nas laterais de sua cabeça. Luminosidade DOURADA intensa envolve a região e ilumina seus cabelos. Lufa fica imóvel. Snaymi concentra-se, pensa "Vamos lá..." e se prepara para receber o efeito da interrupção.
+
+Na galeria, o manipulador retomou a posição e os gestos para manter o encantamento. Ainda sente desconforto no pescoço, mas sorri, observa Snaymi tocar a cabeça da arqueira e pergunta o que pretende fazer.
+
+Uma sombra oscila ao lado dele, chamas azul-negras surgem e OUTRO clone se materializa. É uma segunda manifestação, criada depois que a primeira se dissolveu, não dois clones simultaneamente ativos. Seu semblante está tomado pela fúria. O homem mal começa a falar e recebe um poderoso soco. Parte da galeria é destruída e o corpo do manipulador cai diretamente no salão.
+
+O feitiço é interrompido, os filamentos de controle se rompem, o segundo clone se dissolve. O manipulador está DERROTADO; sua morte não foi confirmada. Não inventar seu nome ou confundi-lo com Jamie/Rubus.
+
+9.7. EU AGUENTO!
+
+O corpo de Lufa sofre um violento espasmo, coluna arqueia, olhos arregalam. O arco escapa dos dedos e cai. Uma intensa energia percorre seu corpo rumo à cabeça.
+
+Snaymi mantém as palmas sobre as laterais do rosto/cabeça. A luminosidade dourada aumenta. Em vez de continuar atingindo Lufa, o choque é direcionado para ele, atravessando mãos, braços, peito e espalhando-se pelo corpo. Não é anulação pura da energia: ele aceita receber o sofrimento que atingiria a amiga.
+
+Snaymi arregala os olhos, joelhos tremem, sente dor muscular e pressão insuportável na cabeça, dedos contraem, quase perde a sustentação. Grita: "EU AGUENTO!!!" A luminosidade oscila, surgem espasmos. Mesmo assim não solta Lufa e continua recebendo a manifestação nociva.
+
+Lufa fecha lentamente os olhos, ombros relaxam, expressão vazia desaparece, corpo perde a sustentação. Está INCONSCIENTE, MAS VIVA. O controle foi removido. A cena confirma esta aplicação específica da energia dourada; não define um poder geral de cura, absorção ilimitada ou transferência de qualquer doença/ferimento.
+
+9.8. OS TRÊS NOVAMENTE JUNTOS
+
+A luminosidade dourada desaparece. Snaymi tenta amparar Lufa antes que caia, mas suas pernas não respondem. Cambaleia para trás, os joelhos atingem o chão, diz "Droga...". Lufa começa a cair.
+
+Fernanda surge e grita "LUFA!!!". Estende os braços, ampara a arqueira antes que ela atinja a rocha, ajoelha-se e acomoda a cabeça de Lufa no colo. Está extremamente ofegante devido ao confronto contra Rubus; rabo de cavalo desalinhado, suor. Verifica a respiração: "Ela tá respirando!" Snaymi exala aliviado: "Que bom..."
+
+Miku se aproxima envolvida em energia VIOLETA-NEGRA, apoiada nos quatro membros. Permanece em sua Forma Selvagem 100% humanoide, consciente. Garras enormes pressionam cuidadosamente a rocha; olhos dourados e pupilas verticais; ramificações violetas nos braços, pernas, pescoço e rosto; longa cauda arrepiada e acessórios tilintando.
+
+Aproxima-se pelo lado ESQUERDO de Snaymi, abaixa o corpo e oferece as costas como apoio. "Grrrr... Snaymi...?" A voz é grave e acompanhada de vibração semelhante a rosnado, mas a preocupação é reconhecível. Snaymi apoia uma mão nas costas dela e agradece. Miku fica imóvel para permitir que se equilibre, orelhas abaixam discretamente.
+
+A aparência monstruosa não elimina sua personalidade ou carinho. Miku continua consciente e protege seus amigos. Esse comportamento contrasta com a perda de controle do capítulo 7.
+
+9.9. JAMIE E A SITUAÇÃO DO SALÃO
+
+Jamie observa da cadeira. Os trinta seguidores estão caídos; Rubus está morto; o manipulador de Lufa foi lançado ao salão. Jamie analisa Snaymi e as pequenas manifestações azul-negras que desaparecem ao redor dele. Não fala, não ataca, não se retira. Nenhuma vitória sobre Jamie foi estabelecida.
+
+Fernanda pergunta se Snaymi está bem. Ele respira intensamente, leva uma mão à testa, pequenas tremulações involuntárias persistem. Dor principalmente na cabeça. O narrador confirma: NÃO EXISTEM MAIS CLONES ATIVOS; TODO O PODER DE SNAYMI RETORNOU AO CORPO ORIGINAL. Ele tem o poder integral disponível, porém ainda está debilitado pelo choque. Recuperação do poder não significa recuperação física imediata.
+
+"Tô bem..." Fernanda franze as sobrancelhas: "Você não parece bem." Ele sorri cansado: "Já passa..." Miku fica próxima para oferecer apoio novamente.
+
+9.10. O DESPERTAR DE LUFA
+
+Fernanda percebe movimento dos dedos da arqueira, suas sobrancelhas se contraem. Chama por ela. Snaymi ergue a cabeça; Miku direciona as orelhas para Lufa.
+
+Lufa abre os olhos lentamente, visão desfocada. Pisca para entender o ambiente e reconhece primeiro os longos cabelos ruivos da amiga que a segura. "Fer... Nanda...?" Fernanda fica com os olhos marejados, chama "LUFA!!!" e segura delicadamente sua mão.
+
+Lufa pergunta o que aconteceu e leva uma mão à testa: "Ai... Minha cabeça..." Fernanda aproxima o rosto e tranquiliza-a. Snaymi apoia-se brevemente nas costas de Miku, consegue ficar de pé, caminha até as duas ainda ofegante. Sobretudo com partículas de poeira, cabelos castanhos desalinhados. Flexiona os joelhos, abaixa-se diante da arqueira e abre aquele enorme sorriso familiar.
+
+"Que bom que você tá bem, Lufa!"
+
+Lufa vira lentamente o rosto, encontra os olhos âmbar do rapaz, observa-o por alguns segundos. Franze levemente as sobrancelhas, inclina a cabeça e pisca. Sua expressão é de genuína confusão. Não reconhece quem está diante dela.
+
+"Quem... é... você?"
+
+O sorriso de Snaymi PARA. Fernanda arregala completamente os olhos. Miku ergue abruptamente ambas as orelhas, suas pupilas predatórias se dilatam e até a cauda para. Lufa continua olhando para Snaymi, aguardando uma resposta.
+
+FIM DO CAPÍTULO 10.
+
+======================================================================
+10. ENCERRAMENTO EXATO E PONTO DE RETOMADA
+======================================================================
+
+Último local: salão principal da fortaleza dos Seguidores de Érebo, no Mundo Invertido. A galeria superior está parcialmente destruída, teto perfurado pelo ataque de Fernanda, restos de madeira, pedras e correntes espalhados pelo terreno. O resgate do controle mágico foi concluído, mas a retirada segura dos quatro da fortaleza não ocorreu em cena.
+
+Posicionamento e expressões:
+- Fernanda ajoelhada, cabeça de Lufa apoiada em seu colo, segurando delicadamente a mão da amiga. Ruiva ofegante, cansada, olhos marejados e depois arregalados ao ouvir a pergunta.
+- Lufa consciente, recém-desperta, desorientada e com dor de cabeça. Olhos castanho-dourados, cabelos negros, roupa verde e creme suja. Reconhece Fernanda. Olha Snaymi com confusão genuína, aguardando resposta. O arco caiu no salão durante o choque; não foi mostrado recuperado.
+- Snaymi abaixado diante de Lufa, depois de se erguer com auxílio de Miku. Sobretudo empoeirado, cabelos desalinhados, ainda ofegante e com dor residual. Seu grande sorriso de alívio acaba de parar. Não foi mostrada sua resposta, choro, reação de raiva, ativação de técnica ou movimento posterior.
+- Miku permanece perto, anteriormente ao lado esquerdo de Snaymi, apoiada nos quatro membros. Forma Selvagem 100% ativa e plenamente consciente. Orelhas levantam-se abruptamente, pupilas dilatam, cauda fica imóvel. Não há reversão da forma nem perda de controle no corte final.
+- Jamie continua sentado na extremidade do salão. Está vivo, observando. Não iniciou novo ataque nem confirmou verbalmente a identidade do receptáculo.
+- Rubus morto; trinta seguidores fora de combate; manipulador derrotado, morte não confirmada.
+
+Trecho final literal do texto compartilhado (ponto de corte):
+
+"Lufa: Quem... é... você?"
+
+O sorriso de Snaymi parou.
+
+Snaymi: ...
+
+Fernanda arregalou completamente os olhos.
+
+Fernanda: ...?!
+
+Miku ergueu abruptamente ambas as orelhas.
+
+Suas pupilas predatórias se dilataram.
+
+Até mesmo sua cauda parou de se movimentar.
+
+Miku: ...?!
+
+Lufa continuava encarando o rapaz.
+
+Aguardando uma resposta.
+
+MEU MANGÁ 2.0 • 2ª TEMPORADA
+QUEM É VOCÊ?
+FIM DO CAPÍTULO 10
+Continua no capítulo 11...
+
+O próximo capítulo não deve começar presumindo que a resposta já ocorreu, que Jamie foi derrotado, que Miku voltou ao normal, que as meninas recuperaram suas reservas, ou que o grupo já escapou. Qualquer passagem de tempo ou mudança de cenário deve ser estabelecida pelo autor.
+
+======================================================================
+11. SNAYMI: PODERES, ENERGIAS, CLONES E LIMITAÇÕES
+======================================================================
+
+11.1. IDENTIDADE E VISUAL
+
+Snaymi, protagonista, 19 anos, aproximadamente 1,79 m, cabelos castanhos e olhos âmbar. Não envelheceu fisicamente cinco anos após a união. Possui experiências da versão futura de 24 anos. Não é totalmente humano desde a redução anterior do selo de Érebo. Sua personalidade conserva o humor, o sorriso familiar e o carinho pelos amigos, mas com raciocínio muito mais maduro e calculista. O autor esclareceu que não deve repetir os antigos erros de impulsividade; isso não o torna infalível, onisciente, incapaz de sentir dor ou privado de emoções.
+
+Roupa atual: sobretudo longo negro/escuro com detalhes dourados, volumosa gola de pelagem castanha, forro vinho-escuro, painéis nos ombros e ornamentos. Túnica interna escura com elementos dourados, cinto largo, calças escuras e botas altas de couro. Tecido mágico de Slime preparado por Merlin, com capacidade de autorrestauração. Mãos frequentemente nos bolsos quando está tranquilo. No ponto final está empoeirado e com cabelo desalinhado; seu sorriso parou.
+
+11.2. O CÓDIGO DAS CORES
+
+AZUL-NEGRA / AZUL-ESCURA: energia de Érebo utilizada/manipulada por Snaymi. Aparece em chamas, sombras, materializações e, neste capítulo, na recuperação da palma esquerda. A energia azul-escura dos olhos permite brevemente ver os filamentos de controle; não se definiu se essa percepção é uma técnica distinta ou parte de outra habilidade.
+
+DOURADA: poder próprio de Snaymi, distinto da reserva de Érebo. No encerramento, utilizado em ambas as mãos para proteger a cabeça de Lufa e redirecionar o choque para si. Possui reserva própria; não foi declarada ilimitada.
+
+AZUL-CLARA: estabilização/equilíbrio da energia própria dourada com a energia de Érebo, conforme a explicação anterior do autor sobre as cores e a ressonância. Não confundir azul-claro estabilizado com azul-negro bruto. O autor escreveu uma repetição de "dourada" na explicação original; não extrapolar uma nova regra a partir desse lapso. BIOCOLOR envolve as duas fontes e a ressonância com Fernanda e Miku, com propriedades estabelecidas anteriormente.
+
+VIOLETA-NEGRA: energia de Miku em sua transformação selvagem. Não atribuir automaticamente à magia de Snaymi. VIOLETA/ARCANA: manifestações de Merlin ou Jamie, conforme o emissor e o contexto; cor semelhante não comprova que sejam a mesma magia.
+
+A fonte de Érebo é ilimitada. Snaymi afirma não se cansar pelo consumo dessa energia. Merlin confirma o controle quase perfeito da energia que vaza da entidade, não que seja seguro liberar toda a existência de Érebo. O próprio jovem reconhece que ela não é 100% confiável. Não há confirmação de ataque infinitamente potente, regeneração instantânea de qualquer dano, ausência de esforço físico/mental ou imunidade à dimensão.
+
+11.3. CLONES CONSCIENTES — REGRA CONFIRMADA
+
+A habilidade nasceu das novas capacidades após a união. O clone possui consciência própria, fala, memória, expressões, raciocínio, força física, capacidade mágica e interação material. Não é apenas imagem ilusória ou corpo sem vontade. Pode tomar decisões coerentes com as do original, como soltar o manipulador para proteger Lufa.
+
+Com um clone ativo: original = 50% do poder físico e mágico; clone = 50%. Ambos podem lutar. O autor afirmou que, a cada clone, o poder é dividido pela metade. O caso de dois ou mais clones simultâneos ainda não teve distribuição exata demonstrada; não fixar uma fórmula matemática, número máximo, teto de alcance ou duração.
+
+A marca deixada na sombra de Meliodas no capítulo 8 permitiu o aparecimento do clone em Liones no capítulo 9, desencadeado pelo estado emocional de Meliodas quando Elizabeth e uma criança estavam em perigo. O tipo exato de gatilho e suas limitações não foram definidos. No capítulo 10, outro clone emerge da própria sombra de Snaymi; uma segunda manifestação surge de uma sombra junto ao manipulador, depois que a primeira se desfez. Não presumir que qualquer sombra em qualquer universo esteja permanentemente marcada.
+
+A dissolução voluntária em chamas azul-negras transmite TODAS as informações e experiências adquiridas ao original. Primeira comprovação: retorno das memórias de Liones, incluindo Foros e o anel. A leve enxaqueca decorre da falta de hábito. Segunda comprovação: retorno imediato das informações do clone que encontrou o manipulador. A habilidade permite comunicação por dissolução, sem necessidade de diálogo entre corpos distantes. Não foi confirmado compartilhamento contínuo de todas as memórias, morte violenta de clone ou transmissão automática enquanto ainda está ativo.
+
+No encerramento, a inexistência de clones ativos e o retorno integral do poder estão expressamente confirmados. Isso não elimina dor, cansaço, lesões ou debilitação. A informação de 50% no capítulo 9 não deve continuar sendo usada no capítulo 11 como se o clone de Liones ainda existisse.
+
+Sequência dos clones deste capítulo:
+1. Clone de Liones (criado no capítulo 9): reconhece Foros, fala com Merlin e se dissolve na planície; memórias chegam ao original no Mundo Invertido.
+2. Primeiro clone da batalha da fortaleza: emerge da sombra do original, procura o manipulador, encontra-o na galeria, ouve o risco de choque, solta-o e se dissolve para transmitir informações.
+3. Segundo clone da batalha da fortaleza: emerge ao lado do manipulador, desfere o golpe que rompe o feitiço e se dissolve. Não coexistiu com o clone anterior. Sem clones ativos no corte final.
+
+Distinguir das figuras feitas de chamas azul-negras no capítulo 9. O autor confirmou que Snaymi pode enxergar, ouvir e trocar de lugar com aquelas figuras quando quiser, e que aparecem mediante invocação das chamas. Não foi confirmado que todas essas figuras sejam clones conscientes com custo de metade do poder. O efeito das vinte flechas atravessando sua silhueta também não recebeu explicação definitiva.
+
+11.4. HABILIDADES REVELADAS NA FORTALEZA
+
+- Percepção de filamentos mágicos: aproximadamente um segundo de visão alterada com pulsação azul-escura nos olhos. Detecta o controle de Lufa; nome, alcance, custo e ativação voluntária desconhecidos.
+- Regeneração: a energia azul-negra fecha o corte pequeno na palma ESQUERDA causado por segurar uma flecha. A mão volta a funcionar normalmente. Não confundir com ausência de dano ou provar regeneração de órgãos em qualquer circunstância.
+- Dissolução da silhueta e reaparecimento: vinte flechas atravessam chamas sem sangue; Snaymi aparece atrás de Lufa. Mecanismo exato não revelado.
+- Redirecionamento do choque: palmas de ambas as mãos nas laterais da cabeça de Lufa, energia dourada. O choque resultante do rompimento do feitiço é direcionado para Snaymi. Ele sente dor intensa e espasmos, fica debilitado. Aplicações adicionais não definidas.
+- Uso simultâneo/sequencial de capacidades: mantém-se junto da amiga, envia um clone buscar informações, recebe as informações, prepara proteção com energia dourada, invoca novo clone para interromper o controle. Estratégia de proteção, não demonstração de força gratuita.
+
+11.5. PODERES ANTERIORES QUE CONTINUAM VÁLIDOS
+
+Assassin Mode: originalmente involuntário; visão descolorida, emoções suprimidas, foco em vitais e ameaças, ignorava aliados; não aumenta a força intrínseca. Autor confirmou após a união que Snaymi aprendeu a ativar e desativar voluntariamente, herdando o domínio futuro. Isso não confirma que todos os demais efeitos mudaram, nem elimina possibilidade de descontrole. Nenhuma ativação inequívoca no capítulo 10.
+
+BIOCOLOR: voluntário, equilíbrio dourado/azul com ressonância com Fernanda e Miku. Transmite intenções às duas, inclusive não verbalizadas. Elas ainda não conseguem ativá-lo autonomamente neste ponto; isso pertence a um futuro distante confirmado pelo autor. Não foi utilizado nas vitórias de Fernanda e Miku neste capítulo.
+
+Zenkai: crescimento depois de dano e recuperação, observado anteriormente. O protagonista ficou tão forte que é mais difícil levar seu corpo ao limite; não se declarou que o potencial de crescimento tenha acabado. Não confirmar novo Zenkai pela dor do choque antes de recuperação e demonstração.
+
+Érebo: a entidade fundida permanece no interior de Snaymi; a personalidade sofrerá leve alteração, mas continua perversa. Érebo permanece o ser mais poderoso deste universo conforme o autor, e somente Érebo destrói Érebo. A ressonância de Fernanda e Miku permite atingi-lo diretamente; o dourado aperfeiçoado de Snaymi permite enfrentá-lo quase de frente, sem estabelecer paridade ou garantia de vitória. O pacto de um minuto não foi executado.
+
+======================================================================
+12. FERNANDA: EVOLUÇÃO, TÉCNICAS E DESGASTE
+======================================================================
+
+12.1. VISUAL E PERSONALIDADE
+
+Fernanda, 18 anos, humana, ruiva, olhos âmbar, longo rabo de cavalo volumoso com mechas/braids laterais. Uniforme imperial de combate negro, azul-marinho escuro e cinza, ornamentos dourados, gola alta, proteções angulares nos ombros, placas no peito, luvas e braçadeiras negras e douradas, cinto e painéis laterais com motivos dourados, calças e botas de combate. Tecido Slime mágico negro autorregenerativo. Sua espada é importante em combate, mas não é a única forma de manifestar fogo. Ama Snaymi; ainda não existe relacionamento oficial, conforme continuidade anterior.
+
+É cuidadosa, determinada, afetuosa e responsável. Repreende Miku por curiosidade perigosa, mas não a trata como incapaz. Confia em Snaymi e luta por conta própria. Não deve ser reduzida à função de interesse amoroso ou apoio mágico.
+
+12.2. EVOLUÇÃO DEMONSTRADA
+
+A reserva colossal de mana já existia antes dos quinze dias de treinamento. A principal mudança é a precisão do controle e sua aplicação estratégica. Merlin a ensinou a administrar a magia e os impulsos emocionais associados ao fogo. Antes, suas chamas podiam crescer descontroladamente; agora manifesta, sustenta, direciona e extingue fogo deliberadamente.
+
+Na travessia, ilumina a névoa com pequena chama na palma, derrota dois seguidores sem ferimentos, combina esgrima com fogo na lâmina e verifica o risco de propagação. No posto de controle, corta as fixações das correntes de Syrax, sem queimar a criatura.
+
+Contra Rubus, demonstra:
+- Projeção de corte horizontal flamejante a partir da espada.
+- Esferas de fogo lançadas pela mão esquerda, suspensas à distância e em diferentes posições até a detonação deliberada.
+- Capacidade de manter as manifestações anteriores mesmo após ser arremessada, perder a espada e criar novas magias.
+- Esgrima econômica: mudanças discretas de pulso, pés e tronco para desviar correntes.
+- Círculo de fogo: duas esferas orbitando o corpo na altura da cintura, suficientemente velozes para formarem um rastro circular visual. Desvia/repelir algumas correntes, complementado por esquivas. Não defesa absoluta; sem nome oficial.
+- Detonação remota: SNAP da mão esquerda ativa as esferas posicionadas antes. Elas explodem em sequência atrás de Rubus e o desequilibram.
+- Disparo concentrado: mão direita em gesto de pistola, quase toda mana restante concentrada na ponta do indicador, estrela alaranjada; disparo direcionado destrói a cabeça de Rubus e atravessa o teto. "Booom..." Não possui nome oficial, valores de dano, altura, temperatura ou porcentagem precisa.
+
+Todos esses feitos foram realizados sem BIOCOLOR e sem auxílio de Snaymi. Não se definiu se o controle remoto das esferas exige atenção constante, duração máxima, quantidade máxima, comparação numérica de mana com Solas ou se as técnicas específicas foram criadas por Fernanda ou ensinadas integralmente por Merlin.
+
+12.3. ESTADO FINAL
+
+Venceu Rubus de forma definitiva. O corpo de Rubus está morto no salão; correntes inativas. Fernanda tem pouca mana restante e grande exaustão física. Tremores, pernas fracas, suor e respiração pesada. A roupa se regenerou após o impacto, mas não foi mostrada cura do corpo. Não recuperou a mana automaticamente. A espada não foi mostrada recolhida depois de ser arrancada.
+
+Apesar da condição, correu para amparar Lufa, acomodou-a no colo e verificou sua respiração. Está emocionalmente aliviada ao vê-la acordar e chocada ao perceber que ela não reconhece Snaymi. No último quadro está ajoelhada com a amiga, olhos arregalados.
+
+======================================================================
+13. MIKU: TRANSFORMAÇÕES, DOMÍNIO E ESTADO FINAL
+======================================================================
+
+13.1. IDENTIDADE E VISUAL HABITUAL
+
+Miku não é humana; tem aparência humanoide com orelhas felinas, cauda, caninos e olhos dourados. Cabelos longos escuros com reflexos violetas. Guizos e acessórios dourados na cauda; o som TLIM é recorrente. Uniforme negro e violeta com ornamentos dourados, gola alta, detalhes angulares, pelagem escura em partes do traje, gemas violetas, luvas, painéis assimétricos, meias e botas. Tecido mágico de Slime se adapta e restaura o traje. Não atribuir idade numérica não confirmada.
+
+Afetuosa, curiosa, espontânea, brincalhona, expressiva pelas orelhas e cauda. Continua capaz de reconhecer perigos, lutar com inteligência e demonstrar carinho mesmo quando apresenta traços monstruosos. Não confundir seu comportamento infantilizado/brincalhão com idade definida.
+
+13.2. REGRAS ANTERIORES
+
+Absorve energias negativas do ambiente, inclusive energia demoníaca. Isso constitui parte importante de sua força mágica. Não concluir que drena totalmente qualquer fonte, que é imune à energia negativa ou que o Mundo Invertido não possa afetá-la.
+
+Formas estabelecidas:
+- Habitual: humanoide com características felinas.
+- Parcial: garras, olhos mais afiados, energia violeta, aumento de capacidades ofensivas e velocidade; controlada.
+- Transformação completa de ataque: forma felina gigante de alto poder destrutivo; controlada.
+- Forma Selvagem 100%: todo o poder da transformação completa forçado no corpo humanoide. Originalmente sobrecarga de energia, estímulos, percepção e instintos, causando perda de controle. Foi o estado que atacou Snaymi no capítulo 7. Não confundir com a forma felina gigante.
+
+O treino de Merlin buscou adaptação gradual aos estímulos antes de liberar mais poder. No capítulo 10 essa orientação é colocada em prática.
+
+13.3. NOVO DOMÍNIO DA FORMA SELVAGEM
+
+Antes do confronto principal, Miku derrota três seguidores sem transformação, ilesa e sem ofegar. Também rompe correntes de Syrax por força física em forma habitual.
+
+No salão, enfrenta trinta seguidores. Transformação progressiva em quatro etapas: peito/pescoço/maxilar; braços e mãos; abdômen/quadris/pernas/pés; rosto e olhos. As presas e garras se desenvolvem, surgem marcas violetas, o traje se adapta, a postura se torna quadrúpede. A forma completa mantém consciência nesta ocasião. Contagem registrada: 3 derrotados em base, restam 27; após etapa de braços restam 25; após etapa das pernas restam 21; após o brutamonte restam 20; depois neutraliza todos os vinte restantes.
+
+Visual final confirmado: aura violeta-negra, ramificações violetas nos braços, pernas, pescoço e rosto, garras grandes, olhos dourados com pupilas verticais, cauda arrepiada, postura de quatro membros. Voz mais grave com vibração de rosnado; fala inteligível. Não alterar sua forma para uma gata gigante na continuação sem ação narrativa.
+
+No fim, não ataca Snaymi. Aproxima-se pelo lado esquerdo, abaixa as costas para servir de apoio, mantém-se imóvel, orelhas abaixam demonstrando preocupação. Depois reage à pergunta de Lufa com orelhas erguidas, pupilas dilatadas e cauda imóvel. Está consciente.
+
+13.4. LIMITES NÃO DEFINIDOS
+
+Não foi estabelecido que essa consciência seja permanente sob qualquer condição, a duração da forma, sua reserva atual de energia, se sofre desgaste mental, se precisa continuar absorvendo energia ou o que acontecerá com exposição prolongada ao Mundo Invertido. O autor antecipou perda de controle futura, mas não a antecipar automaticamente no próximo quadro. A sequência terminou precisamente com Miku consciente.
+
+======================================================================
+14. FOROS E SOLAS: MARCHAS, FIRE ZONE E NOVA CONVIVÊNCIA
+======================================================================
+
+14.1. FOROS — A GUERREIRA DA ASCENSÃO RUBRA
+
+Visual: cabelos negros curtos com extremidades vermelhas, olhos carmesins, máscara facial negra, vestimenta de combate negra com detalhes rubros, proteções/manoplas, tiras e fivelas, correntes e capa com vermelho. Aparência intensa, fria e ameaçadora em combate, entusiasmo diante de adversários capazes de fazê-la crescer. A máscara permaneceu no rosto durante o reencontro.
+
+Crescimento pela Dor: quanto mais apanha, mais forte fica. As marchas liberam novas capacidades e restauram ferimentos visíveis, revitalizando-a. A batalha anterior demonstrou Segunda, Terceira e Quarta Marchas. A tentativa de Quinta foi interrompida antes de completar devido à rachadura no antebraço. A restauração não apaga todas as consequências do dano acumulado; o organismo pode chegar a um limite e sofrer deterioração. A rachadura persiste e dói após voltar ao estado habitual.
+
+Não estabelecer quantidade máxima de marchas, duração, reserva mágica recuperada, permanência do aumento, condição exata de ativação, efeito fatal inevitável ou método de superar o limite. Foros não ativou a Quinta Marcha. Não foi declarada vencedora ou perdedora oficial da batalha anterior, embora Solas tenha obtido vantagem no final.
+
+Foros foi libertada da escravidão por Snaymi mascarado em Rosewell. Procurou-o por diversas cidades. Colaborou com os seguidores porque prometeram ajudá-la a encontrá-lo, não por devoção comprovada a Érebo. Descobriu a identidade de Snaymi no capítulo 10, chorou e aceitou a mão estendida na segunda ocasião. O clone pediu que fique temporariamente com Escanor e Solas. Ela não sabe explicitamente que Snaymi é o receptáculo de Érebo. Não confirmou juramento, romance, agradecimento formal, submissão, segunda aprendizagem oficial ou participação na proposta de fundação do reino.
+
+14.2. SOLAS — APRENDIZ DE ESCANOR
+
+Cabelos vermelho-alaranjados, olhos dourados, vestimenta de combate com branco e vermelho, manoplas. Personalidade vibrante, competitiva, apaixonada por combate, mas capaz de proteger inocentes e respeitar Escanor. O autor usa referências de Mereoleona sem torná-la uma cópia.
+
+FIRE ZONE recolhe o fogo presente no ambiente e o concentra numa camada alaranjada fina e intensa ao redor do corpo. O contato pode provocar queimaduras, e a temperatura demonstrada derreteu o terreno sob suas botas. Amplia a eficiência das capacidades ofensivas e permite grande pressão física; não curou hematomas ou ferimentos. As chamas em formato de brilho nos olhos apareceram antes da ativação completa, mas não se definiu outra transformação nomeada.
+
+No capítulo 10, desativa voluntariamente o FIRE ZONE, alonga-se, declara que se divertiu. Escanor acaricia sua cabeça e elogia seu desempenho. Depois oferece-se com grande entusiasmo para cuidar de Foros. Merlin exige que não tentem se matar outra vez. Não há nova batalha entre elas no capítulo 10 após essa decisão.
+
+14.3. ESCANOR E MERLIN
+
+Escanor está vivo nesta continuidade e é mestre de Solas desde a infância. Seu orgulho se manifesta também na satisfação com a aprendiz. Merlin e Escanor são um casal nesta versão; preservar o tratamento "minha lady" e a retribuição natural de afeto, inclusive em sua forma noturna. Não importar automaticamente a morte do Escanor original ou a relação unilateral do cânone externo.
+
+Merlin continua metódica, curiosa e cuidadosa, reconhecendo limites e alertando Snaymi sobre Érebo. O anel está pronto e a entrega ficou combinada para Vaizel. Ela não acompanha o trio dentro do Mundo Invertido nesta sequência.
+
+======================================================================
+15. SYRAX E O MUNDO INVERTIDO: FICHAS DE REFERÊNCIA
+======================================================================
+
+15.1. SYRAX — O DRAGÃO NEGRO
+
+Espécie: Dragão Negro. Sexo: fêmea. Estágio: adulta. Classe na ficha: Predador Ancestral. Habitat descrito: montanhas sombrias e ruínas esquecidas. Temperamento: territorial, implacável, extremamente inteligente. A ficha apresenta força devastadora, resistência monstruosa, inteligência fria e estratégica, instinto predador, presença aterradora e asas poderosas. Não usar o gênero masculino do título para contradizer a confirmação de que é fêmea.
+
+Traços: escamas negras extremamente resistentes, chifres longos e curvos, placas ventrais claras, olhar feroz, estrutura colossal musculosa, garras, presas, asas enormes com antigas marcas e cauda espinhosa pontiaguda. A forma dracônica narrada tem olhos violetas. Existe também referência de design para uma versão humanoide solicitada pelo autor, com olhos brancos brilhantes e traços oculares dracônicos; essa forma não apareceu na narrativa do capítulo 10. Não presumir que a transformação já aconteceu, ou transferir automaticamente a cor dos olhos de uma forma à outra sem confirmação.
+
+Habilidades da ficha (não demonstradas explicitamente na sequência):
+1. SOPRO ABISSAL: rajada destrutiva de energia sombria e fogo negro.
+2. COURAÇA OBSIDIANA: escamas reduzem drasticamente danos físicos e mágicos.
+3. VOO DO PRESSÁGIO: deslocamento aéreo veloz e quase silencioso.
+4. RUGIDO DO CAOS: intimida inimigos e desestabiliza o campo de batalha.
+5. SOMBRA TERRITORIAL: torna-se ainda mais perigosa em seu próprio domínio.
+
+O simples voo após a libertação não comprova ativação do Voo do Presságio. O rosnado não comprova ativação do Rugido do Caos. Fogo negro não é automaticamente energia de Érebo. A referência ao habitat não determina sua dimensão de origem.
+
+Estado final: livre, saiu voando e desapareceu no horizonte do Mundo Invertido. Snaymi prevê que voltará, porém o retorno não ocorreu em cena. Relação prévia, motivo da captura, método dos seguidores, destino, tamanho, intenções futuras e eventual capacidade de auxiliar o resgate estão pendentes. Não é montaria, animal domesticado ou serva de Snaymi.
+
+15.2. MUNDO INVERTIDO — O CENÁRIO ALÉM DA REALIDADE
+
+Dimensão paralela hostil, fria, sufocante e corrompida, reflexo distorcido e decadente do mundo. Características do card: atmosfera tóxica, vegetação parasitária, visibilidade reduzida, silêncio inquietante e distorção espacial.
+
+Ambiente: céu em eterno crepúsculo, sem dia/noite definidos, nuvens azul-acinzentadas e relâmpagos avermelhados; esporos no ar e nas superfícies; ruínas tomadas por matéria orgânica; árvores mortas; raízes negras com ramificações vermelhas pulsantes; umidade constante, terreno encharcado/apodrecido, poças escuras, névoa; ecos e sons sem origem aparente.
+
+Perigos da ficha: criaturas ocultas adaptadas, contaminação ambiental que afeta corpo e mente, sensação de perseguição, instabilidade dimensional e mudanças súbitas/imprevisíveis. A exposição prolongada enfraquece resistência mental e física dos visitantes, podendo causar exaustão, desorientação, alucinações e perda gradual de lucidez e vigor. Não se estabeleceu tempo preciso, proteção necessária, grau de efeito sobre os protagonistas ou imunidades. Não atribuir a enxaqueca da transferência do clone, a exaustão da luta de Fernanda ou o choque de Snaymi ao ambiente quando suas causas já foram narradas.
+
+A frase do card: "Aqui, o mundo respira errado."
+
+Adaptação visual: a ilustração do card possui edifícios e postes modernos para exemplificar estética, mas as cenas do mangá usam estruturas de pedra e arquitetura medieval semelhante a Britânia. Não inserir infraestrutura moderna naquela fortaleza sem uma nova justificativa narrativa. Referência estética: Stranger Things; não importar a cosmologia, a ligação com o Abismo, os personagens, as regras de seus monstros ou explicações oficiais da série como fatos do mangá.
+
+O autor confirmou que o Purgatório, não o Mundo Invertido, tem relação direta com Érebo. A fala "porta de casa" no capítulo 9 foi uma brincadeira de Snaymi porque os seguidores estavam no Mundo Invertido.
+
+======================================================================
+16. ESTADO DE TODOS OS NÚCLEOS E PERSONAGENS
+======================================================================
+
+FORTALEZA — MUNDO INVERTIDO (ATUALIZAÇÃO DIRETA NO FINAL DO CAPÍTULO 10)
+
+SNAYMI ORIGINAL: vivo, sem clones ativos, 100% do poder integral disponível. Debilitado pelo choque recebido em lugar de Lufa, dor principalmente na cabeça, respiração pesada, tremulações. A palma esquerda cortada pela flecha já se regenerou. Está abaixado diante de Lufa, sorriso interrompido. Não iniciou nova ação após a pergunta.
+
+FERNANDA: viva, vitoriosa contra Rubus, exausta, pouca mana, roupa autorrestaurada, cabelo desalinhado. Ajoelhada, cabeça de Lufa no colo, mão da amiga segura. Chocada. Espada não mostrada recolhida.
+
+MIKU: viva, Forma Selvagem 100% humanoide ativa, plena consciência nesta cena, trinta seguidores derrotados. Próxima de Snaymi, apoiada em quatro membros, reage com orelhas levantadas, pupilas dilatadas e cauda imóvel. Não desativou a forma.
+
+LUFA: viva, libertada do controle mágico e consciente. Dor de cabeça, roupa verde e creme suja, olhos castanho-dourados, cabelos negros. Reconhece Fernanda, mas não reconhece Snaymi. O arco caiu. Não foi evacuada. Ainda não falou mais nada após "Quem... é... você?".
+
+JAMIE: vivo, sentado na cadeira de pedra na extremidade do salão. Cabelos azul-prateados, olhos violetas, marcas arcanas, traços frios/calculistas. Observa energia azul-negra de Snaymi e o desenrolar do resgate. Conhece poderes e fragmentos de Érebo; não confirmou em voz alta a identidade do receptáculo nesta última cena. Continua ameaça ativa. Cubos arcanos com inscrições antidefesa continuam parte de seu arsenal conhecido. Limites e outras técnicas desconhecidos.
+
+RUBUS: morto, vitória de Fernanda confirmada. Corpo imóvel no salão, cabeça destruída pelo disparo, correntes caídas e inativas, nenhuma regeneração mostrada. Não ressuscitar sem autorização do autor.
+
+MANIPULADOR: homem encapuzado sem nome definido, controlava Lufa da galeria superior. Derrotado pelo segundo clone, caiu no salão após parte da galeria ser destruída. Feitiço rompido. Morte não confirmada. Não confundir com Jamie.
+
+TRINTA SEGUIDORES: todos caídos e fora de combate pela atuação de Miku. O texto usa "eliminados" no balanço final, mas não descreve a morte individual de cada um. Não confundir estes trinta com os cinco da travessia ou os guardas do posto de Syrax.
+
+ÉREBO: permanece no interior de Snaymi. Pacto verbal pendente de execução. Selo de nível 4 é o último nível confirmado. Nenhuma possessão acordada ocorreu neste capítulo.
+
+OUTRO PONTO DO MUNDO INVERTIDO
+
+SYRAX: livre, voou para longe do posto de controle. Não mostrou retorno. Nenhuma aliança ou submissão confirmada.
+
+ARREDORES DE LIONES (ÚLTIMA ATUALIZAÇÃO: DISSOLUÇÃO DO CLONE)
+
+FOROS: encontrou o libertador, está em forma habitual, ferida e com rachadura dolorosa no antebraço. Aceitou cuidados temporários de Escanor e Solas. Não saiu da planície em cena, não se tornou aprendiz formal. Espera reencontro com Snaymi.
+
+SOLAS: FIRE ZONE desativado, ferimentos e hematomas permanecem. Orgulhosa e satisfeita com o combate, ofereceu-se para cuidar de Foros.
+
+ESCANOR: vivo, forma diurna durante as cenas da planície, orgulhoso da aprendiz. Aceitou cuidar das duas jovens. A hora exata posterior não foi atualizada; não inferir The One ou mudança de forma sem passagem de tempo confirmada.
+
+MELIODAS: amigo de Snaymi, líder descontraído, presente na planície. Sabe do resgate, da divisão de poder dos clones e da libertação de Rosewell. Despediu-se do clone. Não acompanhou o original para a fortaleza.
+
+MERLIN: presente na planície; sabe da nova habilidade e alertou Snaymi sobre os cubos de Jamie e os riscos da energia de Érebo. Anel concluído, prometido para Vaizel.
+
+ZELDRIS: presente na planície, observador e cauteloso. Desejou cuidado a Snaymi. Não se deslocou à fortaleza.
+
+ELIZABETH: última localização confirmada em Liones, auxiliando os civis após o ataque dos dez cubos. Não aparece na planície ou no Mundo Invertido nesta sequência.
+
+SPARROW (SEM NOVA ATUALIZAÇÃO NARRATIVA NESTE CAPÍTULO)
+
+BRICK: consciência recuperada no capítulo 9, núcleo de Sparrow. Amigo de infância de Snaymi e Lufa. Não está morto. Sua situação não foi atualizada no capítulo 10.
+
+RILEY: resgatada de Vorran no capítulo 9. Elfa de orelhas pontudas, aprendiz de Elaine, amiga de Fernanda, relação afetiva com Zack ainda não oficial. Permanece no núcleo de Sparrow, sem atualização de cura, mana ou deslocamento no capítulo 10.
+
+ZACK: recuperou-se o suficiente para participar dos acontecimentos de Sparrow no capítulo 9; amigo e admirador de Snaymi, guerreiro com escudo de leão e marreta. Não está na fortaleza, sem nova atualização neste capítulo.
+
+VORRAN: morto no capítulo 9. Não confundir Kael Vorran com Kael, o rival loiro de Snaymi.
+
+MY SWEET GLUTTONY / RYO E COMPANHIA (SEM NOVA ATUALIZAÇÃO)
+
+RYO: desenvolve uma nova habilidade de gelo, ainda não demonstrada integralmente. Leal a Snaymi, a quem chama de seu senhor, e protetor de Layla.
+
+LAYLA: irmã de Ryo, resgatada em Rosewell, conhece a identidade do libertador. Reencontrou Alex e Teo no capítulo 9.
+
+KAEL (RIVAL): cabelo loiro, olhos dourados, treina para se tornar mais forte e pretende enfrentar Snaymi no Torneio de Vaizel. Não confundir com Vorran.
+
+ALEX: guerreiro robusto de traços caninos, impaciente e espontâneo; libertado em Rosewell, procura Snaymi. Propôs que ele se tornasse rei.
+
+TEO: diplomata errante de pele morena, cabelo negro cacheado, barba aparada, vestes com bordados dourados e manto marrom. Libertado em Rosewell, quer fundar um reino com Alex e oferecer a coroa ao libertador. Respeitou a recusa de Ryo de revelar a identidade sem autorização.
+
+Nenhum nome, território, governo ou população do novo reino foi definido. Snaymi ainda não recebeu a proposta. O torneio de Vaizel continua no horizonte e não será automaticamente cancelado por essa possibilidade.
+
+======================================================================
+17. BASTIDORES CONFIRMADOS PELO AUTOR E QUESTÕES PENDENTES
+======================================================================
+
+Esta seção inclui informações anteriores à publicação das cenas, reveladas pelo próprio autor. Utilizar para planejar com consistência, mas não revelar antecipadamente aos personagens nem transformar planos em acontecimentos já narrados.
+
+17.1. O DESTINO DE LUFA
+
+O autor explicou no capítulo 9 que os seguidores mexeriam na cabeça de Lufa e retirariam as lembranças relacionadas a Érebo, inclusive Snaymi. Ela lembraria de tudo, menos de Snaymi. No texto final do capítulo 10, a primeira confirmação narrativa é que Lufa reconhece Fernanda e não reconhece Snaymi. Isso não significa que todos os outros personagens, habilidades e acontecimentos já tenham sido testados em sua memória.
+
+Duração, reversibilidade, método de recuperação e reações de Brick/Riley/Zack ainda não foram mostrados. O fato de ela ter sido libertada do controle não restaura automaticamente as lembranças. Não atribuir a perda ao choque redirecionado por Snaymi como causa estabelecida; os bastidores apontam para a intervenção anterior dos seguidores. Não culpar Snaymi por ter causado a perda de memória sem nova informação do autor.
+
+O capítulo 10 termina antes de qualquer resposta dele. Não inventar abraço, desespero, choro, raiva, Assassin Mode, ataque a Jamie, recuo, nova intervenção de Érebo ou lembrança recuperada.
+
+17.2. A MIKU SELVAGEM
+
+Autor antecipou que Miku voltaria a perder o controle e que Snaymi sabe exatamente como trazê-la de volta. Entretanto, neste capítulo ela consegue liberar o poder progressivamente e termina consciente. A forma selvagem não é sinônimo obrigatório de perda de controle depois desse treinamento. Não tratar o spoiler anterior como fato já ocorrido, nem descartar a possibilidade futura.
+
+17.3. JAMIE E OS FRAGMENTOS
+
+Jamie reconheceu Lufa como falso receptáculo porque conhece as energias de Érebo e já viu inúmeros fragmentos. Isso não estabelece quantos, se possui algum deles, se os reuniu, se controla o fragmento mais poderoso ou a identidade de seu senhor. Ele se referia à entidade como senhor no capítulo 9 e procura o receptáculo. O fragmento dentro de Snaymi é o mais poderoso segundo o autor; Érebo não deseja necessariamente reunir seus fragmentos. Sua origem está ligada ao Caos e ao Purgatório conforme o cânone próprio do mangá.
+
+17.4. O MULTIVERSO E O REINO
+
+Snaymi possui conhecimentos sobre viagens e universos após a união e considera ajudar outros mundos. A promessa ao pai é proteger todos. Britânia continuará sendo sua casa. Isso abre possibilidades futuras, mas não inicia automaticamente um novo arco nem garante que possa resolver todos os problemas simultaneamente. O uso de clones divide o poder.
+
+O autor confirmou a possibilidade de Snaymi governar uma nação futuramente, sem abandonar suas aventuras nem o torneio de Vaizel. Alex e Teo desejam oferecer-lhe uma coroa. A proposta não foi comunicada ao próprio Snaymi até este ponto.
+
+17.5. PERGUNTAS QUE AINDA NÃO DEVEM SER RESPONDIDAS POR INVENÇÃO
+
+- Qual será a reação imediata de Snaymi à pergunta de Lufa? Como ela reconhecerá os outros amigos?
+- O que Jamie pretende fazer, por que permaneceu sentado e quando reconhecerá a identidade de Snaymi?
+- O manipulador sobreviveu? Qual o seu nome e a natureza exata da magia de controle e remoção de lembranças?
+- Como o grupo sairá da fortaleza e do Mundo Invertido? A missão não terminou com a fuga segura.
+- Snaymi recuperará rapidamente a condição física após o choque? Haverá Zenkai depois da recuperação? Não demonstrado.
+- Qual o nome da percepção de filamentos e como funciona a dissipação da silhueta em chamas diante das flechas?
+- Qual o limite de clones simultâneos e a regra de distribuição de poder em mais de um clone? Como funcionam marcas, duração e alcance?
+- Quais os limites da energia dourada ao redirecionar efeitos nocivos e da regeneração azul-negra?
+- Qual é a condição real da mana de Miku e quanto tempo sustenta sua consciência na Forma Selvagem?
+- Fernanda recolherá a espada? Como recuperará mana e vigor? Nomes das novas técnicas e autoria específica continuam pendentes.
+- Qual o limite físico real das marchas de Foros? Ela poderá treinar para atingir uma próxima marcha? Vai saber do segredo de Érebo?
+- Quando Syrax retornará, por que Snaymi a conhecia, onde foi capturada, quem a prendeu e por qual motivo? Nenhuma submissão ou transformação humanoide ocorreu em cena.
+- O anel de Merlin será entregue em Vaizel conforme combinado? Como age sobre a presença de Érebo? Quando o pacto será ativado e o selo reduzido?
+- Qual a nova habilidade de gelo de Ryo? Como Alex e Teo apresentarão a proposta de reino?
+- Como os efeitos ambientais do Mundo Invertido afetam cada protagonista? O que ocorreria se Miku tocasse a flor? Não há resposta confirmada.
+
+======================================================================
+18. CHECKLIST DE CONTINUIDADE PARA O CAPÍTULO 11
+======================================================================
+
+ANTES DE ESCREVER UMA NOVA CENA
+
+[ ] Respeitar o ponto de corte: "Quem... é... você?" é a última fala de Lufa.
+[ ] Snaymi está com poder integral disponível, mas debilitado pelo choque. Nenhum clone ativo.
+[ ] Não descrever Snaymi com as cicatrizes ou idade física da versão futura.
+[ ] Lufa está consciente, reconhece Fernanda e não reconhece Snaymi; não sabe ainda de tudo que ocorreu.
+[ ] Fernanda continua exausta e com pouca mana, ajoelhada e segurando Lufa. Não inventar que se recuperou.
+[ ] Miku permanece em forma selvagem 100% consciente, de quatro, com aura violeta-negra. Não é a forma felina gigante.
+[ ] Jamie continua sentado no salão, vivo. O manipulador foi derrotado, não confirmado morto. Rubus morreu.
+[ ] O grupo não deixou a fortaleza. A libertação de Lufa do controle não equivale à evacuação concluída.
+[ ] Não ativar BIOCOLOR, Assassin Mode, pacto ou selo 3 retroativamente.
+[ ] Não trazer Foros, Solas, Escanor, Merlin, Meliodas ou Zeldris ao salão sem estabelecer o deslocamento.
+[ ] Não antecipar retorno de Syrax sem narrá-lo. Ela continua independente.
+[ ] Anel pronto, ainda não entregue; previsão de entrega em Vaizel.
+[ ] Não misturar Kael Vorran (morto) com Kael (rival).
+[ ] Não criar informações numéricas de mana, força, duração, altura, temperatura ou multiplicadores sem autorização.
+[ ] Manter o conhecimento de bastidores separado do que os personagens sabem.
+
+DIRETRIZES DE ESCRITA DO AUTOR
+
+Descrever características dos personagens, expressões faciais, postura, gestos, lateralidade, roupas, cabelo, olhos e movimentos durante as cenas. Descrever também iluminação, terreno, sons, atmosfera e consequências visuais dos poderes. Diálogos naturais, coerentes com a personalidade. Preservar onomatopeias e momentos de silêncio quando forem importantes. Evitar repetir uma mesma descrição em todos os quadros sem motivo. Não substituir o enredo do autor por teorias. Em caso de dúvida essencial, estabelecer a incerteza ou solicitar esclarecimento conforme o fluxo do projeto, em vez de transformar hipótese em cânone.
+
+Foco emocional do capítulo 10: identidade, memória, liberdade e o custo de proteger os amigos. O começo mostra Foros descobrindo quem é Snaymi; o final mostra Lufa deixando de reconhecê-lo. Snaymi adquiriu memórias de cinco anos e dos clones, enquanto uma amiga perdeu as lembranças relacionadas a ele. Essa leitura temática ajuda a preservar a intenção emocional, mas não determina de antemão o desfecho do próximo capítulo.
+
+CONTEXTO CURTO PARA COLAR EM UM NOVO CHAT
+
+"Estamos em Meu Mangá 2.0, 2ª temporada, início do capítulo 11, imediatamente após o fim de 'Quem é você?'. Snaymi, Fernanda, Miku e Lufa estão no salão da fortaleza dos Seguidores de Érebo no Mundo Invertido. Snaymi usou clones conscientes para localizar e derrotar o manipulador de Lufa; a energia dourada redirecionou o choque para ele. Ele está vivo, com 100% do poder disponível e sem clones ativos, mas debilitado pela dor. Fernanda matou Rubus com um disparo concentrado pelo indicador, está exausta e com pouca mana, amparando Lufa no colo. Miku derrotou os trinta seguidores e permanece em Forma Selvagem 100% humanoide consciente, apoiada em quatro membros. Lufa acordou, reconheceu Fernanda e perguntou a Snaymi: 'Quem... é... você?'. O sorriso dele parou; Fernanda e Miku ficaram chocadas. Jamie continua sentado observando, e o manipulador está derrotado com morte não confirmada. Lufa está viva, mas a retirada da fortaleza ainda não ocorreu. O pacto de Érebo ainda não foi executado. Syrax foi libertada e voou para longe; seu retorno é pendente. Na planície perto de Liones, Foros descobriu que Snaymi a libertou em Rosewell, e ficou aos cuidados temporários de Escanor/Solas após a dissolução do clone. Merlin concluiu o anel para entregar em Vaizel. O autor confirmou nos bastidores a retirada das memórias de Lufa relacionadas a Érebo/Snaymi. Não invente sua recuperação ou reação posterior. Use o dossiê completo para os detalhes, preserve roupas, lateralidades, relações, limitações e diálogos naturais."
+
+======================================================================
+19. REFERÊNCIAS CONSULTADAS E LIMITES DAS FONTES
+======================================================================
+
+FONTES PRIMÁRIAS DO PROJETO
+- Textos narrativos do capítulo 10 apresentados pelo autor nesta conversa: abertura "Quem é você?"; "Até nos encontrarmos novamente"; "Além da realidade"; "Syrax, o Dragão Negro"; "A disciplina do coração"; "O preço de salvar uma amiga".
+- "Texto colado(20261209-205121).txt": original do encerramento, consultado para os fatos do confronto de Snaymi, as últimas ações e falas e o quadro final de continuidade.
+- Registros recuperados de "O verdadeiro receptáculo" e "O despertar da fera consciente": resumos identificados nas seções 06 e 07. A redação integral dessas duas partes não foi recuperada; não apresentar a reconstrução como transcrição literal completa.
+- Cards fornecidos pelo autor: Mundo Invertido, Syrax (forma dracônica), Jamie, Rubus e Foros; referências anteriores de figurinos e transformação de Miku. A ficha humanoide de Syrax é uma referência de design, não um acontecimento deste capítulo.
+- Esclarecimentos do autor antes do capítulo 10 e nas conversas sobre o capítulo 9: regras de Érebo, divisão dos clones, origem de Foros, conhecimentos da união, multiverso, Lufa, Miku e proposta de reino.
+- Dossiês anteriores da 2ª temporada, especialmente os dos capítulos 8 e 9, para contexto de continuidade. Prevalece o texto mais recente do autor caso haja divergência.
+
+REFERÊNCIAS EXTERNAS CONSULTADAS EM 09/12/2026 (SOMENTE INSPIRAÇÃO)
+
+1. Netflix Tudum — Amanda Richards, "The Secrets Behind Designing the Multiverse of 'Stranger Things'", 26/05/2022. Entrevista com Chris Trujillo, designer de produção. Explica a construção do visual orgânico da dimensão, com referências de fungos, doenças em propagação e elementos microscópicos. Útil para a atmosfera de raízes, matéria invasiva, esporos e decadência visual. O Mundo Invertido de Meu Mangá 2.0 permanece uma criação com regras próprias, ambientada em Britânia.
+https://www.netflix.com/tudum/articles/the-secrets-behind-designing-the-multiverse-of-stranger-things
+
+2. Site oficial japonês do anime Nanatsu no Taizai: Imashime no Fukkatsu (Revival of the Commandments), seção CHARACTER. Referência para Merlin como feiticeira conhecedora de múltiplas artes mágicas, Escanor como Pecado do Orgulho e a caracterização geral dos personagens originais.
+https://2nd.7-taizai.net/character/
+
+3. Site oficial de Nanatsu no Taizai: Seisen no Shirushi (Signs of Holy War), seção CHARACTER. Referência complementar para Meliodas como líder confiável e descontraído e a personalidade compassiva de Elizabeth.
+https://tvsp.7-taizai.net/character/
+
+As referências externas NÃO são fontes sobre Snaymi, Fernanda, Miku, Lufa, Foros, Syrax, Érebo ou os acontecimentos de Rosewell. Não modificam as escolhas autorais (Escanor vivo, Ban imortal, relação Escanor/Merlin, regras do Mundo Invertido, técnicas originais e continuidade alternativa). Não foi necessário importar novas mecânicas, nem presumir identidades com personagens de outras franquias.
+
+======================================================================
+FIM DO DOSSIÊ DE CONTINUIDADE DO CAPÍTULO 10
+PRÓXIMO CAPÍTULO: 11 — TÍTULO E CONTINUAÇÃO A DEFINIR PELO AUTOR
+======================================================================

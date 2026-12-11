@@ -2,8 +2,8 @@
 id: jamie-painel
 tipo: painel-de-personagem
 personagem: Jamie
-status_canon: CARTÃO VISUAL E EVENTOS DO CAPÍTULO 9
-revisado_em: 2026-12-09
+status_canon: "EVENTOS NARRADOS ATÉ O CAPÍTULO 10"
+revisado_em: 2026-12-11
 tags: [jamie, painel]
 ---
 
@@ -13,8 +13,8 @@ tags: [jamie, painel]
 - [[Jamie/01 - Identidade/Jamie - Ficha Mestre]]
 - [[Jamie/06 - Referências Visuais/Jamie - Guia Visual]]
 
-## Estado no fim do capítulo 9
-Jamie identificou Lufa como falso receptáculo, criou cubos negros, atacou Liones com dez estruturas e retornou pelo portal com Rubus. Na planície próxima de Liones, Escanor conteve o cubo que Jamie ampliava enquanto lutava contra Rubus. Jamie não teve morte ou derrota confirmada; seu paradeiro após retornar pelo portal não foi atualizado. Os limites máximos da magia não foram estabelecidos. Fonte: [[Temporada 2/Capítulo 9 - O Terror de um Caçador]].
+## Estado ao fim do capítulo 10
+No capítulo 9, Jamie identifica Lufa como falso receptáculo, ataca Liones com dez cubos negros e retorna pelo portal com Rubus. No capítulo 10, reaparece vivo, sentado e observando os confrontos na fortaleza do Mundo Invertido; não intervém nem é derrotado antes do corte. Seu próximo movimento e o que sabe sobre Snaymi permanecem pendentes. Os limites máximos da magia não foram estabelecidos. Fontes: [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]; [[Temporada 2/Capítulo 10 - Quem é você]].
 
 ## Consulta temática
 - [[Jamie/02 - História/Jamie - Linha do Tempo]]

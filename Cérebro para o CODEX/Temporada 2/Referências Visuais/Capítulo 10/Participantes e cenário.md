@@ -3,18 +3,18 @@ id: temporada-2-capitulo-10-referencias-visuais
 tipo: referencia-visual
 temporada: 2
 capitulo: 10
-status_canon: MATERIAL VISUAL DE PLANEJAMENTO; NÃO DEFINE EVENTOS
-revisado_em: 2026-12-09
+status_canon: REFERÊNCIA VISUAL; EVENTOS CONFIRMADOS NA FICHA DO CAPÍTULO
+revisado_em: 2026-12-11
 tags: [temporada-2, capitulo-10, figurinos, mundo-invertido, syrax]
 ---
 
 # Capítulo 10 — cenário, participantes e figurinos
 
-As imagens abaixo foram fornecidas para preparar o capítulo 10. Elas documentam aparência e ideias visuais; textos de cards sobre poderes, ambiente ou temperamento não confirmam que essas capacidades ou efeitos já tenham ocorrido em cena.
+As imagens abaixo foram fornecidas durante a preparação do capítulo 10. Permanecem referências de aparência e ideias visuais; textos de cards não confirmam, por si, poderes, efeitos ou eventos. Para a narrativa encerrada, use [[Temporada 2/Capítulo 10 - Quem é você]].
 
 ## Mundo Invertido — ambiente principal
 
-Dimensão a explorar como cenário central. O card representa ruínas urbanas abandonadas, raízes e matéria orgânica cobrindo estruturas, névoa, crepúsculo avermelhado, umidade, esporos e vegetação parasitária. Também sugere contaminação, distorção espacial, criaturas ocultas e desgaste progressivo; alcance, intensidade e efeitos concretos permanecem por definir na narrativa.
+Dimensão explorada como cenário central. O card representa ruínas urbanas abandonadas, raízes e matéria orgânica cobrindo estruturas, névoa, crepúsculo avermelhado, umidade, esporos e vegetação parasitária. Também sugere contaminação, distorção espacial, criaturas ocultas e desgaste progressivo; alcance, intensidade e efeitos concretos permanecem por definir na narrativa.
 
 ![[Temporada 2/Referências Visuais/Capítulo 10/Mundo Invertido - referência visual.png]]
 
@@ -42,7 +42,7 @@ A referência já usada no capítulo 9 mostra o casaco escuro de aventureiro com
 
 ## Fernanda
 
-A referência do capítulo 9 mostra uniforme de combate preto e dourado com gema violeta. O autor definiu que Fernanda usará a Espada do Rei Caído no capítulo 10; o modo de uso ainda não foi descrito.
+A referência do capítulo 9 mostra uniforme de combate preto e dourado com gema violeta. Na rota do capítulo 10, Fernanda usa a Espada do Rei Caído. A referência não define as ações; veja a ficha final do capítulo.
 
 ![[Temporada 2/Referências Visuais/Capítulo 9/Fernanda - uniforme novo.png]]
 
@@ -50,10 +50,10 @@ A referência do capítulo 9 mostra uniforme de combate preto e dourado com gema
 
 ## Miku
 
-A referência do capítulo 9 mostra roupa de combate felina preta e roxa, com detalhes dourados, punhos de pele e adornos na cauda. A arte não confirma transformação.
+A referência do capítulo 9 mostra roupa de combate felina preta e roxa, com detalhes dourados, punhos de pele e adornos na cauda. A imagem em si não confirma transformação; a sequência de Miku Selvagem consciente está documentada na ficha final do capítulo.
 
 ![[Temporada 2/Referências Visuais/Capítulo 9/Miku - figurino novo.png]]
 
 ## Lufa
 
-Nenhum novo figurino foi fornecido nesta preparação. Para sua aparência de referência, use [[Temporada 2/Referências Visuais/Capítulo 6/Participantes e figurinos]].
+Nenhum novo figurino foi fornecido nesta preparação. A roupa verde e creme aparece na rota, sem uma nova ficha de figurino. Para a aparência de referência, use [[Temporada 2/Referências Visuais/Capítulo 6/Participantes e figurinos]].

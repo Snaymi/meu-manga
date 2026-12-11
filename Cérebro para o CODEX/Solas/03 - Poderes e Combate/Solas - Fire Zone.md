@@ -3,7 +3,7 @@ id: solas-fire-zone
 personagem: Solas
 tipo: tecnica
 capitulo: 14
-status_canon: TÉCNICA DOMINADA; ATIVAÇÃO VOLUNTÁRIA
+status_canon: "TÉCNICA DOMINADA; DESATIVAÇÃO OBSERVADA NO CAPÍTULO 10"
 fontes:
   - '[[Solas/99 - Fontes Originais/Ficha Canônica Consolidada - Solas.txt]]'
 tags: [solas, fogo, tecnica, meu-manga]
@@ -44,3 +44,8 @@ Fonte: [[Temporada 2/Capítulo 7 - Sol Ardente]]
 ## Demonstração ampliada — capítulo 9
 
 Durante a luta contra Foros, Solas completa o FIRE ZONE depois de reunir as chamas existentes no campo numa camada alaranjada, uniforme e intensa sobre o corpo e as roupas. O contato torna-se perigoso: Foros sofre queimaduras ao bloquear/segurar seus golpes; o terreno rochoso derrete sob as botas de Solas. A cena demonstra concentração térmica e dano por contato, sem temperatura numérica, custo zero, dano instantâneo universal ou limite máximo estabelecido. O FIRE ZONE não cura os ferimentos de Solas. No fim, continua ativo e a luta é interrompida antes de qualquer vencedora oficial. [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]
+
+<!-- t2-cap10-fire-zone -->
+## Capítulo 10 — desativação voluntária após o combate
+
+Fonte: [[Temporada 2/Capítulo 10 - Quem é você]]. Solas desativa voluntariamente FIRE ZONE na planície. Os ferimentos que sofreu durante a luta não desaparecem com a técnica. Essa cena confirma uma desativação voluntária após uso prolongado, sem definir nova propriedade, cura ou limite. Solas aceita ajudar Escanor a cuidar de Foros.

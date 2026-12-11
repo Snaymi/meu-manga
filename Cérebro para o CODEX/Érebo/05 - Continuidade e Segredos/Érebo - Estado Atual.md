@@ -2,7 +2,7 @@
 id: erebo-estado-atual
 personagem: Érebo
 tipo: estado-atual
-status_canon: "ATUALIZADO ATÉ O FIM DO CAPÍTULO 9"
+status_canon: "ESTADO ATUALIZADO ATÉ O CAPÍTULO 10"
 fontes:
   - "[[Temporada 2/Capítulo 9 - O Terror de um Caçador]]"
   - '[[Temporada 2/Capítulo 4 - Dimensão Paralela]]'
@@ -10,7 +10,7 @@ fontes:
   - "E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt"
   - '[[Érebo/99 - Fontes Originais/Ficha Canônica Consolidada - Érebo.txt]]'
 tags: [erebo, continuidade, meu-manga]
-revisado_em: 2026-12-09
+revisado_em: 2026-12-11
 ---
 
 # Estado atual — Érebo
@@ -70,6 +70,7 @@ Fonte: `E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt`, pá
 
 Fonte: [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]. Érebo permanece preso no subconsciente de Snaymi, em aparência infantil. Aceita verbalmente uma proposta de pacto com até sessenta segundos de controle e a possibilidade de redução do selo ao nível 3; nenhuma mudança é colocada em prática. O selo nível 4 continua como último nível confirmado. Não usa o anel de Merlin, não assume o corpo e não recebe transferência de controle. Energia azul-negra usada por Snaymi não significa possessão.
 
+<!-- t2-cap10-erebo-state -->
+## Estado no encerramento do capítulo 10
 
-
-
+Fonte: [[Temporada 2/Capítulo 10 - Quem é você]]. Érebo continua preso no interior de Snaymi. Não há possessão, execução do pacto ou mudança do nível 4 do selo. Os clones de Snaymi demonstram uso preciso de energia azul-negra atribuída a Érebo; um deles afirma que a energia não se esgota para ele e que não se cansa ao consumi-la. Isso é uma fala do clone, não prova de ausência de fadiga física, poder sem limites ou mudança na condição de Érebo.

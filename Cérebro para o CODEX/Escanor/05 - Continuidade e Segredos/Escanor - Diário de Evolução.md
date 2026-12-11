@@ -2,9 +2,9 @@
 id: escanor-diario-evolucao
 personagem: Escanor
 tipo: diario-de-evolucao
-status_canon: REGISTRO DE CONTINUIDADE
+status_canon: "CANÔNICO; DIÁRIO ATUALIZADO ATÉ CAPÍTULO 10"
 tags: [escanor, continuidade]
-revisado_em: 2026-12-09
+revisado_em: 2026-12-11
 ---
 
 # Escanor — diário de evolução
@@ -16,3 +16,8 @@ Fonte: resumo canônico de continuidade do autor, rota de 117 páginas e referê
 ## 2026-12-09 — confronto de Liones
 
 Fonte: [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]. Escanor enfrenta Rubus e Jamie, apoia a defesa de Liones e interrompe Solas quando a tentativa de Quinta Marcha de Foros ameaça sair do controle. Continua orgulhoso e protetor; nenhum resultado formal foi declarado.
+
+<!-- t2-cap10-escanor-diary -->
+## Capítulo 10 — interrupção e cuidado temporário
+
+Fonte: [[Temporada 2/Capítulo 10 - Quem é você]]. Escanor interrompe o combate ao perceber a rachadura no antebraço de Foros quando ela tenta avançar para a Quinta Marcha. Depois aceita, junto de Solas, cuidar dela temporariamente. A cena não encerra oficialmente o duelo nem confirma a Quinta Marcha.
