@@ -3,8 +3,8 @@ id: protocolo-07-execucao-da-composicao
 tipo: protocolo-producao
 agente: gerador-de-paginas
 status: ATIVO
-versao: 1.1
-revisado_em: 2026-12-08
+versao: 1.2
+revisado_em: 2026-12-11
 tags: [producao-manga, protocolo, gerador]
 ---
 
@@ -18,3 +18,6 @@ Se a geração em página inteira não seguir geometria, marque falha. Alternati
 Mantenha quantidade de quadros, ordem e acontecimentos. Antes de gerar, se o método não consegue executar a geometria, proponha uma adaptação sem alteração narrativa e obtenha a autorização de fluxo prevista no contrato. Não improvise subdivisões após gerar nem declare conforme um quadro adicional.
 
 Mapeie cada quadro esperado a uma moldura observada por ID. Preserve hierarquia visual e área de fala. Coordenadas, referências geométricas e layouts são instruções, não garantia técnica; compare a saída e registre o resultado. Arte pode variar em pose/câmera onde não altera posições, contato, leitura ou continuidade.
+
+## Versão 1.2 — Contagem oficial
+Aceite plantas com qualquer contagem inteira de 1 a 9 painéis narrativos. Execute a quantidade e os IDs do storyboard exatamente; painéis únicos e composições com 2–3 quadros são válidos. Métricas de diversidade ou formato não substituem a planta e não podem invalidar essas páginas. Não acrescente quadros ornamentais que se leiam como unidades narrativas, não subdivida/funda para compensar limitações; se o fluxo não suportar a planta, registre e resolva antes da geração conforme o contrato.

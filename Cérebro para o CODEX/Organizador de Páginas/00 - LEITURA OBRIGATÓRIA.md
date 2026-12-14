@@ -3,8 +3,8 @@ id: protocolo-00-leitura-obrigatoria
 tipo: protocolo-producao
 agente: organizador-de-paginas
 status: ATIVO
-versao: 1.1
-revisado_em: 2026-12-08
+versao: 1.2
+revisado_em: 2026-12-11
 tags: [producao-manga, protocolo, organizador]
 ---
 
@@ -22,3 +22,8 @@ Módulos: [[Organizador de Páginas/01 - Fluxo de Trabalho]] · [[Organizador de
 Núcleo obrigatório em cada tarefa: permissões (Protocolo/01), hierarquia e identificação de fonte (02–03), contrato (04), continuidade (05), numeração (06), perfil gráfico (07), inconsistências (08), contagem/geometria (09), manifesto (11), validação (18), modelo de storyboard (17) e fichas visuais/AGENTS locais dos personagens e locais do elenco. Não leia documentos sem relação com a tarefa.
 
 Módulos condicionais: combate (11), diálogo (09–10), emoção (12), comédia (13), flashback/transição (14), poder/transformação (15), ambiente (16), câmera/identidade/posição (05–08) conforme a cena. Exemplos geométricos (19) são consulta. Registre quais arquivos foram encontrados, abertos/lidos e aplicados; não declare leitura por mera localização. A nova tarefa começa na raiz H:\meu-manga\Cérebro para o CODEX.
+
+## Versão 1.2 — Preparação visual e composição
+Antes das primeiras páginas do capítulo, identifique elenco do trecho e personagens que continuam no ambiente mesmo fora de cena, recupere os estados herdados, e prepare no pacote externo o manifesto operacional da versão 1.2. Cada pessoa recebe perfil visual ativo com ID único, fontes por característica, figurino e penteado vigentes, itens, condição e validade. Inclua ausentes e retornos; ausência nunca reinicia o estado.
+
+Escolha autonomamente de 1 a 9 painéis por página depois de interpretar a cena. Não peça que o autor escolha a contagem, não use mínimo ou padrão preferencial e não aplique quotas de formatos que invalidem páginas de poucos quadros. O storyboard registra intenção narrativa, contagem exata, justificativa, geometria e estados. Preserve o Cérebro como somente leitura.

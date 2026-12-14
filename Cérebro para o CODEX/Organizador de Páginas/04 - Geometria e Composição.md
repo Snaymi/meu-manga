@@ -3,8 +3,8 @@ id: protocolo-04-geometria-e-composicao
 tipo: protocolo-producao
 agente: organizador-de-paginas
 status: ATIVO
-versao: 1.1
-revisado_em: 2026-12-08
+versao: 1.2
+revisado_em: 2026-12-11
 tags: [producao-manga, protocolo, organizador]
 ---
 
@@ -12,7 +12,7 @@ tags: [producao-manga, protocolo, organizador]
 
 Todo storyboard dá mapa mensurável. Declare proporção, área útil, margens, gutters e áreas reservadas. Coordenadas X/Y/W/H normalizadas 0–1000 da área útil, origem no alto à esquerda; retângulos ou lista ordenada de vértices para polígonos. Por painel: ID, ordem, posição, dimensões, formato, função e sobreposições autorizadas. Gerador não redesenha o layout.
 
-Indique espaço de fala e mantenha rostos, mãos, pistas e ação livres. Teste leitura, colisão, lacuna, escala física e acesso ao cabeçalho/rodapé. Ordem assimétrica exige sequência explícita. Evite painel quase largura total (≥85%) em mais da metade da página ou três seguidos; busque dois não horizontais e um vertical significativo quando a cena permitir. São métricas editoriais iniciais, não lei mecânica; justifique quebras. Compare variedade com a página anterior.
+Indique espaço de fala e mantenha rostos, mãos, pistas e ação livres. Teste leitura, colisão, lacuna, escala física e acesso ao cabeçalho/rodapé. Ordem assimétrica exige sequência explícita. Use métricas de variedade apenas como heurísticas para melhorar a leitura quando a quantidade e a cena permitirem. Não imponha quantidade mínima de painéis verticais/não horizontais nem variedade interna como critério de aprovação. Uma página de um painel não precisa de diversidade; dois painéis horizontais grandes podem ser corretos. Não rejeite composições válidas de 1–3 quadros.
 
 ## Versão 1.1 — Escolha e validação
 Escolha dimensões após definir a hierarquia narrativa. Registre X/Y/W/H em coordenadas normalizadas da página com origem no alto à esquerda, área útil, proporção física, margens, gutters, áreas de texto e ordem explícita. Valide limites, polígonos, sobreposições, vazios acidentais, leitura e compatibilidade entre forma descrita e coordenadas. Coordenadas textuais não garantem que a ferramenta as respeite; compare a saída real por painel.

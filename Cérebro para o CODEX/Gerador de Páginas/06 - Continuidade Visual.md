@@ -3,8 +3,8 @@ id: protocolo-06-continuidade-visual
 tipo: protocolo-producao
 agente: gerador-de-paginas
 status: ATIVO
-versao: 1.1
-revisado_em: 2026-12-08
+versao: 1.2
+revisado_em: 2026-12-11
 tags: [producao-manga, protocolo, gerador]
 ---
 
@@ -18,3 +18,8 @@ Observe eixo e mapa; não “corrija” a história por composição. Se persona
 Por painel, compare estado de entrada, acontecimento, mudança autorizada, estado de saída, elementos que permanecem e proibidos. Sem mudança registrada, herde estado anterior. Acompanhe por ID/proprietário correntes, armas, roupa, objetos, ferimentos, auras, danos no ambiente, posição e conhecimento. Distinga condição de visibilidade.
 
 Compare cada página também à ficha/guia canônico, não só à página anterior. Páginas anteriores podem conter defeitos; não os propague. Para duas frentes simultâneas, mantenha continuidade espacial e temporal independente por grupo, sincronizada no estado global.
+
+## Versão 1.2 — Memória além da página anterior
+A comparação com a página anterior é complementar; a fonte principal é o perfil ativo e o último estado narrativamente válido no manifesto. Isso é obrigatório para personagem que retorna depois de páginas, lotes ou conversas. A ausência não altera roupa, penteado, acessórios, arma, forma, ferimentos, sujeira ou danos.
+
+Antes de validar, confirme o status do personagem (visível, fora de quadro, fora da cena, ausente temporariamente, retornando) e aplique as transições posteriores documentadas. Se uma página passada estiver errada, não use a candidata como nova autoridade. Sem evidência suficiente, declare NÃO VERIFICÁVEL e não propague o estado duvidoso.

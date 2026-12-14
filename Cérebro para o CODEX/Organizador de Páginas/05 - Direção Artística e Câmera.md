@@ -3,8 +3,8 @@ id: protocolo-05-direcao-artistica-e-camera
 tipo: protocolo-producao
 agente: organizador-de-paginas
 status: ATIVO
-versao: 1.1
-revisado_em: 2026-12-08
+versao: 1.2
+revisado_em: 2026-12-11
 tags: [producao-manga, protocolo, organizador]
 ---
 
@@ -18,3 +18,10 @@ Dê instruções concretas, como “câmera baixa atrás do escudo; o golpe entr
 Além do plano/ângulo, registre lado da imagem e lado anatômico separadamente sempre que a ação depender disso. Indique orientação do tronco, rosto e olhos, distância relativa, eixo e membros ocupados. Câmera pode variar sem mudar posição física; escreva quando o enquadramento oculta uma peça ou membro.
 
 Varie o fundo sem trocar o local: plano geral, parcial, desfocado, simplificado, céu, terreno, silhueta, espaço negativo ou fundo emocional. Repetir cenário não exige repetir composição. Preserve luz, pontos fixos e escala. Continue priorizando silhuetas, movimento, expressões e composição cinematográfica; rigor não exige reduzir dinamismo.
+
+## Versão 1.2 — Intenção antes da geometria
+Registre primeiro a intenção narrativa/emocional, o acontecimento de maior destaque, o ritmo, o tempo representado, reações necessárias e ponto de virada. Em seguida escolha quantidade (1–9), hierarquia, formato, enquadramento e espaço de texto. Uma intenção artística breve explica a função da quantidade, mas não exige aprovação especial. Não associe rigidamente tipo de cena e contagem.
+
+Ação/combate: mostre preparação, trajetória, peso, impacto e consequência com causalidade clara. Romance/afeto: use olhar, mãos, postura, distância, aproximação e pausas; não force vergonha ou rubor. Tristeza/tragédia: privilegie respiração, postura, espaço negativo, distância e expressões contidas, sem acrescentar sofrimento. Suspense/terror: controle revelação, silhuetas, sombras, perspectiva parcial e reações progressivas sem antecipar informação. Diálogo/comédia: preserve individualidade, escuta, pausa, reação e ritmo literal sem adicionar gag ou fala. Uma mesma página pode combinar intenções.
+
+Uma página inteira de 1 painel ou dois/três painéis grandes pode servir ação, silêncio, ambiente, romance, tristeza, revelação ou transformação. Não subdivida para preencher. A criatividade pode variar câmera, escala, fundo, perspectiva e espaço negativo; nunca altera o cânone, o perfil ativo ou o roteiro.

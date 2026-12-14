@@ -3,8 +3,8 @@ id: protocolo-02-hierarquia-canonica
 tipo: protocolo-producao
 agente: compartilhado
 status: ATIVO
-versao: 1.1
-revisado_em: 2026-12-08
+versao: 1.2
+revisado_em: 2026-12-11
 tags: [producao-manga, protocolo, protocolo]
 ---
 
@@ -33,3 +33,8 @@ Identifique cada fonte narrativa por temporada, capítulo, trecho, caminho/nome,
 Não misture versões silenciosamente. Diferencie narração, diálogo, pensamento, SFX, cartela, observação editorial, restrição de continuidade, referência externa e informação ainda proibida. Notas editoriais podem orientar a representação, mas não se tornam automaticamente fala ou acontecimento. Registro incompleto de autorização não prova que ela não existiu; use a solicitação direta do autor como autorização dentro do escopo.
 
 História: correção autoral explícita mais recente > roteiro autorizado identificado > continuidade canônica consolidada > storyboard/páginas compatíveis > escolha artística local. Aparência: correção visual autoral > forma/figurino definido para a cena > ficha/guia canônico > referência visual associada ao ID > página anterior compatível > inferência neutra não essencial.
+
+## Versão 1.2 — Perfil visual operacional
+O perfil visual ativo é um registro operacional derivado dessas fontes, não uma nova autoridade canônica. Ele combina identidade permanente com a aparência válida no ponto narrativo, identifica referências e intervalo de validade e persiste entre aparições. Substitua-o somente quando roteiro autorizado ou instrução autoral estabelecer a transição. Uma página recente com erro não atualiza nem supera o perfil.
+
+Em caso de divergência visual como a observada historicamente nas páginas 102 e 117 do capítulo 10, não presuma que uma delas seja referência definitiva. Compare o perfil e as fontes aprovadas; registre pendência se a hierarquia não resolver. Não altere essas páginas nem propague seu erro.

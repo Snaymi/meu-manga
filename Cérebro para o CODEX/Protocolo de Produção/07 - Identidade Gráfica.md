@@ -3,8 +3,8 @@ id: protocolo-07-identidade-grafica
 tipo: protocolo-producao
 agente: compartilhado
 status: ATIVO
-versao: 1.1
-revisado_em: 2026-12-08
+versao: 1.2
+revisado_em: 2026-12-11
 tags: [producao-manga, protocolo, protocolo]
 ---
 
@@ -16,3 +16,6 @@ Proporção 2:3 e 1024×1536 são valores iniciais, não cânone; confirme arqui
 
 ## Versão 1.1 — Direção de fundo e liberdade artística
 Preserve o lugar e seus pontos fixos sem repetir automaticamente a mesma composição de fundo. Escolha plano geral, fundo parcial, desfocado, simplificado, silhueta, espaço negativo, céu, terreno ou fundo emocional conforme a função do painel. A luz e a geografia devem continuar coerentes. Riqueza de detalhe não é sinônimo de qualidade; simplificar é permitido quando melhora leitura sem remover informação narrativa.
+
+## Versão 1.2 — Liberdade geométrica orientada pela cena
+Escolha a composição depois de identificar intenção narrativa, emoção, ritmo, duração, foco, reações e virada de página. Uma página pode conter de 1 a 9 painéis, sem quantidade preferida. A liberdade de enquadramento, iluminação, escala, espaço negativo e acabamento serve à cena e nunca altera identidade, roupa, penteado, fala ou acontecimento canônico. Páginas de painel único ou poucos quadros podem usar a identidade gráfica aprovada; não introduza quadros decorativos como painéis narrativos.

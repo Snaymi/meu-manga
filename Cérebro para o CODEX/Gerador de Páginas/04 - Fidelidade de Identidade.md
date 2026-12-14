@@ -3,8 +3,8 @@ id: protocolo-04-fidelidade-de-identidade
 tipo: protocolo-producao
 agente: gerador-de-paginas
 status: ATIVO
-versao: 1.1
-revisado_em: 2026-12-08
+versao: 1.2
+revisado_em: 2026-12-11
 tags: [producao-manga, protocolo, gerador]
 ---
 
@@ -18,3 +18,6 @@ Reforce traços que distinguem o personagem em cada bloco do prompt onde possa h
 Para cada ID, compare somente características confirmadas: raça/espécie, idade aparente, proporções/corpo, altura relativa, pele, face, olhos, cabelo, orelhas, cauda, chifres, marcas, cicatrizes, silhueta e forma. Separe traços invariáveis, dependentes de forma, temporários, desconhecidos e proibidos. Não invente o ausente nem transfira atributo entre personagens.
 
 Associe explicitamente descrição, personagem, figurino e referência. Em painéis de risco de confusão, reforce apenas os traços distintivos visíveis. Arte gerada anterior não substitui fonte canônica. Se enquadramento/qualidade não permite verificar um requisito, registre NÃO VERIFICÁVEL.
+
+## Versão 1.2 — Perfil ativo e retorno
+Antes de comparar a candidata, recupere o perfil visual ativo do manifesto e compare-o às fontes associadas. Valide identidade permanente e aparência vigente separadamente. Para cabelo, confira cor, comprimento, estrutura, franja/divisão, preso/solto, tranças e acessórios; movimento natural por vento, gravidade, combate ou umidade não autoriza nova estrutura. Ao retornar após ausência, aplique o último estado válido e não escolha uma versão antiga. Sem evidência suficiente, marque NÃO VERIFICÁVEL.

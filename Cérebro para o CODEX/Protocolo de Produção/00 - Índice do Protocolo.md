@@ -3,14 +3,14 @@ id: protocolo-00-indice-do-protocolo
 tipo: protocolo-producao
 agente: compartilhado
 status: ATIVO
-versao: 1.1
-revisado_em: 2026-12-08
+versao: 1.2
+revisado_em: 2026-12-11
 tags: [producao-manga, protocolo, protocolo]
 ---
 
 # Índice do Protocolo de Produção
 
-Versão vigente **1.1**, 2026-12-08. **OBRIGATÓRIA** indica critério de execução; **RECOMENDADA** admite justificativa narrativa.
+Versão vigente **1.2**, 2026-12-11. **OBRIGATÓRIA** indica critério de execução; **RECOMENDADA** admite justificativa narrativa.
 
 ## Portas de entrada
 - [[Organizador de Páginas/00 - LEITURA OBRIGATÓRIA]]: roteiro → storyboard.
@@ -27,3 +27,9 @@ A cada tarefa, identifique o papel, confirme a fonte e o escopo autorizados e re
 - [[Protocolo de Produção/12 - Casos de Regressão Documentais]] — cenários descritos pelo autor para evitar repetição de falhas de paginação, continuidade, texto, referência e geometria.
 ## Estados e autorização
 Use os estados operacionais definidos no Contrato de Comunicação. Pedido direto do autor para produzir um storyboard/lote é autorização de geração dentro do escopo especificado. O Gerador registra a autorização e valida tecnicamente; não pede autorização repetida por página. Validação técnica não aprova a arte pelo autor.
+
+## Versão 1.2 — Regras vigentes
+- Cada página recebe de **1 a 9 painéis**, inclusive. O Organizador escolhe a quantidade a partir da intenção narrativa; não há padrão preferencial, mínimo, quota de geometria ou aprovação manual por página dentro do lote autorizado. Uma quantidade fora de 1–9 exige autorização explícita do autor.
+- Antes de paginar, o Organizador prepara no pacote externo um manifesto autocontido do perfil visual ativo e estado acumulado de cada personagem do capítulo, incluindo quem está fora de quadro ou temporariamente ausente. O manifesto aponta às fontes canônicas; não cria nem altera cânone.
+- Ausência não expira estado. Figurino, penteado, acessórios, equipamento, forma, ferimentos e danos persistem até transição sustentada pelo roteiro ou instrução do autor, inclusive entre lotes e conversas.
+- O Gerador consulta o manifesto e as referências associadas por ID/finalidade e valida cada personagem contra a fonte vigente, não apenas contra a página anterior. Métricas geométricas se adaptam à contagem e à cena e não invalidam composições legítimas de 1, 2 ou 3 painéis.

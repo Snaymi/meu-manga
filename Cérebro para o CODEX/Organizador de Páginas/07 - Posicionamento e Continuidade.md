@@ -3,8 +3,8 @@ id: protocolo-07-posicionamento-e-continuidade
 tipo: protocolo-producao
 agente: organizador-de-paginas
 status: ATIVO
-versao: 1.1
-revisado_em: 2026-12-08
+versao: 1.2
+revisado_em: 2026-12-11
 tags: [producao-manga, protocolo, organizador]
 ---
 
@@ -18,3 +18,8 @@ Registre estado inicial e deltas autorizados de posição, forma, roupa, objetos
 Mapa global: pontos fixos; posição física; distância relativa; profundidade; orientação do corpo/rosto/olhos; eixo; direção de câmera e movimento; personagens fora de quadro; objetos e mãos ocupados. Distingua direita/esquerda anatômica de direita/esquerda da imagem. Evite medidas absolutas sem fonte; relações como “ao alcance do braço” são válidas.
 
 Por painel, registre estado de entrada → ação → alteração autorizada → estado de saída → elementos que permanecem/proibidos. Sem transição explícita, o painel herda o estado anterior. Mantenha frentes simultâneas em mapas separados e alinhe o tempo. Feche a página com estado final transferível para a próxima.
+
+## Versão 1.2 — Ausência e retorno
+O estado visual e espacial persiste para além da aparição imediatamente anterior. No manifesto externo, marque cada personagem como visível, fora do enquadramento, fora da cena, temporariamente ausente ou retornando. Se ficar ausente por muitas páginas, lotes ou conversas, carregue o último perfil visual válido e aplique somente eventos posteriores confirmados. Ausência não autoriza troca de roupa/penteado, remoção de acessórios, recuperação de ferimento, restauração de roupa danificada ou alteração de forma/arma.
+
+Cada mudança deve identificar evento e fonte, painel/página da transição, estado anterior, mudança autorizada, novo estado e elementos que permanecem. Se não for possível recuperar uma fonte essencial, investigue os registros disponíveis e marque a parte afetada pendente; não use lembrança de conversa como única memória.

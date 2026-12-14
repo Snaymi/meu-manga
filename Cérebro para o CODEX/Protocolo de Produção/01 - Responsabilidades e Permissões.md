@@ -3,8 +3,8 @@ id: protocolo-01-responsabilidades-e-permissoes
 tipo: protocolo-producao
 agente: compartilhado
 status: ATIVO
-versao: 1.1
-revisado_em: 2026-12-08
+versao: 1.2
+revisado_em: 2026-12-11
 tags: [producao-manga, protocolo, protocolo]
 ---
 
@@ -22,3 +22,8 @@ Use apenas arquivos/destinos autorizados para a tarefa. Cérebro, fichas e image
 Um pedido direto do autor para gerar páginas ou um lote constitui AUTORIZADO PARA GERAÇÃO no escopo indicado, mesmo que o storyboard tenha começado como rascunho. O Gerador registra a mensagem/identificador que autoriza o trabalho, confere storyboard e bloqueia apenas partes com contradição essencial irresolúvel. Não solicita confirmação página a página já coberta pela autorização do lote. A autorização de geração não aprova imagens finais.
 
 Organizador e Gerador não escrevem no Cérebro. Manutenção só ocorre em tarefa expressamente autorizada; a distinção é operacional e não pressupõe ACL.
+
+## Versão 1.2 — Manifesto visual e escolha de composição
+Antes de paginar um capítulo, o Organizador prepara no pacote externo um manifesto operacional por personagem e por estado. Inclui elenco do trecho e quem permanece no ambiente mesmo fora do enquadramento, identidade permanente, aparência vigente, figurino/penteado, itens, condições, fontes e validade. O Organizador decide autonomamente entre 1 e 9 painéis por página, depois de interpretar a cena; não escreve o manifesto no Cérebro.
+
+O Gerador consulta o manifesto, as fichas e referências identificadas, reproduz a contagem e o mapa exatos e valida cada personagem visível contra seu perfil ativo. Ambos preservam o estado visual acumulado até mudança narrativa autorizada; ausência não reinicia esse estado.

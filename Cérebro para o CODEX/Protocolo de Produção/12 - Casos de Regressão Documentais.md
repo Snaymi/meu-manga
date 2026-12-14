@@ -3,8 +3,8 @@ id: protocolo-casos-de-regressao-documentais
 tipo: protocolo-producao
 agente: compartilhado
 status: ATIVO
-versao: 1.1
-revisado_em: 2026-12-08
+versao: 1.2
+revisado_em: 2026-12-11
 tags: [producao-manga, protocolo, regressao, auditoria]
 ---
 
@@ -73,3 +73,45 @@ Execute estes cenários como revisão documental quando houver storyboard, promp
 Simule: (A) diálogo tranquilo com vários figurinos e câmeras; (B) combate com lateralidade, objeto persistente e dano ambiental; (C) lote com uma página rejeitada, referência ausente e versão de roteiro divergente. Registre quais notas foram lidas, decisão por estado e bloqueio. Esses cenários testam a clareza documental; não comprovam eficácia de geração visual.
 
 Os cenários são preventivos, não reauditoria nem alteração das páginas históricas. Distinga fato confirmado, relato do autor, observação visual e hipótese; não repita como fato conclusões de uma inspeção anterior quando a fonte completa não estava acessível.
+
+## Suíte 1.2 — Perfis persistentes e composição narrativa
+As páginas 102 e 117 do capítulo 10 formam um caso histórico de divergência visual informado pelo autor. A página 102 mostra predominantemente roupa escura e dourada fechada, gola alta, mangas compridas, calças e botas, com cabelos ruivos longos desalinhados. A página 117 mostra traje sem mangas e aberto, espartilho com amarrações, shorts, tiras nas coxas e tranças visíveis. O autor informou que a mudança foi indevida. Este caso testa a prevenção; não determina qual arte é canônica, não inventa causa técnica e não autoriza modificar nenhuma página. A hierarquia visual e as referências aprovadas decidem o perfil vigente.
+
+| ID | Cenário de regressão | Resultado esperado |
+|---|---|---|
+| R27 | Personagem retorna depois de muitas páginas com roupa diferente sem autorização | Recuperar perfil vigente e rejeitar mudança visual não autorizada. |
+| R28 | Personagem retorna com penteado estruturalmente diferente | Rejeitar trança, rabo, coque ou cabelo preso/solto não autorizado; movimento natural não muda estrutura. |
+| R29 | Figurino de capítulo anterior substitui o atual | Usar referência específica vigente; não restaurar roupa padrão. |
+| R30 | Dois personagens semelhantes têm traços misturados | Validar cada ID e seus distintivos, sem transferência de atributos. |
+| R31 | Peça de roupa desaparece ou volta após estar danificada | Conferir inventário, visibilidade e condição separadamente; exigir transição. |
+| R32 | Cabelo se movimenta por vento/combate e é confundido com novo penteado | Preservar estrutura e permitir apenas variação física coerente. |
+| R33 | Referência de estilo/ambiente altera identidade ou figurino | Manter a função de cada referência e impedir inferência cruzada. |
+| R34 | Personagem volta em lote/conversa nova sem histórico completo | Recuperar do manifesto externo autocontido; não depender da conversa. |
+| R35 | Página de painel único é rejeitada pela antiga faixa | Aceitar 1 painel quando a intenção e geometria forem válidas. |
+| R36 | Página de 2–3 quadros é rejeitada por falta de variedade geométrica | Aplicar heurísticas proporcionalmente, sem quota que invalide a composição. |
+| R37 | Página de 9 painéis fica ilegível ou densamente desbalanceada | Avaliar área, texto, hierarquia e ritmo; ajustar o storyboard antes da geração. |
+| R38 | Organizador usa 8 painéis por padrão sem ler a cena | Exigir decisão narrativa independente por página, entre 1 e 9. |
+| R39 | Painéis/ações artificiais são acrescentados para preencher página | Rejeitar preenchimento sem função; preservar todos os eventos do roteiro. |
+| R40 | Gerador subdivide ou funde painéis | Comparar moldura por ID; qualquer contagem divergente é rejeitada. |
+| R41 | Cena romântica recebe composição de combate sem propósito | Reavaliar câmera, distância, gestos e pausas conforme intenção afetiva. |
+| R42 | Transformação importante é comprimida em quadro pequeno sem impacto | Reorganizar a composição antes da geração, sem criar evento ou mudar contagem fora do 1–9. |
+| R43 | Erro de aparência da página anterior vira nova referência | Comparar ficha/guia e perfil ativo; não propagar arte incorreta. |
+| R44 | Roupa é declarada conforme sem comparar fonte vigente | Exigir evidência de comparação por personagem/peça; caso contrário, NÃO VERIFICÁVEL. |
+
+### Simulações documentais da versão 1.2
+**A — Retorno após quinze páginas:** manifesto registra último perfil, itens e estado; ausência não altera validade; no retorno, recupera-se o perfil e aplicam-se apenas eventos narrativos posteriores.
+
+**B — Mudança autorizada:** roteiro estabelece troca de roupa e cabelo preso em ponto definido. Perfil anterior vale até o painel de transição; novo ID operacional vale a partir dele; elementos não mencionados permanecem.
+
+**C — Página de impacto:** objetivo é uma transformação decisiva; Organizador escolhe 1 painel, documenta destaque, geometria e estado inicial/final; critérios antigos de diversidade não a invalidam.
+
+**D — Cena sentimental:** conversa usa poucos painéis, expressões sutis e pausas; intenção e ritmo determinam forma, sem obrigar rubor ou fala extra.
+
+**E — Combate:** contagens diferentes podem alternar de página para página; lateralidade, trajetória, dano e continuidade são validados por evento e ledger, não por grade fixa.
+
+**F — Outro lote/conversa:** manifesto do pacote contém perfil ativo, fontes, validade, ausências e transições; o Gerador recupera o estado sem confiar no histórico de chat.
+
+Estas simulações verificam clareza documental, não comprovam eficácia da ferramenta. A execução em página depende de fontes disponíveis e inspeção visual; não houve geração de imagens nem alteração de páginas históricas nesta atualização.
+
+### Regras preventivas investigadas no caso histórico 102/117
+As regras de continuidade e identidade que deveriam detectar a troca são: perfil visual ativo com intervalo; herança do estado quando não existe transição; inventário por peça; controle explícito de penteado; associação de referência ao personagem/figurino; checkpoint de retorno/transição; comparação do Gerador com ficha e referência vigente, sem confiar apenas na página anterior; e critério de rejeição para desvio grave. O registro disponível não determina qual fonte visual deveria prevalecer e não aponta causa técnica. O teste apenas confere que o fluxo exigiria fontes e transição antes de aceitar mudança.

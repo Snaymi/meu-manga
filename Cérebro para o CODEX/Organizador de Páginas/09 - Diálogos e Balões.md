@@ -3,8 +3,8 @@ id: protocolo-09-dialogos-e-baloes
 tipo: protocolo-producao
 agente: organizador-de-paginas
 status: ATIVO
-versao: 1.1
-revisado_em: 2026-12-08
+versao: 1.2
+revisado_em: 2026-12-11
 tags: [producao-manga, protocolo, organizador]
 ---
 

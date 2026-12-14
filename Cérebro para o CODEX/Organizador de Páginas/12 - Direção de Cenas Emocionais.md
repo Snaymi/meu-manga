@@ -3,8 +3,8 @@ id: protocolo-12-direcao-de-cenas-emocionais
 tipo: protocolo-producao
 agente: organizador-de-paginas
 status: ATIVO
-versao: 1.1
-revisado_em: 2026-12-08
+versao: 1.2
+revisado_em: 2026-12-11
 tags: [producao-manga, protocolo, organizador]
 ---
 
@@ -14,3 +14,6 @@ Construa emoção por ritmo, distância, silêncio, postura, olhar, mãos e obje
 
 ## Versão 1.1 — Expressividade com evidência
 Preserve enquadramentos íntimos, ritmo, silêncio, expressão e simbolismo quando sustentados pela cena. Não transforme escolha de câmera em revelação de cânone. Registre o estado emocional como indicação artística separada de fatos, falas e conhecimento dos personagens.
+
+## Versão 1.2 — Espaço para emoção
+Escolha livremente 1–9 quadros conforme duração, silêncio, respiração, olhar, gesto e espaço negativo. Uma página de painel único, dois painéis grandes ou uma sequência mais fragmentada pode sustentar emoção conforme a história. Prefira sutileza quando a cena a pede; não force rubor, lágrimas, reconciliação ou resolução sem fonte. A pausa e a expressão são direção visual, não novos fatos ou falas.

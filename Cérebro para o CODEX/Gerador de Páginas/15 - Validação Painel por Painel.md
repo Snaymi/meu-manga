@@ -3,8 +3,8 @@ id: protocolo-15-validacao-painel-por-painel
 tipo: protocolo-producao
 agente: gerador-de-paginas
 status: ATIVO
-versao: 1.1
-revisado_em: 2026-12-08
+versao: 1.2
+revisado_em: 2026-12-11
 tags: [producao-manga, protocolo, gerador]
 ---
 
@@ -20,3 +20,8 @@ OCR/contagem automática é auxílio. Se o texto é ilegível ou recurso não in
 Use estados: CONFORME, NÃO CONFORME, NÃO VERIFICÁVEL, NÃO APLICÁVEL. Para cada item essencial em cada quadro, registre esperado, observado, evidência, gravidade e decisão. Em contagem, enumere molduras observadas e associe uma a uma aos IDs planejados. Em roupa e objetos, identifique peça/proprietário/estado; em ação, membro/lado/contato/resultado.
 
 “Não aplicável” exige justificativa de enquadramento e continuidade. “Não verificável” não é aprovado. Confirme texto, identidade, geometria, escala, posição, estado, perfil gráfico, arquivo e continuidade anterior/seguinte. Se a ferramenta não possibilita inspeção suficiente, reporte limite; não marque passou.
+
+## Versão 1.2 — Comparação com perfil vigente
+Antes de inspeção por painel, confira o ID do perfil ativo e as referências efetivamente consultadas. Para cada personagem visível compare identidade, roupa e penteado com esse perfil, ainda que a última aparição esteja distante. Registre esperado/observado/evidência/estado/severidade. Para o penteado, separe estrutura de movimento natural; para roupa, separe condição, presença e visibilidade. Confirme estado de personagens fora de quadro e valide transições no ponto correto.
+
+A contagem observada deve corresponder, moldura a moldura, à planta exata de 1–9. Não reprove uma página de poucos painéis por falta de diversidade formal. Uma mudança relevante de figurino/penteado sem autorização narrativa que afete a continuidade é grave e impede aprovação técnica; resultado não verificável em item crítico também impede aprovação.

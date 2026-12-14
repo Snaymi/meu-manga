@@ -3,14 +3,14 @@ id: protocolo-exemplos-de-composicao
 tipo: protocolo-producao
 agente: organizador-de-paginas
 status: ATIVO
-versao: 1.1
-revisado_em: 2026-12-08
+versao: 1.2
+revisado_em: 2026-12-11
 tags: [producao-manga, protocolo, organizador, exemplos]
 ---
 
 # Exemplos de Composição
 
-Este catálogo oferece **15 esquemas didáticos**, cada um com 7 painéis exatos. Coordenadas X/Y/W/H usam escala 0–1000 da área útil; origem no alto à esquerda. O exemplo assume margens 40, gutters 12 e leitura manga direita→esquerda, de cima para baixo; P01…P07 já indicam a ordem. Ajuste à proporção física, à cena e à área reservada do projeto. Cada painel define função, enquadramento, área aproximada da página e risco a checar. Esquemas são demonstrações, não storyboards canônicos. Não replique uma composição mecanicamente.
+Este catálogo contém quinze esquemas didáticos de 7 painéis e exemplos estruturais para todas as contagens oficiais de 1 a 9. Coordenadas X/Y/W/H usam escala 0–1000 da área útil; origem no alto à esquerda. O exemplo assume margens 40, gutters 12 e leitura manga direita→esquerda, de cima para baixo; P01…P07 já indicam a ordem. Ajuste à proporção física, à cena e à área reservada do projeto. Cada painel define função, enquadramento, área aproximada da página e risco a checar. Esquemas são demonstrações, não storyboards canônicos. Não replique uma composição mecanicamente.
 
 ## 01. Diálogo calmo
 
@@ -262,3 +262,22 @@ Colunas: X=24, W=470; X=506, W=470. Linhas: Y=24, 265, 506, 747; H=229 em cada l
 Colunas: X=24, W=309; X=345, W=309; X=666, W=310. Linhas: Y=24, H=309; Y=345, H=309; Y=666, H=310. IDs P01–P09 por linha e coluna. Esta grade favorece sequência rápida; não use para esconder revelação ou impacto em quadros sem hierarquia.
 
 Em ambos os grids, conferir matematicamente margens/gutters, área útil, leitura e ausência de sobreposição. Os exemplos de sete quadros continuam disponíveis acima. O conteúdo narrativo decide o layout.
+
+## Versão 1.2 — Exemplos para todas as contagens
+Os esquemas abaixo são alternativas didáticas e não receitas. Área útil de demonstração: X/Y de 24 a 976; margem externa 24; gutter 12; origem no alto à esquerda. A forma real depende da proporção da página. P01, P02 etc. já indicam a ordem de leitura do projeto. Use o mesmo número de painéis para intenções diferentes quando a cena pedir; não associe quantidade e gênero rigidamente.
+
+| Contagem | Exemplo geométrico (X,Y,W,H em 0–1000) | Possíveis intenções e função |
+|---|---|---|
+| 1 | P01: 24,24,952,952 | Impacto, silêncio, cenário monumental, close emocional, revelação ou transformação. |
+| 2 | P01: 24,24,952,470; P02: 24,506,952,470 | Romance/diálogo com pausa; confronto com preparação e consequência; contraste antes/depois. |
+| 3 | P01: 24,24,952,600; P02: 24,636,470,340; P03: 506,636,470,340 | Suspense com revelação no final; comédia preparação/ação/reação; romance olhar/gesto/resposta. |
+| 4 | P01: 24,24,470,470; P02: 506,24,470,470; P03: 24,506,470,470; P04: 506,506,470,470 | Diálogo em alternância; combate em preparação/ação/impacto/consequência; sequência emocional de gestos. |
+| 5 | P01: 24,24,952,370; P02: 24,406,470,273; P03: 506,406,470,273; P04: 24,691,470,285; P05: 506,691,470,285 | Entrada e reações; trilha de suspense; demonstração de poder com consequência. |
+| 6 | Duas colunas X=24/506, W=470; três linhas Y=24/345/666, H=309 (última pode ocupar até 976) | Conversa com várias reações; ação alternada; montagem de viagem; manter leitura e áreas de texto. |
+| 7 | Use os quinze esquemas deste catálogo, já com funções diferentes. | Diálogo, comédia, emoção, revelação, suspense, treino, combate, poder, flashback, silêncio, transição e confronto. |
+| 8 | Duas colunas X=24/506, W=470; quatro linhas Y=24/265/506/747, H=229 | Diálogo rápido ou sequencial; combate de oito batidas; observação detalhada. Pode variar escala sem mudar a contagem. |
+| 9 | Três colunas X=24/345/667, W=309; três linhas Y=24/345/667, H=309 | Montagem, conversa rápida, combate fragmentado ou observação; reservar área suficiente para texto e hierarquia. |
+
+Uma quantidade de três painéis pode, por exemplo, expressar romance, suspense, combate ou comédia. Reutilizar o mesmo arranjo é válido quando a função e a leitura justificarem. Grade regular é apenas um caso possível; páginas assimétricas, diagonais, polígonos, painéis verticais, sobreposições autorizadas, quebras de moldura e espaço negativo continuam disponíveis. Uma página única não precisa de diversidade interna. Não inserir quadros menores para preencher espaço, e não comprimir evento importante para caber em uma grade.
+
+Antes do handoff, validar margens, gutters, coordenadas, polígonos, ordem, área de balões, leitura física e coerência com a função narrativa. O catálogo oferece aprendizado visual, não associação rígida entre formato e cena. A liberdade composicional não autoriza mudança de história, identidade, figurino, penteado ou estado.

@@ -3,8 +3,8 @@ id: protocolo-05-continuidade-e-estados
 tipo: protocolo-producao
 agente: compartilhado
 status: ATIVO
-versao: 1.1
-revisado_em: 2026-12-08
+versao: 1.2
+revisado_em: 2026-12-11
 tags: [producao-manga, protocolo, protocolo]
 ---
 
@@ -18,3 +18,8 @@ A página seguinte herda o estado final, salvo elipse ou mudança de local expl�
 Para cada mudança relevante, registre estado de entrada → acontecimento → alteração autorizada → estado de saída → elementos que permanecem → elementos proibidos. Sem alteração registrada, o estado anterior continua válido. Separe objetos iguais por proprietário e ID: correntes de captura não são as correntes usadas como equipamento por outro personagem.
 
 Aplique a objetos, roupas, ferimentos, poderes, auras, formas, ambiente, posição, expressão e conhecimento. Estado final da página alimenta a seguinte. Para frentes simultâneas, mantenha ledger separado por grupo e marque a simultaneidade; não duplicar um personagem em tempos distintos sem sinal narrativo.
+
+## Versão 1.2 — Estado visual persistente
+A aparência vigente não expira com ausência, mudança de lote ou conversa. Mantenha no manifesto externo o estado de personagens visíveis, fora do enquadramento, fora da cena, temporariamente ausentes da narrativa e em retorno. O Organizador e o Gerador recuperam o último perfil visual válido e aplicam eventos narrativos posteriores que realmente o afetaram. Não restaurar figurino padrão, remover peças ocultas, curar ferimentos ou alterar arma, penteado, forma ou raça por ausência.
+
+O perfil contém dois níveis: **identidade permanente** (traços físicos distintivos e características canônicas) e **aparência vigente** (roupa, penteado, acessórios, arma/equipamento, forma, danos, sujeira, sangue e condições temporárias). Cada campo remete à fonte consultada. Não completar lacunas. Em mudança autorizada, registre estado anterior, evento, ponto/página da transição, novo perfil e elementos inalterados; o novo perfil só vale depois desse ponto. Essas memórias de produção ficam no storyboard/manifesto externo, não no Cérebro.
