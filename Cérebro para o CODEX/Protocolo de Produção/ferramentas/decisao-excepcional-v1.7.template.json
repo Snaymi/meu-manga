@@ -1,0 +1,15 @@
+{
+  "protocol_version": "1.7",
+  "type": "AUTHOR_EXCEPTION",
+  "status": "AUTHOR_APPROVED_WITH_EXCEPTIONS",
+  "scope": "SINGLE_PAGE_CANDIDATE",
+  "page_id": "PREENCHER-ID-DA-PAGINA",
+  "page_number": 0,
+  "candidate_id": "PREENCHER-ID-DA-CANDIDATA",
+  "candidate_sha256": "PREENCHER-SHA256-DA-CANDIDATA",
+  "decision_id": "PREENCHER-ID-DA-DECISAO-AUTORAL",
+  "accepted_finding_ids": [],
+  "regeneration_avoided": false,
+  "authorized_by": "PREENCHER-AUTOR",
+  "evidence": "PREENCHER-REFERÊNCIA-À-DECISÃO-EXPLÍCITA"
+}

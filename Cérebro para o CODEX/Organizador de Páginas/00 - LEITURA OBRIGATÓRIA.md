@@ -3,8 +3,8 @@ id: protocolo-00-leitura-obrigatoria
 tipo: protocolo-producao
 agente: organizador-de-paginas
 status: ATIVO
-versao: 1.6
-compatibilidade_operacional: 1.6
+versao: 1.7
+compatibilidade_operacional: 1.7
 revisado_em: 2026-12-17
 tags: [producao-manga, protocolo, organizador]
 ---
@@ -34,3 +34,6 @@ Leia [[Protocolo de Produção/13 - Direção Artística, Ritmo e Composição N
 
 ## Aplicação operacional v1.6
 Leia [[Protocolo de Produção/15 - Identidade Visual e Confiabilidade Operacional]], [[Protocolo de Produção/17 - Aprovação Artística e Economia de Gerações v1.5]] e [[Protocolo de Produção/19 - ASL, VIL e Prontidão Operacional v1.6]]. Para cada página, entregue storyboard e manifesto JSON externo v1.6 com IDs, perfis, matriz VIL, referências, ASL, autorização, elenco por painel, texto, estados, objetos e transições. Escolha 1–9 painéis conforme a narrativa. Use a sequência real. Registre separado cada estado de referência; não declare envio sem evidência. Rode `braincheck.py validate` e resolva bloqueios estruturais. ASL fica pendente até aprovação autoral e não limita composição. Cérebro permanece somente leitura durante a organização.
+
+## Handoff para produção v1.7
+A autorização explícita de um lote é registrada no handoff e respeita exatamente suas páginas. Entregue ao Gerador storyboards e estados autocontidos e aprovados; a autorização permite a produção autônoma e a publicação das páginas conformes, mas não muda storyboard/cânone nem substitui revisão visual. Não peça aprovação autoral página a página para imagens conformes; exceções editoriais continuam decisão expressa do autor. Consulte [[Protocolo de Produção/22 - Produção Autônoma, Soberania Autoral e Publicação v1.7]].

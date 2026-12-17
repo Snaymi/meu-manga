@@ -3,8 +3,8 @@ id: protocolo-00-leitura-obrigatoria
 tipo: protocolo-producao
 agente: gerador-de-paginas
 status: ATIVO
-versao: 1.6
-compatibilidade_operacional: 1.6
+versao: 1.7
+compatibilidade_operacional: 1.7
 revisado_em: 2026-12-17
 tags: [producao-manga, protocolo, gerador]
 ---
@@ -15,7 +15,7 @@ Em toda tarefa, releia esta entrada e [[Protocolo de Produção/00 - Índice do 
 
 Confirme storyboard/versão/estado aprovado, trecho e página, elenco/IDs, referências e função de cada uma, sequência real, perfil visual e limitações da ferramenta. Trabalhe só em saídas autorizadas fora do Cérebro. Não altere storyboard, elenco, roupa, contagem, ordem, eventos, texto ou estado; adapte composição e geometria quando necessário para leitura/narrativa sem consequência material. Se instrução essencial estiver ausente ou conflitante, reporte e pare só a parte afetada.
 
-Produza candidata, não “página aprovada”: valide painel por painel, preencha manifesto e informe limitações/pendências. Não salve no caminho final antes de passar checklist.
+Produza uma candidata e revise painel por painel. Não chame a geração de aprovação autoral. Após revisão completa, publique automaticamente páginas conformes cobertas pelo lote autorizado; uma candidata materialmente rejeitada só pode ser publicada por decisão excepcional específica do autor segundo v1.7. Preencha manifesto e informe limitações/pendências.
 
 ## Versão 1.1 — Matriz de leitura e autorização
 Núcleo obrigatório por tarefa: permissões (Protocolo/01), hierarquia/fonte (02–03), contrato (04), continuidade (05), numeração (06), perfil gráfico (07), inconsistências (08), contagem (09), manifesto (11), modelo de storyboard (Organizador/17), recebimento (02), critérios de rejeição (16) e fichas visuais/AGENTS locais dos personagens e locais presentes. Validação painel a painel (15) é obrigatória em toda página candidata. Módulos de roupa, anatomia, composição, magia, texto e ambiente são condicionais ao conteúdo; limitações (19) e exemplos são consulta. Registre arquivos realmente lidos e regras aplicadas; localização não equivale a leitura.
@@ -32,3 +32,6 @@ O storyboard pode conter de 1 a 9 painéis. Preserve exatamente a contagem, a or
 
 ## Aplicação operacional v1.6
 Leia [[Protocolo de Produção/15 - Identidade Visual e Confiabilidade Operacional]], [[Protocolo de Produção/17 - Aprovação Artística e Economia de Gerações v1.5]] e [[Protocolo de Produção/19 - ASL, VIL e Prontidão Operacional v1.6]]. Carregue manifesto JSON v1.6 por página e só inicie chamada com `PAGE_READY=true` e fingerprint atual. Inspecione a candidata, registre VIL por requisito/personagem/painel e `page_review`, rode `braincheck.py review` e mantenha revisão técnica, artística e aprovação autoral separadas. ASL precisa de aprovação autoral; não restringe geometria ou composição. Registre por referência preparada/anexada/transmitida/aceita somente o estado com evidência. O validador lê registros; não inspeciona pixels nem impõe bloqueio técnico à ferramenta.
+
+## Lote, correção e salvamento v1.7
+Leia também [[Protocolo de Produção/22 - Produção Autônoma, Soberania Autoral e Publicação v1.7]]. Um pedido explícito de lote autoriza o Gerador a concluir sequencialmente as páginas enumeradas, revisar e corrigir dentro do limite vigente e publicar automaticamente as conformes. A aprovação autoral individual não é exigida para uma página conforme e jamais deve ser simulada. Verifique hash, PNG integral, continuidade, sequência e inexistência de destino antes da publicação. A decisão excepcional do autor é específica à candidata e preserva qualquer reprovação técnica/artística. Registre métricas em trilha v1.7 separada da história.

@@ -3,15 +3,15 @@ id: protocolo-00-indice-do-protocolo
 tipo: protocolo-producao
 agente: compartilhado
 status: ATIVO
-versao: 1.6
-compatibilidade_operacional: 1.6
+versao: 1.7
+compatibilidade_operacional: 1.7
 revisado_em: 2026-12-17
 tags: [producao-manga, protocolo, protocolo]
 ---
 
 # Índice do Protocolo de Produção
 
-Versão vigente **1.6**, 2026-12-17. **OBRIGATÓRIA** indica critério de execução; **RECOMENDADA** admite justificativa narrativa.
+Versão vigente **1.7**, 2026-12-17. **OBRIGATÓRIA** indica critério de execução; **RECOMENDADA** admite justificativa narrativa.
 
 ## Portas de entrada
 - [[Organizador de Páginas/00 - LEITURA OBRIGATÓRIA]]: roteiro → storyboard.
@@ -19,7 +19,7 @@ Versão vigente **1.6**, 2026-12-17. **OBRIGATÓRIA** indica critério de execu�
 - [[Protocolo de Produção/11 - Modelo de Manifesto de Referências, Estados e Validação]]: rastreio comum.
 
 ## Módulos
-[[Protocolo de Produção/01 - Responsabilidades e Permissões]] · [[Protocolo de Produção/02 - Hierarquia Canônica]] · [[Protocolo de Produção/03 - Consulta e Referências]] · [[Protocolo de Produção/04 - Contrato de Comunicação]] · [[Protocolo de Produção/05 - Continuidade e Estados]] · [[Protocolo de Produção/06 - Padrão de Numeração]] · [[Protocolo de Produção/07 - Identidade Gráfica]] · [[Protocolo de Produção/08 - Tratamento de Inconsistências]] · [[Protocolo de Produção/09 - Glossário e Critérios de Contagem]] · [[Protocolo de Produção/10 - Controle de Versões]] · [[Protocolo de Produção/13 - Direção Artística, Ritmo e Composição Narrativa]] · [[Protocolo de Produção/14 - Auditoria Visual do Capítulo 11]] · [[Protocolo de Produção/15 - Identidade Visual e Confiabilidade Operacional]] · [[Protocolo de Produção/17 - Aprovação Artística e Economia de Gerações v1.5]] · [[Protocolo de Produção/19 - ASL, VIL e Prontidão Operacional v1.6]] · [[Protocolo de Produção/21 - Métricas de Produção v1.6]].
+[[Protocolo de Produção/01 - Responsabilidades e Permissões]] · [[Protocolo de Produção/02 - Hierarquia Canônica]] · [[Protocolo de Produção/03 - Consulta e Referências]] · [[Protocolo de Produção/04 - Contrato de Comunicação]] · [[Protocolo de Produção/05 - Continuidade e Estados]] · [[Protocolo de Produção/06 - Padrão de Numeração]] · [[Protocolo de Produção/07 - Identidade Gráfica]] · [[Protocolo de Produção/08 - Tratamento de Inconsistências]] · [[Protocolo de Produção/09 - Glossário e Critérios de Contagem]] · [[Protocolo de Produção/10 - Controle de Versões]] · [[Protocolo de Produção/13 - Direção Artística, Ritmo e Composição Narrativa]] · [[Protocolo de Produção/14 - Auditoria Visual do Capítulo 11]] · [[Protocolo de Produção/15 - Identidade Visual e Confiabilidade Operacional]] · [[Protocolo de Produção/17 - Aprovação Artística e Economia de Gerações v1.5]] · [[Protocolo de Produção/19 - ASL, VIL e Prontidão Operacional v1.6]] · [[Protocolo de Produção/21 - Métricas de Produção v1.6]] · [[Protocolo de Produção/22 - Produção Autônoma, Soberania Autoral e Publicação v1.7]] · [[Protocolo de Produção/24 - Métricas de Produção v1.7]].
 
 A cada tarefa, identifique o papel, confirme a fonte e o escopo autorizados e releia a porta de entrada. Para toda produção, a leitura obrigatória inclui as notas 01–09, 11, 13 e 15, as fichas visuais e as instruções locais de personagens/locais presentes. A nota 10 rege alterações de versão; a nota 12 aplica-se em revisões/regressões; a nota 14 registra a auditoria do Capítulo 11. Módulos especializados são condicionais ao conteúdo da cena; exemplos são consulta, não moldes. Em cada página reavalie as regras pertinentes. O protocolo não é fonte de cânone: autor e fontes narrativas autorizadas prevalecem. Consulte a matriz de leitura na entrada da função. Cada regra compartilhada tem fonte oficial no Protocolo de Produção; notas de Organizador/Gerador apontam sua aplicação operacional e só acrescentam procedimentos próprios. Se houver repetição divergente, reporte e aplique a regra compartilhada enquanto a divergência é resolvida.
 
@@ -52,3 +52,6 @@ Identidade/cânone e contagem permanecem rígidos; geometria e composição pode
 O módulo [[Protocolo de Produção/19 - ASL, VIL e Prontidão Operacional v1.6]] separa acabamento artístico de identidade de personagem, preserva toda liberdade compositiva do Organizador e define `STRUCTURAL_READY`, `OPERATIONAL_READY` e `PAGE_READY`. O validador v1.6 usa o manifesto, checkpoint e revisão em `ferramentas`; métricas cruzam páginas e separam revisão técnica, artística e aprovação autoral. Os perfis de ASL permanecem pendentes até decisão expressa do autor. Relatório: [[Protocolo de Produção/20 - Relatório de Implementação v1.6]].
 
 Para interpretações e fórmulas de recorrência, consulte [[Protocolo de Produção/21 - Métricas de Produção v1.6]].
+
+## Versão 1.7 — Produção autônoma e soberania autoral
+O módulo [[Protocolo de Produção/22 - Produção Autônoma, Soberania Autoral e Publicação v1.7]] autoriza a publicação padrão das páginas conformes cobertas por um lote explícito e prevê exceção autoral para uma candidata/revisão reprovada, sem mudar seus resultados. O coordenador `ferramentas/batch.py` executa o fluxo sequencial por adaptador; `ferramentas/publication.py` valida evidências, hashes, PNG integral, sequência, retomada e publicação sem overwrite. Os schemas ficam nos templates v1.7. Métricas v1.7 estão em [[Protocolo de Produção/24 - Métricas de Produção v1.7]] e não alteram números históricos. Evidências e resultados: [[Protocolo de Produção/23 - Relatório de Implementação v1.7]].

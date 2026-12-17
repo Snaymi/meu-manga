@@ -1,0 +1,13 @@
+{
+  "protocol_version": "1.7",
+  "page_id": "PREENCHER-ID-DA-PAGINA",
+  "page_number": 0,
+  "candidate_id": "PREENCHER-ID-DA-CANDIDATA",
+  "candidate_path": "candidatas/ARQUIVO.png",
+  "candidate_sha256": "PREENCHER-SHA256-DA-CANDIDATA",
+  "manifest_sha256": "PREENCHER-SHA256-DO-MANIFESTO",
+  "review_complete": false,
+  "technical_review": "PENDING",
+  "artistic_review": "PENDING",
+  "findings": []
+}

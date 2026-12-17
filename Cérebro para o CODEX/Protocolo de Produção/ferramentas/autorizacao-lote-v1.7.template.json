@@ -1,0 +1,9 @@
+{
+  "protocol_version": "1.7",
+  "type": "BATCH_PRODUCTION",
+  "status": "AUTHORIZED",
+  "batch_id": "PREENCHER-ID-UNICO-DO-LOTE",
+  "scope_pages": [],
+  "authorized_by": "PREENCHER-AUTOR",
+  "evidence": "PREENCHER-REFERÊNCIA-À-INSTRUÇÃO-EXPLÍCITA"
+}

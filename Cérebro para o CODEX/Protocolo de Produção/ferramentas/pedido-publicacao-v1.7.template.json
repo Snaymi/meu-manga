@@ -1,0 +1,15 @@
+{
+  "protocol_version": "1.7",
+  "page_id": "PREENCHER-ID-DA-PAGINA",
+  "page_number": 0,
+  "candidate_id": "PREENCHER-ID-DA-CANDIDATA",
+  "manifest_path": "manifesto-v1.7.json",
+  "manifest_sha256": "PREENCHER-SHA256-DO-MANIFESTO",
+  "review_path": "revisao-v1.7.json",
+  "review_sha256": "PREENCHER-SHA256-DA-REVISAO",
+  "authorization_path": "autorizacao-v1.7.json",
+  "authorization_sha256": "PREENCHER-SHA256-DA-AUTORIZACAO",
+  "sequence_route": "CAMINHO-ABSOLUTO-DA-SEQUENCIA-OFICIAL",
+  "destination_path": "CAMINHO-ABSOLUTO/000.png",
+  "event_dir": "CAMINHO-EXTERNO/eventos-publicacao"
+}

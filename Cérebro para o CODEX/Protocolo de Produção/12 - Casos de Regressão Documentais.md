@@ -3,8 +3,8 @@ id: protocolo-casos-de-regressao-documentais
 tipo: protocolo-producao
 agente: compartilhado
 status: ATIVO
-versao: 1.6
-compatibilidade_operacional: 1.6
+versao: 1.7
+compatibilidade_operacional: 1.7
 revisado_em: 2026-12-17
 tags: [producao-manga, protocolo, regressao, auditoria]
 ---
@@ -185,3 +185,20 @@ Os testes T52–T69 em `ferramentas/test_braincheck_v16.py` usam fixtures tempor
 | T67 | Revisão v1.6 exige categorias de contagem, texto, elenco e renderização ASL. |
 | T68 | Falha em fidelidade textual bloqueia mesmo classificada como severidade menor e impacto não material. |
 | T69 | Rota de referência precisa corresponder ao modo efetivo da ferramenta. |
+
+## v1.7 — Lote, soberania autoral e salvamento
+
+Os testes T70–T79 em `ferramentas/test_publication_v17.py` usam diretórios temporários e PNGs sintéticos. O caso P048 copia a candidata real para o temporário, sem escrita na sequência oficial ou mutação dos registros-fonte.
+
+| Caso | Verificação |
+|---|---|
+| T70 | Candidata conforme autorizada em lote é publicada sem aprovação individual autoral fictícia. |
+| T71 | Exceção autoral válida está vinculada à página/candidata/hash e preserva as reprovações e o cânone. |
+| T72 | Falta de decisão autoral excepcional ou hash divergente bloqueia publicação excepcional. |
+| T73 | Candidata ausente/corrompida, hash divergente, falha material normal e destino existente não são promovidos nem sobrescritos. |
+| T74 | Correção requer falha material e estratégia direcionada; orçamento acima de três candidatas ou orçamento esgotado bloqueia. |
+| T75 | Lote simulado de dez páginas publica sequencialmente e propaga apenas continuidade previamente salva/verificada. |
+| T76 | Página fora do escopo, lacuna, número de arquivo não canônico/duplicado ou página oficial corrompida bloqueia antes da chamada. |
+| T77 | Interrupção entre cópia e evento final permite retomar idempotentemente com os mesmos hashes. |
+| T78 | Manifesto operacional v1.6 funciona sob autorização/revisão v1.7; o caso P048 usa evidência histórica sem alterar os arquivos fonte. |
+| T79 | Métricas separam conformidade, aprovação autoral, exceção, rejeição sem promoção e salvamento oficial. |
