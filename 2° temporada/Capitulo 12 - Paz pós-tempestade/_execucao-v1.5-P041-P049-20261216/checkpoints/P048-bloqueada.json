@@ -1,0 +1,74 @@
+{
+  "protocol_version": "1.5",
+  "chapter_id": "T2-C12",
+  "page_id": "T2-C12-P048",
+  "page_number": 48,
+  "status": "BLOCKED_BEFORE_GENERATION",
+  "planned_panels": 7,
+  "observed_panels": 0,
+  "braincheck_validate": {
+    "status": "PRONTO",
+    "fingerprint": "D46E40E829393017D7BE83813F7681C8223C20212298C2C9A011570775112BF1",
+    "not_verifiable": [
+      "bloqueio técnico da chamada de imagem não comprovado; usar gate operacional",
+      "limite técnico de referências simultâneas não confirmado"
+    ]
+  },
+  "prompt_prepared_sha256": "092FF7EDFB47D727B57DE9C66E51D18935F7B8FBCAE35ED8AB460647645A83FE",
+  "essential_references_inspected": [
+    {
+      "id": "R-SNAYMI",
+      "character_id": "SNAYMI",
+      "essential": true,
+      "path": "referencias/R-SNAYMI.png",
+      "sha256": "2D1A3BEDFDE5E8544B9CE854A1A29D72B616DF8FAF96AD7C8B9E30735D36A4D0",
+      "inspection_status": "PASS"
+    },
+    {
+      "id": "R-FERNANDA",
+      "character_id": "FERNANDA",
+      "essential": true,
+      "path": "referencias/R-FERNANDA.png",
+      "sha256": "9485C44C10D361724847EBB897CABDE6ED6FCC26DE0FA0BA11D5B38E07EE27B9",
+      "inspection_status": "PASS"
+    },
+    {
+      "id": "R-RILEY",
+      "character_id": "RILEY",
+      "essential": true,
+      "path": "referencias/R-RILEY.png",
+      "sha256": "3B44C582722A831244C46641D25FAFA4D46D252C8757F4046D4889F0F84784F9",
+      "inspection_status": "PASS"
+    },
+    {
+      "id": "R-MIKU",
+      "character_id": "MIKU",
+      "essential": true,
+      "path": "referencias/R-MIKU.png",
+      "sha256": "7CAA400BC62985D1EE5F56EE6DA5083D4B467F9A4352D59B8C51BF3C9227F63C",
+      "inspection_status": "PASS"
+    },
+    {
+      "id": "R-ZACK",
+      "character_id": "ZACK",
+      "essential": true,
+      "path": "referencias/R-ZACK.png",
+      "sha256": "C8706DF32CFE465CDD1FCCA77C1368BFF0E3B94AE5C0F577FF0C9F899D0D52F1",
+      "inspection_status": "PASS"
+    },
+    {
+      "id": "R-LUFA",
+      "character_id": "LUFA",
+      "essential": true,
+      "path": "referencias/R-LUFA.png",
+      "sha256": "F9448878DB39F6EDD53FC9CEC70AC28B01015DC7BDE2192A2060631E39D77DF6",
+      "inspection_status": "PASS"
+    }
+  ],
+  "blocker": "A candidata nova depende das seis referências canônicas essenciais listadas no manifesto. A ferramenta image_gen disponível instrui omitir referenced_image_paths e num_last_images_to_include em geração de imagem nova; não há outra ferramenta de geração de imagens disponível nesta sessão. As imagens de referência foram inspecionadas e suas descrições estão no prompt, mas os pixels não podem ser fornecidos ao pedido de geração novo. O Protocolo 1.5, nota 15, determina bloquear a página quando uma referência essencial não puder ser fornecida. Nenhuma chamada de geração foi feita e nenhuma imagem foi gerada.",
+  "tool_invocations": 0,
+  "images_generated": 0,
+  "candidate_path": null,
+  "sequence_status": "P047 aprovada e salva; próxima página 048. P049 não iniciada porque a página 048 permaneceu bloqueada na execução sequencial.",
+  "blocked_at": "2026-12-17T01:13:28.256-03:00"
+}

@@ -1,0 +1,308 @@
+{
+  "protocol_version": "1.5",
+  "batch_id": "T2-C12-P041-P049-v1.5",
+  "chapter_id": "T2-C12",
+  "source": {
+    "path": "fonte/Texto colado.txt",
+    "sha256": "0D164324B7F3B7EB9E588ECF4B3F076A742E30C6EF8A84793369D5C269250F30",
+    "byte_identical_to_attachment": true
+  },
+  "reserved_range": {
+    "start": 41,
+    "end": 49,
+    "page_counts": [
+      7,
+      6,
+      7,
+      7,
+      8,
+      6,
+      9,
+      7,
+      5
+    ],
+    "total_pages": 9,
+    "total_panels": 62
+  },
+  "source_event_ids": [
+    "E36",
+    "E37",
+    "E38",
+    "E39",
+    "E40",
+    "E41",
+    "E42",
+    "E43",
+    "E44",
+    "E45",
+    "E46",
+    "E47",
+    "E48",
+    "E49",
+    "E50",
+    "E51",
+    "E52",
+    "E53",
+    "E54",
+    "E55",
+    "E56",
+    "E57",
+    "E58",
+    "E59",
+    "E60",
+    "E61",
+    "E62",
+    "E63",
+    "E64",
+    "E65",
+    "E66",
+    "E67",
+    "E68"
+  ],
+  "dialogue_ids": [
+    "M01",
+    "D44",
+    "D45",
+    "D46",
+    "D47",
+    "D48",
+    "D49",
+    "D50",
+    "D51",
+    "D52",
+    "D53",
+    "D54",
+    "D55",
+    "D56",
+    "D57",
+    "D58",
+    "D59",
+    "M02",
+    "T01",
+    "D60",
+    "D61",
+    "D62",
+    "D63",
+    "D64",
+    "D65",
+    "D66",
+    "D67",
+    "D68",
+    "D69",
+    "D70",
+    "D71",
+    "D72",
+    "D73",
+    "D74"
+  ],
+  "narration_ids": [
+    "N05"
+  ],
+  "sfx_ids": [
+    "SFX02",
+    "SFX03",
+    "SFX04",
+    "SFX05",
+    "SFX06",
+    "SFX07",
+    "SFX08"
+  ],
+  "reference_bindings": {
+    "R-BRICK": {
+      "character_id": "BRICK",
+      "profile_id": "BRICK-12-BASE",
+      "origin": "K:\\meu-manga\\Cérebro para o CODEX\\Brick\\06 - Referências Visuais\\Imagens\\BRICK.png",
+      "sha256": "83BCFA585A7DD236B784294AD3501B49C8CF8A1826F01C943D882CFBDB826740",
+      "copy": "referencias/R-BRICK.png"
+    },
+    "R-SNAYMI": {
+      "character_id": "SNAYMI",
+      "profile_id": "SNAYMI-12-BASE",
+      "origin": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Referências Visuais\\Capítulo 11\\Snaymi - figurino de aventura.png",
+      "sha256": "2D1A3BEDFDE5E8544B9CE854A1A29D72B616DF8FAF96AD7C8B9E30735D36A4D0",
+      "copy": "referencias/R-SNAYMI.png"
+    },
+    "R-LUFA": {
+      "character_id": "LUFA",
+      "profile_id": "LUFA-12-ARQUEIRA",
+      "origin": "K:\\meu-manga\\Cérebro para o CODEX\\Lufa\\06 - Referências Visuais\\Imagens\\LUFA.png",
+      "sha256": "F9448878DB39F6EDD53FC9CEC70AC28B01015DC7BDE2192A2060631E39D77DF6",
+      "copy": "referencias/R-LUFA.png"
+    },
+    "R-RILEY": {
+      "character_id": "RILEY",
+      "profile_id": "RILEY-12-VIAJANTE",
+      "origin": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Referências Visuais\\Capítulo 9\\Riley com capuz.png",
+      "sha256": "3B44C582722A831244C46641D25FAFA4D46D252C8757F4046D4889F0F84784F9",
+      "copy": "referencias/R-RILEY.png"
+    },
+    "R-FERNANDA": {
+      "character_id": "FERNANDA",
+      "profile_id": "FERNANDA-12-COMBATE",
+      "origin": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Referências Visuais\\Capítulo 11\\Fernanda - uniforme imperial de combate.png",
+      "sha256": "9485C44C10D361724847EBB897CABDE6ED6FCC26DE0FA0BA11D5B38E07EE27B9",
+      "copy": "referencias/R-FERNANDA.png"
+    },
+    "R-MIKU": {
+      "character_id": "MIKU",
+      "profile_id": "MIKU-12-HUMANOIDE",
+      "origin": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Referências Visuais\\Capítulo 11\\Miku - traje de combate felina.png",
+      "sha256": "7CAA400BC62985D1EE5F56EE6DA5083D4B467F9A4352D59B8C51BF3C9227F63C",
+      "copy": "referencias/R-MIKU.png"
+    },
+    "R-ZACK": {
+      "character_id": "ZACK",
+      "profile_id": "ZACK-12-ARMADURA",
+      "origin": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Referências Visuais\\Capítulo 9\\Zack set completo.png",
+      "sha256": "C8706DF32CFE465CDD1FCCA77C1368BFF0E3B94AE5C0F577FF0C9F899D0D52F1",
+      "copy": "referencias/R-ZACK.png"
+    },
+    "R-SYRAX": {
+      "character_id": "SYRAX",
+      "profile_id": "SYRAX-12-HUMANOIDE",
+      "origin": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Referências Visuais\\Capítulo 11\\Syrax - forma humanoide.png",
+      "sha256": "13617838CFE0DF2047450952FADDFC1666A562C846BB6B23D12D3E5C9A50878E",
+      "copy": "referencias/R-SYRAX.png"
+    }
+  },
+  "editorial_material_excluded": [
+    "títulos de seção do autor",
+    "observações de continuidade fora da cena",
+    "nota e link de pesquisa meteorológica",
+    "comentário pessoal final do autor"
+  ],
+  "unresolved_story_facts": [
+    "item que Snaymi buscará antes de Vaizel",
+    "paradeiro de Syrax",
+    "motivo de procurar Syrax",
+    "resultado final da chuva"
+  ],
+  "generation_performed": false,
+  "image_credits_consumed": false,
+  "source_literal_check": {
+    "result": "PASS",
+    "dialogue_ids_unique": 31,
+    "remembered_line_ids": [
+      "M01",
+      "M02"
+    ],
+    "thought_ids": [
+      "T01"
+    ],
+    "narration_ids": [
+      "N05"
+    ],
+    "sound_effect_count": 7,
+    "all_literals_match_source_and_storyboard": true,
+    "manifest_storyboard_panel_ids_match": true,
+    "geometry_bounds": "PASS"
+  },
+  "validation": {
+    "protocol_version": "1.5",
+    "sequence": {
+      "status": "PRONTO",
+      "last_contiguous_page": 32,
+      "gaps": [],
+      "issues": [],
+      "next_image_number": 33,
+      "planning_reservations": {
+        "P033-P040": "existing storyboard/execution reservation",
+        "P041-P049": "this package"
+      },
+      "next_unreserved_page": 50
+    },
+    "manifest_results": [
+      {
+        "page": 41,
+        "status": "PRONTO",
+        "fingerprint": "AE918739AEE09E2925204AF40055272501D8A5706E91AA7EBB55A03984D2D307",
+        "blockers": 0,
+        "not_verifiable": [
+          "bloqueio técnico da chamada de imagem não comprovado; usar gate operacional",
+          "limite técnico de referências simultâneas não confirmado"
+        ]
+      },
+      {
+        "page": 42,
+        "status": "PRONTO",
+        "fingerprint": "8DE479D56F43F48CBF2152DEB64D67FD5F5E997632AEE3101B485F4E27F26B6A",
+        "blockers": 0,
+        "not_verifiable": [
+          "bloqueio técnico da chamada de imagem não comprovado; usar gate operacional",
+          "limite técnico de referências simultâneas não confirmado"
+        ]
+      },
+      {
+        "page": 43,
+        "status": "PRONTO",
+        "fingerprint": "78721841D354FF2D5E21FAA6A29C7B5E3C2683231273259304E25411F1AA99B0",
+        "blockers": 0,
+        "not_verifiable": [
+          "bloqueio técnico da chamada de imagem não comprovado; usar gate operacional",
+          "limite técnico de referências simultâneas não confirmado"
+        ]
+      },
+      {
+        "page": 44,
+        "status": "PRONTO",
+        "fingerprint": "6951A1D8B65B6099FB8EB7277519527632F4C11F87EB080D496D898A9E6B21F3",
+        "blockers": 0,
+        "not_verifiable": [
+          "bloqueio técnico da chamada de imagem não comprovado; usar gate operacional",
+          "limite técnico de referências simultâneas não confirmado"
+        ]
+      },
+      {
+        "page": 45,
+        "status": "PRONTO",
+        "fingerprint": "78FCE7BDEDBFA65433EC201A0C7EDAA89462EAD8CD2A26533D53EBD19FD70797",
+        "blockers": 0,
+        "not_verifiable": [
+          "bloqueio técnico da chamada de imagem não comprovado; usar gate operacional",
+          "limite técnico de referências simultâneas não confirmado"
+        ]
+      },
+      {
+        "page": 46,
+        "status": "PRONTO",
+        "fingerprint": "C02A9A8FAD07AE220804CD48DDDE385EDBCFB5B262AF59002AA20D5F233CEE1E",
+        "blockers": 0,
+        "not_verifiable": [
+          "bloqueio técnico da chamada de imagem não comprovado; usar gate operacional",
+          "limite técnico de referências simultâneas não confirmado"
+        ]
+      },
+      {
+        "page": 47,
+        "status": "PRONTO",
+        "fingerprint": "7FD54C6E20B63C3FFC2D3850E22941F8119DD72D94B4EEA9289FE33119D84BAF",
+        "blockers": 0,
+        "not_verifiable": [
+          "bloqueio técnico da chamada de imagem não comprovado; usar gate operacional",
+          "limite técnico de referências simultâneas não confirmado"
+        ]
+      },
+      {
+        "page": 48,
+        "status": "PRONTO",
+        "fingerprint": "42205DBA97AAC41CBFC3EA17E15CB067C0662296324DAB6AFA5C658BCBFD7A97",
+        "blockers": 0,
+        "not_verifiable": [
+          "bloqueio técnico da chamada de imagem não comprovado; usar gate operacional",
+          "limite técnico de referências simultâneas não confirmado"
+        ]
+      },
+      {
+        "page": 49,
+        "status": "PRONTO",
+        "fingerprint": "D4672F61D146335F3BD772C168E4D8EFDDE58A5584591A0328C6AD6FCB4C0062",
+        "blockers": 0,
+        "not_verifiable": [
+          "bloqueio técnico da chamada de imagem não comprovado; usar gate operacional",
+          "limite técnico de referências simultâneas não confirmado"
+        ]
+      }
+    ],
+    "all_preflight_fingerprints_rechecked": true
+  }
+}

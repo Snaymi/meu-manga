@@ -2,12 +2,12 @@
 id: lufa-estado-atual
 personagem: Lufa
 tipo: estado-atual
-status_canon: "CANÔNICO; ESTADO ATUALIZADO NO CAPÍTULO 10"
+status_canon: "CANÔNICO; ESTADO ATUALIZADO NO CAPÍTULO 11"
 fontes:
   - "E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt"
   - "[[Lufa/99 - Fontes Originais/Ficha Canônica Consolidada - Lufa.txt]]"
 tags: [lufa, continuidade]
-revisado_em: 2026-12-11
+revisado_em: 2026-12-15
 ---
 
 # Estado atual — Lufa
@@ -86,3 +86,8 @@ Fonte: [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]. Para proteger Rile
 ## 2ª temporada, capítulo 10 — resgate e reconhecimento
 
 Fonte: [[Temporada 2/Capítulo 10 - Quem é você]]. Snaymi e Fernanda chegam à fortaleza para resgatar Lufa. Ela está sob controle mágico, fisicamente solta e sem reconhecê-los durante o confronto. Snaymi impede que o choque da interrupção a atinja; Lufa fica inconsciente e depois desperta com dor de cabeça. Reconhece Fernanda, não reconhece Snaymi e pergunta “Quem... é... você?”. Não conhece ainda, na narrativa, a causa nem o alcance da lacuna de memória. A confirmação reservada do autor está em [[Lufa/05 - Continuidade e Segredos/Lufa - Segredos e Conhecimento]].
+
+<!-- t2-cap11-lufa-state -->
+## 2ª temporada, capítulo 11 — resgatada; amnésia seletiva permanece
+
+Lufa ajudou Fernanda e Miku a se protegerem no refúgio enquanto o Mundo Invertido colapsava, depois fugiu com elas pelo portal de Sparrow. Reconhece as demais companheiras e mantém personalidade, reflexos e capacidades, mas ainda não reconhece Snaymi nem recuperou lembranças relacionadas a Érebo. Sua dor de cabeça continua sem estado final definido. Termina viva e consciente no túnel de Sparrow, ainda sem reencontrar Brick, Riley e Zack. O arco, que caiu durante os acontecimentos do capítulo 10, não é mostrado recuperado; sua localização atual permanece desconhecida. A causa geral é atribuída aos Seguidores por informação autoral; método, extensão e reversibilidade continuam em aberto. [[Temporada 2/Capítulo 11 - Uma Vingança Fraternal]] · [[Lufa/05 - Continuidade e Segredos/Lufa - Segredos e Conhecimento]]

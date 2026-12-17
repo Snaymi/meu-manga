@@ -1,0 +1,706 @@
+{
+  "protocol_version": "1.5",
+  "chapter": {
+    "id": "T2-C12",
+    "season": 2,
+    "number": 12,
+    "title": "Paz Pós-Tempestade"
+  },
+  "page_number": 38,
+  "storyboard": {
+    "id": "T2-C12-P033-P040-v1.5",
+    "path": "storyboard-P033-P040-v1.5.md",
+    "status": "APPROVED"
+  },
+  "panel_count": 5,
+  "roster": [
+    "FERNANDA",
+    "RILEY"
+  ],
+  "characters": [
+    {
+      "id": "FERNANDA",
+      "name": "Fernanda",
+      "aliases": []
+    },
+    {
+      "id": "RILEY",
+      "name": "Riley",
+      "aliases": []
+    }
+  ],
+  "profiles": [
+    {
+      "id": "FERNANDA-12-COMBATE",
+      "character_id": "FERNANDA",
+      "status": "ACTIVE",
+      "valid_from_page": 1,
+      "valid_to_page": null,
+      "form": "humana",
+      "outfit_id": "FERNANDA-12-COMBATE",
+      "hairstyle_id": "FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS",
+      "temporary_state": {
+        "scars": "presente: marcas permanentes discretas, sem brilho nem fogo; uma pequena marca antiga próxima ao local da lágrima pode aparecer conforme descrição literal"
+      },
+      "sources": [
+        {
+          "id": "S1",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Fernanda\\01 - Identidade\\Fernanda - Ficha Mestre.md",
+          "kind": "CANONICAL",
+          "field": "identidade, anatomia e cabelo",
+          "sha256": "D80DA16A45FA2BAC8E4C60064FA09B73A61F70DB1DF99F3871DDBF86048F24ED"
+        },
+        {
+          "id": "S2",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Fernanda\\06 - Referências Visuais\\Fernanda - Guia Visual.md",
+          "kind": "CANONICAL",
+          "field": "aparência e figurino",
+          "sha256": "47A17A3720BA2033BC74DAB0F5E4B4189F5E18D701F59437F46479EAC269FDA8"
+        },
+        {
+          "id": "S3",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Fernanda\\05 - Continuidade e Segredos\\Fernanda - Estado Atual.md",
+          "kind": "CANONICAL",
+          "field": "estado atual",
+          "sha256": "C3E8B7BCA812D9BD7AAEA9AE84B4DDD951E1B248E5F8AA7C849A0E147E8D00E4"
+        },
+        {
+          "id": "S4",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Fernanda\\03 - Poderes e Combate\\Fernanda - Cicatrizes e Chamas Azuis.md",
+          "kind": "CANONICAL",
+          "field": "cicatrizes e estados de luminosidade",
+          "sha256": "11D621B5BE31F672E190F82F5D7176F0A51C1E12077719373790C23983DE37C3"
+        },
+        {
+          "id": "S5",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Capítulo 11 - Uma Vingança Fraternal.md",
+          "kind": "CANONICAL",
+          "field": "continuidade de roupa e efeitos no Capítulo 11",
+          "sha256": "2700E1B9A18BC98B753654A7F78C6188E9B2E3B47D24ADEC0AB98724D5FD6648"
+        },
+        {
+          "id": "S6",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Capítulo 12 - Preparação.md",
+          "kind": "CANONICAL",
+          "field": "perfil visual ativo do Capítulo 12",
+          "sha256": "BF3E3B0CC841DBB681863D8376B472282380C68B71C31110B5FF51E61BE53850"
+        }
+      ],
+      "anchors": [
+        {
+          "id": "FERNANDA-A1",
+          "text": "cabelos ruivos longos em rabo de cavalo alto com tranças laterais, olhos âmbar",
+          "source_id": "S2"
+        },
+        {
+          "id": "FERNANDA-A2",
+          "text": "uniforme imperial de combate escuro com detalhes dourados, luvas, proteções e botas altas",
+          "source_id": "S6"
+        },
+        {
+          "id": "FERNANDA-A3",
+          "text": "cicatrizes de queimadura permanentes, sem feridas abertas; discretas em repouso e luminosas somente no estado de memória indicado",
+          "source_id": "S4"
+        }
+      ]
+    },
+    {
+      "id": "RILEY-12-VIAJANTE",
+      "character_id": "RILEY",
+      "status": "ACTIVE",
+      "valid_from_page": 1,
+      "valid_to_page": null,
+      "form": "elfa",
+      "outfit_id": "RILEY-12-VIAJANTE",
+      "hairstyle_id": "RILEY-CABELO-VERDE",
+      "temporary_state": {
+        "identity_cover": "capuz verde cobrindo as orelhas élficas; cajado não confirmado; mãos livres até o gesto posterior"
+      },
+      "sources": [
+        {
+          "id": "S1",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Riley\\01 - Identidade\\Riley - Ficha Mestre.md",
+          "kind": "CANONICAL",
+          "field": "identidade, raça e anatomia",
+          "sha256": "3D0016D34293B04F8DFB0632D172AD1B2CA427C0D4744CC9AA842B2DB3597FF8"
+        },
+        {
+          "id": "S2",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Riley\\06 - Referências Visuais\\Riley - Guia Visual.md",
+          "kind": "CANONICAL",
+          "field": "cabelo, capuz e figurino",
+          "sha256": "6BF3F39DE7F541336FC80A9E7DAE9FB55EEB734DB48CB0F47AB9860B9EAE347C"
+        },
+        {
+          "id": "S3",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Riley\\05 - Continuidade e Segredos\\Riley - Estado Atual.md",
+          "kind": "CANONICAL",
+          "field": "último estado narrativo válido",
+          "sha256": "88017D067A502709D1D904EC7CEFC545B1397D70F3E3737D6A4FA0B70D7D7431"
+        },
+        {
+          "id": "S4",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Capítulo 12 - Preparação.md",
+          "kind": "CANONICAL",
+          "field": "perfil visual ativo do Capítulo 12",
+          "sha256": "BF3E3B0CC841DBB681863D8376B472282380C68B71C31110B5FF51E61BE53850"
+        }
+      ],
+      "anchors": [
+        {
+          "id": "RILEY-A1",
+          "text": "cabelos verdes longos e olhos verdes",
+          "source_id": "S2"
+        },
+        {
+          "id": "RILEY-A2",
+          "text": "capuz verde cobre as orelhas élficas; vestes de viagem verdes e brancas com detalhes dourados",
+          "source_id": "S2"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "R-FERNANDA",
+      "path": "referencias/R-FERNANDA.png",
+      "character_id": "FERNANDA",
+      "profile_id": "FERNANDA-12-COMBATE",
+      "purpose": "IDENTITY",
+      "active": true,
+      "selected": true,
+      "essential": true,
+      "deliverability": "AVAILABLE",
+      "sha256": "9485C44C10D361724847EBB897CABDE6ED6FCC26DE0FA0BA11D5B38E07EE27B9",
+      "origin_path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Referências Visuais\\Capítulo 11\\Fernanda - uniforme imperial de combate.png",
+      "source_sha256": "9485C44C10D361724847EBB897CABDE6ED6FCC26DE0FA0BA11D5B38E07EE27B9",
+      "status": "PREPARADA PARA ENVIO",
+      "history": [
+        "LOCALIZADA",
+        "LIDA",
+        "INSPECIONADA",
+        "SELECIONADA",
+        "PREPARADA PARA ENVIO"
+      ],
+      "inspection": {
+        "status": "PASS",
+        "visual_subject_id": "FERNANDA",
+        "evidence": "Imagem corrigida do perfil mostra Fernanda de cabelos ruivos presos com tranças laterais, olhos âmbar e uniforme imperial escuro/dourado com luvas e proteções. Textos da arte não são conteúdo do mangá."
+      }
+    },
+    {
+      "id": "R-RILEY",
+      "path": "referencias/R-RILEY.png",
+      "character_id": "RILEY",
+      "profile_id": "RILEY-12-VIAJANTE",
+      "purpose": "IDENTITY",
+      "active": true,
+      "selected": true,
+      "essential": true,
+      "deliverability": "AVAILABLE",
+      "sha256": "3B44C582722A831244C46641D25FAFA4D46D252C8757F4046D4889F0F84784F9",
+      "origin_path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Referências Visuais\\Capítulo 9\\Riley com capuz.png",
+      "source_sha256": "3B44C582722A831244C46641D25FAFA4D46D252C8757F4046D4889F0F84784F9",
+      "status": "PREPARADA PARA ENVIO",
+      "history": [
+        "LOCALIZADA",
+        "LIDA",
+        "INSPECIONADA",
+        "SELECIONADA",
+        "PREPARADA PARA ENVIO"
+      ],
+      "inspection": {
+        "status": "PASS",
+        "visual_subject_id": "RILEY",
+        "evidence": "Imagem mostra Riley de cabelos verdes, com capuz verde cobrindo as orelhas élficas e vestes verde/brancas com dourado. O cajado visível na imagem não é autorizado nem mostrado neste trecho; texto embutido ignorado."
+      }
+    }
+  ],
+  "panels": [
+    {
+      "id": "P01",
+      "timeline_id": "OUTSIDE_AFTER_EXIT",
+      "composition": {
+        "type": "return_to_present",
+        "geometry": {
+          "x": 0,
+          "y": 0,
+          "width": 1000,
+          "height": 230,
+          "coordinate_space": "1000x1500"
+        },
+        "camera": "Plano médio de lado durante a caminhada, movimento desacelera e Fernanda volta ao presente; Riley acompanha.",
+        "visual_description": "A lembrança se dissipa sem texto. Fernanda baixa o olhar enquanto segue pelo caminho; Riley nota a mudança e mantém o passo. Ambiente: Britannia, Vila Sparrow, caminho de terra junto às plantações e às estruturas danificadas; continuidade da caminhada; sem acrescentar hora do dia ou fonte de luz."
+      },
+      "cast": [
+        {
+          "character_id": "FERNANDA",
+          "profile_id": "FERNANDA-12-COMBATE",
+          "reference_ids": [
+            "R-FERNANDA"
+          ],
+          "position": "à direita, caminhando",
+          "action": "pisca e baixa o olhar ao retornar da lembrança",
+          "expression": "ausente, triste",
+          "form": "humana",
+          "outfit_id": "FERNANDA-12-COMBATE",
+          "hairstyle_id": "FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS",
+          "temporary_state": {
+            "scars": "presente: marcas permanentes discretas, sem brilho nem fogo; uma pequena marca antiga próxima ao local da lágrima pode aparecer conforme descrição literal"
+          },
+          "prompt_anchor_ids": [
+            "FERNANDA-A1",
+            "FERNANDA-A2",
+            "FERNANDA-A3"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        },
+        {
+          "character_id": "RILEY",
+          "profile_id": "RILEY-12-VIAJANTE",
+          "reference_ids": [
+            "R-RILEY"
+          ],
+          "position": "à esquerda, ao lado dela",
+          "action": "mantém o passo e percebe a tristeza",
+          "expression": "atenta",
+          "form": "elfa",
+          "outfit_id": "RILEY-12-VIAJANTE",
+          "hairstyle_id": "RILEY-CABELO-VERDE",
+          "temporary_state": {
+            "identity_cover": "capuz verde cobrindo as orelhas élficas; cajado não confirmado; mãos livres até o gesto posterior"
+          },
+          "prompt_anchor_ids": [
+            "RILEY-A1",
+            "RILEY-A2"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        }
+      ],
+      "objects": [],
+      "transitions": [],
+      "dialogue": [],
+      "narration": [],
+      "sound_effects": [],
+      "source_ids": [
+        "E32"
+      ],
+      "mentioned_not_visible": [],
+      "offscreen_presence": [],
+      "text_area": "balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade",
+      "geometry_note": "referência compositiva flexível; contagem e ordem são fixas"
+    },
+    {
+      "id": "P02",
+      "timeline_id": "OUTSIDE_AFTER_EXIT",
+      "composition": {
+        "type": "question_close",
+        "geometry": {
+          "x": 0,
+          "y": 240,
+          "width": 480,
+          "height": 260,
+          "coordinate_space": "1000x1500"
+        },
+        "camera": "Close de Fernanda em três-quartos, olhos desviados; Riley visível no plano médio.",
+        "visual_description": "Fernanda solta a pergunta incompleta e hesitante. Ambiente: Britannia, Vila Sparrow, caminho de terra junto às plantações e às estruturas danificadas; continuidade da caminhada; sem acrescentar hora do dia ou fonte de luz."
+      },
+      "cast": [
+        {
+          "character_id": "FERNANDA",
+          "profile_id": "FERNANDA-12-COMBATE",
+          "reference_ids": [
+            "R-FERNANDA"
+          ],
+          "position": "primeiro plano, à direita",
+          "action": "começa a falar, sem conseguir completar a ideia",
+          "expression": "hesitante",
+          "form": "humana",
+          "outfit_id": "FERNANDA-12-COMBATE",
+          "hairstyle_id": "FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS",
+          "temporary_state": {
+            "scars": "presente: marcas permanentes discretas, sem brilho nem fogo; uma pequena marca antiga próxima ao local da lágrima pode aparecer conforme descrição literal"
+          },
+          "prompt_anchor_ids": [
+            "FERNANDA-A1",
+            "FERNANDA-A2",
+            "FERNANDA-A3"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        },
+        {
+          "character_id": "RILEY",
+          "profile_id": "RILEY-12-VIAJANTE",
+          "reference_ids": [
+            "R-RILEY"
+          ],
+          "position": "plano médio à esquerda",
+          "action": "escuta",
+          "expression": "atenta",
+          "form": "elfa",
+          "outfit_id": "RILEY-12-VIAJANTE",
+          "hairstyle_id": "RILEY-CABELO-VERDE",
+          "temporary_state": {
+            "identity_cover": "capuz verde cobrindo as orelhas élficas; cajado não confirmado; mãos livres até o gesto posterior"
+          },
+          "prompt_anchor_ids": [
+            "RILEY-A1",
+            "RILEY-A2"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        }
+      ],
+      "objects": [],
+      "transitions": [],
+      "dialogue": [
+        {
+          "id": "D22",
+          "speaker": "Fernanda",
+          "text": "Então por quê...?",
+          "delivery": "voz baixa",
+          "kind": "FALA"
+        }
+      ],
+      "narration": [],
+      "sound_effects": [],
+      "source_ids": [
+        "D22"
+      ],
+      "mentioned_not_visible": [],
+      "offscreen_presence": [],
+      "text_area": "balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade",
+      "geometry_note": "referência compositiva flexível; contagem e ordem são fixas"
+    },
+    {
+      "id": "P03",
+      "timeline_id": "OUTSIDE_AFTER_EXIT",
+      "composition": {
+        "type": "impotence_close",
+        "geometry": {
+          "x": 490,
+          "y": 240,
+          "width": 510,
+          "height": 260,
+          "coordinate_space": "1000x1500"
+        },
+        "camera": "Close frontal de Fernanda, sobrancelhas tensas e olhar baixo.",
+        "visual_description": "Fernanda pergunta por que ainda se sente impotente. Ambiente: Britannia, Vila Sparrow, caminho de terra junto às plantações e às estruturas danificadas; continuidade da caminhada; sem acrescentar hora do dia ou fonte de luz."
+      },
+      "cast": [
+        {
+          "character_id": "FERNANDA",
+          "profile_id": "FERNANDA-12-COMBATE",
+          "reference_ids": [
+            "R-FERNANDA"
+          ],
+          "position": "centro, close",
+          "action": "pronuncia a pergunta quase para si",
+          "expression": "frágil, frustrada",
+          "form": "humana",
+          "outfit_id": "FERNANDA-12-COMBATE",
+          "hairstyle_id": "FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS",
+          "temporary_state": {
+            "scars": "presente: marcas permanentes discretas, sem brilho nem fogo; uma pequena marca antiga próxima ao local da lágrima pode aparecer conforme descrição literal"
+          },
+          "prompt_anchor_ids": [
+            "FERNANDA-A1",
+            "FERNANDA-A2",
+            "FERNANDA-A3"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        }
+      ],
+      "objects": [],
+      "transitions": [],
+      "dialogue": [
+        {
+          "id": "D23",
+          "speaker": "Fernanda",
+          "text": "Por que eu ainda me sinto tão impotente...?",
+          "delivery": "voz baixa, quebrada",
+          "kind": "FALA"
+        }
+      ],
+      "narration": [],
+      "sound_effects": [],
+      "source_ids": [
+        "D23"
+      ],
+      "mentioned_not_visible": [],
+      "offscreen_presence": [],
+      "text_area": "balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade",
+      "geometry_note": "referência compositiva flexível; contagem e ordem são fixas"
+    },
+    {
+      "id": "P04",
+      "timeline_id": "OUTSIDE_AFTER_EXIT",
+      "composition": {
+        "type": "weakness_pause",
+        "geometry": {
+          "x": 0,
+          "y": 510,
+          "width": 480,
+          "height": 350,
+          "coordinate_space": "1000x1500"
+        },
+        "camera": "Plano detalhe de mãos que se soltam junto a close parcial do rosto.",
+        "visual_description": "Ela completa com uma pausa dolorosa: sente-se fraca. Não dramatizar com gesto ou objeto novo. Ambiente: Britannia, Vila Sparrow, caminho de terra junto às plantações e às estruturas danificadas; continuidade da caminhada; sem acrescentar hora do dia ou fonte de luz."
+      },
+      "cast": [
+        {
+          "character_id": "FERNANDA",
+          "profile_id": "FERNANDA-12-COMBATE",
+          "reference_ids": [
+            "R-FERNANDA"
+          ],
+          "position": "primeiro plano, olhar no chão",
+          "action": "os dedos afrouxam; evita olhar Riley",
+          "expression": "envergonhada, triste",
+          "form": "humana",
+          "outfit_id": "FERNANDA-12-COMBATE",
+          "hairstyle_id": "FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS",
+          "temporary_state": {
+            "scars": "presente: marcas permanentes discretas, sem brilho nem fogo; uma pequena marca antiga próxima ao local da lágrima pode aparecer conforme descrição literal"
+          },
+          "prompt_anchor_ids": [
+            "FERNANDA-A1",
+            "FERNANDA-A2",
+            "FERNANDA-A3"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        }
+      ],
+      "objects": [],
+      "transitions": [],
+      "dialogue": [
+        {
+          "id": "D24",
+          "speaker": "Fernanda",
+          "text": "Tão... fraca...",
+          "delivery": "pausa entre as palavras",
+          "kind": "FALA"
+        }
+      ],
+      "narration": [],
+      "sound_effects": [],
+      "source_ids": [
+        "D24"
+      ],
+      "mentioned_not_visible": [],
+      "offscreen_presence": [],
+      "text_area": "balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade",
+      "geometry_note": "referência compositiva flexível; contagem e ordem são fixas"
+    },
+    {
+      "id": "P05",
+      "timeline_id": "OUTSIDE_AFTER_EXIT",
+      "composition": {
+        "type": "love_and_tear",
+        "geometry": {
+          "x": 490,
+          "y": 510,
+          "width": 510,
+          "height": 840,
+          "coordinate_space": "1000x1500"
+        },
+        "camera": "Close médio de Fernanda com Riley desfocada no mesmo eixo; lágrima junto a marca antiga sutil.",
+        "visual_description": "Fernanda fala do homem que ama sofrendo sem poder agir; chora discretamente. A marca de queimadura antiga perto da lágrima é cicatriz curada, sem sangue ou ferida. O quadro final preserva contato emocional, sem beijo ou toque ainda. Ambiente: Britannia, Vila Sparrow, caminho de terra junto às plantações e às estruturas danificadas; continuidade da caminhada; sem acrescentar hora do dia ou fonte de luz."
+      },
+      "cast": [
+        {
+          "character_id": "FERNANDA",
+          "profile_id": "FERNANDA-12-COMBATE",
+          "reference_ids": [
+            "R-FERNANDA"
+          ],
+          "position": "em primeiro plano, rosto e ombro no foco",
+          "action": "uma lágrima corre próxima à antiga marca de queimadura; mantém o corpo contido",
+          "expression": "dor e amor",
+          "form": "humana",
+          "outfit_id": "FERNANDA-12-COMBATE",
+          "hairstyle_id": "FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS",
+          "temporary_state": {
+            "scars": "presente: marcas permanentes discretas, sem brilho nem fogo; uma pequena marca antiga próxima ao local da lágrima pode aparecer conforme descrição literal"
+          },
+          "prompt_anchor_ids": [
+            "FERNANDA-A1",
+            "FERNANDA-A2",
+            "FERNANDA-A3"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        },
+        {
+          "character_id": "RILEY",
+          "profile_id": "RILEY-12-VIAJANTE",
+          "reference_ids": [
+            "R-RILEY"
+          ],
+          "position": "ao lado, desfocada mas reconhecível pelo capuz",
+          "action": "ouve sem interromper",
+          "expression": "compassiva",
+          "form": "elfa",
+          "outfit_id": "RILEY-12-VIAJANTE",
+          "hairstyle_id": "RILEY-CABELO-VERDE",
+          "temporary_state": {
+            "identity_cover": "capuz verde cobrindo as orelhas élficas; cajado não confirmado; mãos livres até o gesto posterior"
+          },
+          "prompt_anchor_ids": [
+            "RILEY-A1",
+            "RILEY-A2"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        }
+      ],
+      "objects": [],
+      "transitions": [],
+      "dialogue": [
+        {
+          "id": "D25",
+          "speaker": "Fernanda",
+          "text": "Vendo o homem que eu amo sofrer daquele jeito... Sem poder fazer nada...",
+          "delivery": "olhar baixo",
+          "kind": "FALA"
+        },
+        {
+          "id": "D26",
+          "speaker": "Fernanda",
+          "text": "Eu fiquei mais forte, Riley... Eu sei que fiquei. Mas, naquele momento, nada disso parecia suficiente.",
+          "delivery": "lágrima discreta",
+          "kind": "FALA"
+        }
+      ],
+      "narration": [],
+      "sound_effects": [],
+      "source_ids": [
+        "D25",
+        "D26"
+      ],
+      "mentioned_not_visible": [],
+      "offscreen_presence": [],
+      "text_area": "balões em coluna ao lado do rosto; manter lágrima, marca curada e olhos desobstruídos",
+      "geometry_note": "referência compositiva flexível; contagem e ordem são fixas"
+    }
+  ],
+  "request": {
+    "prepared_text": "Capítulo 12, página 038. Mangá 2:3, página vertical 1000x1500 de referência; manter cabeçalho e fólio. Leitura da direita para a esquerda. Preservar exatamente quantidade e ordem dos painéis, acontecimentos e texto literal. Geometria aproximada orienta ritmo; tolerar variações não materiais. Não acrescentar texto, poderes, personagens, armas ou estados não autorizados.\nCONTINUIDADE: o quadro P029-P03 já contém o grito de Brick \"A LUFA O QUÊ?!?!?!\"; este lote não repete esse balão. Identidade visual vem apenas dos perfis e referências associadas no bloco de cada personagem. Não misturar referências nem copiar texto impresso nas imagens.\nINTENÇÃO DA PÁGINA: Voltar ao presente e verbalizar a frustração de Fernanda: ficou mais forte, mas não conseguiu impedir o sofrimento de Snaymi.\n\nP01 — quadro 1 de 5; área x=0, y=0, largura=1000, altura=230 (referência flexível). Câmera: Plano médio de lado durante a caminhada, movimento desacelera e Fernanda volta ao presente; Riley acompanha. Ação e composição: A lembrança se dissipa sem texto. Fernanda baixa o olhar enquanto segue pelo caminho; Riley nota a mudança e mantém o passo. Ambiente: Britannia, Vila Sparrow, caminho de terra junto às plantações e às estruturas danificadas; continuidade da caminhada; sem acrescentar hora do dia ou fonte de luz.\n[Fernanda | FERNANDA-12-COMBATE] Âncoras visuais: cabelos ruivos longos em rabo de cavalo alto com tranças laterais, olhos âmbar; uniforme imperial de combate escuro com detalhes dourados, luvas, proteções e botas altas; cicatrizes de queimadura permanentes, sem feridas abertas; discretas em repouso e luminosas somente no estado de memória indicado. Referência(s) associada(s): R-FERNANDA (IDENTITY). Posição: à direita, caminhando; ação: pisca e baixa o olhar ao retornar da lembrança; expressão: ausente, triste; forma: humana; figurino: FERNANDA-12-COMBATE; penteado: FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS; estado temporário: {\"scars\": \"presente: marcas permanentes discretas, sem brilho nem fogo; uma pequena marca antiga próxima ao local da lágrima pode aparecer conforme descrição literal\"}.\n[Riley | RILEY-12-VIAJANTE] Âncoras visuais: cabelos verdes longos e olhos verdes; capuz verde cobre as orelhas élficas; vestes de viagem verdes e brancas com detalhes dourados. Referência(s) associada(s): R-RILEY (IDENTITY). Posição: à esquerda, ao lado dela; ação: mantém o passo e percebe a tristeza; expressão: atenta; forma: elfa; figurino: RILEY-12-VIAJANTE; penteado: RILEY-CABELO-VERDE; estado temporário: {\"identity_cover\": \"capuz verde cobrindo as orelhas élficas; cajado não confirmado; mãos livres até o gesto posterior\"}.\nÁrea para texto: balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade.\n\nP02 — quadro 2 de 5; área x=0, y=240, largura=480, altura=260 (referência flexível). Câmera: Close de Fernanda em três-quartos, olhos desviados; Riley visível no plano médio. Ação e composição: Fernanda solta a pergunta incompleta e hesitante. Ambiente: Britannia, Vila Sparrow, caminho de terra junto às plantações e às estruturas danificadas; continuidade da caminhada; sem acrescentar hora do dia ou fonte de luz.\n[Fernanda | FERNANDA-12-COMBATE] Âncoras visuais: cabelos ruivos longos em rabo de cavalo alto com tranças laterais, olhos âmbar; uniforme imperial de combate escuro com detalhes dourados, luvas, proteções e botas altas; cicatrizes de queimadura permanentes, sem feridas abertas; discretas em repouso e luminosas somente no estado de memória indicado. Referência(s) associada(s): R-FERNANDA (IDENTITY). Posição: primeiro plano, à direita; ação: começa a falar, sem conseguir completar a ideia; expressão: hesitante; forma: humana; figurino: FERNANDA-12-COMBATE; penteado: FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS; estado temporário: {\"scars\": \"presente: marcas permanentes discretas, sem brilho nem fogo; uma pequena marca antiga próxima ao local da lágrima pode aparecer conforme descrição literal\"}.\n[Riley | RILEY-12-VIAJANTE] Âncoras visuais: cabelos verdes longos e olhos verdes; capuz verde cobre as orelhas élficas; vestes de viagem verdes e brancas com detalhes dourados. Referência(s) associada(s): R-RILEY (IDENTITY). Posição: plano médio à esquerda; ação: escuta; expressão: atenta; forma: elfa; figurino: RILEY-12-VIAJANTE; penteado: RILEY-CABELO-VERDE; estado temporário: {\"identity_cover\": \"capuz verde cobrindo as orelhas élficas; cajado não confirmado; mãos livres até o gesto posterior\"}.\nFala literal [D22] — Fernanda: Então por quê...? (voz baixa).\nÁrea para texto: balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade.\n\nP03 — quadro 3 de 5; área x=490, y=240, largura=510, altura=260 (referência flexível). Câmera: Close frontal de Fernanda, sobrancelhas tensas e olhar baixo. Ação e composição: Fernanda pergunta por que ainda se sente impotente. Ambiente: Britannia, Vila Sparrow, caminho de terra junto às plantações e às estruturas danificadas; continuidade da caminhada; sem acrescentar hora do dia ou fonte de luz.\n[Fernanda | FERNANDA-12-COMBATE] Âncoras visuais: cabelos ruivos longos em rabo de cavalo alto com tranças laterais, olhos âmbar; uniforme imperial de combate escuro com detalhes dourados, luvas, proteções e botas altas; cicatrizes de queimadura permanentes, sem feridas abertas; discretas em repouso e luminosas somente no estado de memória indicado. Referência(s) associada(s): R-FERNANDA (IDENTITY). Posição: centro, close; ação: pronuncia a pergunta quase para si; expressão: frágil, frustrada; forma: humana; figurino: FERNANDA-12-COMBATE; penteado: FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS; estado temporário: {\"scars\": \"presente: marcas permanentes discretas, sem brilho nem fogo; uma pequena marca antiga próxima ao local da lágrima pode aparecer conforme descrição literal\"}.\nFala literal [D23] — Fernanda: Por que eu ainda me sinto tão impotente...? (voz baixa, quebrada).\nÁrea para texto: balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade.\n\nP04 — quadro 4 de 5; área x=0, y=510, largura=480, altura=350 (referência flexível). Câmera: Plano detalhe de mãos que se soltam junto a close parcial do rosto. Ação e composição: Ela completa com uma pausa dolorosa: sente-se fraca. Não dramatizar com gesto ou objeto novo. Ambiente: Britannia, Vila Sparrow, caminho de terra junto às plantações e às estruturas danificadas; continuidade da caminhada; sem acrescentar hora do dia ou fonte de luz.\n[Fernanda | FERNANDA-12-COMBATE] Âncoras visuais: cabelos ruivos longos em rabo de cavalo alto com tranças laterais, olhos âmbar; uniforme imperial de combate escuro com detalhes dourados, luvas, proteções e botas altas; cicatrizes de queimadura permanentes, sem feridas abertas; discretas em repouso e luminosas somente no estado de memória indicado. Referência(s) associada(s): R-FERNANDA (IDENTITY). Posição: primeiro plano, olhar no chão; ação: os dedos afrouxam; evita olhar Riley; expressão: envergonhada, triste; forma: humana; figurino: FERNANDA-12-COMBATE; penteado: FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS; estado temporário: {\"scars\": \"presente: marcas permanentes discretas, sem brilho nem fogo; uma pequena marca antiga próxima ao local da lágrima pode aparecer conforme descrição literal\"}.\nFala literal [D24] — Fernanda: Tão... fraca... (pausa entre as palavras).\nÁrea para texto: balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade.\n\nP05 — quadro 5 de 5; área x=490, y=510, largura=510, altura=840 (referência flexível). Câmera: Close médio de Fernanda com Riley desfocada no mesmo eixo; lágrima junto a marca antiga sutil. Ação e composição: Fernanda fala do homem que ama sofrendo sem poder agir; chora discretamente. A marca de queimadura antiga perto da lágrima é cicatriz curada, sem sangue ou ferida. O quadro final preserva contato emocional, sem beijo ou toque ainda. Ambiente: Britannia, Vila Sparrow, caminho de terra junto às plantações e às estruturas danificadas; continuidade da caminhada; sem acrescentar hora do dia ou fonte de luz.\n[Fernanda | FERNANDA-12-COMBATE] Âncoras visuais: cabelos ruivos longos em rabo de cavalo alto com tranças laterais, olhos âmbar; uniforme imperial de combate escuro com detalhes dourados, luvas, proteções e botas altas; cicatrizes de queimadura permanentes, sem feridas abertas; discretas em repouso e luminosas somente no estado de memória indicado. Referência(s) associada(s): R-FERNANDA (IDENTITY). Posição: em primeiro plano, rosto e ombro no foco; ação: uma lágrima corre próxima à antiga marca de queimadura; mantém o corpo contido; expressão: dor e amor; forma: humana; figurino: FERNANDA-12-COMBATE; penteado: FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS; estado temporário: {\"scars\": \"presente: marcas permanentes discretas, sem brilho nem fogo; uma pequena marca antiga próxima ao local da lágrima pode aparecer conforme descrição literal\"}.\n[Riley | RILEY-12-VIAJANTE] Âncoras visuais: cabelos verdes longos e olhos verdes; capuz verde cobre as orelhas élficas; vestes de viagem verdes e brancas com detalhes dourados. Referência(s) associada(s): R-RILEY (IDENTITY). Posição: ao lado, desfocada mas reconhecível pelo capuz; ação: ouve sem interromper; expressão: compassiva; forma: elfa; figurino: RILEY-12-VIAJANTE; penteado: RILEY-CABELO-VERDE; estado temporário: {\"identity_cover\": \"capuz verde cobrindo as orelhas élficas; cajado não confirmado; mãos livres até o gesto posterior\"}.\nFala literal [D25] — Fernanda: Vendo o homem que eu amo sofrer daquele jeito... Sem poder fazer nada... (olhar baixo).\nFala literal [D26] — Fernanda: Eu fiquei mais forte, Riley... Eu sei que fiquei. Mas, naquele momento, nada disso parecia suficiente. (lágrima discreta).\nÁrea para texto: balões em coluna ao lado do rosto; manter lágrima, marca curada e olhos desobstruídos.",
+    "prepared_sha256": "3C449D136288A23E825D407DD0C9F0514267496F5075118B50E506BCC24CA0BD",
+    "character_blocks": [
+      {
+        "panel_id": "P01",
+        "character_id": "FERNANDA",
+        "text": "[Fernanda | FERNANDA-12-COMBATE] Âncoras visuais: cabelos ruivos longos em rabo de cavalo alto com tranças laterais, olhos âmbar; uniforme imperial de combate escuro com detalhes dourados, luvas, proteções e botas altas; cicatrizes de queimadura permanentes, sem feridas abertas; discretas em repouso e luminosas somente no estado de memória indicado. Referência(s) associada(s): R-FERNANDA (IDENTITY). Posição: à direita, caminhando; ação: pisca e baixa o olhar ao retornar da lembrança; expressão: ausente, triste; forma: humana; figurino: FERNANDA-12-COMBATE; penteado: FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS; estado temporário: {\"scars\": \"presente: marcas permanentes discretas, sem brilho nem fogo; uma pequena marca antiga próxima ao local da lágrima pode aparecer conforme descrição literal\"}.",
+        "anchor_ids": [
+          "FERNANDA-A1",
+          "FERNANDA-A2",
+          "FERNANDA-A3"
+        ]
+      },
+      {
+        "panel_id": "P01",
+        "character_id": "RILEY",
+        "text": "[Riley | RILEY-12-VIAJANTE] Âncoras visuais: cabelos verdes longos e olhos verdes; capuz verde cobre as orelhas élficas; vestes de viagem verdes e brancas com detalhes dourados. Referência(s) associada(s): R-RILEY (IDENTITY). Posição: à esquerda, ao lado dela; ação: mantém o passo e percebe a tristeza; expressão: atenta; forma: elfa; figurino: RILEY-12-VIAJANTE; penteado: RILEY-CABELO-VERDE; estado temporário: {\"identity_cover\": \"capuz verde cobrindo as orelhas élficas; cajado não confirmado; mãos livres até o gesto posterior\"}.",
+        "anchor_ids": [
+          "RILEY-A1",
+          "RILEY-A2"
+        ]
+      },
+      {
+        "panel_id": "P02",
+        "character_id": "FERNANDA",
+        "text": "[Fernanda | FERNANDA-12-COMBATE] Âncoras visuais: cabelos ruivos longos em rabo de cavalo alto com tranças laterais, olhos âmbar; uniforme imperial de combate escuro com detalhes dourados, luvas, proteções e botas altas; cicatrizes de queimadura permanentes, sem feridas abertas; discretas em repouso e luminosas somente no estado de memória indicado. Referência(s) associada(s): R-FERNANDA (IDENTITY). Posição: primeiro plano, à direita; ação: começa a falar, sem conseguir completar a ideia; expressão: hesitante; forma: humana; figurino: FERNANDA-12-COMBATE; penteado: FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS; estado temporário: {\"scars\": \"presente: marcas permanentes discretas, sem brilho nem fogo; uma pequena marca antiga próxima ao local da lágrima pode aparecer conforme descrição literal\"}.",
+        "anchor_ids": [
+          "FERNANDA-A1",
+          "FERNANDA-A2",
+          "FERNANDA-A3"
+        ]
+      },
+      {
+        "panel_id": "P02",
+        "character_id": "RILEY",
+        "text": "[Riley | RILEY-12-VIAJANTE] Âncoras visuais: cabelos verdes longos e olhos verdes; capuz verde cobre as orelhas élficas; vestes de viagem verdes e brancas com detalhes dourados. Referência(s) associada(s): R-RILEY (IDENTITY). Posição: plano médio à esquerda; ação: escuta; expressão: atenta; forma: elfa; figurino: RILEY-12-VIAJANTE; penteado: RILEY-CABELO-VERDE; estado temporário: {\"identity_cover\": \"capuz verde cobrindo as orelhas élficas; cajado não confirmado; mãos livres até o gesto posterior\"}.",
+        "anchor_ids": [
+          "RILEY-A1",
+          "RILEY-A2"
+        ]
+      },
+      {
+        "panel_id": "P03",
+        "character_id": "FERNANDA",
+        "text": "[Fernanda | FERNANDA-12-COMBATE] Âncoras visuais: cabelos ruivos longos em rabo de cavalo alto com tranças laterais, olhos âmbar; uniforme imperial de combate escuro com detalhes dourados, luvas, proteções e botas altas; cicatrizes de queimadura permanentes, sem feridas abertas; discretas em repouso e luminosas somente no estado de memória indicado. Referência(s) associada(s): R-FERNANDA (IDENTITY). Posição: centro, close; ação: pronuncia a pergunta quase para si; expressão: frágil, frustrada; forma: humana; figurino: FERNANDA-12-COMBATE; penteado: FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS; estado temporário: {\"scars\": \"presente: marcas permanentes discretas, sem brilho nem fogo; uma pequena marca antiga próxima ao local da lágrima pode aparecer conforme descrição literal\"}.",
+        "anchor_ids": [
+          "FERNANDA-A1",
+          "FERNANDA-A2",
+          "FERNANDA-A3"
+        ]
+      },
+      {
+        "panel_id": "P04",
+        "character_id": "FERNANDA",
+        "text": "[Fernanda | FERNANDA-12-COMBATE] Âncoras visuais: cabelos ruivos longos em rabo de cavalo alto com tranças laterais, olhos âmbar; uniforme imperial de combate escuro com detalhes dourados, luvas, proteções e botas altas; cicatrizes de queimadura permanentes, sem feridas abertas; discretas em repouso e luminosas somente no estado de memória indicado. Referência(s) associada(s): R-FERNANDA (IDENTITY). Posição: primeiro plano, olhar no chão; ação: os dedos afrouxam; evita olhar Riley; expressão: envergonhada, triste; forma: humana; figurino: FERNANDA-12-COMBATE; penteado: FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS; estado temporário: {\"scars\": \"presente: marcas permanentes discretas, sem brilho nem fogo; uma pequena marca antiga próxima ao local da lágrima pode aparecer conforme descrição literal\"}.",
+        "anchor_ids": [
+          "FERNANDA-A1",
+          "FERNANDA-A2",
+          "FERNANDA-A3"
+        ]
+      },
+      {
+        "panel_id": "P05",
+        "character_id": "FERNANDA",
+        "text": "[Fernanda | FERNANDA-12-COMBATE] Âncoras visuais: cabelos ruivos longos em rabo de cavalo alto com tranças laterais, olhos âmbar; uniforme imperial de combate escuro com detalhes dourados, luvas, proteções e botas altas; cicatrizes de queimadura permanentes, sem feridas abertas; discretas em repouso e luminosas somente no estado de memória indicado. Referência(s) associada(s): R-FERNANDA (IDENTITY). Posição: em primeiro plano, rosto e ombro no foco; ação: uma lágrima corre próxima à antiga marca de queimadura; mantém o corpo contido; expressão: dor e amor; forma: humana; figurino: FERNANDA-12-COMBATE; penteado: FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS; estado temporário: {\"scars\": \"presente: marcas permanentes discretas, sem brilho nem fogo; uma pequena marca antiga próxima ao local da lágrima pode aparecer conforme descrição literal\"}.",
+        "anchor_ids": [
+          "FERNANDA-A1",
+          "FERNANDA-A2",
+          "FERNANDA-A3"
+        ]
+      },
+      {
+        "panel_id": "P05",
+        "character_id": "RILEY",
+        "text": "[Riley | RILEY-12-VIAJANTE] Âncoras visuais: cabelos verdes longos e olhos verdes; capuz verde cobre as orelhas élficas; vestes de viagem verdes e brancas com detalhes dourados. Referência(s) associada(s): R-RILEY (IDENTITY). Posição: ao lado, desfocada mas reconhecível pelo capuz; ação: ouve sem interromper; expressão: compassiva; forma: elfa; figurino: RILEY-12-VIAJANTE; penteado: RILEY-CABELO-VERDE; estado temporário: {\"identity_cover\": \"capuz verde cobrindo as orelhas élficas; cajado não confirmado; mãos livres até o gesto posterior\"}.",
+        "anchor_ids": [
+          "RILEY-A1",
+          "RILEY-A2"
+        ]
+      }
+    ],
+    "transmitted_text": null,
+    "transmitted_sha256": null
+  },
+  "tool": {
+    "name": "image_gen.imagegen",
+    "reference_limit": null,
+    "api_gate_supported": false
+  },
+  "candidates": [],
+  "final_candidate_id": null,
+  "trace": [],
+  "visual_review": [],
+  "correction_plan": null,
+  "preflight": {
+    "recorded_fingerprint": "654545BE589735D216EEADC5B5C627011A5BBB5B9769764EA2DEB5FAE40909BB",
+    "status": "PRONTO"
+  },
+  "generation_policy": {
+    "max_generation_images_per_page": 3,
+    "max_additional_attempts": 2,
+    "retry_requires_material_critical_or_major_failure": true,
+    "stop_after_three_without_approval": true
+  },
+  "page_review": null
+}

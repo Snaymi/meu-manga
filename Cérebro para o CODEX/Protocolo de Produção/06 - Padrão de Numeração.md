@@ -3,8 +3,8 @@ id: protocolo-06-padrao-de-numeracao
 tipo: protocolo-producao
 agente: compartilhado
 status: ATIVO
-versao: 1.2
-revisado_em: 2026-12-11
+versao: 1.3
+revisado_em: 2026-12-16
 tags: [producao-manga, protocolo, protocolo]
 ---
 
@@ -21,3 +21,6 @@ Antes de cada lote, conferir arquivos atuais e registrar sequência verificada, 
 Além da conferência a cada quatro páginas e das mudanças de cena/ambiente, faça checkpoint operacional no início de cada capítulo e lote e quando houver: retorno de personagem ausente; troca de figurino; mudança de penteado; transformação; passagem de tempo; encerramento de combate; início/fim de flashback; ou outra transição que possa afetar estado acumulado.
 
 O checkpoint compara o manifesto com o estado narrativo vigente, recupera personagens ausentes/retornando e confirma identidade, roupa/penteado, forma, itens, ferimentos, danos, referências e sequência. Registre resultado no artefato externo. Não peça aprovação manual em cada checkpoint dentro do lote autorizado; não converta arte produzida com erro em nova referência.
+
+## Versão 1.3 — Splash e leitura
+A splash page definida como uma unidade narrativa tem um único ID/painel e ocupa a área narrativa; título, moldura e número seguem o perfil editorial autorizado. Elementos atmosféricos, falas e ornamentos não criam quadros extras por si. A ordem de leitura de composições assimétricas, encaixadas ou sobrepostas precisa estar explicitada e ser validada visualmente.

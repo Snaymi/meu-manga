@@ -3,8 +3,9 @@ id: protocolo-09-glossario-e-criterios-de-contagem
 tipo: protocolo-producao
 agente: compartilhado
 status: ATIVO
-versao: 1.2
-revisado_em: 2026-12-11
+versao: 1.5
+compatibilidade_operacional: 1.5
+revisado_em: 2026-12-16
 tags: [producao-manga, protocolo, protocolo]
 ---
 
@@ -25,7 +26,7 @@ Métricas são heurísticas editoriais, não regras absolutas; use-as somente qu
 ## Contagem e exemplos — aplicação vigente
 O intervalo oficial é 1–9 painéis narrativos por página. Conte unidades delimitadas individualmente; o Gerador identifica as molduras observadas e compara uma a uma com os IDs do plano. Não declare contagem correta apenas com um total agregado. Se a fronteira for ambígua, registre a imagem/painel e o estado NÃO VERIFICÁVEL até resolver a leitura.
 
-Valide coordenadas dentro da área útil, margens e gutters, forma dos polígonos, sobreposições e ordem de leitura. Escolha geometria a partir da hierarquia narrativa, não o contrário. Exemplos são referências flexíveis e cobrem as nove quantidades permitidas, sem exigir estilo único ou correspondência rígida entre gênero e geometria.
+Use coordenadas para comunicar intenção e hierarquia, não como tolerância de aprovação. Valide coerência interna da planta, ordem e legibilidade; após geração, julgue consequências materiais em vez de comparar medidas. Exemplos são referências flexíveis para 1–9 painéis, sem estilo único ou vínculo rígido entre gênero e geometria.
 
 ## Versão 1.2 — Perfil visual ativo
 - **Perfil visual ativo:** registro operacional, derivado das fontes canônicas, que combina a identidade permanente com a aparência vigente de uma pessoa no trecho atual. Seu ID é inequívoco e não cria ficha canônica.
@@ -34,3 +35,20 @@ Valide coordenadas dentro da área útil, margens e gutters, forma dos polígono
 - **Transição visual autorizada:** evento do roteiro ou instrução do autor com ponto de mudança indicado. Só os elementos afetados mudam; os demais persistem.
 
 Qualquer proposta fora do intervalo oficial de 1–9 painéis exige autorização explícita do autor antes da organização e geração. Sem ela, não é uma exceção automaticamente permitida.
+
+## Versão 1.3 — Termos de composição
+- **Painel dominante:** unidade visual com maior peso ou área narrativa; pode coexistir com painéis secundários menores.
+- **Splash page:** uma composição que ocupa a área narrativa. Se definida como uma unidade, conta como exatamente um painel; texto e efeitos não a subdividem.
+- **Sobreposição planejada:** interseção deliberada registrada no storyboard; não equivale a moldura adicional. Colisão acidental, recorte indevido ou duplicação são desvios.
+- **Repetição funcional:** semelhança de layout mantida por intenção narrativa registrada; variedade não é cota e repetição não é proibida matematicamente.
+- **Revisão recente:** comparação preferencial das últimas cinco páginas disponíveis para identificar padrões e decidir se a repetição serve à cena.
+
+## Termos v1.4
+- **VIL:** perfil operacional persistente derivado das fontes canônicas.
+- **RBS:** vínculo estruturado entre pessoa, perfil, referência e uso no painel.
+- **PGG:** pré-validação anterior à chamada de imagem.
+- **GTL:** registro por tentativa do pedido, referências, resultado e revisão.
+- **VIV:** inspeção semântica por personagem e painel após geração.
+- **GEM:** métricas calculadas somente a partir de registros disponíveis.
+- **Fingerprint:** SHA-256 dos dados operacionais que o PGG conferiu; mudança exige nova execução.
+Ver [[Protocolo de Produção/15 - Identidade Visual e Confiabilidade Operacional]].

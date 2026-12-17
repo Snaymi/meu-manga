@@ -1,0 +1,21 @@
+Generate one finished vertical full-color manga page for Meu Mangá 2.0, Season 2 Chapter 12, portrait 2:3. Header exactly “Capítulo 12 – Paz pós-tempestade”; folio “036”; no added header or footer words. Polished anime manga with restrained black-and-gold frame. Exactly SIX separate narrative panels, in the strict order P01→P02→P03→P04→P05→P06, read right-to-left across each row then downward. Fix the layout to prevent ambiguity:
+• P01: full-width top establishing strip.
+• Second row: P02 MUST be on the RIGHT; P03 MUST be on the LEFT. Thus walking detail P02 is read before stop/dialogue P03.
+• P04: full-width pause panel.
+• Bottom row: P05 on the RIGHT (smaller held training reflection); P06 on the LEFT, taller and dominant (clenched fists / transition beginning). Right-to-left reading gives P05 before P06. Keep these positions.
+The scene is outside on the dirt path by Sparrow village fields, the same night/evening after Fernanda and Riley leave the cabin. Distant generic villagers repair damage and move quietly; no identifiable extra characters, no readable speech or writing, no specific new structures, equipment, lamps, lanterns, torches or invented props. Breeze moves field plants. Use natural ambient dusk light only.
+
+Canonical identities from attached images:
+Fernanda is human, long RED hair in a high ponytail with side braids, amber eyes; dark combat uniform with gold trim, gloves/protection and high boots. Keep her hair visibly red and tied high; healed scars are permanent and discreet, with NO glow in the present. Tired but able to walk and speak. No sword, no cape.
+Riley is an elf with clearly GREEN long hair and GREEN eyes, wearing the green/white/gold traveler outfit and green hood that always covers her elven ears. Her hair must remain visibly pale sage/olive GREEN, matching her canonical reference; it is NOT blond or yellow. Keep visible green tones even in dusk light. No staff, no wings, no added equipment.
+Do not swap hair colors, faces, species, clothing or any features. Merlin and Meliodas are mentioned only; DO NOT draw them. Do not show Brick, Snaymi, Lufa, Miku or any flashback image.
+
+Panel content:
+P01 wide establishing. Fernanda and Riley walk slowly side by side on a dirt path, Fernanda on the left with head lowered and thoughtful; distant villagers repair damaged village structures; plants stir in a light breeze.
+P02 RIGHT of row 2. Close detail of Fernanda walking with her head slightly lowered and hands restless; her red high ponytail and side braids move with her step. Riley in soft-focus beside her watches without interrupting, green hood over ears, green hair clearly visible.
+P03 LEFT of row 2. After a few meters both stop; Fernanda is at the RIGHT of this two-shot, mouth slightly open and hesitant; Riley stands at LEFT and turns her whole body toward Fernanda. Fernanda says exactly: “Riley, eu...” Riley answers exactly: “Hm?”
+P04 full-width pause. Fernanda looks down, vulnerable and searching for words; Riley waits silently in profile. Fernanda says exactly: “Aconteceu tanta coisa lá dentro...”
+P05 bottom RIGHT. Fernanda looks toward the ground while reflecting on training; Riley listens silently. Fernanda says exactly: “Nós treinamos com a Merlin, com o Meliodas... Ficamos mais fortes.”
+P06 bottom LEFT and tall/dominant. Fernanda closes her fists, presses her fingers into her palms, closes her eyes, anguished but controlled; Riley watches quietly in the background. Fernanda says exactly: “Eu consegui fazer coisas que nunca imaginei que conseguiria...” At the end, atmosphere only begins to transition toward memory; do not depict the memory, add a cartouche, or add any text.
+
+No narration. Exact Portuguese only, correct speech-balloon tails, all six panels distinct. Priority: Riley’s clearly green hair and strict P02-right/P03-left reading order.

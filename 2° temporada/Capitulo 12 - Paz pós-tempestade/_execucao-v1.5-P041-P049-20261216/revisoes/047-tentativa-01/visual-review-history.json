@@ -1,0 +1,337 @@
+{
+  "candidate_id": "T2-C12-P047-CAND-01",
+  "visual_review": [
+    {
+      "panel_id": "P047-P01",
+      "character_id": "MIKU",
+      "expected": "Humanoide felina, cabelo escuro/violeta, olhos dourados, orelhas assimétricas com uma levantada, traje preto/violeta/dourado e sinos.",
+      "observed": "Identidade e traje corretos; orelhas em posições distintas, sino auricular e guizo da cauda visíveis.",
+      "evidence": "revisoes/047-tentativa-01/047-tentativa-01-01.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P047-P01",
+      "character_id": "SNAYMI",
+      "expected": "Cabelo castanho/olhos âmbar, gola marrom, ombro direito ferido; rosto limpo, sem chama/adaga.",
+      "observed": "Identidade, gola e ferimento correspondem; rosto limpo neste quadro; sem chama ou adaga.",
+      "evidence": "revisoes/047-tentativa-01/047-tentativa-01-01.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "CONTINUITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P047-P01",
+      "character_id": "FERNANDA",
+      "expected": "Cabelo ruivo alto com tranças, olhos âmbar, uniforme escuro/dourado; sem marca facial/fogo.",
+      "observed": "Cabelo, olhos e uniforme correspondem; rosto sem marca nova, sem fogo.",
+      "evidence": "revisoes/047-tentativa-01/047-tentativa-01-01.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P047-P02",
+      "character_id": "SNAYMI",
+      "expected": "Cabelo castanho/olhos âmbar, gola marrom, ombro ferido, rosto limpo conforme P046.",
+      "observed": "Gola e ombro correspondem, mas há hachuras/riscos vermelhos no rosto, não presentes em P046.",
+      "evidence": "revisoes/047-tentativa-01/047-tentativa-01-02.png",
+      "severity": "MAJOR",
+      "result": "FAIL",
+      "reason": "Marca facial nova, sem autorização; contradição de continuidade.",
+      "category": "CANONICAL_STATE",
+      "impact_material": true
+    },
+    {
+      "panel_id": "P047-P02",
+      "character_id": "MIKU",
+      "expected": "Miku próxima, cabelo violeta, detalhe felino e traje; orelha levantada.",
+      "observed": "Cabelo/orelha/traje coerentes; sem conflito visual.",
+      "evidence": "revisoes/047-tentativa-01/047-tentativa-01-02.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P047-P03",
+      "character_id": "BRICK",
+      "expected": "Corpo musculoso, cabelo castanho, roupa vermelho-alaranjada/dourada e contas; sem bastão.",
+      "observed": "Porte, roupa, contas e expressão confusa correspondem; sem bastão.",
+      "evidence": "revisoes/047-tentativa-01/047-tentativa-01-03.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P047-P03",
+      "character_id": "ZACK",
+      "expected": "Cabelo/olhos castanhos, armadura azul/prata/dourada; sem escudo/marreta.",
+      "observed": "Cabelo e armadura correspondem; expressão confusa; sem equipamento.",
+      "evidence": "revisoes/047-tentativa-01/047-tentativa-01-03.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P047-P03",
+      "character_id": "RILEY",
+      "expected": "Cabelo/olhos verdes, capuz cobrindo orelhas élficas, roupa verde/branca/dourada; sem cajado.",
+      "observed": "Capuz e roupa correspondem; orelhas cobertas; sem cajado.",
+      "evidence": "revisoes/047-tentativa-01/047-tentativa-01-03.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P047-P04",
+      "character_id": "BRICK",
+      "expected": "Brick sozinho pergunta “Syrax?”; cabelo castanho, contas e roupa tradicionais; sem bastão.",
+      "observed": "Close e fala correspondem; sem bastão.",
+      "evidence": "revisoes/047-tentativa-01/047-tentativa-01-04.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P047-P05",
+      "character_id": "ZACK",
+      "expected": "Zack sozinho pergunta “Quem?”; armadura azul/prata/dourada; sem escudo/marreta.",
+      "observed": "Close e fala correspondem; sem equipamento.",
+      "evidence": "revisoes/047-tentativa-01/047-tentativa-01-05.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P047-P06",
+      "character_id": "RILEY",
+      "expected": "Riley sozinha reage com reticências; capuz mantém orelhas cobertas; sem cajado.",
+      "observed": "Close, capuz e “...?” correspondem; sem cajado.",
+      "evidence": "revisoes/047-tentativa-01/047-tentativa-01-06.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P047-P07",
+      "character_id": "MIKU",
+      "expected": "Miku comenta enquanto ri; cabelo violeta, olhos dourados, uma orelha levantada, cauda/sinos.",
+      "observed": "Identidade, expressão, traje e sinos correspondem; uma orelha aparece erguida.",
+      "evidence": "revisoes/047-tentativa-01/047-tentativa-01-07.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P047-P07",
+      "character_id": "BRICK",
+      "expected": "Brick confuso, musculoso, cabelo castanho, roupa vermelho-alaranjada/dourada e contas.",
+      "observed": "Identidade e figurino correspondem; sem bastão.",
+      "evidence": "revisoes/047-tentativa-01/047-tentativa-01-07.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P047-P07",
+      "character_id": "ZACK",
+      "expected": "Zack confuso, cabelo castanho, armadura azul/prata/dourada; sem equipamento.",
+      "observed": "Identidade/armadura correspondem; sem escudo/marreta.",
+      "evidence": "revisoes/047-tentativa-01/047-tentativa-01-07.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P047-P07",
+      "character_id": "RILEY",
+      "expected": "Riley confusa, capuz cobre orelhas, roupa verde/branca/dourada.",
+      "observed": "Capuz e vestimenta correspondem; sem cajado.",
+      "evidence": "revisoes/047-tentativa-01/047-tentativa-01-07.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P047-P08",
+      "character_id": "SNAYMI",
+      "expected": "No presente, lembra-se; rosto limpo, gola marrom e ombro ferido; sem poder.",
+      "observed": "Gola e ombro correspondem, porém há riscos vermelhos no rosto, ausentes em P046.",
+      "evidence": "revisoes/047-tentativa-01/047-tentativa-01-08.png",
+      "severity": "MAJOR",
+      "result": "FAIL",
+      "reason": "Marca facial nova e repetida; não autorizada.",
+      "category": "CANONICAL_STATE",
+      "impact_material": true
+    },
+    {
+      "panel_id": "P047-P08",
+      "character_id": "SYRAX",
+      "expected": "Forma humanoide dracônica apenas na memória; cabelo negro/mechas cinza, chifres negros, escamas faciais, olhos brancos, traje escuro/prata/bordô; sem presença/localização atual.",
+      "observed": "Imagem com cabelo negro/cinza, chifres, escamas, olhos claros e traje escuro; vinheta separada de memória, sem asas, local reconhecível, fala ou interação física.",
+      "evidence": "revisoes/047-tentativa-01/047-tentativa-01-08.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "FORM",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P047-P09",
+      "character_id": "MIKU",
+      "expected": "Miku ri; identidade felina/traje, uma orelha levantada e sinos.",
+      "observed": "Identidade e estado visíveis; riso e acessório de cauda correspondem.",
+      "evidence": "revisoes/047-tentativa-01/047-tentativa-01-09.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P047-P09",
+      "character_id": "BRICK",
+      "expected": "Brick se despede, musculoso, roupa vermelho-alaranjada/dourada e contas.",
+      "observed": "Identidade/figurino correspondem; fala D70 correta.",
+      "evidence": "revisoes/047-tentativa-01/047-tentativa-01-09.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P047-P09",
+      "character_id": "ZACK",
+      "expected": "Zack ergue os ombros, armadura azul/prata/dourada, sem equipamento.",
+      "observed": "Gesto de ombros e armadura correspondem; sem arma.",
+      "evidence": "revisoes/047-tentativa-01/047-tentativa-01-09.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P047-P09",
+      "character_id": "SNAYMI",
+      "expected": "Snaymi ergue polegar; roupa/gola marrom, ferimento ombro direito; face limpa, sem chama/adaga.",
+      "observed": "Gesto e identidade correspondem; rosto limpo neste quadro, ferimento no ombro, sem chama/adaga.",
+      "evidence": "revisoes/047-tentativa-01/047-tentativa-01-09.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "CONTINUITY",
+      "impact_material": false
+    }
+  ],
+  "page_review": {
+    "candidate_id": "T2-C12-P047-CAND-01",
+    "panel_count_expected": 9,
+    "panel_count_observed": 9,
+    "checks": [
+      {
+        "category": "PANEL_COUNT",
+        "expected": "9 painéis",
+        "observed": "9 quadros separados, conforme contagem planejada.",
+        "result": "PASS",
+        "severity": "INFO",
+        "impact_material": false,
+        "evidence": "Imagem completa e recortes P01–P09."
+      },
+      {
+        "category": "READING_ORDER",
+        "expected": "P01–P09 RTL.",
+        "observed": "P04 à direita/P05 centro/P06 esquerda; P08 à direita de P09.",
+        "result": "PASS",
+        "severity": "INFO",
+        "impact_material": false,
+        "evidence": "Imagem completa."
+      },
+      {
+        "category": "NARRATIVE",
+        "expected": "Pergunta, confusão, comentário de Miku, lembrança de Syrax, despedida.",
+        "observed": "Eventos e elenco por painel correspondem; Syrax só aparece na vinheta de memória em P08.",
+        "result": "PASS",
+        "severity": "INFO",
+        "impact_material": false,
+        "evidence": "Inspeção P01–P09."
+      },
+      {
+        "category": "DIALOGUE_LEGIBILITY",
+        "expected": "D63–D71 exatos, com emojis e atribuição corretos.",
+        "observed": "Falas legíveis e corretamente atribuídas; emojis visíveis; sem diálogo de Syrax.",
+        "result": "PASS",
+        "severity": "INFO",
+        "impact_material": false,
+        "evidence": "Recortes P01/P02/P04/P05/P06/P07/P08/P09."
+      },
+      {
+        "category": "IDENTITY",
+        "expected": "Personagens/perfis e presença/ausência conforme elenco por painel.",
+        "observed": "Elenco e identidades correspondem; Syrax é distinguida como memória somente em P08.",
+        "result": "PASS",
+        "severity": "INFO",
+        "impact_material": false,
+        "evidence": "VIV por personagem nos nove painéis."
+      },
+      {
+        "category": "CONTINUITY",
+        "expected": "Snaymi mantém face limpa de P046, gola marrom e ferimento no ombro; demais estados seguem ativos.",
+        "observed": "Riscos vermelhos/cortes aparentes na face de Snaymi em P02/P08; demais estados e gola/ombro correspondem.",
+        "result": "FAIL",
+        "severity": "MAJOR",
+        "impact_material": true,
+        "evidence": "P046.png e recortes P02/P08."
+      },
+      {
+        "category": "GEOMETRY",
+        "expected": "Composição flexível com contagem e ordem claras.",
+        "observed": "Nove quadros distintos; trio e par inferior em sequência RTL.",
+        "result": "PASS",
+        "severity": "INFO",
+        "impact_material": false,
+        "evidence": "Imagem completa."
+      }
+    ]
+  },
+  "review_result": {
+    "status": "BLOQUEADO",
+    "blockers": [
+      "VIV P047-P02/SNAYMI falhou em requisito canônico (MAJOR)",
+      "VIV P047-P08/SNAYMI falhou em requisito canônico (MAJOR)",
+      "CONTINUITY falhou (MAJOR; impacto material=True)"
+    ],
+    "approval_granted": false
+  },
+  "trace_id": "T2-C12-P047-ATT-01"
+}

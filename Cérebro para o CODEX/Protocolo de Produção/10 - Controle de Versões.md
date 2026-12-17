@@ -3,8 +3,9 @@ id: protocolo-10-controle-de-versoes
 tipo: protocolo-producao
 agente: compartilhado
 status: ATIVO
-versao: 1.2
-revisado_em: 2026-12-11
+versao: 1.5
+compatibilidade_operacional: 1.5
+revisado_em: 2026-12-16
 tags: [producao-manga, protocolo, protocolo]
 ---
 
@@ -18,3 +19,30 @@ Reorganiza leitura em núcleo e módulos condicionais; identifica fontes por ver
 
 ## 1.2 — 2026-12-11
 Atualiza o Protocolo Oficial de Produção por instrução explícita do autor no anexo “ATUALIZAÇÃO DO PROTOCOLO OFICIAL DE PRODUÇÃO DO MANGÁ | VERSÃO 1.2”. Substitui a faixa padrão de 7–9 pelo intervalo oficial de 1–9 painéis, sem quantidade preferencial, e adapta métricas geométricas para não invalidar páginas de poucos painéis. Formaliza o perfil visual operacional ativo, o estado persistente de personagens ausentes, controles de penteado e inventário visual por peça, preparação de capítulo, manifesto autocontido, direção artística por intenção, validação específica e regressões. Atualiza pontos de entrada, AGENTS, módulos compartilhados e especializados, modelos, exemplos e critérios. Preserva e não altera páginas 102/117, quaisquer outras páginas históricas, roteiro do capítulo 11, fichas canônicas ou referências originais. Não gera arte nem reorganiza páginas antigas.
+
+## 1.3 — 2026-12-16
+Implementa direção artística, composição cinematográfica, ritmo, economia narrativa, hierarquia visual, splash pages, geometria ampliada, revisão de repetição e continuidade visual. Organizador decide a página após interpretar a cena; Gerador refina a execução sem alterar storyboard ou cânone. Mantém 1–9 painéis sem preferência/cotas e preserva proteções anteriores. Atualiza entradas, módulos, storyboard, manifesto, validação, regressões e catálogo equilibrado. Registra a auditoria visual do Capítulo 11 em `14 - Auditoria Visual do Capítulo 11.md`, com cobertura, amostra de contagens e limitações. Após autorização autoral posterior, corrigiu somente as duas cópias de referência trocadas de Fernanda/Miku e preservou cópias pré-correção; não modificou páginas, fontes originais, cânone, roteiro nem arte do capítulo.
+
+## 1.4 — 2026-12-16
+Por autorização expressa no anexo de atualização do Protocolo 1.4, estabelece perfis visuais operacionais e âncoras derivadas, vínculo de referências por personagem/perfil/finalidade, manifesto JSON externo, PGG determinístico local, registro GTL, inspeção VIV, métricas GEM e retomada baseada na sequência real. Preserva o cânone, os limites observáveis da ferramenta e a liberdade artística v1.3. Os 25 testes locais usam fixtures temporárias e não geram imagens. Não altera páginas nem manifestos históricos do Capítulo 12.
+
+## 1.5 — 2026-12-16
+Corrige o conflito descoberto na execução de P029 do Capítulo 12: a planta geométrica era aplicada como tolerância matemática e diferenças isoladas eram tratadas como falhas graves. Mantém rigor de identidade/cânone, contagem e continuidade; transforma geometria em referência compositiva e rejeita somente consequência material. Implementa `page_review`, compatibilidade somente leitura v1.4, até três imagens por página com justificativa de retentativa, testes A–T em braincheck.py, métricas que distinguem imagem de invocação técnica e revisão retrospectiva rastreada de P029. Preserva manifestos/candidatas fonte, seus hashes e histórico de decisão; não gera imagens nem altera páginas.
+
+### Versão global, última alteração e compatibilidade
+A versão do índice é a versão global vigente. O campo versao de cada nota registra a última edição do arquivo. compatibilidade_operacional registra a regra operacional mais recente para a qual a nota foi conferida; versão antiga não significa obsolescência automática.
+
+| Documento | Última alteração | Compatibilidade operacional / função |
+|---|---:|---|
+| Protocolo 00–05 | 1.5 | 1.5 |
+| Protocolo 06 — Numeração | 1.3 | 1.5, conferido; sequência sempre medida na rota |
+| Protocolo 07–13 | 1.5 | 1.5 |
+| Protocolo 14 — auditoria Capítulo 11 | 1.3 | Histórico de auditoria; não é procedimento de produção |
+| Protocolo 15 — Identidade Visual e Confiabilidade | 1.5 | 1.5, fonte dos mecanismos de identidade e preflight |
+| Protocolo 16 — Relatório de Implementação | 1.4 | Evidência/relatório, não regra operacional |
+| Protocolo 17 — Aprovação Artística e Economia de Gerações | 1.5 | 1.5, fonte de gravidade e aprovação |
+| Protocolo 18 — Relatório de Implementação v1.5 | 1.5 | Registro de causa, implementação, compatibilidade e evidências |
+| AGENTS.md, entradas e módulos afetados de Organizador/Gerador | 1.5 | 1.5 |
+
+### Escopo dos arquivos históricos
+Manifestos, páginas e registros-fonte do Capítulo 12 mantêm sua versão/hashes e histórico originais. Cópias externas de execução v1.4 são lidas com `--compat-v1.4`; manifestações novas adotam modelo v1.5. Não recrie nem sobrescreva histórico ausente.

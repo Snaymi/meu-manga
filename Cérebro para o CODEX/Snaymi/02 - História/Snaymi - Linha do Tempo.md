@@ -2,13 +2,13 @@
 id: snaymi-linha-do-tempo
 personagem: Snaymi
 tipo: nota
-status_canon: "EVENTOS NARRADOS ATÉ CAPÍTULO 10"
+status_canon: "EVENTOS NARRADOS ATÉ CAPÍTULO 11"
 fontes:
   - "E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt"
   - "[[99 - Fontes Originais/Quem é Snaymi.txt]]"
   - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
 tags: [snaymi, meu-manga]
-revisado_em: 2026-12-11
+revisado_em: 2026-12-15
 ---
 
 # Linha do Tempo
@@ -89,3 +89,8 @@ A união das versões de 19 e 24 anos integrou também experiências e memórias
 ## 2ª temporada, capítulo 10 — retorno e desfecho
 
 Fonte: [[Temporada 2/Capítulo 10 - Quem é você]]. Um clone consciente permanece perto de Liones, conversa com Foros e se desfaz voluntariamente; Snaymi recebe as memórias no Mundo Invertido e sente leve enxaqueca. No núcleo da fortaleza, um primeiro clone descobre o risco de interromper o controle de Lufa sem proteção e se desfaz para informar o original. Um segundo clone é criado depois, ataca o manipulador encapuzado e se desfaz após a queda dele. A narrativa confirma a devolução das experiências no retorno; não confirma vários clones simultâneos ou sentidos compartilhados enquanto ativos. Snaymi redireciona o choque mágico que ameaçava Lufa para si, sofre dor intensa e a liberta do controle. No final, está debilitado ao lado de Lufa, que não o reconhece. [[Snaymi/03 - Poderes e Combate/Snaymi - Clones e retorno de memórias]]
+
+<!-- t2-cap11-snaymi-timeline -->
+## 2ª temporada, capítulo 11 — pacto e saída do Mundo Invertido
+
+Na fortaleza, acolhe Miku após a sobrecarga imposta por Jamie, declara seu amor a Fernanda e pede que ela volte. Enfrenta Jamie, ativa voluntariamente Assassin Mode e depois BIOCOLOR; Jamie sobrevive à perfuração do coração e revela seu vínculo com a dimensão. Durante a queda da fortaleza, Snaymi conversa com Érebo, aceita baixar a contenção do nível 4 para o 3 e cede o corpo por 60 segundos conforme o pacto. Érebo usa Unleash the Beast, devolve o corpo no fim do minuto e envia energia que ajuda Miku. Snaymi retorna sem conseguir usar magia, Syrax o resgata e ele derrota Jamie com um soco físico. Fecha a fenda com Fernanda apoiando seu braço. Termina vivo, consciente, exausto e ferido no túnel de Sparrow; o destino de Jamie permanece desconhecido. [[Temporada 2/Capítulo 11 - Uma Vingança Fraternal]]

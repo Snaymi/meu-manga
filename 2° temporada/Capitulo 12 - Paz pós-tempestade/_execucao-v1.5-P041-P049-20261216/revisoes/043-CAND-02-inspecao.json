@@ -1,0 +1,214 @@
+{
+  "candidate_id": "T2-C12-P043-CAND-02",
+  "candidate_path": "candidatas/043-tentativa-02.png",
+  "candidate_sha256": "C22DE7FB611124D753BF4D003385710F1F8324BBCBE241FC34BBF3349FB8B461",
+  "visual_review": [
+    {
+      "panel_id": "P043-P01",
+      "character_id": "RILEY",
+      "expected": "Elfa, cabelo/olhos verdes, capuz cobrindo orelhas, roupa verde/branco/dourado; sem cajado.",
+      "observed": "Identidade, capuz e roupas correspondem; orelhas cobertas; sem cajado.",
+      "evidence": "revisoes/043-tentativa-02/043-tentativa-02-01.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P043-P01",
+      "character_id": "SNAYMI",
+      "expected": "Só mão esquerda/antebraço com chama azul-negativa pequena e contida; sem adaga.",
+      "observed": "Mão aberta; chama concentrada na palma, sem propagação.",
+      "evidence": "revisoes/043-tentativa-02/043-tentativa-02-01.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "STATE",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P043-P02",
+      "character_id": "MIKU",
+      "expected": "Humanoide felina, cabelo escuro/violeta, olhos dourados, orelhas erguidas, cauda balançando.",
+      "observed": "Traços, olhos, orelhas e cauda com guizo correspondem.",
+      "evidence": "revisoes/043-tentativa-02/043-tentativa-02-02.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P043-P03",
+      "character_id": "MIKU",
+      "expected": "Identidade e traje preto/violeta/dourado, olhos dourados, expressão fascinada.",
+      "observed": "Identidade e expressão correspondem; sem transposição de traços.",
+      "evidence": "revisoes/043-tentativa-02/043-tentativa-02-03.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P043-P03",
+      "character_id": "SNAYMI",
+      "expected": "Mão aberta estável; chama pequena na palma esquerda.",
+      "observed": "Mão e chama correspondem ao estado de controle.",
+      "evidence": "revisoes/043-tentativa-02/043-tentativa-02-03.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "STATE",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P043-P04",
+      "character_id": "SNAYMI",
+      "expected": "Mão esquerda fecha; chama desaparece completamente.",
+      "observed": "Punho fechado com chama ausente.",
+      "evidence": "revisoes/043-tentativa-02/043-tentativa-02-04.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "STATE",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P043-P05",
+      "character_id": "SNAYMI",
+      "expected": "Cabelo castanho/olhos âmbar; casaco escuro com gola marrom; ferimento direito no ombro.",
+      "observed": "Gola marrom escura, cabelo/olhos corretos e ferimento no ombro direito.",
+      "evidence": "revisoes/043-tentativa-02/043-tentativa-02-05.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "OUTFIT",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P043-P05",
+      "character_id": "MIKU",
+      "expected": "Humanoide felina, traje preto/violeta/dourado, orelhas erguidas e cauda balançando.",
+      "observed": "Identidade e estado correspondem; sem arma.",
+      "evidence": "revisoes/043-tentativa-02/043-tentativa-02-05.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P043-P06",
+      "character_id": "MIKU",
+      "expected": "Mãos na cintura, bochechas infladas, orelhas erguidas, traje preto/violeta/dourado.",
+      "observed": "Pose e expressão correspondem; identidade/traje corretos.",
+      "evidence": "revisoes/043-tentativa-02/043-tentativa-02-06.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "TEMPORARY_STATE",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P043-P07",
+      "character_id": "FERNANDA",
+      "expected": "Cabelo ruivo alto com tranças, olhos âmbar, uniforme escuro/dourado, rosto sem marca facial.",
+      "observed": "Face sem cicatriz, expressão alegre e cabelo/uniforme correspondem.",
+      "evidence": "revisoes/043-tentativa-02/043-tentativa-02-07.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P043-P07",
+      "character_id": "MIKU",
+      "expected": "Humanoide felina próxima de Snaymi, cabelos violetas, orelhas/cauda felinas.",
+      "observed": "Identidade e proximidade correspondem.",
+      "evidence": "revisoes/043-tentativa-02/043-tentativa-02-07.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P043-P07",
+      "character_id": "SNAYMI",
+      "expected": "Cabelo/olhos castanhos/âmbar, gola marrom, ombro direito ferido; chama ausente.",
+      "observed": "Gola marrom e ferimento no ombro; face sem marcas novas; chama ausente.",
+      "evidence": "revisoes/043-tentativa-02/043-tentativa-02-07.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "CANONICAL_STATE",
+      "impact_material": false
+    }
+  ],
+  "page_review": {
+    "candidate_id": "T2-C12-P043-CAND-02",
+    "panel_count_expected": 7,
+    "panel_count_observed": 7,
+    "checks": [
+      {
+        "category": "PANEL_COUNT",
+        "expected": "7 painéis planejados",
+        "observed": "7 painéis separados",
+        "result": "PASS",
+        "severity": "INFO",
+        "impact_material": false,
+        "evidence": "Imagem completa e inspeção dos sete recortes."
+      },
+      {
+        "category": "READING_ORDER",
+        "expected": "Ordem RTL P01–P07.",
+        "observed": "P01 à direita de P02 e P04 à direita de P05; sequência lida 1–7.",
+        "result": "PASS",
+        "severity": "INFO",
+        "impact_material": false,
+        "evidence": "Imagem completa."
+      },
+      {
+        "category": "NARRATIVE",
+        "expected": "Chama presente P01–P03, extinta P04 e ausente depois; Miku reage e Fernanda ri.",
+        "observed": "Sequência da chama e ações de Miku/Fernanda correspondem.",
+        "result": "PASS",
+        "severity": "INFO",
+        "impact_material": false,
+        "evidence": "Recortes P01–P07."
+      },
+      {
+        "category": "DIALOGUE_LEGIBILITY",
+        "expected": "D49/D50/D51 exatamente, inclusive emoji D50.",
+        "observed": "Três falas legíveis e exatas, sem texto terminal adicional.",
+        "result": "PASS",
+        "severity": "INFO",
+        "impact_material": false,
+        "evidence": "Recortes P02/P05/P06."
+      },
+      {
+        "category": "CONTINUITY",
+        "expected": "Gola marrom, ferimento no ombro direito, rosto de Fernanda sem cicatriz facial; estados contínuos.",
+        "observed": "Gola marrom, ombro ferido, face de Fernanda limpa e chama extingue-se em P04.",
+        "result": "PASS",
+        "severity": "INFO",
+        "impact_material": false,
+        "evidence": "P041/P042 finais e recortes P04/P05/P07."
+      },
+      {
+        "category": "GEOMETRY",
+        "expected": "Composição flexível preserva leitura RTL e contagem.",
+        "observed": "Pares horizontais estão dispostos para a leitura correta; sete quadros.",
+        "result": "PASS",
+        "severity": "INFO",
+        "impact_material": false,
+        "evidence": "Imagem completa."
+      }
+    ]
+  },
+  "status": "APPROVED",
+  "reviewed_at": "2026-12-17T00:17:40.8077885-03:00"
+}

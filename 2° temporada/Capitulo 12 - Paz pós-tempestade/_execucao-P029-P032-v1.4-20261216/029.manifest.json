@@ -1,0 +1,2730 @@
+{
+  "protocol_version": "1.4",
+  "chapter": {
+    "id": "T2-C12",
+    "season": 2,
+    "number": 12,
+    "title": "Paz Pós-Tempestade"
+  },
+  "page_number": 29,
+  "storyboard": {
+    "id": "T2-C12-P029-P032-v1.4",
+    "path": "storyboard-P029-P032-v1.4.md",
+    "status": "APPROVED"
+  },
+  "panel_count": 5,
+  "roster": [
+    "BRICK",
+    "SNAYMI",
+    "LUFA",
+    "RILEY",
+    "ZACK",
+    "FERNANDA",
+    "MIKU",
+    "SYRAX"
+  ],
+  "characters": [
+    {
+      "id": "BRICK",
+      "name": "Brick",
+      "aliases": []
+    },
+    {
+      "id": "SNAYMI",
+      "name": "Snaymi",
+      "aliases": []
+    },
+    {
+      "id": "LUFA",
+      "name": "Lufa",
+      "aliases": []
+    },
+    {
+      "id": "RILEY",
+      "name": "Riley",
+      "aliases": []
+    },
+    {
+      "id": "ZACK",
+      "name": "Zack",
+      "aliases": []
+    },
+    {
+      "id": "FERNANDA",
+      "name": "Fernanda",
+      "aliases": []
+    },
+    {
+      "id": "MIKU",
+      "name": "Miku",
+      "aliases": []
+    },
+    {
+      "id": "SYRAX",
+      "name": "Syrax",
+      "aliases": []
+    }
+  ],
+  "profiles": [
+    {
+      "id": "BRICK-12-BASE",
+      "character_id": "BRICK",
+      "status": "ACTIVE",
+      "valid_from_page": 1,
+      "valid_to_page": null,
+      "form": "humano",
+      "outfit_id": "BRICK-BASE",
+      "hairstyle_id": "BRICK-CASTANHO-CURTO",
+      "temporary_state": {},
+      "sources": [
+        {
+          "id": "S1",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Brick\\01 - Identidade\\Brick - Ficha Mestre.md",
+          "kind": "CANONICAL",
+          "field": "identidade e traços discriminativos"
+        },
+        {
+          "id": "S2",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Brick\\06 - Referências Visuais\\Imagens\\BRICK.png",
+          "kind": "VISUAL_REFERENCE",
+          "field": "aparência ativa e figurino"
+        }
+      ],
+      "anchors": [
+        {
+          "id": "BR-A1",
+          "text": "homem humano adulto de porte musculoso",
+          "source_id": "S1"
+        },
+        {
+          "id": "BR-A2",
+          "text": "cabelo castanho e olhos castanhos",
+          "source_id": "S1"
+        }
+      ]
+    },
+    {
+      "id": "SNAYMI-12-BASE",
+      "character_id": "SNAYMI",
+      "status": "ACTIVE",
+      "valid_from_page": 1,
+      "valid_to_page": null,
+      "form": "humano",
+      "outfit_id": "SNAYMI-12-AVENTURA",
+      "hairstyle_id": "SNAYMI-CASTANHO-DESALINHADO",
+      "temporary_state": {},
+      "sources": [
+        {
+          "id": "S1",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Snaymi\\01 - Identidade\\Snaymi - Ficha Mestre.md",
+          "kind": "CANONICAL",
+          "field": "identidade e traços discriminativos"
+        },
+        {
+          "id": "S2",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Referências Visuais\\Capítulo 11\\Snaymi - figurino de aventura.png",
+          "kind": "VISUAL_REFERENCE",
+          "field": "aparência ativa e figurino"
+        }
+      ],
+      "anchors": [
+        {
+          "id": "SN-A1",
+          "text": "cabelo castanho desalinhado e olhos âmbar",
+          "source_id": "S1"
+        },
+        {
+          "id": "SN-A2",
+          "text": "casaco escuro comprido com gola de pele e detalhes dourados",
+          "source_id": "S2"
+        }
+      ]
+    },
+    {
+      "id": "LUFA-12-ARQUEIRA",
+      "character_id": "LUFA",
+      "status": "ACTIVE",
+      "valid_from_page": 1,
+      "valid_to_page": null,
+      "form": "humanoide",
+      "outfit_id": "LUFA-12-ARQUEIRA",
+      "hairstyle_id": "LUFA-CABELO-NEGRO-LONGO-FLORAL",
+      "temporary_state": {
+        "memory_status": "não reconhece Snaymi; reconhece os demais; causa, extensão e reversibilidade indeterminadas"
+      },
+      "sources": [
+        {
+          "id": "S1",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Lufa\\01 - Identidade\\Lufa - Ficha Mestre.md",
+          "kind": "CANONICAL",
+          "field": "identidade e traços discriminativos"
+        },
+        {
+          "id": "S2",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Lufa\\06 - Referências Visuais\\Imagens\\LUFA.png",
+          "kind": "VISUAL_REFERENCE",
+          "field": "aparência ativa e figurino"
+        }
+      ],
+      "anchors": [
+        {
+          "id": "LU-A1",
+          "text": "cabelo negro longo e volumoso com ornamentos florais",
+          "source_id": "S1"
+        },
+        {
+          "id": "LU-A2",
+          "text": "olhos dourado-acastanhados",
+          "source_id": "S1"
+        },
+        {
+          "id": "LU-A3",
+          "text": "roupa verde e creme com couro marrom e manto verde",
+          "source_id": "S2"
+        }
+      ]
+    },
+    {
+      "id": "RILEY-12-VIAJANTE",
+      "character_id": "RILEY",
+      "status": "ACTIVE",
+      "valid_from_page": 1,
+      "valid_to_page": null,
+      "form": "elfa",
+      "outfit_id": "RILEY-12-VIAJANTE",
+      "hairstyle_id": "RILEY-CABELO-VERDE",
+      "temporary_state": {},
+      "sources": [
+        {
+          "id": "S1",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Riley\\01 - Identidade\\Riley - Ficha Mestre.md",
+          "kind": "CANONICAL",
+          "field": "identidade e traços discriminativos"
+        },
+        {
+          "id": "S2",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Referências Visuais\\Capítulo 9\\Riley com capuz.png",
+          "kind": "VISUAL_REFERENCE",
+          "field": "aparência ativa e figurino"
+        }
+      ],
+      "anchors": [
+        {
+          "id": "RI-A1",
+          "text": "elfa de cabelo verde e olhos verdes",
+          "source_id": "S1"
+        },
+        {
+          "id": "RI-A2",
+          "text": "manto verde e roupa de viagem verde e branca",
+          "source_id": "S2"
+        }
+      ]
+    },
+    {
+      "id": "ZACK-12-ARMADURA",
+      "character_id": "ZACK",
+      "status": "ACTIVE",
+      "valid_from_page": 1,
+      "valid_to_page": null,
+      "form": "humano",
+      "outfit_id": "ZACK-12-ARMADURA",
+      "hairstyle_id": "ZACK-CASTANHO-CURTO",
+      "temporary_state": {},
+      "sources": [
+        {
+          "id": "S1",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Zack\\01 - Identidade\\Zack - Ficha Mestre.md",
+          "kind": "CANONICAL",
+          "field": "identidade e traços discriminativos"
+        },
+        {
+          "id": "S2",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Referências Visuais\\Capítulo 9\\Zack set completo.png",
+          "kind": "VISUAL_REFERENCE",
+          "field": "aparência ativa e figurino"
+        }
+      ],
+      "anchors": [
+        {
+          "id": "ZA-A1",
+          "text": "cabelo curto castanho",
+          "source_id": "S1"
+        },
+        {
+          "id": "ZA-A2",
+          "text": "armadura azul, prata e dourado",
+          "source_id": "S2"
+        }
+      ]
+    },
+    {
+      "id": "FERNANDA-12-COMBATE",
+      "character_id": "FERNANDA",
+      "status": "ACTIVE",
+      "valid_from_page": 1,
+      "valid_to_page": null,
+      "form": "humana",
+      "outfit_id": "FERNANDA-12-COMBATE",
+      "hairstyle_id": "FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS",
+      "temporary_state": {},
+      "sources": [
+        {
+          "id": "S1",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Fernanda\\99 - Fontes Originais\\Fernanda - Ficha Canônica Consolidada.txt",
+          "kind": "CANONICAL",
+          "field": "identidade e traços discriminativos"
+        },
+        {
+          "id": "S2",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Referências Visuais\\Capítulo 11\\Fernanda - uniforme imperial de combate.png",
+          "kind": "VISUAL_REFERENCE",
+          "field": "aparência ativa e figurino"
+        }
+      ],
+      "anchors": [
+        {
+          "id": "FE-A1",
+          "text": "cabelos ruivos em rabo de cavalo comprido com tranças laterais",
+          "source_id": "S1"
+        },
+        {
+          "id": "FE-A2",
+          "text": "olhos âmbar",
+          "source_id": "S1"
+        },
+        {
+          "id": "FE-A3",
+          "text": "uniforme azul-escuro com detalhes dourados",
+          "source_id": "S2"
+        }
+      ]
+    },
+    {
+      "id": "MIKU-12-HUMANOIDE",
+      "character_id": "MIKU",
+      "status": "ACTIVE",
+      "valid_from_page": 1,
+      "valid_to_page": null,
+      "form": "humanoide felina",
+      "outfit_id": "MIKU-12-HUMANOIDE-COMBATE",
+      "hairstyle_id": "MIKU-CABELO-VIOLETA-ESCURO",
+      "temporary_state": {
+        "tail_motion": "slowly_moving",
+        "ear_position": "neutral"
+      },
+      "sources": [
+        {
+          "id": "S1",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Miku\\01 - Identidade\\Miku - Ficha Mestre.md",
+          "kind": "CANONICAL",
+          "field": "identidade e traços discriminativos"
+        },
+        {
+          "id": "S2",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Referências Visuais\\Capítulo 11\\Miku - traje de combate felina.png",
+          "kind": "VISUAL_REFERENCE",
+          "field": "aparência ativa e figurino"
+        }
+      ],
+      "anchors": [
+        {
+          "id": "MI-A1",
+          "text": "humanoide felina de cabelo violeta escuro e olhos dourados",
+          "source_id": "S1"
+        },
+        {
+          "id": "MI-A2",
+          "text": "orelhas felinas negras de interior claro",
+          "source_id": "S1"
+        },
+        {
+          "id": "MI-A3",
+          "text": "cauda escura com adorno violeta e guizo dourado",
+          "source_id": "S1"
+        },
+        {
+          "id": "MI-A4",
+          "text": "traje preto e violeta com detalhes dourados",
+          "source_id": "S2"
+        }
+      ]
+    },
+    {
+      "id": "SYRAX-12-HUMANOIDE",
+      "character_id": "SYRAX",
+      "status": "ACTIVE",
+      "valid_from_page": 1,
+      "valid_to_page": null,
+      "form": "humanoide dracônica",
+      "outfit_id": "SYRAX-12-HUMANOIDE",
+      "hairstyle_id": "SYRAX-NEGRO-LONGO-MECHAS-CINZA",
+      "temporary_state": {
+        "scene_status": "ausente; paradeiro não especificado"
+      },
+      "sources": [
+        {
+          "id": "S1",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Syrax\\01 - Identidade\\Syrax - Ficha Mestre.md",
+          "kind": "CANONICAL",
+          "field": "identidade e traços discriminativos"
+        },
+        {
+          "id": "S2",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Referências Visuais\\Capítulo 11\\Syrax - forma humanoide.png",
+          "kind": "VISUAL_REFERENCE",
+          "field": "aparência ativa e figurino"
+        }
+      ],
+      "anchors": [
+        {
+          "id": "SY-A1",
+          "text": "forma humanoide de dragoa com cabelos negros longos e mechas cinza",
+          "source_id": "S1"
+        },
+        {
+          "id": "SY-A2",
+          "text": "chifres negros, escamas no rosto e pescoço, olhos brancos de pupila vertical e cauda",
+          "source_id": "S1"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "R-BRICK",
+      "path": "K:\\meu-manga\\Cérebro para o CODEX\\Brick\\06 - Referências Visuais\\Imagens\\BRICK.png",
+      "character_id": "BRICK",
+      "profile_id": "BRICK-12-BASE",
+      "purpose": "IDENTITY",
+      "active": true,
+      "selected": true,
+      "essential": true,
+      "deliverability": "AVAILABLE",
+      "sha256": "83BCFA585A7DD236B784294AD3501B49C8CF8A1826F01C943D882CFBDB826740",
+      "status": "PREPARADA PARA ENVIO",
+      "history": [
+        "LOCALIZADA",
+        "LIDA",
+        "INSPECIONADA",
+        "SELECIONADA",
+        "PREPARADA PARA ENVIO"
+      ],
+      "inspection": {
+        "status": "PASS",
+        "visual_subject_id": "BRICK",
+        "evidence": "Inspecionada visualmente: referência reconhecida como Brick; finalidade IDENTITY; associada ao perfil BRICK-12-BASE."
+      }
+    },
+    {
+      "id": "R-SNAYMI",
+      "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Referências Visuais\\Capítulo 11\\Snaymi - figurino de aventura.png",
+      "character_id": "SNAYMI",
+      "profile_id": "SNAYMI-12-BASE",
+      "purpose": "OUTFIT",
+      "active": true,
+      "selected": true,
+      "essential": true,
+      "deliverability": "AVAILABLE",
+      "sha256": "2D1A3BEDFDE5E8544B9CE854A1A29D72B616DF8FAF96AD7C8B9E30735D36A4D0",
+      "status": "PREPARADA PARA ENVIO",
+      "history": [
+        "LOCALIZADA",
+        "LIDA",
+        "INSPECIONADA",
+        "SELECIONADA",
+        "PREPARADA PARA ENVIO"
+      ],
+      "inspection": {
+        "status": "PASS",
+        "visual_subject_id": "SNAYMI",
+        "evidence": "Inspecionada visualmente: referência reconhecida como Snaymi; finalidade OUTFIT; associada ao perfil SNAYMI-12-BASE."
+      }
+    },
+    {
+      "id": "R-LUFA",
+      "path": "K:\\meu-manga\\Cérebro para o CODEX\\Lufa\\06 - Referências Visuais\\Imagens\\LUFA.png",
+      "character_id": "LUFA",
+      "profile_id": "LUFA-12-ARQUEIRA",
+      "purpose": "OUTFIT",
+      "active": true,
+      "selected": true,
+      "essential": true,
+      "deliverability": "AVAILABLE",
+      "sha256": "F9448878DB39F6EDD53FC9CEC70AC28B01015DC7BDE2192A2060631E39D77DF6",
+      "status": "ENVIADA",
+      "history": [
+        "LOCALIZADA",
+        "LIDA",
+        "INSPECIONADA",
+        "SELECIONADA",
+        "PREPARADA PARA ENVIO",
+        "ENVIADA"
+      ],
+      "inspection": {
+        "status": "PASS",
+        "visual_subject_id": "LUFA",
+        "evidence": "Inspecionada visualmente: referência reconhecida como Lufa; finalidade OUTFIT; associada ao perfil LUFA-12-ARQUEIRA."
+      },
+      "send_evidence": "Invocações image_gen.imagegen T01 e T02 observadas com o caminho desta referência na lista referenced_image_paths; imagens retornadas, sem recibo individual de aceite."
+    },
+    {
+      "id": "R-RILEY",
+      "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Referências Visuais\\Capítulo 9\\Riley com capuz.png",
+      "character_id": "RILEY",
+      "profile_id": "RILEY-12-VIAJANTE",
+      "purpose": "OUTFIT",
+      "active": true,
+      "selected": true,
+      "essential": true,
+      "deliverability": "AVAILABLE",
+      "sha256": "3B44C582722A831244C46641D25FAFA4D46D252C8757F4046D4889F0F84784F9",
+      "status": "ENVIADA",
+      "history": [
+        "LOCALIZADA",
+        "LIDA",
+        "INSPECIONADA",
+        "SELECIONADA",
+        "PREPARADA PARA ENVIO",
+        "ENVIADA"
+      ],
+      "inspection": {
+        "status": "PASS",
+        "visual_subject_id": "RILEY",
+        "evidence": "Inspecionada visualmente: referência reconhecida como Riley; finalidade OUTFIT; associada ao perfil RILEY-12-VIAJANTE."
+      },
+      "send_evidence": "Invocações image_gen.imagegen T01 e T02 observadas com o caminho desta referência na lista referenced_image_paths; imagens retornadas, sem recibo individual de aceite."
+    },
+    {
+      "id": "R-ZACK",
+      "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Referências Visuais\\Capítulo 9\\Zack set completo.png",
+      "character_id": "ZACK",
+      "profile_id": "ZACK-12-ARMADURA",
+      "purpose": "OUTFIT",
+      "active": true,
+      "selected": true,
+      "essential": true,
+      "deliverability": "AVAILABLE",
+      "sha256": "C8706DF32CFE465CDD1FCCA77C1368BFF0E3B94AE5C0F577FF0C9F899D0D52F1",
+      "status": "ENVIADA",
+      "history": [
+        "LOCALIZADA",
+        "LIDA",
+        "INSPECIONADA",
+        "SELECIONADA",
+        "PREPARADA PARA ENVIO",
+        "ENVIADA"
+      ],
+      "inspection": {
+        "status": "PASS",
+        "visual_subject_id": "ZACK",
+        "evidence": "Inspecionada visualmente: referência reconhecida como Zack; finalidade OUTFIT; associada ao perfil ZACK-12-ARMADURA."
+      },
+      "send_evidence": "Invocações image_gen.imagegen T01 e T02 observadas com o caminho desta referência na lista referenced_image_paths; imagens retornadas, sem recibo individual de aceite."
+    },
+    {
+      "id": "R-FERNANDA",
+      "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Referências Visuais\\Capítulo 11\\Fernanda - uniforme imperial de combate.png",
+      "character_id": "FERNANDA",
+      "profile_id": "FERNANDA-12-COMBATE",
+      "purpose": "OUTFIT",
+      "active": true,
+      "selected": true,
+      "essential": true,
+      "deliverability": "AVAILABLE",
+      "sha256": "9485C44C10D361724847EBB897CABDE6ED6FCC26DE0FA0BA11D5B38E07EE27B9",
+      "status": "ENVIADA",
+      "history": [
+        "LOCALIZADA",
+        "LIDA",
+        "INSPECIONADA",
+        "SELECIONADA",
+        "PREPARADA PARA ENVIO",
+        "ENVIADA"
+      ],
+      "inspection": {
+        "status": "PASS",
+        "visual_subject_id": "FERNANDA",
+        "evidence": "Inspecionada visualmente: referência reconhecida como Fernanda; finalidade OUTFIT; associada ao perfil FERNANDA-12-COMBATE."
+      },
+      "send_evidence": "Invocações image_gen.imagegen T01 e T02 observadas com o caminho desta referência na lista referenced_image_paths; imagens retornadas, sem recibo individual de aceite."
+    },
+    {
+      "id": "R-MIKU",
+      "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Referências Visuais\\Capítulo 11\\Miku - traje de combate felina.png",
+      "character_id": "MIKU",
+      "profile_id": "MIKU-12-HUMANOIDE",
+      "purpose": "OUTFIT",
+      "active": true,
+      "selected": true,
+      "essential": true,
+      "deliverability": "AVAILABLE",
+      "sha256": "7CAA400BC62985D1EE5F56EE6DA5083D4B467F9A4352D59B8C51BF3C9227F63C",
+      "status": "ENVIADA",
+      "history": [
+        "LOCALIZADA",
+        "LIDA",
+        "INSPECIONADA",
+        "SELECIONADA",
+        "PREPARADA PARA ENVIO",
+        "ENVIADA"
+      ],
+      "inspection": {
+        "status": "PASS",
+        "visual_subject_id": "MIKU",
+        "evidence": "Inspecionada visualmente: referência reconhecida como Miku; finalidade OUTFIT; associada ao perfil MIKU-12-HUMANOIDE."
+      },
+      "send_evidence": "Invocações image_gen.imagegen T01 e T02 observadas com o caminho desta referência na lista referenced_image_paths; imagens retornadas, sem recibo individual de aceite."
+    },
+    {
+      "id": "R-SYRAX",
+      "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Referências Visuais\\Capítulo 11\\Syrax - forma humanoide.png",
+      "character_id": "SYRAX",
+      "profile_id": "SYRAX-12-HUMANOIDE",
+      "purpose": "FORM",
+      "active": true,
+      "selected": true,
+      "essential": true,
+      "deliverability": "AVAILABLE",
+      "sha256": "13617838CFE0DF2047450952FADDFC1666A562C846BB6B23D12D3E5C9A50878E",
+      "status": "PREPARADA PARA ENVIO",
+      "history": [
+        "LOCALIZADA",
+        "LIDA",
+        "INSPECIONADA",
+        "SELECIONADA",
+        "PREPARADA PARA ENVIO"
+      ],
+      "inspection": {
+        "status": "PASS",
+        "visual_subject_id": "SYRAX",
+        "evidence": "Inspecionada visualmente: referência reconhecida como Syrax; finalidade FORM; associada ao perfil SYRAX-12-HUMANOIDE."
+      }
+    },
+    {
+      "id": "R-P027-STYLE",
+      "path": "K:\\meu-manga\\2° temporada\\Capitulo 12 - Paz pós-tempestade\\027.png",
+      "character_id": null,
+      "profile_id": null,
+      "purpose": "STYLE",
+      "active": true,
+      "selected": true,
+      "essential": false,
+      "deliverability": "AVAILABLE",
+      "sha256": "0F6E20E5ED80F9BBFB39CB97D737648C4A0AA739D8E29D36D8F98C3F7E6F407D",
+      "status": "PREPARADA PARA ENVIO",
+      "history": [
+        "LOCALIZADA",
+        "LIDA",
+        "INSPECIONADA",
+        "SELECIONADA",
+        "PREPARADA PARA ENVIO"
+      ],
+      "inspection": {
+        "status": "PASS",
+        "evidence": "Inspecionada apenas para continuidade de moldura, título e folio; não copiar composição."
+      }
+    },
+    {
+      "id": "R-P028-STYLE",
+      "path": "K:\\meu-manga\\2° temporada\\Capitulo 12 - Paz pós-tempestade\\028.png",
+      "character_id": null,
+      "profile_id": null,
+      "purpose": "STYLE",
+      "active": true,
+      "selected": true,
+      "essential": false,
+      "deliverability": "AVAILABLE",
+      "sha256": "6170BF0DEB1BDDA4DD4B940B8924EFB3ED0619770C5DEAE8618DEAF8CF854CE8",
+      "status": "PREPARADA PARA ENVIO",
+      "history": [
+        "LOCALIZADA",
+        "LIDA",
+        "INSPECIONADA",
+        "SELECIONADA",
+        "PREPARADA PARA ENVIO"
+      ],
+      "inspection": {
+        "status": "PASS",
+        "evidence": "Infográfico consultado apenas para cabeçalho/folio; não reutilizar o layout."
+      }
+    },
+    {
+      "id": "R-P029-GEOMETRY-TEMPLATE",
+      "path": "K:\\meu-manga\\2° temporada\\Capitulo 12 - Paz pós-tempestade\\_execucao-P029-P032-v1.4-20261216\\029-layout-template.png",
+      "character_id": null,
+      "profile_id": null,
+      "purpose": "COMPOSITION",
+      "active": true,
+      "selected": true,
+      "essential": true,
+      "deliverability": "AVAILABLE",
+      "sha256": "62A9D876C080594CF34AAF2F5297DB17A879060F1749F7773BB403BC7DB00AD2",
+      "status": "ENVIADA",
+      "history": [
+        "LOCALIZADA",
+        "LIDA",
+        "INSPECIONADA",
+        "SELECIONADA",
+        "PREPARADA PARA ENVIO",
+        "ENVIADA"
+      ],
+      "inspection": {
+        "status": "PASS",
+        "evidence": "Gabarito externo criado conforme coordenadas do storyboard; molduras P01–P05 e cabeçalho/folio nas proporções planejadas."
+      },
+      "send_evidence": "Imagem anexada na chamada T04 na posição 1; usada como gabarito."
+    },
+    {
+      "id": "R-P029-CHARACTER-BOARD",
+      "path": "K:\\meu-manga\\2° temporada\\Capitulo 12 - Paz pós-tempestade\\_execucao-P029-P032-v1.4-20261216\\029-character-reference-board.png",
+      "character_id": null,
+      "profile_id": null,
+      "purpose": "COMPOSITION",
+      "active": true,
+      "selected": true,
+      "essential": true,
+      "deliverability": "AVAILABLE",
+      "sha256": "18D4133DFBEBCD2AE63B310D84E999CE692364CC6E5ECC003604978823D9FEDF",
+      "status": "ENVIADA",
+      "history": [
+        "LOCALIZADA",
+        "LIDA",
+        "INSPECIONADA",
+        "SELECIONADA",
+        "PREPARADA PARA ENVIO",
+        "ENVIADA"
+      ],
+      "inspection": {
+        "status": "PASS",
+        "evidence": "Folha de transmissão com cinco imagens canônicas identificadas, da esquerda para a direita: LUFA, RILEY, ZACK, FERNANDA, MIKU; sem alterar os originais."
+      },
+      "send_evidence": "Imagem anexada na chamada T04 na posição 2; cinco referências canônicas identificadas na folha."
+    }
+  ],
+  "panels": [
+    {
+      "id": "P01",
+      "timeline_id": "main",
+      "composition": {
+        "type": "wide_establishing",
+        "geometry": {
+          "x": 0,
+          "y": 0,
+          "width": 1000,
+          "height": 250,
+          "coordinate_space": "1000x1300"
+        },
+        "camera": "Plano geral na altura dos olhos; eixo fixo do lado oposto à entrada.",
+        "visual_description": "Sala de madeira à noite. Lufa sentada ao centro-esquerda; Riley perto dela, mão próxima à testa e círculo mágico luminoso girando sobre a palma. Riley segue as inscrições com os olhos verdes. Zack observa junto à mesa à direita. Fernanda sentada junto à entrada com Miku, cuja cauda balança devagar. Porta do quarto ao fundo-direita fechada. Luz suave e neutra, sem luminária visível."
+      },
+      "cast": [
+        {
+          "character_id": "LUFA",
+          "profile_id": "LUFA-12-ARQUEIRA",
+          "reference_ids": [
+            "R-LUFA"
+          ],
+          "position": "sentada, centro-esquerda",
+          "action": "permanece na avaliação",
+          "expression": "atenta, serena",
+          "form": "humanoide",
+          "outfit_id": "LUFA-12-ARQUEIRA",
+          "hairstyle_id": "LUFA-CABELO-NEGRO-LONGO-FLORAL",
+          "temporary_state": {
+            "memory_status": "não reconhece Snaymi; reconhece os demais; causa, extensão e reversibilidade indeterminadas"
+          },
+          "prompt_anchor_ids": [
+            "LU-A1",
+            "LU-A2",
+            "LU-A3"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null
+        },
+        {
+          "character_id": "RILEY",
+          "profile_id": "RILEY-12-VIAJANTE",
+          "reference_ids": [
+            "R-RILEY"
+          ],
+          "position": "ao lado de Lufa",
+          "action": "mantém a mão junto à testa e observa as inscrições",
+          "expression": "concentrada",
+          "form": "elfa",
+          "outfit_id": "RILEY-12-VIAJANTE",
+          "hairstyle_id": "RILEY-CABELO-VERDE",
+          "temporary_state": {},
+          "prompt_anchor_ids": [
+            "RI-A1",
+            "RI-A2"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null
+        },
+        {
+          "character_id": "ZACK",
+          "profile_id": "ZACK-12-ARMADURA",
+          "reference_ids": [
+            "R-ZACK"
+          ],
+          "position": "perto da mesa à direita",
+          "action": "observa o procedimento",
+          "expression": "atento",
+          "form": "humano",
+          "outfit_id": "ZACK-12-ARMADURA",
+          "hairstyle_id": "ZACK-CASTANHO-CURTO",
+          "temporary_state": {},
+          "prompt_anchor_ids": [
+            "ZA-A1",
+            "ZA-A2"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null
+        },
+        {
+          "character_id": "FERNANDA",
+          "profile_id": "FERNANDA-12-COMBATE",
+          "reference_ids": [
+            "R-FERNANDA"
+          ],
+          "position": "sentada perto da entrada",
+          "action": "acompanha em silêncio",
+          "expression": "contida",
+          "form": "humana",
+          "outfit_id": "FERNANDA-12-COMBATE",
+          "hairstyle_id": "FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS",
+          "temporary_state": {},
+          "prompt_anchor_ids": [
+            "FE-A1",
+            "FE-A2",
+            "FE-A3"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null
+        },
+        {
+          "character_id": "MIKU",
+          "profile_id": "MIKU-12-HUMANOIDE",
+          "reference_ids": [
+            "R-MIKU"
+          ],
+          "position": "ao lado de Fernanda",
+          "action": "balança lentamente a cauda",
+          "expression": "calma",
+          "form": "humanoide felina",
+          "outfit_id": "MIKU-12-HUMANOIDE-COMBATE",
+          "hairstyle_id": "MIKU-CABELO-VIOLETA-ESCURO",
+          "temporary_state": {
+            "tail_motion": "slowly_moving",
+            "ear_position": "neutral"
+          },
+          "prompt_anchor_ids": [
+            "MI-A1",
+            "MI-A2",
+            "MI-A3",
+            "MI-A4"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null
+        }
+      ],
+      "objects": [
+        {
+          "id": "MAGIC_CIRCLE",
+          "state": "luminoso e girando, pequeno",
+          "location": "sobre a palma de Riley junto à testa de Lufa"
+        },
+        {
+          "id": "BEDROOM_DOOR",
+          "state": "fechada",
+          "location": "parede ao fundo, lado direito; permanece fechada"
+        },
+        {
+          "id": "ENTRANCE_DOOR",
+          "state": "fechada",
+          "location": "parede esquerda da sala"
+        }
+      ],
+      "transitions": [],
+      "dialogue": [],
+      "narration": [
+        "Após os acontecimentos no Mundo Invertido, Snaymi e seus companheiros finalmente haviam se reunido com Brick, Zack e Riley.",
+        "O grupo havia se acomodado em uma cabana de madeira para passar a noite. O interior era simples, composto por uma pequena sala, uma mesa rústica, algumas cadeiras e quartos separados.",
+        "Syrax não estava junto deles."
+      ],
+      "sound_effects": [
+        "Vuum..."
+      ]
+    },
+    {
+      "id": "P02",
+      "timeline_id": "main",
+      "composition": {
+        "type": "wide_horizontal",
+        "geometry": {
+          "x": 0,
+          "y": 260,
+          "width": 1000,
+          "height": 190,
+          "coordinate_space": "1000x1300"
+        },
+        "camera": "Plano médio contínuo, sem inverter o eixo.",
+        "visual_description": "Riley estreita discretamente os olhos. O círculo diminui até desaparecer; ela abaixa a mão. Lufa pisca algumas vezes."
+      },
+      "cast": [
+        {
+          "character_id": "RILEY",
+          "profile_id": "RILEY-12-VIAJANTE",
+          "reference_ids": [
+            "R-RILEY"
+          ],
+          "position": "ao lado de Lufa",
+          "action": "estreita os olhos, deixa o círculo desaparecer e abaixa a mão",
+          "expression": "concentrada",
+          "form": "elfa",
+          "outfit_id": "RILEY-12-VIAJANTE",
+          "hairstyle_id": "RILEY-CABELO-VERDE",
+          "temporary_state": {},
+          "prompt_anchor_ids": [
+            "RI-A1",
+            "RI-A2"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null
+        },
+        {
+          "character_id": "LUFA",
+          "profile_id": "LUFA-12-ARQUEIRA",
+          "reference_ids": [
+            "R-LUFA"
+          ],
+          "position": "sentada, centro-esquerda",
+          "action": "pisca algumas vezes e pergunta",
+          "expression": "curiosa",
+          "form": "humanoide",
+          "outfit_id": "LUFA-12-ARQUEIRA",
+          "hairstyle_id": "LUFA-CABELO-NEGRO-LONGO-FLORAL",
+          "temporary_state": {
+            "memory_status": "não reconhece Snaymi; reconhece os demais; causa, extensão e reversibilidade indeterminadas"
+          },
+          "prompt_anchor_ids": [
+            "LU-A1",
+            "LU-A2",
+            "LU-A3"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null
+        }
+      ],
+      "objects": [
+        {
+          "id": "MAGIC_CIRCLE",
+          "state": "apagado; leitura concluída",
+          "location": "sobre a palma de Riley junto à testa de Lufa"
+        },
+        {
+          "id": "BEDROOM_DOOR",
+          "state": "fechada",
+          "location": "parede ao fundo, lado direito; permanece fechada"
+        },
+        {
+          "id": "ENTRANCE_DOOR",
+          "state": "fechada",
+          "location": "parede esquerda da sala"
+        }
+      ],
+      "transitions": [
+        {
+          "object_id": "MAGIC_CIRCLE",
+          "field": "state",
+          "from": "luminoso e girando, pequeno",
+          "to": "apagado; leitura concluída",
+          "authorized_by": "roteiro fornecido pelo autor",
+          "event_id": "C12-P029-CIRCULO",
+          "source_path": "C:\\Users\\sneym\\.codex\\attachments\\3c064142-9aa9-4057-9861-f538f5fd6315\\Texto colado.txt"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Lufa",
+          "text": "E então?"
+        }
+      ],
+      "narration": [],
+      "sound_effects": [
+        "Fwish..."
+      ]
+    },
+    {
+      "id": "P03",
+      "timeline_id": "main",
+      "composition": {
+        "type": "reaction_wide",
+        "geometry": {
+          "x": 0,
+          "y": 460,
+          "width": 1000,
+          "height": 260,
+          "coordinate_space": "1000x1300"
+        },
+        "camera": "Plano geral curto das reações; quarto fechado legível ao fundo-direita.",
+        "visual_description": "A voz de Brick atravessa as paredes, vinda do quarto fechado; Brick e Snaymi continuam fora de quadro. Riley vira o rosto abruptamente, Zack ergue a cabeça, Lufa inclina o rosto com curiosidade."
+      },
+      "cast": [
+        {
+          "character_id": "BRICK",
+          "profile_id": "BRICK-12-BASE",
+          "reference_ids": [
+            "R-BRICK"
+          ],
+          "position": "fora de quadro, voz do quarto fechado",
+          "action": "grita a frase literal sem aparecer",
+          "expression": "voz enfática; expressão não visível",
+          "form": "humano",
+          "outfit_id": "BRICK-BASE",
+          "hairstyle_id": "BRICK-CASTANHO-CURTO",
+          "temporary_state": {},
+          "prompt_anchor_ids": [],
+          "occluded_anchor_ids": [
+            "BR-A1",
+            "BR-A2"
+          ],
+          "occlusion_reason": "roteiro mantém Brick fora de quadro, falando através da porta fechada"
+        },
+        {
+          "character_id": "RILEY",
+          "profile_id": "RILEY-12-VIAJANTE",
+          "reference_ids": [
+            "R-RILEY"
+          ],
+          "position": "junto à cadeira",
+          "action": "vira o rosto ao quarto",
+          "expression": "sobressaltada",
+          "form": "elfa",
+          "outfit_id": "RILEY-12-VIAJANTE",
+          "hairstyle_id": "RILEY-CABELO-VERDE",
+          "temporary_state": {},
+          "prompt_anchor_ids": [
+            "RI-A1",
+            "RI-A2"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null
+        },
+        {
+          "character_id": "ZACK",
+          "profile_id": "ZACK-12-ARMADURA",
+          "reference_ids": [
+            "R-ZACK"
+          ],
+          "position": "junto à mesa",
+          "action": "ergue a cabeça",
+          "expression": "surpreso",
+          "form": "humano",
+          "outfit_id": "ZACK-12-ARMADURA",
+          "hairstyle_id": "ZACK-CASTANHO-CURTO",
+          "temporary_state": {},
+          "prompt_anchor_ids": [
+            "ZA-A1",
+            "ZA-A2"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null
+        },
+        {
+          "character_id": "LUFA",
+          "profile_id": "LUFA-12-ARQUEIRA",
+          "reference_ids": [
+            "R-LUFA"
+          ],
+          "position": "sentada",
+          "action": "inclina o rosto ao ouvir a voz",
+          "expression": "curiosa, confusa",
+          "form": "humanoide",
+          "outfit_id": "LUFA-12-ARQUEIRA",
+          "hairstyle_id": "LUFA-CABELO-NEGRO-LONGO-FLORAL",
+          "temporary_state": {
+            "memory_status": "não reconhece Snaymi; reconhece os demais; causa, extensão e reversibilidade indeterminadas"
+          },
+          "prompt_anchor_ids": [
+            "LU-A1",
+            "LU-A2",
+            "LU-A3"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null
+        }
+      ],
+      "objects": [
+        {
+          "id": "BEDROOM_DOOR",
+          "state": "fechada",
+          "location": "parede ao fundo, lado direito; permanece fechada"
+        },
+        {
+          "id": "ENTRANCE_DOOR",
+          "state": "fechada",
+          "location": "parede esquerda da sala"
+        }
+      ],
+      "transitions": [],
+      "dialogue": [
+        {
+          "speaker": "Brick (voz fora de quadro, do quarto fechado)",
+          "text": "A LUFA O QUÊ?!?!?!"
+        },
+        {
+          "speaker": "Riley",
+          "text": "...?!"
+        }
+      ],
+      "narration": [
+        "Em um dos quartos, com a porta fechada, Snaymi e Brick conversavam em particular."
+      ],
+      "sound_effects": []
+    },
+    {
+      "id": "P04",
+      "timeline_id": "main",
+      "composition": {
+        "type": "three_person_reaction",
+        "geometry": {
+          "x": 0,
+          "y": 730,
+          "width": 610,
+          "height": 570,
+          "coordinate_space": "1000x1300"
+        },
+        "camera": "Plano médio em profundidade: Riley em primeiro plano; Fernanda e Miku no mesmo eixo.",
+        "visual_description": "Fernanda fecha os olhos por um instante e solta uma respiração pesada. Miku abaixa as orelhas; a cauda, antes tranquila, para junto às pernas. Lufa observa na margem."
+      },
+      "cast": [
+        {
+          "character_id": "RILEY",
+          "profile_id": "RILEY-12-VIAJANTE",
+          "reference_ids": [
+            "R-RILEY"
+          ],
+          "position": "junto a Lufa, primeiro plano",
+          "action": "ouve Fernanda após olhar ao quarto",
+          "expression": "surpresa contida",
+          "form": "elfa",
+          "outfit_id": "RILEY-12-VIAJANTE",
+          "hairstyle_id": "RILEY-CABELO-VERDE",
+          "temporary_state": {},
+          "prompt_anchor_ids": [
+            "RI-A1",
+            "RI-A2"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null
+        },
+        {
+          "character_id": "FERNANDA",
+          "profile_id": "FERNANDA-12-COMBATE",
+          "reference_ids": [
+            "R-FERNANDA"
+          ],
+          "position": "perto da entrada, junto a Miku",
+          "action": "fecha os olhos brevemente e solta o ar",
+          "expression": "cansada, pesarosa",
+          "form": "humana",
+          "outfit_id": "FERNANDA-12-COMBATE",
+          "hairstyle_id": "FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS",
+          "temporary_state": {},
+          "prompt_anchor_ids": [
+            "FE-A1",
+            "FE-A2",
+            "FE-A3"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null
+        },
+        {
+          "character_id": "MIKU",
+          "profile_id": "MIKU-12-HUMANOIDE",
+          "reference_ids": [
+            "R-MIKU"
+          ],
+          "position": "ao lado de Fernanda",
+          "action": "abaixa as orelhas e deixa a cauda imóvel",
+          "expression": "triste",
+          "form": "humanoide felina",
+          "outfit_id": "MIKU-12-HUMANOIDE-COMBATE",
+          "hairstyle_id": "MIKU-CABELO-VIOLETA-ESCURO",
+          "temporary_state": {
+            "tail_motion": "still",
+            "ear_position": "lowered"
+          },
+          "prompt_anchor_ids": [
+            "MI-A1",
+            "MI-A2",
+            "MI-A3",
+            "MI-A4"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null
+        },
+        {
+          "character_id": "LUFA",
+          "profile_id": "LUFA-12-ARQUEIRA",
+          "reference_ids": [
+            "R-LUFA"
+          ],
+          "position": "na margem do quadro",
+          "action": "observa as duas",
+          "expression": "intrigada",
+          "form": "humanoide",
+          "outfit_id": "LUFA-12-ARQUEIRA",
+          "hairstyle_id": "LUFA-CABELO-NEGRO-LONGO-FLORAL",
+          "temporary_state": {
+            "memory_status": "não reconhece Snaymi; reconhece os demais; causa, extensão e reversibilidade indeterminadas"
+          },
+          "prompt_anchor_ids": [
+            "LU-A1",
+            "LU-A2",
+            "LU-A3"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null
+        }
+      ],
+      "objects": [
+        {
+          "id": "BEDROOM_DOOR",
+          "state": "fechada",
+          "location": "parede ao fundo, lado direito; permanece fechada"
+        },
+        {
+          "id": "ENTRANCE_DOOR",
+          "state": "fechada",
+          "location": "parede esquerda da sala"
+        }
+      ],
+      "transitions": [
+        {
+          "character_id": "MIKU",
+          "field": "temporary.tail_motion",
+          "from": "slowly_moving",
+          "to": "still",
+          "authorized_by": "roteiro fornecido pelo autor",
+          "event_id": "C12-P029-CAUDA",
+          "source_path": "C:\\Users\\sneym\\.codex\\attachments\\3c064142-9aa9-4057-9861-f538f5fd6315\\Texto colado.txt"
+        },
+        {
+          "character_id": "MIKU",
+          "field": "temporary.ear_position",
+          "from": "neutral",
+          "to": "lowered",
+          "authorized_by": "roteiro fornecido pelo autor",
+          "event_id": "C12-P029-ORELHAS",
+          "source_path": "C:\\Users\\sneym\\.codex\\attachments\\3c064142-9aa9-4057-9861-f538f5fd6315\\Texto colado.txt"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Fernanda",
+          "text": "Eu... te explico depois..."
+        }
+      ],
+      "narration": [],
+      "sound_effects": []
+    },
+    {
+      "id": "P05",
+      "timeline_id": "main",
+      "composition": {
+        "type": "vertical_closeup",
+        "geometry": {
+          "x": 620,
+          "y": 730,
+          "width": 380,
+          "height": 570,
+          "coordinate_space": "1000x1300"
+        },
+        "camera": "Close de Lufa, sala suavemente desfocada.",
+        "visual_description": "Lufa acompanha Fernanda e Miku com o olhar; pausa de estranhamento. Não sugerir lembrança recuperada nem reconhecimento de Snaymi."
+      },
+      "cast": [
+        {
+          "character_id": "LUFA",
+          "profile_id": "LUFA-12-ARQUEIRA",
+          "reference_ids": [
+            "R-LUFA"
+          ],
+          "position": "sentada, centro-esquerda",
+          "action": "observa as reações",
+          "expression": "curiosa, sem compreender",
+          "form": "humanoide",
+          "outfit_id": "LUFA-12-ARQUEIRA",
+          "hairstyle_id": "LUFA-CABELO-NEGRO-LONGO-FLORAL",
+          "temporary_state": {
+            "memory_status": "não reconhece Snaymi; reconhece os demais; causa, extensão e reversibilidade indeterminadas"
+          },
+          "prompt_anchor_ids": [
+            "LU-A1",
+            "LU-A2",
+            "LU-A3"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null
+        }
+      ],
+      "objects": [
+        {
+          "id": "ENTRANCE_DOOR",
+          "state": "fechada",
+          "location": "parede esquerda da sala"
+        }
+      ],
+      "transitions": [],
+      "dialogue": [
+        {
+          "speaker": "Lufa",
+          "text": "Hm...?"
+        }
+      ],
+      "narration": [],
+      "sound_effects": []
+    }
+  ],
+  "request": {
+    "prepared_text": "Página 029, Capítulo 12. Mangá 2:3, 1024×1536; manter cabeçalho e folio. Sala da cabana de Sparrow à noite, eixo fixo. Preservar ações, falas, caixas e SFX literalmente. Não inventar texto, memória recuperada, estado físico, arma ou paradeiro. Brick e Snaymi não aparecem; Syrax está ausente.\n\nMantenha a identidade gráfica do capítulo: moldura externa escura com cantos ornamentados em filigrana dourada e pequenos acentos verde-escuros; título “Capítulo 12 – Paz pós-tempestade” centralizado na faixa superior; folio “Pág. 029” centralizado na faixa inferior. Não copie a composição, personagens ou conteúdo das páginas de referência. O ambiente vem do roteiro.\n\nP01: área x=0, y=0, largura=1000, altura=250; Plano geral na altura dos olhos; eixo fixo do lado oposto à entrada. Sala de madeira à noite. Lufa sentada ao centro-esquerda; Riley perto dela, mão próxima à testa e círculo mágico luminoso girando sobre a palma. Riley segue as inscrições com os olhos verdes. Zack observa junto à mesa à direita. Fernanda sentada junto à entrada com Miku, cuja cauda balança devagar. Porta do quarto ao fundo-direita fechada. Luz suave e neutra, sem luminária visível.\n\nSFX literal: Vuum...\n\n[LUFA | LUFA-12-ARQUEIRA] Âncoras: cabelo negro longo e volumoso com ornamentos florais; olhos dourado-acastanhados; roupa verde e creme com couro marrom e manto verde. Referência R-LUFA, finalidade OUTFIT. Posição: sentada, centro-esquerda; ação: permanece na avaliação; expressão: atenta, serena; forma: humanoide; figurino: LUFA-12-ARQUEIRA; penteado: LUFA-CABELO-NEGRO-LONGO-FLORAL; estado: {\"memory_status\": \"não reconhece Snaymi; reconhece os demais; causa, extensão e reversibilidade indeterminadas\"}.\n\n[RILEY | RILEY-12-VIAJANTE] Âncoras: elfa de cabelo verde e olhos verdes; manto verde e roupa de viagem verde e branca. Referência R-RILEY, finalidade OUTFIT. Posição: ao lado de Lufa; ação: mantém a mão junto à testa e observa as inscrições; expressão: concentrada; forma: elfa; figurino: RILEY-12-VIAJANTE; penteado: RILEY-CABELO-VERDE; estado: {}.\n\n[ZACK | ZACK-12-ARMADURA] Âncoras: cabelo curto castanho; armadura azul, prata e dourado. Referência R-ZACK, finalidade OUTFIT. Posição: perto da mesa à direita; ação: observa o procedimento; expressão: atento; forma: humano; figurino: ZACK-12-ARMADURA; penteado: ZACK-CASTANHO-CURTO; estado: {}.\n\n[FERNANDA | FERNANDA-12-COMBATE] Âncoras: cabelos ruivos em rabo de cavalo comprido com tranças laterais; olhos âmbar; uniforme azul-escuro com detalhes dourados. Referência R-FERNANDA, finalidade OUTFIT. Posição: sentada perto da entrada; ação: acompanha em silêncio; expressão: contida; forma: humana; figurino: FERNANDA-12-COMBATE; penteado: FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS; estado: {}.\n\n[MIKU | MIKU-12-HUMANOIDE] Âncoras: humanoide felina de cabelo violeta escuro e olhos dourados; orelhas felinas negras de interior claro; cauda escura com adorno violeta e guizo dourado; traje preto e violeta com detalhes dourados. Referência R-MIKU, finalidade OUTFIT. Posição: ao lado de Fernanda; ação: balança lentamente a cauda; expressão: calma; forma: humanoide felina; figurino: MIKU-12-HUMANOIDE-COMBATE; penteado: MIKU-CABELO-VIOLETA-ESCURO; estado: {\"ear_position\": \"neutral\", \"tail_motion\": \"slowly_moving\"}.\n\nP02: área x=0, y=260, largura=1000, altura=190; Plano médio contínuo, sem inverter o eixo. Riley estreita discretamente os olhos. O círculo diminui até desaparecer; ela abaixa a mão. Lufa pisca algumas vezes.\n\nFala literal Lufa: E então?\n\nSFX literal: Fwish...\n\n[RILEY | RILEY-12-VIAJANTE] Âncoras: elfa de cabelo verde e olhos verdes; manto verde e roupa de viagem verde e branca. Referência R-RILEY, finalidade OUTFIT. Posição: ao lado de Lufa; ação: estreita os olhos, deixa o círculo desaparecer e abaixa a mão; expressão: concentrada; forma: elfa; figurino: RILEY-12-VIAJANTE; penteado: RILEY-CABELO-VERDE; estado: {}.\n\n[LUFA | LUFA-12-ARQUEIRA] Âncoras: cabelo negro longo e volumoso com ornamentos florais; olhos dourado-acastanhados; roupa verde e creme com couro marrom e manto verde. Referência R-LUFA, finalidade OUTFIT. Posição: sentada, centro-esquerda; ação: pisca algumas vezes e pergunta; expressão: curiosa; forma: humanoide; figurino: LUFA-12-ARQUEIRA; penteado: LUFA-CABELO-NEGRO-LONGO-FLORAL; estado: {\"memory_status\": \"não reconhece Snaymi; reconhece os demais; causa, extensão e reversibilidade indeterminadas\"}.\n\nP03: área x=0, y=460, largura=1000, altura=260; Plano geral curto das reações; quarto fechado legível ao fundo-direita. A voz de Brick atravessa as paredes, vinda do quarto fechado; Brick e Snaymi continuam fora de quadro. Riley vira o rosto abruptamente, Zack ergue a cabeça, Lufa inclina o rosto com curiosidade.\n\nFala literal Brick (voz fora de quadro, do quarto fechado): A LUFA O QUÊ?!?!?!\n\nFala literal Riley: ...?!\n\n[BRICK | BRICK-12-BASE] Voz fora de quadro atrás da porta fechada; não desenhar personagem. Posição: fora de quadro, voz do quarto fechado; ação: grita a frase literal sem aparecer; expressão não visível. Referência R-BRICK não serve para mostrá-lo.\n\n[RILEY | RILEY-12-VIAJANTE] Âncoras: elfa de cabelo verde e olhos verdes; manto verde e roupa de viagem verde e branca. Referência R-RILEY, finalidade OUTFIT. Posição: junto à cadeira; ação: vira o rosto ao quarto; expressão: sobressaltada; forma: elfa; figurino: RILEY-12-VIAJANTE; penteado: RILEY-CABELO-VERDE; estado: {}.\n\n[ZACK | ZACK-12-ARMADURA] Âncoras: cabelo curto castanho; armadura azul, prata e dourado. Referência R-ZACK, finalidade OUTFIT. Posição: junto à mesa; ação: ergue a cabeça; expressão: surpreso; forma: humano; figurino: ZACK-12-ARMADURA; penteado: ZACK-CASTANHO-CURTO; estado: {}.\n\n[LUFA | LUFA-12-ARQUEIRA] Âncoras: cabelo negro longo e volumoso com ornamentos florais; olhos dourado-acastanhados; roupa verde e creme com couro marrom e manto verde. Referência R-LUFA, finalidade OUTFIT. Posição: sentada; ação: inclina o rosto ao ouvir a voz; expressão: curiosa, confusa; forma: humanoide; figurino: LUFA-12-ARQUEIRA; penteado: LUFA-CABELO-NEGRO-LONGO-FLORAL; estado: {\"memory_status\": \"não reconhece Snaymi; reconhece os demais; causa, extensão e reversibilidade indeterminadas\"}.\n\nP04: área x=0, y=730, largura=610, altura=570; Plano médio em profundidade: Riley em primeiro plano; Fernanda e Miku no mesmo eixo. Fernanda fecha os olhos por um instante e solta uma respiração pesada. Miku abaixa as orelhas; a cauda, antes tranquila, para junto às pernas. Lufa observa na margem.\n\nFala literal Fernanda: Eu... te explico depois...\n\n[RILEY | RILEY-12-VIAJANTE] Âncoras: elfa de cabelo verde e olhos verdes; manto verde e roupa de viagem verde e branca. Referência R-RILEY, finalidade OUTFIT. Posição: junto a Lufa, primeiro plano; ação: ouve Fernanda após olhar ao quarto; expressão: surpresa contida; forma: elfa; figurino: RILEY-12-VIAJANTE; penteado: RILEY-CABELO-VERDE; estado: {}.\n\n[FERNANDA | FERNANDA-12-COMBATE] Âncoras: cabelos ruivos em rabo de cavalo comprido com tranças laterais; olhos âmbar; uniforme azul-escuro com detalhes dourados. Referência R-FERNANDA, finalidade OUTFIT. Posição: perto da entrada, junto a Miku; ação: fecha os olhos brevemente e solta o ar; expressão: cansada, pesarosa; forma: humana; figurino: FERNANDA-12-COMBATE; penteado: FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS; estado: {}.\n\n[MIKU | MIKU-12-HUMANOIDE] Âncoras: humanoide felina de cabelo violeta escuro e olhos dourados; orelhas felinas negras de interior claro; cauda escura com adorno violeta e guizo dourado; traje preto e violeta com detalhes dourados. Referência R-MIKU, finalidade OUTFIT. Posição: ao lado de Fernanda; ação: abaixa as orelhas e deixa a cauda imóvel; expressão: triste; forma: humanoide felina; figurino: MIKU-12-HUMANOIDE-COMBATE; penteado: MIKU-CABELO-VIOLETA-ESCURO; estado: {\"ear_position\": \"lowered\", \"tail_motion\": \"still\"}.\n\n[LUFA | LUFA-12-ARQUEIRA] Âncoras: cabelo negro longo e volumoso com ornamentos florais; olhos dourado-acastanhados; roupa verde e creme com couro marrom e manto verde. Referência R-LUFA, finalidade OUTFIT. Posição: na margem do quadro; ação: observa as duas; expressão: intrigada; forma: humanoide; figurino: LUFA-12-ARQUEIRA; penteado: LUFA-CABELO-NEGRO-LONGO-FLORAL; estado: {\"memory_status\": \"não reconhece Snaymi; reconhece os demais; causa, extensão e reversibilidade indeterminadas\"}.\n\nP05: área x=620, y=730, largura=380, altura=570; Close de Lufa, sala suavemente desfocada. Lufa acompanha Fernanda e Miku com o olhar; pausa de estranhamento. Não sugerir lembrança recuperada nem reconhecimento de Snaymi.\n\nFala literal Lufa: Hm...?\n\n[LUFA | LUFA-12-ARQUEIRA] Âncoras: cabelo negro longo e volumoso com ornamentos florais; olhos dourado-acastanhados; roupa verde e creme com couro marrom e manto verde. Referência R-LUFA, finalidade OUTFIT. Posição: sentada, centro-esquerda; ação: observa as reações; expressão: curiosa, sem compreender; forma: humanoide; figurino: LUFA-12-ARQUEIRA; penteado: LUFA-CABELO-NEGRO-LONGO-FLORAL; estado: {\"memory_status\": \"não reconhece Snaymi; reconhece os demais; causa, extensão e reversibilidade indeterminadas\"}.\n\nP01 caixas narrativas literais: Após os acontecimentos no Mundo Invertido, Snaymi e seus companheiros finalmente haviam se reunido com Brick, Zack e Riley.; O grupo havia se acomodado em uma cabana de madeira para passar a noite. O interior era simples, composto por uma pequena sala, uma mesa rústica, algumas cadeiras e quartos separados.; Syrax não estava junto deles.\nP03 caixa narrativa literal: Em um dos quartos, com a porta fechada, Snaymi e Brick conversavam em particular.\nADENDO OPERACIONAL DE EXECUÇÃO: Use exatamente a planta, a ordem, a geometria, as ações, as falas, narrações e SFX do storyboard para esta página. Uma moldura por ID, sem fundir ou subdividir. Preserve individualmente cada perfil ativo citado. Mantenha a identidade gráfica do capítulo: moldura externa escura com cantos ornamentados em filigrana dourada e pequenos acentos verde-escuros; título “Capítulo 12 – Paz pós-tempestade” centralizado na faixa superior; folio “Pág. 029” centralizado na faixa inferior. Não copie a composição, personagens ou conteúdo das páginas de referência.\n\nNão introduza nenhum personagem, objeto, arma, texto ou efeito além do que o storyboard pede. Respeite a restrição geral do trecho: não mostrar arco/aljava/flechas de Lufa, armas/escudo de Zack ou espada de Fernanda. Não mostrar bastão de Riley ou quaisquer equipamentos que não estejam especificados no painel. Brick e Snaymi permanecem fora de quadro atrás da porta fechada; Syrax não aparece nem tem paradeiro revelado. As referências de personagem orientam somente a pessoa/perfil/finalidade associados e não autorizam copiar itens não pedidos.\n\nReproduza em português, de forma legível e sem paráfrase, todo o texto literal já listado no prompt: balões, caixas de narração, SFX, cabeçalho “Capítulo 12 – Paz pós-tempestade” e folio “Pág. 029”. Não acrescente texto decorativo.\n\nMAPA EXATO DOS ANEXOS NESTA CHAMADA, na ordem: imagem 1 = R-LUFA (somente Lufa); imagem 2 = R-RILEY (somente Riley); imagem 3 = R-ZACK (somente Zack); imagem 4 = R-FERNANDA (somente Fernanda); imagem 5 = R-MIKU (somente Miku). As páginas 027/028 não estão anexadas nesta chamada; use somente a descrição editorial do pedido.\nCORREÇÃO DE PÁGINA INTEIRA — A candidata anterior foi rejeitada e NÃO é referência visual. Use somente os cinco anexos canônicos identificados no mapa acima. Reproduza exatamente cinco painéis no campo narrativo 1000×1300, depois do cabeçalho e antes do folio, com gutter 10: P01 x=0 y=0 w=1000 h=250; P02 x=0 y=260 w=1000 h=190; P03 x=0 y=460 w=1000 h=260; P04 x=0 y=730 w=610 h=570; P05 x=620 y=730 w=380 h=570. Preserve essa distribuição e essas proporções. Não use cinco faixas de altura semelhante: o painel inferior ocupa 570 unidades e P01 apenas 250.\n\nCorreção de estado: em P02, o círculo MAGIC_CIRCLE já desapareceu totalmente. Não desenhar círculo, anel, brilho, faísca ou resíduo mágico em volta da mão; Riley está com a mão abaixada. Esse efeito só existe em P01.\n\nContinuidade de Miku: em P04, Miku continua humanoide felina e triste, com as duas orelhas claramente inclinadas para baixo; a cauda permanece completamente imóvel junto às pernas. Preserve cor de cabelo/olhos, adornos e roupa do perfil. Não altere os demais personagens, falas, posições, ações, molduras, narrativas, SFX ou conteúdo que já estavam corretos. P03 mantém Brick e Snaymi fora de quadro; a fala de Brick vem apenas da porta fechada. Sem etiquetas “P01/P02” ou outros textos adicionados dentro das molduras.\nMAPA VISUAL DE PROPORÇÕES — O arquivo final deve ser retrato 2:3, exatamente 1024×1536 px. Não gerar 4:5 ou 3:4. Área narrativa útil 1000×1300, abaixo do cabeçalho e acima do folio. Distribuição vertical exata: P01 ocupa 19.2% da altura útil; P02 14.6%; P03 20%; bloco inferior P04/P05 43.8%. Os três primeiros quadros são faixas de largura total; P04 e P05 ficam lado a lado na faixa inferior, com larguras 61% e 39% e gutter de 10 unidades. P01 deve ser visivelmente a faixa mais baixa; não aumentá-la para acomodar narração — use caixas menores sem mover as bordas. Não igualar as alturas.\n\nEsquema, sem interpretação:\n[ P01 largura total — altura 19.2% ]\n[ P02 largura total — altura 14.6% ]\n[ P03 largura total — altura 20.0% ]\n[ P04 largura 61% | P05 largura 39% — altura 43.8% ]\n\nP02: Riley já terminou o exame, portanto o círculo desapareceu sem nenhum brilho. Sua mão está abaixada ao lado do corpo, abaixo do ombro, e não ao lado do rosto. Mantenha a fala “E então?” de Lufa e o SFX “Fwish...”.\nMAPA DE ANEXOS DA CORREÇÃO: Image 1 é o gabarito de layout. Preencha cada retângulo branco com o conteúdo do painel correspondente, preservando as bordas e proporções exatamente; não desenhe novos retângulos. Image 2 é uma folha de referência de personagens, da esquerda para a direita: LUFA, RILEY, ZACK, FERNANDA, MIKU. Use somente a pessoa/traços da célula identificada para o personagem correspondente. Ignore textos promocionais e cenários dentro da folha de personagens. Não copie a folha inteira para a página. O gabarito define moldura, cabeçalho, folio e geometria; acrescente a arte interna manga à cena descrita.\n\nA área narrativa da Image 1 já contém P01–P05 nas medidas exatas do storyboard. Não redimensione os painéis nem altere seus limites. Preencha P01 com a cena ampla e três narrações; P02 com Riley e Lufa, círculo apagado e mão de Riley abaixada fora do rosto; P03 com as reações e a fala de Brick fora de quadro; P04 com Riley, Fernanda, Miku e Lufa na margem; P05 com close de Lufa. Canvas final 1024×1536, 2:3.",
+    "prepared_sha256": "0E1D05D13B4ECEAEF82CF707B7562DD08315264F39EBE9ED3F2B414C0855E9A4",
+    "character_blocks": [
+      {
+        "panel_id": "P01",
+        "character_id": "LUFA",
+        "text": "[LUFA | LUFA-12-ARQUEIRA] Âncoras: cabelo negro longo e volumoso com ornamentos florais; olhos dourado-acastanhados; roupa verde e creme com couro marrom e manto verde. Referência R-LUFA, finalidade OUTFIT. Posição: sentada, centro-esquerda; ação: permanece na avaliação; expressão: atenta, serena; forma: humanoide; figurino: LUFA-12-ARQUEIRA; penteado: LUFA-CABELO-NEGRO-LONGO-FLORAL; estado: {\"memory_status\": \"não reconhece Snaymi; reconhece os demais; causa, extensão e reversibilidade indeterminadas\"}.",
+        "anchor_ids": [
+          "LU-A1",
+          "LU-A2",
+          "LU-A3"
+        ]
+      },
+      {
+        "panel_id": "P01",
+        "character_id": "RILEY",
+        "text": "[RILEY | RILEY-12-VIAJANTE] Âncoras: elfa de cabelo verde e olhos verdes; manto verde e roupa de viagem verde e branca. Referência R-RILEY, finalidade OUTFIT. Posição: ao lado de Lufa; ação: mantém a mão junto à testa e observa as inscrições; expressão: concentrada; forma: elfa; figurino: RILEY-12-VIAJANTE; penteado: RILEY-CABELO-VERDE; estado: {}.",
+        "anchor_ids": [
+          "RI-A1",
+          "RI-A2"
+        ]
+      },
+      {
+        "panel_id": "P01",
+        "character_id": "ZACK",
+        "text": "[ZACK | ZACK-12-ARMADURA] Âncoras: cabelo curto castanho; armadura azul, prata e dourado. Referência R-ZACK, finalidade OUTFIT. Posição: perto da mesa à direita; ação: observa o procedimento; expressão: atento; forma: humano; figurino: ZACK-12-ARMADURA; penteado: ZACK-CASTANHO-CURTO; estado: {}.",
+        "anchor_ids": [
+          "ZA-A1",
+          "ZA-A2"
+        ]
+      },
+      {
+        "panel_id": "P01",
+        "character_id": "FERNANDA",
+        "text": "[FERNANDA | FERNANDA-12-COMBATE] Âncoras: cabelos ruivos em rabo de cavalo comprido com tranças laterais; olhos âmbar; uniforme azul-escuro com detalhes dourados. Referência R-FERNANDA, finalidade OUTFIT. Posição: sentada perto da entrada; ação: acompanha em silêncio; expressão: contida; forma: humana; figurino: FERNANDA-12-COMBATE; penteado: FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS; estado: {}.",
+        "anchor_ids": [
+          "FE-A1",
+          "FE-A2",
+          "FE-A3"
+        ]
+      },
+      {
+        "panel_id": "P01",
+        "character_id": "MIKU",
+        "text": "[MIKU | MIKU-12-HUMANOIDE] Âncoras: humanoide felina de cabelo violeta escuro e olhos dourados; orelhas felinas negras de interior claro; cauda escura com adorno violeta e guizo dourado; traje preto e violeta com detalhes dourados. Referência R-MIKU, finalidade OUTFIT. Posição: ao lado de Fernanda; ação: balança lentamente a cauda; expressão: calma; forma: humanoide felina; figurino: MIKU-12-HUMANOIDE-COMBATE; penteado: MIKU-CABELO-VIOLETA-ESCURO; estado: {\"ear_position\": \"neutral\", \"tail_motion\": \"slowly_moving\"}.",
+        "anchor_ids": [
+          "MI-A1",
+          "MI-A2",
+          "MI-A3",
+          "MI-A4"
+        ]
+      },
+      {
+        "panel_id": "P02",
+        "character_id": "RILEY",
+        "text": "[RILEY | RILEY-12-VIAJANTE] Âncoras: elfa de cabelo verde e olhos verdes; manto verde e roupa de viagem verde e branca. Referência R-RILEY, finalidade OUTFIT. Posição: ao lado de Lufa; ação: estreita os olhos, deixa o círculo desaparecer e abaixa a mão; expressão: concentrada; forma: elfa; figurino: RILEY-12-VIAJANTE; penteado: RILEY-CABELO-VERDE; estado: {}.",
+        "anchor_ids": [
+          "RI-A1",
+          "RI-A2"
+        ]
+      },
+      {
+        "panel_id": "P02",
+        "character_id": "LUFA",
+        "text": "[LUFA | LUFA-12-ARQUEIRA] Âncoras: cabelo negro longo e volumoso com ornamentos florais; olhos dourado-acastanhados; roupa verde e creme com couro marrom e manto verde. Referência R-LUFA, finalidade OUTFIT. Posição: sentada, centro-esquerda; ação: pisca algumas vezes e pergunta; expressão: curiosa; forma: humanoide; figurino: LUFA-12-ARQUEIRA; penteado: LUFA-CABELO-NEGRO-LONGO-FLORAL; estado: {\"memory_status\": \"não reconhece Snaymi; reconhece os demais; causa, extensão e reversibilidade indeterminadas\"}.",
+        "anchor_ids": [
+          "LU-A1",
+          "LU-A2",
+          "LU-A3"
+        ]
+      },
+      {
+        "panel_id": "P03",
+        "character_id": "BRICK",
+        "text": "[BRICK | BRICK-12-BASE] Voz fora de quadro atrás da porta fechada; não desenhar personagem. Posição: fora de quadro, voz do quarto fechado; ação: grita a frase literal sem aparecer; expressão não visível. Referência R-BRICK não serve para mostrá-lo.",
+        "anchor_ids": []
+      },
+      {
+        "panel_id": "P03",
+        "character_id": "RILEY",
+        "text": "[RILEY | RILEY-12-VIAJANTE] Âncoras: elfa de cabelo verde e olhos verdes; manto verde e roupa de viagem verde e branca. Referência R-RILEY, finalidade OUTFIT. Posição: junto à cadeira; ação: vira o rosto ao quarto; expressão: sobressaltada; forma: elfa; figurino: RILEY-12-VIAJANTE; penteado: RILEY-CABELO-VERDE; estado: {}.",
+        "anchor_ids": [
+          "RI-A1",
+          "RI-A2"
+        ]
+      },
+      {
+        "panel_id": "P03",
+        "character_id": "ZACK",
+        "text": "[ZACK | ZACK-12-ARMADURA] Âncoras: cabelo curto castanho; armadura azul, prata e dourado. Referência R-ZACK, finalidade OUTFIT. Posição: junto à mesa; ação: ergue a cabeça; expressão: surpreso; forma: humano; figurino: ZACK-12-ARMADURA; penteado: ZACK-CASTANHO-CURTO; estado: {}.",
+        "anchor_ids": [
+          "ZA-A1",
+          "ZA-A2"
+        ]
+      },
+      {
+        "panel_id": "P03",
+        "character_id": "LUFA",
+        "text": "[LUFA | LUFA-12-ARQUEIRA] Âncoras: cabelo negro longo e volumoso com ornamentos florais; olhos dourado-acastanhados; roupa verde e creme com couro marrom e manto verde. Referência R-LUFA, finalidade OUTFIT. Posição: sentada; ação: inclina o rosto ao ouvir a voz; expressão: curiosa, confusa; forma: humanoide; figurino: LUFA-12-ARQUEIRA; penteado: LUFA-CABELO-NEGRO-LONGO-FLORAL; estado: {\"memory_status\": \"não reconhece Snaymi; reconhece os demais; causa, extensão e reversibilidade indeterminadas\"}.",
+        "anchor_ids": [
+          "LU-A1",
+          "LU-A2",
+          "LU-A3"
+        ]
+      },
+      {
+        "panel_id": "P04",
+        "character_id": "RILEY",
+        "text": "[RILEY | RILEY-12-VIAJANTE] Âncoras: elfa de cabelo verde e olhos verdes; manto verde e roupa de viagem verde e branca. Referência R-RILEY, finalidade OUTFIT. Posição: junto a Lufa, primeiro plano; ação: ouve Fernanda após olhar ao quarto; expressão: surpresa contida; forma: elfa; figurino: RILEY-12-VIAJANTE; penteado: RILEY-CABELO-VERDE; estado: {}.",
+        "anchor_ids": [
+          "RI-A1",
+          "RI-A2"
+        ]
+      },
+      {
+        "panel_id": "P04",
+        "character_id": "FERNANDA",
+        "text": "[FERNANDA | FERNANDA-12-COMBATE] Âncoras: cabelos ruivos em rabo de cavalo comprido com tranças laterais; olhos âmbar; uniforme azul-escuro com detalhes dourados. Referência R-FERNANDA, finalidade OUTFIT. Posição: perto da entrada, junto a Miku; ação: fecha os olhos brevemente e solta o ar; expressão: cansada, pesarosa; forma: humana; figurino: FERNANDA-12-COMBATE; penteado: FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS; estado: {}.",
+        "anchor_ids": [
+          "FE-A1",
+          "FE-A2",
+          "FE-A3"
+        ]
+      },
+      {
+        "panel_id": "P04",
+        "character_id": "MIKU",
+        "text": "[MIKU | MIKU-12-HUMANOIDE] Âncoras: humanoide felina de cabelo violeta escuro e olhos dourados; orelhas felinas negras de interior claro; cauda escura com adorno violeta e guizo dourado; traje preto e violeta com detalhes dourados. Referência R-MIKU, finalidade OUTFIT. Posição: ao lado de Fernanda; ação: abaixa as orelhas e deixa a cauda imóvel; expressão: triste; forma: humanoide felina; figurino: MIKU-12-HUMANOIDE-COMBATE; penteado: MIKU-CABELO-VIOLETA-ESCURO; estado: {\"ear_position\": \"lowered\", \"tail_motion\": \"still\"}.",
+        "anchor_ids": [
+          "MI-A1",
+          "MI-A2",
+          "MI-A3",
+          "MI-A4"
+        ]
+      },
+      {
+        "panel_id": "P04",
+        "character_id": "LUFA",
+        "text": "[LUFA | LUFA-12-ARQUEIRA] Âncoras: cabelo negro longo e volumoso com ornamentos florais; olhos dourado-acastanhados; roupa verde e creme com couro marrom e manto verde. Referência R-LUFA, finalidade OUTFIT. Posição: na margem do quadro; ação: observa as duas; expressão: intrigada; forma: humanoide; figurino: LUFA-12-ARQUEIRA; penteado: LUFA-CABELO-NEGRO-LONGO-FLORAL; estado: {\"memory_status\": \"não reconhece Snaymi; reconhece os demais; causa, extensão e reversibilidade indeterminadas\"}.",
+        "anchor_ids": [
+          "LU-A1",
+          "LU-A2",
+          "LU-A3"
+        ]
+      },
+      {
+        "panel_id": "P05",
+        "character_id": "LUFA",
+        "text": "[LUFA | LUFA-12-ARQUEIRA] Âncoras: cabelo negro longo e volumoso com ornamentos florais; olhos dourado-acastanhados; roupa verde e creme com couro marrom e manto verde. Referência R-LUFA, finalidade OUTFIT. Posição: sentada, centro-esquerda; ação: observa as reações; expressão: curiosa, sem compreender; forma: humanoide; figurino: LUFA-12-ARQUEIRA; penteado: LUFA-CABELO-NEGRO-LONGO-FLORAL; estado: {\"memory_status\": \"não reconhece Snaymi; reconhece os demais; causa, extensão e reversibilidade indeterminadas\"}.",
+        "anchor_ids": [
+          "LU-A1",
+          "LU-A2",
+          "LU-A3"
+        ]
+      }
+    ],
+    "transmitted_text": "Página 029, Capítulo 12. Mangá 2:3, 1024×1536; manter cabeçalho e folio. Sala da cabana de Sparrow à noite, eixo fixo. Preservar ações, falas, caixas e SFX literalmente. Não inventar texto, memória recuperada, estado físico, arma ou paradeiro. Brick e Snaymi não aparecem; Syrax está ausente.\n\nMantenha a identidade gráfica do capítulo: moldura externa escura com cantos ornamentados em filigrana dourada e pequenos acentos verde-escuros; título “Capítulo 12 – Paz pós-tempestade” centralizado na faixa superior; folio “Pág. 029” centralizado na faixa inferior. Não copie a composição, personagens ou conteúdo das páginas de referência. O ambiente vem do roteiro.\n\nP01: área x=0, y=0, largura=1000, altura=250; Plano geral na altura dos olhos; eixo fixo do lado oposto à entrada. Sala de madeira à noite. Lufa sentada ao centro-esquerda; Riley perto dela, mão próxima à testa e círculo mágico luminoso girando sobre a palma. Riley segue as inscrições com os olhos verdes. Zack observa junto à mesa à direita. Fernanda sentada junto à entrada com Miku, cuja cauda balança devagar. Porta do quarto ao fundo-direita fechada. Luz suave e neutra, sem luminária visível.\n\nSFX literal: Vuum...\n\n[LUFA | LUFA-12-ARQUEIRA] Âncoras: cabelo negro longo e volumoso com ornamentos florais; olhos dourado-acastanhados; roupa verde e creme com couro marrom e manto verde. Referência R-LUFA, finalidade OUTFIT. Posição: sentada, centro-esquerda; ação: permanece na avaliação; expressão: atenta, serena; forma: humanoide; figurino: LUFA-12-ARQUEIRA; penteado: LUFA-CABELO-NEGRO-LONGO-FLORAL; estado: {\"memory_status\": \"não reconhece Snaymi; reconhece os demais; causa, extensão e reversibilidade indeterminadas\"}.\n\n[RILEY | RILEY-12-VIAJANTE] Âncoras: elfa de cabelo verde e olhos verdes; manto verde e roupa de viagem verde e branca. Referência R-RILEY, finalidade OUTFIT. Posição: ao lado de Lufa; ação: mantém a mão junto à testa e observa as inscrições; expressão: concentrada; forma: elfa; figurino: RILEY-12-VIAJANTE; penteado: RILEY-CABELO-VERDE; estado: {}.\n\n[ZACK | ZACK-12-ARMADURA] Âncoras: cabelo curto castanho; armadura azul, prata e dourado. Referência R-ZACK, finalidade OUTFIT. Posição: perto da mesa à direita; ação: observa o procedimento; expressão: atento; forma: humano; figurino: ZACK-12-ARMADURA; penteado: ZACK-CASTANHO-CURTO; estado: {}.\n\n[FERNANDA | FERNANDA-12-COMBATE] Âncoras: cabelos ruivos em rabo de cavalo comprido com tranças laterais; olhos âmbar; uniforme azul-escuro com detalhes dourados. Referência R-FERNANDA, finalidade OUTFIT. Posição: sentada perto da entrada; ação: acompanha em silêncio; expressão: contida; forma: humana; figurino: FERNANDA-12-COMBATE; penteado: FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS; estado: {}.\n\n[MIKU | MIKU-12-HUMANOIDE] Âncoras: humanoide felina de cabelo violeta escuro e olhos dourados; orelhas felinas negras de interior claro; cauda escura com adorno violeta e guizo dourado; traje preto e violeta com detalhes dourados. Referência R-MIKU, finalidade OUTFIT. Posição: ao lado de Fernanda; ação: balança lentamente a cauda; expressão: calma; forma: humanoide felina; figurino: MIKU-12-HUMANOIDE-COMBATE; penteado: MIKU-CABELO-VIOLETA-ESCURO; estado: {\"ear_position\": \"neutral\", \"tail_motion\": \"slowly_moving\"}.\n\nP02: área x=0, y=260, largura=1000, altura=190; Plano médio contínuo, sem inverter o eixo. Riley estreita discretamente os olhos. O círculo diminui até desaparecer; ela abaixa a mão. Lufa pisca algumas vezes.\n\nFala literal Lufa: E então?\n\nSFX literal: Fwish...\n\n[RILEY | RILEY-12-VIAJANTE] Âncoras: elfa de cabelo verde e olhos verdes; manto verde e roupa de viagem verde e branca. Referência R-RILEY, finalidade OUTFIT. Posição: ao lado de Lufa; ação: estreita os olhos, deixa o círculo desaparecer e abaixa a mão; expressão: concentrada; forma: elfa; figurino: RILEY-12-VIAJANTE; penteado: RILEY-CABELO-VERDE; estado: {}.\n\n[LUFA | LUFA-12-ARQUEIRA] Âncoras: cabelo negro longo e volumoso com ornamentos florais; olhos dourado-acastanhados; roupa verde e creme com couro marrom e manto verde. Referência R-LUFA, finalidade OUTFIT. Posição: sentada, centro-esquerda; ação: pisca algumas vezes e pergunta; expressão: curiosa; forma: humanoide; figurino: LUFA-12-ARQUEIRA; penteado: LUFA-CABELO-NEGRO-LONGO-FLORAL; estado: {\"memory_status\": \"não reconhece Snaymi; reconhece os demais; causa, extensão e reversibilidade indeterminadas\"}.\n\nP03: área x=0, y=460, largura=1000, altura=260; Plano geral curto das reações; quarto fechado legível ao fundo-direita. A voz de Brick atravessa as paredes, vinda do quarto fechado; Brick e Snaymi continuam fora de quadro. Riley vira o rosto abruptamente, Zack ergue a cabeça, Lufa inclina o rosto com curiosidade.\n\nFala literal Brick (voz fora de quadro, do quarto fechado): A LUFA O QUÊ?!?!?!\n\nFala literal Riley: ...?!\n\n[BRICK | BRICK-12-BASE] Voz fora de quadro atrás da porta fechada; não desenhar personagem. Posição: fora de quadro, voz do quarto fechado; ação: grita a frase literal sem aparecer; expressão não visível. Referência R-BRICK não serve para mostrá-lo.\n\n[RILEY | RILEY-12-VIAJANTE] Âncoras: elfa de cabelo verde e olhos verdes; manto verde e roupa de viagem verde e branca. Referência R-RILEY, finalidade OUTFIT. Posição: junto à cadeira; ação: vira o rosto ao quarto; expressão: sobressaltada; forma: elfa; figurino: RILEY-12-VIAJANTE; penteado: RILEY-CABELO-VERDE; estado: {}.\n\n[ZACK | ZACK-12-ARMADURA] Âncoras: cabelo curto castanho; armadura azul, prata e dourado. Referência R-ZACK, finalidade OUTFIT. Posição: junto à mesa; ação: ergue a cabeça; expressão: surpreso; forma: humano; figurino: ZACK-12-ARMADURA; penteado: ZACK-CASTANHO-CURTO; estado: {}.\n\n[LUFA | LUFA-12-ARQUEIRA] Âncoras: cabelo negro longo e volumoso com ornamentos florais; olhos dourado-acastanhados; roupa verde e creme com couro marrom e manto verde. Referência R-LUFA, finalidade OUTFIT. Posição: sentada; ação: inclina o rosto ao ouvir a voz; expressão: curiosa, confusa; forma: humanoide; figurino: LUFA-12-ARQUEIRA; penteado: LUFA-CABELO-NEGRO-LONGO-FLORAL; estado: {\"memory_status\": \"não reconhece Snaymi; reconhece os demais; causa, extensão e reversibilidade indeterminadas\"}.\n\nP04: área x=0, y=730, largura=610, altura=570; Plano médio em profundidade: Riley em primeiro plano; Fernanda e Miku no mesmo eixo. Fernanda fecha os olhos por um instante e solta uma respiração pesada. Miku abaixa as orelhas; a cauda, antes tranquila, para junto às pernas. Lufa observa na margem.\n\nFala literal Fernanda: Eu... te explico depois...\n\n[RILEY | RILEY-12-VIAJANTE] Âncoras: elfa de cabelo verde e olhos verdes; manto verde e roupa de viagem verde e branca. Referência R-RILEY, finalidade OUTFIT. Posição: junto a Lufa, primeiro plano; ação: ouve Fernanda após olhar ao quarto; expressão: surpresa contida; forma: elfa; figurino: RILEY-12-VIAJANTE; penteado: RILEY-CABELO-VERDE; estado: {}.\n\n[FERNANDA | FERNANDA-12-COMBATE] Âncoras: cabelos ruivos em rabo de cavalo comprido com tranças laterais; olhos âmbar; uniforme azul-escuro com detalhes dourados. Referência R-FERNANDA, finalidade OUTFIT. Posição: perto da entrada, junto a Miku; ação: fecha os olhos brevemente e solta o ar; expressão: cansada, pesarosa; forma: humana; figurino: FERNANDA-12-COMBATE; penteado: FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS; estado: {}.\n\n[MIKU | MIKU-12-HUMANOIDE] Âncoras: humanoide felina de cabelo violeta escuro e olhos dourados; orelhas felinas negras de interior claro; cauda escura com adorno violeta e guizo dourado; traje preto e violeta com detalhes dourados. Referência R-MIKU, finalidade OUTFIT. Posição: ao lado de Fernanda; ação: abaixa as orelhas e deixa a cauda imóvel; expressão: triste; forma: humanoide felina; figurino: MIKU-12-HUMANOIDE-COMBATE; penteado: MIKU-CABELO-VIOLETA-ESCURO; estado: {\"ear_position\": \"lowered\", \"tail_motion\": \"still\"}.\n\n[LUFA | LUFA-12-ARQUEIRA] Âncoras: cabelo negro longo e volumoso com ornamentos florais; olhos dourado-acastanhados; roupa verde e creme com couro marrom e manto verde. Referência R-LUFA, finalidade OUTFIT. Posição: na margem do quadro; ação: observa as duas; expressão: intrigada; forma: humanoide; figurino: LUFA-12-ARQUEIRA; penteado: LUFA-CABELO-NEGRO-LONGO-FLORAL; estado: {\"memory_status\": \"não reconhece Snaymi; reconhece os demais; causa, extensão e reversibilidade indeterminadas\"}.\n\nP05: área x=620, y=730, largura=380, altura=570; Close de Lufa, sala suavemente desfocada. Lufa acompanha Fernanda e Miku com o olhar; pausa de estranhamento. Não sugerir lembrança recuperada nem reconhecimento de Snaymi.\n\nFala literal Lufa: Hm...?\n\n[LUFA | LUFA-12-ARQUEIRA] Âncoras: cabelo negro longo e volumoso com ornamentos florais; olhos dourado-acastanhados; roupa verde e creme com couro marrom e manto verde. Referência R-LUFA, finalidade OUTFIT. Posição: sentada, centro-esquerda; ação: observa as reações; expressão: curiosa, sem compreender; forma: humanoide; figurino: LUFA-12-ARQUEIRA; penteado: LUFA-CABELO-NEGRO-LONGO-FLORAL; estado: {\"memory_status\": \"não reconhece Snaymi; reconhece os demais; causa, extensão e reversibilidade indeterminadas\"}.\n\nP01 caixas narrativas literais: Após os acontecimentos no Mundo Invertido, Snaymi e seus companheiros finalmente haviam se reunido com Brick, Zack e Riley.; O grupo havia se acomodado em uma cabana de madeira para passar a noite. O interior era simples, composto por uma pequena sala, uma mesa rústica, algumas cadeiras e quartos separados.; Syrax não estava junto deles.\nP03 caixa narrativa literal: Em um dos quartos, com a porta fechada, Snaymi e Brick conversavam em particular.\nADENDO OPERACIONAL DE EXECUÇÃO: Use exatamente a planta, a ordem, a geometria, as ações, as falas, narrações e SFX do storyboard para esta página. Uma moldura por ID, sem fundir ou subdividir. Preserve individualmente cada perfil ativo citado. Mantenha a identidade gráfica do capítulo: moldura externa escura com cantos ornamentados em filigrana dourada e pequenos acentos verde-escuros; título “Capítulo 12 – Paz pós-tempestade” centralizado na faixa superior; folio “Pág. 029” centralizado na faixa inferior. Não copie a composição, personagens ou conteúdo das páginas de referência.\n\nNão introduza nenhum personagem, objeto, arma, texto ou efeito além do que o storyboard pede. Respeite a restrição geral do trecho: não mostrar arco/aljava/flechas de Lufa, armas/escudo de Zack ou espada de Fernanda. Não mostrar bastão de Riley ou quaisquer equipamentos que não estejam especificados no painel. Brick e Snaymi permanecem fora de quadro atrás da porta fechada; Syrax não aparece nem tem paradeiro revelado. As referências de personagem orientam somente a pessoa/perfil/finalidade associados e não autorizam copiar itens não pedidos.\n\nReproduza em português, de forma legível e sem paráfrase, todo o texto literal já listado no prompt: balões, caixas de narração, SFX, cabeçalho “Capítulo 12 – Paz pós-tempestade” e folio “Pág. 029”. Não acrescente texto decorativo.\n\nMAPA EXATO DOS ANEXOS NESTA CHAMADA, na ordem: imagem 1 = R-LUFA (somente Lufa); imagem 2 = R-RILEY (somente Riley); imagem 3 = R-ZACK (somente Zack); imagem 4 = R-FERNANDA (somente Fernanda); imagem 5 = R-MIKU (somente Miku). As páginas 027/028 não estão anexadas nesta chamada; use somente a descrição editorial do pedido.\nCORREÇÃO DE PÁGINA INTEIRA — A candidata anterior foi rejeitada e NÃO é referência visual. Use somente os cinco anexos canônicos identificados no mapa acima. Reproduza exatamente cinco painéis no campo narrativo 1000×1300, depois do cabeçalho e antes do folio, com gutter 10: P01 x=0 y=0 w=1000 h=250; P02 x=0 y=260 w=1000 h=190; P03 x=0 y=460 w=1000 h=260; P04 x=0 y=730 w=610 h=570; P05 x=620 y=730 w=380 h=570. Preserve essa distribuição e essas proporções. Não use cinco faixas de altura semelhante: o painel inferior ocupa 570 unidades e P01 apenas 250.\n\nCorreção de estado: em P02, o círculo MAGIC_CIRCLE já desapareceu totalmente. Não desenhar círculo, anel, brilho, faísca ou resíduo mágico em volta da mão; Riley está com a mão abaixada. Esse efeito só existe em P01.\n\nContinuidade de Miku: em P04, Miku continua humanoide felina e triste, com as duas orelhas claramente inclinadas para baixo; a cauda permanece completamente imóvel junto às pernas. Preserve cor de cabelo/olhos, adornos e roupa do perfil. Não altere os demais personagens, falas, posições, ações, molduras, narrativas, SFX ou conteúdo que já estavam corretos. P03 mantém Brick e Snaymi fora de quadro; a fala de Brick vem apenas da porta fechada. Sem etiquetas “P01/P02” ou outros textos adicionados dentro das molduras.\nMAPA VISUAL DE PROPORÇÕES — O arquivo final deve ser retrato 2:3, exatamente 1024×1536 px. Não gerar 4:5 ou 3:4. Área narrativa útil 1000×1300, abaixo do cabeçalho e acima do folio. Distribuição vertical exata: P01 ocupa 19.2% da altura útil; P02 14.6%; P03 20%; bloco inferior P04/P05 43.8%. Os três primeiros quadros são faixas de largura total; P04 e P05 ficam lado a lado na faixa inferior, com larguras 61% e 39% e gutter de 10 unidades. P01 deve ser visivelmente a faixa mais baixa; não aumentá-la para acomodar narração — use caixas menores sem mover as bordas. Não igualar as alturas.\n\nEsquema, sem interpretação:\n[ P01 largura total — altura 19.2% ]\n[ P02 largura total — altura 14.6% ]\n[ P03 largura total — altura 20.0% ]\n[ P04 largura 61% | P05 largura 39% — altura 43.8% ]\n\nP02: Riley já terminou o exame, portanto o círculo desapareceu sem nenhum brilho. Sua mão está abaixada ao lado do corpo, abaixo do ombro, e não ao lado do rosto. Mantenha a fala “E então?” de Lufa e o SFX “Fwish...”.\nMAPA DE ANEXOS DA CORREÇÃO: Image 1 é o gabarito de layout. Preencha cada retângulo branco com o conteúdo do painel correspondente, preservando as bordas e proporções exatamente; não desenhe novos retângulos. Image 2 é uma folha de referência de personagens, da esquerda para a direita: LUFA, RILEY, ZACK, FERNANDA, MIKU. Use somente a pessoa/traços da célula identificada para o personagem correspondente. Ignore textos promocionais e cenários dentro da folha de personagens. Não copie a folha inteira para a página. O gabarito define moldura, cabeçalho, folio e geometria; acrescente a arte interna manga à cena descrita.\n\nA área narrativa da Image 1 já contém P01–P05 nas medidas exatas do storyboard. Não redimensione os painéis nem altere seus limites. Preencha P01 com a cena ampla e três narrações; P02 com Riley e Lufa, círculo apagado e mão de Riley abaixada fora do rosto; P03 com as reações e a fala de Brick fora de quadro; P04 com Riley, Fernanda, Miku e Lufa na margem; P05 com close de Lufa. Canvas final 1024×1536, 2:3.",
+    "transmitted_sha256": "0E1D05D13B4ECEAEF82CF707B7562DD08315264F39EBE9ED3F2B414C0855E9A4",
+    "organizer_prepared_sha256": "B000A890924657B17FB73B7D470F9664151AD71DC384E2BC3881E8A169DC5E0C"
+  },
+  "tool": {
+    "name": "image_gen.imagegen",
+    "reference_limit": 5,
+    "api_gate_supported": false
+  },
+  "candidates": [
+    {
+      "id": "T2-C12-P029-CAND-01",
+      "path": "K:\\meu-manga\\2° temporada\\Capitulo 12 - Paz pós-tempestade\\_candidatas-revisao\\029-tentativa-01-rejeitada.png",
+      "sha256": "08D9AC56360FC92D4E54A9B17CF557A83B1D5AD70963E6A659C515717F237278",
+      "dimensions": "1024x1536",
+      "status": "REJECTED",
+      "canonical": false,
+      "attempt_number": 1,
+      "panel_count_observed": 5,
+      "inspection": {
+        "status": "REJECTED",
+        "timestamp": "2026-12-16T16:41:58-03:00",
+        "panel_audit": [
+          {
+            "panel_id": "P01",
+            "severity": "MAJOR",
+            "result": "FAIL",
+            "geometry_expected": "x0 y0 1000x250",
+            "geometry_observed": "faixa superior ocupa aproximadamente 31% da área narrativa"
+          },
+          {
+            "panel_id": "P02",
+            "severity": "MAJOR",
+            "result": "FAIL",
+            "geometry_expected": "x0 y260 1000x190",
+            "geometry_observed": "faixa horizontal mais alta que o planejado"
+          },
+          {
+            "panel_id": "P03",
+            "severity": "MINOR",
+            "result": "PASS",
+            "geometry_expected": "x0 y460 1000x260",
+            "geometry_observed": "faixa horizontal próxima da altura prevista"
+          },
+          {
+            "panel_id": "P04",
+            "severity": "MAJOR",
+            "result": "FAIL",
+            "geometry_expected": "x0 y730 610x570",
+            "geometry_observed": "parte inferior esquerda ficou mais baixa que a área proporcional planejada"
+          },
+          {
+            "panel_id": "P05",
+            "severity": "MAJOR",
+            "result": "FAIL",
+            "geometry_expected": "x620 y730 380x570",
+            "geometry_observed": "parte inferior direita ficou mais baixa que a área proporcional planejada"
+          }
+        ],
+        "visual_review": [
+          {
+            "result": "PASS",
+            "character_id": "LUFA",
+            "evidence": "P01, personagem à esquerda da mão mágica",
+            "severity": "MINOR",
+            "panel_id": "P01",
+            "observed": "Traços e figurino identificáveis, sentada junto ao centro-esquerda; sem arco visível",
+            "expected": "LUFA-12-ARQUEIRA: cabelo negro longo com ornamentos florais, olhos dourado-acastanhados, roupa verde/creme/couro marrom e manto; sentada, expressão atenta"
+          },
+          {
+            "result": "PASS",
+            "character_id": "RILEY",
+            "evidence": "P01, mulher de capuz verde ao centro",
+            "severity": "MINOR",
+            "panel_id": "P01",
+            "observed": "Cabelo/olhos verdes, orelha pontuda, manto verde; círculo luminoso sobre a palma",
+            "expected": "RILEY-12-VIAJANTE: elfa, cabelo e olhos verdes, roupa de viagem verde/branca e manto; mão com círculo mágico junto à testa"
+          },
+          {
+            "result": "PASS",
+            "character_id": "ZACK",
+            "evidence": "P01, homem junto à mesa à direita",
+            "severity": "MINOR",
+            "panel_id": "P01",
+            "observed": "Cabelo castanho curto e armadura azul/prata/dourada; nenhuma arma ou escudo visível",
+            "expected": "ZACK-12-ARMADURA: cabelo castanho curto, armadura azul/prata/dourada; junto à mesa, sem armas/escudo"
+          },
+          {
+            "result": "PASS",
+            "character_id": "FERNANDA",
+            "evidence": "P01, mulher à direita de Zack",
+            "severity": "MINOR",
+            "panel_id": "P01",
+            "observed": "Cabelo ruivo preso com tranças, olhos âmbar e uniforme escuro/dourado; sem espada",
+            "expected": "FERNANDA-12-COMBATE: rabo de cavalo ruivo comprido com tranças, olhos âmbar, uniforme azul-escuro/dourado; sentada perto da entrada"
+          },
+          {
+            "result": "PASS",
+            "character_id": "MIKU",
+            "evidence": "P01, personagem felina à extrema direita",
+            "severity": "MINOR",
+            "panel_id": "P01",
+            "observed": "Cabelo violeta, olhos dourados, orelhas felinas e roupa correspondente; cauda/adorno aparece parcialmente junto à perna",
+            "expected": "MIKU-12-HUMANOIDE: humanoide felina, cabelo violeta escuro, olhos dourados, orelhas negras de interior claro, cauda com adorno violeta/guizo dourado, roupa preta/violeta/dourada"
+          },
+          {
+            "result": "PASS",
+            "character_id": "LUFA",
+            "evidence": "P02, mulher de cabelo negro à esquerda",
+            "severity": "MINOR",
+            "panel_id": "P02",
+            "observed": "Close da Lufa com cabelo negro e ornamento floral, olhos dourados e roupa verde; balão “E então?”",
+            "expected": "Lufa sentada, pisca e pergunta “E então?”; perfil LUFA-12-ARQUEIRA"
+          },
+          {
+            "result": "FAIL",
+            "character_id": "RILEY",
+            "evidence": "P02, personagem à direita com anéis luminosos visíveis",
+            "severity": "MAJOR",
+            "panel_id": "P02",
+            "observed": "Riley tem cabelo e olhos verdes, porém o círculo ainda brilha ao redor da mão e a mão continua levantada",
+            "expected": "Riley estreita os olhos, o círculo apaga completamente e ela abaixa a mão; cabelo/olhos verdes"
+          },
+          {
+            "expected": "Brick fora de quadro; somente voz do quarto fechado",
+            "severity": "MINOR",
+            "character_id": "BRICK",
+            "reason": "Storyboard exige Brick fora de quadro neste painel",
+            "panel_id": "P03",
+            "observed": "Brick não aparece; balão de voz sai do quarto",
+            "evidence": "P03, porta fechada à direita e balão sem personagem visível",
+            "result": "NOT_APPLICABLE"
+          },
+          {
+            "result": "PASS",
+            "character_id": "RILEY",
+            "evidence": "P03, personagem com capuz verde no grupo",
+            "severity": "MINOR",
+            "panel_id": "P03",
+            "observed": "Riley reconhecível, cabelo verde, olha para o lado do quarto",
+            "expected": "Riley vira abruptamente ao quarto, sobressaltada; perfil de cabelo/olhos verdes"
+          },
+          {
+            "result": "PASS",
+            "character_id": "ZACK",
+            "evidence": "P03, homem no centro-direita",
+            "severity": "MINOR",
+            "panel_id": "P03",
+            "observed": "Zack reconhecível, ergue o rosto, armadura azul/prata/dourada",
+            "expected": "Zack ergue a cabeça, surpreso; armadura azul/prata/dourada e cabelo curto castanho"
+          },
+          {
+            "result": "PASS",
+            "character_id": "LUFA",
+            "evidence": "P03, figura à esquerda",
+            "severity": "MINOR",
+            "panel_id": "P03",
+            "observed": "Lufa reconhecível, rosto voltado à voz, cabelo negro com adorno floral",
+            "expected": "Lufa inclina o rosto, curiosa/confusa; cabelo negro com ornamentos florais"
+          },
+          {
+            "result": "PASS",
+            "character_id": "RILEY",
+            "evidence": "P04, primeiro plano à esquerda",
+            "severity": "MINOR",
+            "panel_id": "P04",
+            "observed": "Perfil de Riley reconhecível em primeiro plano, cabelo verde, manto verde",
+            "expected": "Riley em primeiro plano, surpresa contida; cabelo/olhos verdes e manto verde"
+          },
+          {
+            "result": "PASS",
+            "character_id": "FERNANDA",
+            "evidence": "P04, personagem ao centro, vapor de respiração",
+            "severity": "MINOR",
+            "panel_id": "P04",
+            "observed": "Fernanda ruiva de olhos fechados, uniforme escuro/dourado; sem espada",
+            "expected": "Fernanda fecha os olhos e solta respiração pesada; cabelo ruivo trançado, uniforme azul-escuro/dourado"
+          },
+          {
+            "result": "FAIL",
+            "character_id": "MIKU",
+            "evidence": "P04, personagem felina à direita",
+            "severity": "MAJOR",
+            "panel_id": "P04",
+            "observed": "Miku identificável e triste; orelhas aparentam erguidas/abertas, não baixas; cauda não verificável no enquadramento",
+            "expected": "Miku triste; orelhas baixas e cauda imóvel junto às pernas"
+          },
+          {
+            "result": "PASS",
+            "character_id": "LUFA",
+            "evidence": "P04, fragmento em primeiro plano à margem",
+            "severity": "MINOR",
+            "panel_id": "P04",
+            "observed": "Figura de cabelo negro e verde parcialmente aparece na margem esquerda, compatível com Lufa",
+            "expected": "Lufa observando na margem do quadro"
+          },
+          {
+            "result": "PASS",
+            "character_id": "LUFA",
+            "evidence": "P05, close à direita",
+            "severity": "MINOR",
+            "panel_id": "P05",
+            "observed": "Close reconhecível de Lufa, traços, olhos e roupa compatíveis; balão “Hm...?”",
+            "expected": "Close de Lufa curiosa, sem compreender; cabelo negro com flores, olhos dourado-acastanhados, roupa verde/creme/marrom"
+          }
+        ],
+        "text_and_editorial": "Cabeçalho, folio e texto conferidos; não observado erro grave de identidade nos demais pares.",
+        "rejection_reason": "Geometria dos painéis divergente; círculo mágico continua visível em P02; orelhas de Miku não aparecem baixas em P04."
+      }
+    },
+    {
+      "id": "T2-C12-P029-CAND-02",
+      "path": "K:\\meu-manga\\2° temporada\\Capitulo 12 - Paz pós-tempestade\\_candidatas-revisao\\029-tentativa-02-rejeitada.png",
+      "sha256": "64F984165B95619C8670DEEDD3E3251A1254A528F0D75746A6ED70B609728B48",
+      "dimensions": "1113x1413",
+      "status": "REJECTED",
+      "canonical": false,
+      "attempt_number": 2,
+      "panel_count_observed": 5,
+      "inspection": {
+        "status": "REJECTED",
+        "timestamp": "2026-12-16T16:47:37-03:00",
+        "panel_audit": [
+          {
+            "geometry_expected": "1000x250, 19.2% da área narrativa",
+            "result": "FAIL",
+            "panel_id": "P01",
+            "severity": "MAJOR",
+            "geometry_observed": "Faixa superior mais alta que 19.2%"
+          },
+          {
+            "geometry_expected": "1000x190, 14.6% da área narrativa",
+            "result": "FAIL",
+            "panel_id": "P02",
+            "severity": "MAJOR",
+            "geometry_observed": "Faixa superior à proporção de 14.6%"
+          },
+          {
+            "geometry_expected": "1000x260, 20% da área narrativa",
+            "result": "PASS",
+            "panel_id": "P03",
+            "severity": "MINOR",
+            "geometry_observed": "Faixa próxima da proporção de 20%"
+          },
+          {
+            "geometry_expected": "610x570; bloco inferior com altura 43.8%",
+            "result": "FAIL",
+            "panel_id": "P04",
+            "severity": "MAJOR",
+            "geometry_observed": "Bloco inferior esquerdo curto em relação aos 43.8% planejados"
+          },
+          {
+            "geometry_expected": "380x570; bloco inferior com altura 43.8%",
+            "result": "FAIL",
+            "panel_id": "P05",
+            "severity": "MAJOR",
+            "geometry_observed": "Bloco inferior direito curto em relação aos 43.8% planejados"
+          },
+          {
+            "geometry_expected": "1024x1536, ratio 2:3",
+            "result": "FAIL",
+            "panel_id": "PAGE",
+            "severity": "MAJOR",
+            "geometry_observed": "1113x1413, ratio aproximado 0.788"
+          }
+        ],
+        "visual_review": [
+          {
+            "result": "PASS",
+            "character_id": "LUFA",
+            "evidence": "P01, personagem à esquerda da mão mágica",
+            "severity": "MINOR",
+            "panel_id": "P01",
+            "observed": "Traços e figurino identificáveis, sentada junto ao centro-esquerda; sem arco visível",
+            "expected": "LUFA-12-ARQUEIRA: cabelo negro longo com ornamentos florais, olhos dourado-acastanhados, roupa verde/creme/couro marrom e manto; sentada, expressão atenta"
+          },
+          {
+            "result": "PASS",
+            "character_id": "RILEY",
+            "evidence": "P01, mulher de capuz verde ao centro",
+            "severity": "MINOR",
+            "panel_id": "P01",
+            "observed": "Cabelo/olhos verdes, orelha pontuda, manto verde; círculo luminoso sobre a palma",
+            "expected": "RILEY-12-VIAJANTE: elfa, cabelo e olhos verdes, roupa de viagem verde/branca e manto; mão com círculo mágico junto à testa"
+          },
+          {
+            "result": "PASS",
+            "character_id": "ZACK",
+            "evidence": "P01, homem junto à mesa à direita",
+            "severity": "MINOR",
+            "panel_id": "P01",
+            "observed": "Cabelo castanho curto e armadura azul/prata/dourada; nenhuma arma ou escudo visível",
+            "expected": "ZACK-12-ARMADURA: cabelo castanho curto, armadura azul/prata/dourada; junto à mesa, sem armas/escudo"
+          },
+          {
+            "result": "PASS",
+            "character_id": "FERNANDA",
+            "evidence": "P01, mulher à direita de Zack",
+            "severity": "MINOR",
+            "panel_id": "P01",
+            "observed": "Cabelo ruivo preso com tranças, olhos âmbar e uniforme escuro/dourado; sem espada",
+            "expected": "FERNANDA-12-COMBATE: rabo de cavalo ruivo comprido com tranças, olhos âmbar, uniforme azul-escuro/dourado; sentada perto da entrada"
+          },
+          {
+            "result": "PASS",
+            "character_id": "MIKU",
+            "evidence": "P01, personagem felina à extrema direita",
+            "severity": "MINOR",
+            "panel_id": "P01",
+            "observed": "Cabelo violeta, olhos dourados, orelhas felinas e roupa correspondente; cauda/adorno aparece parcialmente junto à perna",
+            "expected": "MIKU-12-HUMANOIDE: humanoide felina, cabelo violeta escuro, olhos dourados, orelhas negras de interior claro, cauda com adorno violeta/guizo dourado, roupa preta/violeta/dourada"
+          },
+          {
+            "result": "PASS",
+            "character_id": "LUFA",
+            "evidence": "P02, mulher de cabelo negro à esquerda",
+            "severity": "MINOR",
+            "panel_id": "P02",
+            "observed": "Close da Lufa com cabelo negro e ornamento floral, olhos dourados e roupa verde; balão “E então?”",
+            "expected": "Lufa sentada, pisca e pergunta “E então?”; perfil LUFA-12-ARQUEIRA"
+          },
+          {
+            "result": "FAIL",
+            "character_id": "RILEY",
+            "evidence": "P02, dedos ainda próximos da face de Riley",
+            "severity": "MAJOR",
+            "panel_id": "P02",
+            "observed": "O círculo mágico está apagado, porém a mão permanece levantada ao lado do rosto; não completa a ação de abaixar a mão.",
+            "expected": "Riley estreita os olhos, o círculo apaga completamente e ela abaixa a mão; cabelo/olhos verdes"
+          },
+          {
+            "expected": "Brick fora de quadro; somente voz do quarto fechado",
+            "severity": "MINOR",
+            "character_id": "BRICK",
+            "reason": "Storyboard exige Brick fora de quadro neste painel",
+            "panel_id": "P03",
+            "observed": "Brick não aparece; balão de voz sai do quarto",
+            "evidence": "P03, porta fechada à direita e balão sem personagem visível",
+            "result": "NOT_APPLICABLE"
+          },
+          {
+            "result": "PASS",
+            "character_id": "RILEY",
+            "evidence": "P03, personagem com capuz verde no grupo",
+            "severity": "MINOR",
+            "panel_id": "P03",
+            "observed": "Riley reconhecível, cabelo verde, olha para o lado do quarto",
+            "expected": "Riley vira abruptamente ao quarto, sobressaltada; perfil de cabelo/olhos verdes"
+          },
+          {
+            "result": "PASS",
+            "character_id": "ZACK",
+            "evidence": "P03, homem no centro-direita",
+            "severity": "MINOR",
+            "panel_id": "P03",
+            "observed": "Zack reconhecível, ergue o rosto, armadura azul/prata/dourada",
+            "expected": "Zack ergue a cabeça, surpreso; armadura azul/prata/dourada e cabelo curto castanho"
+          },
+          {
+            "result": "PASS",
+            "character_id": "LUFA",
+            "evidence": "P03, figura à esquerda",
+            "severity": "MINOR",
+            "panel_id": "P03",
+            "observed": "Lufa reconhecível, rosto voltado à voz, cabelo negro com adorno floral",
+            "expected": "Lufa inclina o rosto, curiosa/confusa; cabelo negro com ornamentos florais"
+          },
+          {
+            "result": "PASS",
+            "character_id": "RILEY",
+            "evidence": "P04, primeiro plano à esquerda",
+            "severity": "MINOR",
+            "panel_id": "P04",
+            "observed": "Perfil de Riley reconhecível em primeiro plano, cabelo verde, manto verde",
+            "expected": "Riley em primeiro plano, surpresa contida; cabelo/olhos verdes e manto verde"
+          },
+          {
+            "result": "PASS",
+            "character_id": "FERNANDA",
+            "evidence": "P04, personagem ao centro, vapor de respiração",
+            "severity": "MINOR",
+            "panel_id": "P04",
+            "observed": "Fernanda ruiva de olhos fechados, uniforme escuro/dourado; sem espada",
+            "expected": "Fernanda fecha os olhos e solta respiração pesada; cabelo ruivo trançado, uniforme azul-escuro/dourado"
+          },
+          {
+            "result": "PASS",
+            "character_id": "MIKU",
+            "evidence": "P04, Miku sentada à direita",
+            "severity": "MINOR",
+            "panel_id": "P04",
+            "observed": "Miku está triste; as orelhas estão inclinadas lateralmente/para baixo e a cauda repousa imóvel junto à perna.",
+            "expected": "Miku triste; orelhas baixas e cauda imóvel junto às pernas"
+          },
+          {
+            "result": "PASS",
+            "character_id": "LUFA",
+            "evidence": "P04, fragmento em primeiro plano à margem",
+            "severity": "MINOR",
+            "panel_id": "P04",
+            "observed": "Figura de cabelo negro e verde parcialmente aparece na margem esquerda, compatível com Lufa",
+            "expected": "Lufa observando na margem do quadro"
+          },
+          {
+            "result": "PASS",
+            "character_id": "LUFA",
+            "evidence": "P05, close à direita",
+            "severity": "MINOR",
+            "panel_id": "P05",
+            "observed": "Close reconhecível de Lufa, traços, olhos e roupa compatíveis; balão “Hm...?”",
+            "expected": "Close de Lufa curiosa, sem compreender; cabelo negro com flores, olhos dourado-acastanhados, roupa verde/creme/marrom"
+          }
+        ],
+        "text_and_editorial": "Cinco molduras em ordem; cabeçalho/folio e textos conferidos sem nova divergência grave.",
+        "rejection_reason": "Proporções exatas dos painéis divergentes, saída fora de 2:3 (1113x1413) e a mão de Riley ainda levantada em P02."
+      }
+    },
+    {
+      "id": "T2-C12-P029-CAND-03",
+      "path": "K:\\meu-manga\\2° temporada\\Capitulo 12 - Paz pós-tempestade\\_candidatas-revisao\\029-tentativa-03-rejeitada.png",
+      "sha256": "BD8A9811D24193E1710586462C5DABB24E021DC2538EE1BEFC90F45D59BC0191",
+      "dimensions": "1024x1536",
+      "status": "REJECTED",
+      "canonical": false,
+      "attempt_number": 3,
+      "panel_count_observed": 5,
+      "inspection": {
+        "status": "REJECTED",
+        "timestamp": "2026-12-16T16:53:44-03:00",
+        "panel_audit": [
+          {
+            "result": "FAIL",
+            "severity": "MAJOR",
+            "geometry_observed": "Mais alto que o previsto; aproximadamente 23% do campo narrativo vs 19.2%",
+            "panel_id": "P01",
+            "geometry_expected": "1000x250"
+          },
+          {
+            "result": "FAIL",
+            "severity": "MAJOR",
+            "geometry_observed": "Acima do previsto; aproximadamente 16% vs 14.6%",
+            "panel_id": "P02",
+            "geometry_expected": "1000x190"
+          },
+          {
+            "result": "FAIL",
+            "severity": "MAJOR",
+            "geometry_observed": "Acima do previsto; aproximadamente 22% vs 20%",
+            "panel_id": "P03",
+            "geometry_expected": "1000x260"
+          },
+          {
+            "result": "FAIL",
+            "severity": "MAJOR",
+            "geometry_observed": "Faixa inferior menor que 43.8% da área",
+            "panel_id": "P04",
+            "geometry_expected": "610x570"
+          },
+          {
+            "result": "FAIL",
+            "severity": "MAJOR",
+            "geometry_observed": "Faixa inferior menor que 43.8% da área",
+            "panel_id": "P05",
+            "geometry_expected": "380x570"
+          },
+          {
+            "result": "PASS",
+            "severity": "MINOR",
+            "geometry_observed": "1024x1536, 2:3",
+            "panel_id": "PAGE",
+            "geometry_expected": "1024x1536, 2:3"
+          }
+        ],
+        "visual_review": [
+          {
+            "result": "PASS",
+            "character_id": "LUFA",
+            "evidence": "P01, personagem à esquerda da mão mágica",
+            "severity": "MINOR",
+            "panel_id": "P01",
+            "observed": "Traços e figurino identificáveis, sentada junto ao centro-esquerda; sem arco visível",
+            "expected": "LUFA-12-ARQUEIRA: cabelo negro longo com ornamentos florais, olhos dourado-acastanhados, roupa verde/creme/couro marrom e manto; sentada, expressão atenta"
+          },
+          {
+            "result": "PASS",
+            "character_id": "RILEY",
+            "evidence": "P01, mulher de capuz verde ao centro",
+            "severity": "MINOR",
+            "panel_id": "P01",
+            "observed": "Cabelo/olhos verdes, orelha pontuda, manto verde; círculo luminoso sobre a palma",
+            "expected": "RILEY-12-VIAJANTE: elfa, cabelo e olhos verdes, roupa de viagem verde/branca e manto; mão com círculo mágico junto à testa"
+          },
+          {
+            "result": "PASS",
+            "character_id": "ZACK",
+            "evidence": "P01, homem junto à mesa à direita",
+            "severity": "MINOR",
+            "panel_id": "P01",
+            "observed": "Cabelo castanho curto e armadura azul/prata/dourada; nenhuma arma ou escudo visível",
+            "expected": "ZACK-12-ARMADURA: cabelo castanho curto, armadura azul/prata/dourada; junto à mesa, sem armas/escudo"
+          },
+          {
+            "result": "PASS",
+            "character_id": "FERNANDA",
+            "evidence": "P01, mulher à direita de Zack",
+            "severity": "MINOR",
+            "panel_id": "P01",
+            "observed": "Cabelo ruivo preso com tranças, olhos âmbar e uniforme escuro/dourado; sem espada",
+            "expected": "FERNANDA-12-COMBATE: rabo de cavalo ruivo comprido com tranças, olhos âmbar, uniforme azul-escuro/dourado; sentada perto da entrada"
+          },
+          {
+            "result": "PASS",
+            "character_id": "MIKU",
+            "evidence": "P01, personagem felina à extrema direita",
+            "severity": "MINOR",
+            "panel_id": "P01",
+            "observed": "Cabelo violeta, olhos dourados, orelhas felinas e roupa correspondente; cauda/adorno aparece parcialmente junto à perna",
+            "expected": "MIKU-12-HUMANOIDE: humanoide felina, cabelo violeta escuro, olhos dourados, orelhas negras de interior claro, cauda com adorno violeta/guizo dourado, roupa preta/violeta/dourada"
+          },
+          {
+            "result": "PASS",
+            "character_id": "LUFA",
+            "evidence": "P02, mulher de cabelo negro à esquerda",
+            "severity": "MINOR",
+            "panel_id": "P02",
+            "observed": "Close da Lufa com cabelo negro e ornamento floral, olhos dourados e roupa verde; balão “E então?”",
+            "expected": "Lufa sentada, pisca e pergunta “E então?”; perfil LUFA-12-ARQUEIRA"
+          },
+          {
+            "result": "NOT_VERIFIABLE",
+            "character_id": "RILEY",
+            "evidence": "P02, enquadramento de Riley da cintura/peito para cima sem mãos visíveis",
+            "severity": "MAJOR",
+            "panel_id": "P02",
+            "observed": "O círculo apagou completamente; a mão não aparece no painel, então a ação de abaixá-la não é verificável.",
+            "expected": "Riley estreita os olhos, o círculo apaga completamente e ela abaixa a mão; cabelo/olhos verdes",
+            "reason": "Câmera corta as mãos; a transição solicitada não é observável."
+          },
+          {
+            "expected": "Brick fora de quadro; somente voz do quarto fechado",
+            "severity": "MINOR",
+            "character_id": "BRICK",
+            "reason": "Storyboard exige Brick fora de quadro neste painel",
+            "panel_id": "P03",
+            "observed": "Brick não aparece; balão de voz sai do quarto",
+            "evidence": "P03, porta fechada à direita e balão sem personagem visível",
+            "result": "NOT_APPLICABLE"
+          },
+          {
+            "result": "PASS",
+            "character_id": "RILEY",
+            "evidence": "P03, personagem com capuz verde no grupo",
+            "severity": "MINOR",
+            "panel_id": "P03",
+            "observed": "Riley reconhecível, cabelo verde, olha para o lado do quarto",
+            "expected": "Riley vira abruptamente ao quarto, sobressaltada; perfil de cabelo/olhos verdes"
+          },
+          {
+            "result": "PASS",
+            "character_id": "ZACK",
+            "evidence": "P03, homem no centro-direita",
+            "severity": "MINOR",
+            "panel_id": "P03",
+            "observed": "Zack reconhecível, ergue o rosto, armadura azul/prata/dourada",
+            "expected": "Zack ergue a cabeça, surpreso; armadura azul/prata/dourada e cabelo curto castanho"
+          },
+          {
+            "result": "PASS",
+            "character_id": "LUFA",
+            "evidence": "P03, figura à esquerda",
+            "severity": "MINOR",
+            "panel_id": "P03",
+            "observed": "Lufa reconhecível, rosto voltado à voz, cabelo negro com adorno floral",
+            "expected": "Lufa inclina o rosto, curiosa/confusa; cabelo negro com ornamentos florais"
+          },
+          {
+            "result": "PASS",
+            "character_id": "RILEY",
+            "evidence": "P04, primeiro plano à esquerda",
+            "severity": "MINOR",
+            "panel_id": "P04",
+            "observed": "Perfil de Riley reconhecível em primeiro plano, cabelo verde, manto verde",
+            "expected": "Riley em primeiro plano, surpresa contida; cabelo/olhos verdes e manto verde"
+          },
+          {
+            "result": "PASS",
+            "character_id": "FERNANDA",
+            "evidence": "P04, personagem ao centro, vapor de respiração",
+            "severity": "MINOR",
+            "panel_id": "P04",
+            "observed": "Fernanda ruiva de olhos fechados, uniforme escuro/dourado; sem espada",
+            "expected": "Fernanda fecha os olhos e solta respiração pesada; cabelo ruivo trançado, uniforme azul-escuro/dourado"
+          },
+          {
+            "result": "PASS",
+            "character_id": "MIKU",
+            "evidence": "P04, figura felina roxa à direita",
+            "severity": "MINOR",
+            "panel_id": "P04",
+            "observed": "Miku triste, orelhas inclinadas para baixo, cauda parada junto ao corpo; cabelo/olhos/roupa compatíveis.",
+            "expected": "Miku triste; orelhas baixas e cauda imóvel junto às pernas"
+          },
+          {
+            "result": "PASS",
+            "character_id": "LUFA",
+            "evidence": "P04, fragmento em primeiro plano à margem",
+            "severity": "MINOR",
+            "panel_id": "P04",
+            "observed": "Figura de cabelo negro e verde parcialmente aparece na margem esquerda, compatível com Lufa",
+            "expected": "Lufa observando na margem do quadro"
+          },
+          {
+            "result": "PASS",
+            "character_id": "LUFA",
+            "evidence": "P05, close à direita",
+            "severity": "MINOR",
+            "panel_id": "P05",
+            "observed": "Close reconhecível de Lufa, traços, olhos e roupa compatíveis; balão “Hm...?”",
+            "expected": "Close de Lufa curiosa, sem compreender; cabelo negro com flores, olhos dourado-acastanhados, roupa verde/creme/marrom"
+          }
+        ],
+        "text_and_editorial": "Cabeçalho/folio corretos; cinco painéis e ordem corretos; identidades observadas sem nova divergência grave.",
+        "rejection_reason": "Alturas dos painéis não seguem percentuais/medidas; gesto da mão de Riley em P02 não verificável por recorte."
+      }
+    },
+    {
+      "id": "T2-C12-P029-CAND-04",
+      "path": "K:\\meu-manga\\2° temporada\\Capitulo 12 - Paz pós-tempestade\\_candidatas-revisao\\029-tentativa-04-rejeitada.png",
+      "sha256": "BF3F5CF8A7AD7707635229E42F2D301E7CB83964D5FA8D1A8B8A4FA3774BB97E",
+      "dimensions": "1024x1536",
+      "status": "REJECTED",
+      "canonical": false,
+      "attempt_number": 4,
+      "panel_count_observed": 5,
+      "inspection": {
+        "status": "REJECTED",
+        "timestamp": "2026-12-16T17:04:42-03:00",
+        "panel_audit": [
+          {
+            "geometry_observed": "Faixa superior ocupa aproximadamente 340 px da altura narrativa, acima dos 250 px definidos.",
+            "geometry_expected": "x=0,y=0,w=1000,h=250",
+            "result": "FAIL",
+            "severity": "MAJOR",
+            "panel_id": "P01"
+          },
+          {
+            "geometry_observed": "Segunda faixa ocupa aproximadamente 220 px, acima dos 190 px definidos.",
+            "geometry_expected": "x=0,y=260,w=1000,h=190",
+            "result": "FAIL",
+            "severity": "MAJOR",
+            "panel_id": "P02"
+          },
+          {
+            "geometry_observed": "Faixa ocupa aproximadamente 255 px, próxima de 260 px.",
+            "geometry_expected": "x=0,y=460,w=1000,h=260",
+            "result": "PASS",
+            "severity": "MINOR",
+            "panel_id": "P03"
+          },
+          {
+            "geometry_observed": "Faixa inferior ocupa aproximadamente 515 px, abaixo dos 570 px definidos.",
+            "geometry_expected": "x=0,y=730,w=610,h=570",
+            "result": "FAIL",
+            "severity": "MAJOR",
+            "panel_id": "P04"
+          },
+          {
+            "geometry_observed": "Faixa inferior ocupa aproximadamente 515 px, abaixo dos 570 px definidos.",
+            "geometry_expected": "x=620,y=730,w=380,h=570",
+            "result": "FAIL",
+            "severity": "MAJOR",
+            "panel_id": "P05"
+          },
+          {
+            "geometry_observed": "1024x1536, proporção 2:3.",
+            "geometry_expected": "1024x1536, proporção 2:3",
+            "result": "PASS",
+            "severity": "MINOR",
+            "panel_id": "PAGE"
+          }
+        ],
+        "visual_review": [
+          {
+            "character_id": "LUFA",
+            "severity": "MINOR",
+            "observed": "Cabelo negro longo com florais, olhos dourado-acastanhados e roupa verde/creme/marrom; sem arco.",
+            "result": "PASS",
+            "evidence": "P01, personagem sentada à esquerda de Riley",
+            "panel_id": "P01",
+            "expected": "LUFA-12-ARQUEIRA: cabelo negro longo com ornamentos florais, olhos dourado-acastanhados, roupa verde/creme/couro marrom e manto; sentada, atenta."
+          },
+          {
+            "character_id": "RILEY",
+            "severity": "MINOR",
+            "observed": "Cabelo e olhos verdes, orelha élfica e roupa de viagem verde/branca; círculo luminoso na palma junto à testa.",
+            "result": "PASS",
+            "evidence": "P01, elfa de capuz verde com círculo sobre a mão",
+            "panel_id": "P01",
+            "expected": "RILEY-12-VIAJANTE: elfa de cabelo e olhos verdes, roupa de viagem verde/branca e manto; círculo junto à testa."
+          },
+          {
+            "character_id": "ZACK",
+            "severity": "MINOR",
+            "observed": "Cabelo curto castanho e armadura azul/prata/dourada; sem arma ou escudo.",
+            "result": "PASS",
+            "evidence": "P01, junto à mesa à direita",
+            "panel_id": "P01",
+            "expected": "ZACK-12-ARMADURA: cabelo curto castanho, armadura azul/prata/dourada, sem armas/escudo."
+          },
+          {
+            "character_id": "FERNANDA",
+            "severity": "MINOR",
+            "observed": "Cabelo ruivo preso com tranças, uniforme escuro com dourado; sem espada.",
+            "result": "PASS",
+            "evidence": "P01, sentada ao lado da porta",
+            "panel_id": "P01",
+            "expected": "FERNANDA-12-COMBATE: rabo de cavalo ruivo comprido com tranças, olhos âmbar, uniforme azul-escuro/dourado; sentada perto da entrada."
+          },
+          {
+            "character_id": "MIKU",
+            "severity": "MINOR",
+            "observed": "Cabelo violeta escuro, olhos dourados, orelhas felinas e traje preto/violeta/dourado; cauda com adorno e guizo visíveis.",
+            "result": "PASS",
+            "evidence": "P01, sentada à extrema direita",
+            "panel_id": "P01",
+            "expected": "MIKU-12-HUMANOIDE: cabelo violeta escuro, olhos dourados, orelhas negras de interior claro, cauda com adorno violeta/guizo dourado e traje preto/violeta/dourado."
+          },
+          {
+            "character_id": "RILEY",
+            "severity": "MINOR",
+            "observed": "Sem círculo ou resíduo luminoso; mão aparece abaixada abaixo do rosto, junto à região do peito.",
+            "result": "PASS",
+            "evidence": "P02, quadro médio à direita",
+            "panel_id": "P02",
+            "expected": "Riley estreita os olhos, deixa o círculo desaparecer e abaixa a mão."
+          },
+          {
+            "character_id": "LUFA",
+            "severity": "MINOR",
+            "observed": "Cabelo negro com flor, olhos dourados e manto verde; fala legível.",
+            "result": "PASS",
+            "evidence": "P02, close à esquerda, balão “E então?”",
+            "panel_id": "P02",
+            "expected": "Lufa pisca e pergunta “E então?”; perfil LUFA-12-ARQUEIRA."
+          },
+          {
+            "evidence": "P03, balão vindo da porta fechada à direita",
+            "observed": "Brick não aparece; voz indicada pelo balão próximo à porta.",
+            "character_id": "BRICK",
+            "expected": "Brick fica fora de quadro; somente voz do quarto fechado.",
+            "severity": "MINOR",
+            "result": "NOT_APPLICABLE",
+            "panel_id": "P03",
+            "reason": "O storyboard exige Brick fora de quadro neste painel."
+          },
+          {
+            "character_id": "RILEY",
+            "severity": "MINOR",
+            "observed": "Traços élficos, cabelo verde, manto verde e reação voltada ao quarto.",
+            "result": "PASS",
+            "evidence": "P03, personagem de cabelo/capuz verde à esquerda",
+            "panel_id": "P03",
+            "expected": "Riley vira o rosto ao quarto, sobressaltada; perfil de cabelo/olhos verdes."
+          },
+          {
+            "character_id": "ZACK",
+            "severity": "MINOR",
+            "observed": "Cabelo castanho e armadura azul/prata/dourada; ergue o rosto.",
+            "result": "PASS",
+            "evidence": "P03, personagem de armadura no centro-direita",
+            "panel_id": "P03",
+            "expected": "Zack ergue a cabeça, surpreso; cabelo curto castanho e armadura azul/prata/dourada."
+          },
+          {
+            "character_id": "LUFA",
+            "severity": "MINOR",
+            "observed": "Cabelo negro com ornamento floral, roupa verde e reação curiosa.",
+            "result": "PASS",
+            "evidence": "P03, personagem à esquerda do grupo",
+            "panel_id": "P03",
+            "expected": "Lufa inclina o rosto ao ouvir a voz; expressão curiosa/confusa."
+          },
+          {
+            "character_id": "RILEY",
+            "severity": "MINOR",
+            "observed": "Cabelo verde, orelha élfica e manto verde identificáveis; surpresa contida.",
+            "result": "PASS",
+            "evidence": "P04, primeiro plano no lado esquerdo",
+            "panel_id": "P04",
+            "expected": "Riley em primeiro plano, surpresa contida; cabelo/olhos verdes e manto verde."
+          },
+          {
+            "character_id": "FERNANDA",
+            "severity": "MINOR",
+            "observed": "Cabelo ruivo trançado, uniforme escuro/dourado, respiração visível; sem espada.",
+            "result": "PASS",
+            "evidence": "P04, ruiva ao centro com olhos fechados",
+            "panel_id": "P04",
+            "expected": "Fernanda fecha os olhos e solta respiração pesada; perfil FERNANDA-12-COMBATE."
+          },
+          {
+            "character_id": "MIKU",
+            "severity": "MINOR",
+            "observed": "Cabelo violeta, orelhas felinas inclinadas para baixo, expressão triste; guizo junto à parte inferior da perna, cauda sem sinal de movimento.",
+            "result": "PASS",
+            "evidence": "P04, figura felina à direita de Fernanda",
+            "panel_id": "P04",
+            "expected": "Miku triste, orelhas baixas e cauda imóvel junto às pernas."
+          },
+          {
+            "character_id": "LUFA",
+            "severity": "MINOR",
+            "observed": "Cabelo negro com florais e manto verde, compatível com Lufa.",
+            "result": "PASS",
+            "evidence": "P04, figura parcial no primeiro plano à margem esquerda",
+            "panel_id": "P04",
+            "expected": "Lufa observa Fernanda e Miku na margem."
+          },
+          {
+            "character_id": "LUFA",
+            "severity": "MINOR",
+            "observed": "Cabelo negro com florais, olhos dourado-acastanhados e roupa verde/creme/marrom; expressão intrigada.",
+            "result": "PASS",
+            "evidence": "P05, close de Lufa com balão “Hm...?”",
+            "panel_id": "P05",
+            "expected": "Close de Lufa curiosa, sem compreender; perfil LUFA-12-ARQUEIRA."
+          }
+        ],
+        "text_and_editorial": "Cinco painéis em ordem; textos do storyboard, cabeçalho e folio legíveis e conferidos. A geometria não atende às dimensões do storyboard.",
+        "rejection_reason": "A imagem gerada não manteve as alturas exatas dos quadros apesar do gabarito visual; P01/P02 maiores e bloco inferior menor que o planejado."
+      }
+    }
+  ],
+  "final_candidate_id": null,
+  "trace": [
+    {
+      "attempt_id": "T2-C12-P029-PREPARATION",
+      "page_id": "T2-C12-P029",
+      "attempt_number": 1,
+      "page_started": false,
+      "generation_called": false,
+      "tool_rejected": false,
+      "rejected_candidates": 0,
+      "corrections": 0,
+      "author_intervention": false,
+      "visual_review_done": false,
+      "failure_categories": [],
+      "recurrence": false,
+      "credits_consumed": 0,
+      "timestamp": "2026-12-16T16:10:20-03:00",
+      "manifest_id": "T2-C12-P029-v1.4",
+      "preflight_status": "PRONTO",
+      "preflight_fingerprint": "43663E84D9CE9AB4382C66236CC370057A634DEB9B4F94C7765E517EB65B71A1",
+      "prepared_prompt_sha256": "B000A890924657B17FB73B7D470F9664151AD71DC384E2BC3881E8A169DC5E0C",
+      "transmitted_prompt_sha256": null,
+      "prepared_reference_ids": [
+        "R-BRICK",
+        "R-FERNANDA",
+        "R-LUFA",
+        "R-MIKU",
+        "R-P027-STYLE",
+        "R-P028-STYLE",
+        "R-RILEY",
+        "R-ZACK"
+      ],
+      "sent_reference_ids": [],
+      "attachment_order": [],
+      "tool_name": "image_gen.imagegen",
+      "tool_version": null,
+      "tool_response": "Nenhuma chamada de imagem; somente storyboard e pré-validação preparados.",
+      "acceptance_receipt": null,
+      "candidate_path": null,
+      "visual_review_id": null,
+      "rejection_reason": null,
+      "correction_method": null,
+      "outcome": "PREPARED_NO_GENERATION"
+    },
+    {
+      "attempt_id": "T2-C12-P029-T01-TOOL-REJECTED",
+      "page_id": "T2-C12-P029",
+      "attempt_number": 1,
+      "page_started": true,
+      "generation_called": true,
+      "tool_rejected": true,
+      "rejected_candidates": 0,
+      "corrections": 0,
+      "author_intervention": false,
+      "visual_review_done": false,
+      "failure_categories": [
+        "TOOL_REFERENCE_LIMIT"
+      ],
+      "recurrence": false,
+      "credits_consumed": 0,
+      "timestamp": "2026-12-16T16:10:00-03:00",
+      "manifest_id": "T2-C12-P029-v1.4",
+      "preflight_status": "PRONTO",
+      "preflight_fingerprint": "FA1EE498A673A10C85007A8BB6F506B77C9B144A32F757A60E8D3E4FA8C18339",
+      "prepared_prompt_sha256": "1E5ED7234C624F8C31611C85BD4571DC1F890DE00B3B441B42C9AC0B2C61F434",
+      "transmitted_prompt_sha256": null,
+      "prepared_reference_ids": [
+        "R-LUFA",
+        "R-RILEY",
+        "R-ZACK",
+        "R-FERNANDA",
+        "R-MIKU",
+        "R-P027-STYLE",
+        "R-P028-STYLE"
+      ],
+      "sent_reference_ids": [],
+      "attachment_order": [],
+      "tool_name": "image_gen.imagegen",
+      "tool_version": null,
+      "tool_response": "Recusada antes de gerar: referenced_image_paths aceita no máximo 5 caminhos. Nenhuma candidata retornada; 0 créditos consumidos.",
+      "acceptance_receipt": null,
+      "candidate_path": null,
+      "visual_review_id": null,
+      "rejection_reason": "Limite observado de cinco caminhos de referência por chamada; duas referências não essenciais de estilo excederam o limite junto às cinco referências de identidade.",
+      "correction_method": "Excluir referências STYLE não essenciais da lista anexada e descrever a moldura editorial no pedido.",
+      "outcome": "TOOL_REJECTED_BEFORE_IMAGE_GENERATION"
+    },
+    {
+      "attempt_id": "T2-C12-P029-T01-CANDIDATE",
+      "page_id": "T2-C12-P029",
+      "attempt_number": 1,
+      "page_started": true,
+      "generation_called": true,
+      "tool_rejected": false,
+      "rejected_candidates": 1,
+      "corrections": 0,
+      "author_intervention": false,
+      "visual_review_done": true,
+      "failure_categories": [
+        "PANEL_GEOMETRY",
+        "OBJECT_STATE",
+        "TEMPORARY_CHARACTER_STATE"
+      ],
+      "recurrence": false,
+      "credits_consumed": null,
+      "timestamp": "2026-12-16T16:41:58-03:00",
+      "manifest_id": "T2-C12-P029-v1.4",
+      "preflight_status": "PRONTO",
+      "preflight_fingerprint": "979FD73C5CDC902D120DDD82A92CFA3457FC6DA2A2312CEBBA705327C0BB2213",
+      "prepared_prompt_sha256": "96FBE8E08E0F655A90495DE78328F7535C4C7CDCE9D7497E2EF59864DE199FFF",
+      "transmitted_prompt_sha256": "96FBE8E08E0F655A90495DE78328F7535C4C7CDCE9D7497E2EF59864DE199FFF",
+      "prepared_reference_ids": [
+        "R-LUFA",
+        "R-RILEY",
+        "R-ZACK",
+        "R-FERNANDA",
+        "R-MIKU"
+      ],
+      "sent_reference_ids": [
+        "R-LUFA",
+        "R-RILEY",
+        "R-ZACK",
+        "R-FERNANDA",
+        "R-MIKU"
+      ],
+      "attachment_order": [
+        "R-LUFA",
+        "R-RILEY",
+        "R-ZACK",
+        "R-FERNANDA",
+        "R-MIKU"
+      ],
+      "tool_name": "image_gen.imagegen",
+      "tool_version": null,
+      "tool_response": "Imagem gerada e salva pelo ambiente; sem recibo individual de referência ou informação de créditos.",
+      "acceptance_receipt": null,
+      "candidate_path": "K:\\meu-manga\\2° temporada\\Capitulo 12 - Paz pós-tempestade\\_candidatas-revisao\\029-tentativa-01-rejeitada.png",
+      "visual_review_id": "T2-C12-P029-CAND-01-VIV",
+      "rejection_reason": "Erro grave de geometria e estado de magia; orelhas de Miku não claramente baixas.",
+      "correction_method": "FULL_PAGE_REGENERATION",
+      "outcome": "REJECTED"
+    },
+    {
+      "attempt_id": "T2-C12-P029-T02-CANDIDATE",
+      "page_id": "T2-C12-P029",
+      "attempt_number": 2,
+      "page_started": true,
+      "generation_called": true,
+      "tool_rejected": false,
+      "rejected_candidates": 1,
+      "corrections": 1,
+      "author_intervention": false,
+      "visual_review_done": true,
+      "failure_categories": [
+        "PANEL_GEOMETRY",
+        "PAGE_ASPECT_RATIO",
+        "ACTION_STATE"
+      ],
+      "recurrence": false,
+      "credits_consumed": null,
+      "timestamp": "2026-12-16T16:47:37-03:00",
+      "manifest_id": "T2-C12-P029-v1.4",
+      "preflight_status": "PRONTO",
+      "preflight_fingerprint": "952CC98B12AE80D69A732BFE565AF9E30CBC957A54A0D6E18F9E87964CAE727A",
+      "prepared_prompt_sha256": "A2988723F3F49F2A27D6BD354D92CE1BA77D591419C89344472A54C3C040D950",
+      "transmitted_prompt_sha256": null,
+      "prepared_reference_ids": [
+        "R-LUFA",
+        "R-RILEY",
+        "R-ZACK",
+        "R-FERNANDA",
+        "R-MIKU"
+      ],
+      "sent_reference_ids": [
+        "R-LUFA",
+        "R-RILEY",
+        "R-ZACK",
+        "R-FERNANDA",
+        "R-MIKU"
+      ],
+      "attachment_order": [
+        "R-LUFA",
+        "R-RILEY",
+        "R-ZACK",
+        "R-FERNANDA",
+        "R-MIKU"
+      ],
+      "tool_name": "image_gen.imagegen",
+      "tool_version": null,
+      "tool_response": "Imagem salva em C:\\Users\\sneym\\.codex\\generated_images\\01a28052-7018-7d63-a3de-6847eb65aa7d\\exec-dca1deb1-f5c0-4f00-ae22-c2665d15e7cb.png; dimensões 1113x1413; sem informação de créditos e sem recibo individual de aceite.",
+      "acceptance_receipt": null,
+      "candidate_path": "K:\\meu-manga\\2° temporada\\Capitulo 12 - Paz pós-tempestade\\_candidatas-revisao\\029-tentativa-02-rejeitada.png",
+      "visual_review_id": "T2-C12-P029-CAND-02-VIV",
+      "rejection_reason": "Geometria/aspecto incompatíveis e gesto de mão de Riley incompleto em P02.",
+      "correction_method": "FULL_PAGE_REGENERATION",
+      "outcome": "REJECTED"
+    },
+    {
+      "attempt_id": "T2-C12-P029-T03-CANDIDATE",
+      "page_id": "T2-C12-P029",
+      "attempt_number": 3,
+      "page_started": true,
+      "generation_called": true,
+      "tool_rejected": false,
+      "rejected_candidates": 1,
+      "corrections": 1,
+      "author_intervention": false,
+      "visual_review_done": true,
+      "failure_categories": [
+        "PANEL_GEOMETRY",
+        "ACTION_NOT_VERIFIABLE"
+      ],
+      "recurrence": false,
+      "credits_consumed": null,
+      "timestamp": "2026-12-16T16:53:44-03:00",
+      "manifest_id": "T2-C12-P029-v1.4",
+      "preflight_status": "PRONTO",
+      "preflight_fingerprint": "CD1055A16165367CF0DE3633F84B3879D27A9D7E958C9163ACE5BF1170BD0BFB",
+      "prepared_prompt_sha256": "60942F98EF742FAB6F71F0E030B8356677852D0F07EC358A4087F83AF8721C9D",
+      "transmitted_prompt_sha256": null,
+      "prepared_reference_ids": [
+        "R-LUFA",
+        "R-RILEY",
+        "R-ZACK",
+        "R-FERNANDA",
+        "R-MIKU"
+      ],
+      "sent_reference_ids": [
+        "R-LUFA",
+        "R-RILEY",
+        "R-ZACK",
+        "R-FERNANDA",
+        "R-MIKU"
+      ],
+      "attachment_order": [
+        "R-LUFA",
+        "R-RILEY",
+        "R-ZACK",
+        "R-FERNANDA",
+        "R-MIKU"
+      ],
+      "tool_name": "image_gen.imagegen",
+      "tool_version": null,
+      "tool_response": "Imagem gerada e salva em C:\\Users\\sneym\\.codex\\generated_images\\01a28052-7018-7d63-a3de-6847eb65aa7d\\exec-527fcae8-3b38-43de-8022-c67063c0625d.png; dimensão 1024x1536; sem recibo individual de aceite e sem informação de créditos.",
+      "acceptance_receipt": null,
+      "candidate_path": "K:\\meu-manga\\2° temporada\\Capitulo 12 - Paz pós-tempestade\\_candidatas-revisao\\029-tentativa-03-rejeitada.png",
+      "visual_review_id": "T2-C12-P029-CAND-03-VIV",
+      "rejection_reason": "Alturas divergentes e ação da mão de Riley não verificável em P02.",
+      "correction_method": "FULL_PAGE_REGENERATION",
+      "outcome": "REJECTED"
+    },
+    {
+      "attempt_id": "T2-C12-P029-T04-CANDIDATE",
+      "page_id": "T2-C12-P029",
+      "attempt_number": 4,
+      "page_started": true,
+      "generation_called": true,
+      "tool_rejected": false,
+      "rejected_candidates": 1,
+      "corrections": 1,
+      "author_intervention": false,
+      "visual_review_done": true,
+      "failure_categories": [
+        "PANEL_GEOMETRY"
+      ],
+      "recurrence": true,
+      "credits_consumed": null,
+      "timestamp": "2026-12-16T17:04:42-03:00",
+      "manifest_id": "T2-C12-P029-v1.4",
+      "preflight_status": "PRONTO",
+      "preflight_fingerprint": "0A29EB31CA498E439769F6B7AFD254BF7A3140B539B9F8E549398A6B14105BC9",
+      "prepared_prompt_sha256": "0E1D05D13B4ECEAEF82CF707B7562DD08315264F39EBE9ED3F2B414C0855E9A4",
+      "transmitted_prompt_sha256": "0E1D05D13B4ECEAEF82CF707B7562DD08315264F39EBE9ED3F2B414C0855E9A4",
+      "prepared_reference_ids": [
+        "R-P029-GEOMETRY-TEMPLATE",
+        "R-P029-CHARACTER-BOARD"
+      ],
+      "sent_reference_ids": [
+        "R-P029-GEOMETRY-TEMPLATE",
+        "R-P029-CHARACTER-BOARD"
+      ],
+      "attachment_order": [
+        "R-P029-GEOMETRY-TEMPLATE",
+        "R-P029-CHARACTER-BOARD"
+      ],
+      "tool_name": "image_gen.imagegen",
+      "tool_version": null,
+      "tool_response": "Imagem gerada e salva pelo ambiente; dimensões 1024x1536; sem recibo individual de aceite nem informação de créditos.",
+      "acceptance_receipt": null,
+      "candidate_path": "K:\\meu-manga\\2° temporada\\Capitulo 12 - Paz pós-tempestade\\_candidatas-revisao\\029-tentativa-04-rejeitada.png",
+      "visual_review_id": "T2-C12-P029-CAND-04-VIV",
+      "rejection_reason": "A geração visual não manteve os limites verticais do gabarito. Conteúdo e identidades conferidos; geometria falhou.",
+      "correction_method": "LAYOUT_COMPOSITION",
+      "outcome": "REJECTED"
+    }
+  ],
+  "visual_review": [
+    {
+      "character_id": "LUFA",
+      "severity": "MINOR",
+      "observed": "Cabelo negro longo com florais, olhos dourado-acastanhados e roupa verde/creme/marrom; sem arco.",
+      "result": "PASS",
+      "evidence": "P01, personagem sentada à esquerda de Riley",
+      "panel_id": "P01",
+      "expected": "LUFA-12-ARQUEIRA: cabelo negro longo com ornamentos florais, olhos dourado-acastanhados, roupa verde/creme/couro marrom e manto; sentada, atenta."
+    },
+    {
+      "character_id": "RILEY",
+      "severity": "MINOR",
+      "observed": "Cabelo e olhos verdes, orelha élfica e roupa de viagem verde/branca; círculo luminoso na palma junto à testa.",
+      "result": "PASS",
+      "evidence": "P01, elfa de capuz verde com círculo sobre a mão",
+      "panel_id": "P01",
+      "expected": "RILEY-12-VIAJANTE: elfa de cabelo e olhos verdes, roupa de viagem verde/branca e manto; círculo junto à testa."
+    },
+    {
+      "character_id": "ZACK",
+      "severity": "MINOR",
+      "observed": "Cabelo curto castanho e armadura azul/prata/dourada; sem arma ou escudo.",
+      "result": "PASS",
+      "evidence": "P01, junto à mesa à direita",
+      "panel_id": "P01",
+      "expected": "ZACK-12-ARMADURA: cabelo curto castanho, armadura azul/prata/dourada, sem armas/escudo."
+    },
+    {
+      "character_id": "FERNANDA",
+      "severity": "MINOR",
+      "observed": "Cabelo ruivo preso com tranças, uniforme escuro com dourado; sem espada.",
+      "result": "PASS",
+      "evidence": "P01, sentada ao lado da porta",
+      "panel_id": "P01",
+      "expected": "FERNANDA-12-COMBATE: rabo de cavalo ruivo comprido com tranças, olhos âmbar, uniforme azul-escuro/dourado; sentada perto da entrada."
+    },
+    {
+      "character_id": "MIKU",
+      "severity": "MINOR",
+      "observed": "Cabelo violeta escuro, olhos dourados, orelhas felinas e traje preto/violeta/dourado; cauda com adorno e guizo visíveis.",
+      "result": "PASS",
+      "evidence": "P01, sentada à extrema direita",
+      "panel_id": "P01",
+      "expected": "MIKU-12-HUMANOIDE: cabelo violeta escuro, olhos dourados, orelhas negras de interior claro, cauda com adorno violeta/guizo dourado e traje preto/violeta/dourado."
+    },
+    {
+      "character_id": "RILEY",
+      "severity": "MINOR",
+      "observed": "Sem círculo ou resíduo luminoso; mão aparece abaixada abaixo do rosto, junto à região do peito.",
+      "result": "PASS",
+      "evidence": "P02, quadro médio à direita",
+      "panel_id": "P02",
+      "expected": "Riley estreita os olhos, deixa o círculo desaparecer e abaixa a mão."
+    },
+    {
+      "character_id": "LUFA",
+      "severity": "MINOR",
+      "observed": "Cabelo negro com flor, olhos dourados e manto verde; fala legível.",
+      "result": "PASS",
+      "evidence": "P02, close à esquerda, balão “E então?”",
+      "panel_id": "P02",
+      "expected": "Lufa pisca e pergunta “E então?”; perfil LUFA-12-ARQUEIRA."
+    },
+    {
+      "evidence": "P03, balão vindo da porta fechada à direita",
+      "observed": "Brick não aparece; voz indicada pelo balão próximo à porta.",
+      "character_id": "BRICK",
+      "expected": "Brick fica fora de quadro; somente voz do quarto fechado.",
+      "severity": "MINOR",
+      "result": "NOT_APPLICABLE",
+      "panel_id": "P03",
+      "reason": "O storyboard exige Brick fora de quadro neste painel."
+    },
+    {
+      "character_id": "RILEY",
+      "severity": "MINOR",
+      "observed": "Traços élficos, cabelo verde, manto verde e reação voltada ao quarto.",
+      "result": "PASS",
+      "evidence": "P03, personagem de cabelo/capuz verde à esquerda",
+      "panel_id": "P03",
+      "expected": "Riley vira o rosto ao quarto, sobressaltada; perfil de cabelo/olhos verdes."
+    },
+    {
+      "character_id": "ZACK",
+      "severity": "MINOR",
+      "observed": "Cabelo castanho e armadura azul/prata/dourada; ergue o rosto.",
+      "result": "PASS",
+      "evidence": "P03, personagem de armadura no centro-direita",
+      "panel_id": "P03",
+      "expected": "Zack ergue a cabeça, surpreso; cabelo curto castanho e armadura azul/prata/dourada."
+    },
+    {
+      "character_id": "LUFA",
+      "severity": "MINOR",
+      "observed": "Cabelo negro com ornamento floral, roupa verde e reação curiosa.",
+      "result": "PASS",
+      "evidence": "P03, personagem à esquerda do grupo",
+      "panel_id": "P03",
+      "expected": "Lufa inclina o rosto ao ouvir a voz; expressão curiosa/confusa."
+    },
+    {
+      "character_id": "RILEY",
+      "severity": "MINOR",
+      "observed": "Cabelo verde, orelha élfica e manto verde identificáveis; surpresa contida.",
+      "result": "PASS",
+      "evidence": "P04, primeiro plano no lado esquerdo",
+      "panel_id": "P04",
+      "expected": "Riley em primeiro plano, surpresa contida; cabelo/olhos verdes e manto verde."
+    },
+    {
+      "character_id": "FERNANDA",
+      "severity": "MINOR",
+      "observed": "Cabelo ruivo trançado, uniforme escuro/dourado, respiração visível; sem espada.",
+      "result": "PASS",
+      "evidence": "P04, ruiva ao centro com olhos fechados",
+      "panel_id": "P04",
+      "expected": "Fernanda fecha os olhos e solta respiração pesada; perfil FERNANDA-12-COMBATE."
+    },
+    {
+      "character_id": "MIKU",
+      "severity": "MINOR",
+      "observed": "Cabelo violeta, orelhas felinas inclinadas para baixo, expressão triste; guizo junto à parte inferior da perna, cauda sem sinal de movimento.",
+      "result": "PASS",
+      "evidence": "P04, figura felina à direita de Fernanda",
+      "panel_id": "P04",
+      "expected": "Miku triste, orelhas baixas e cauda imóvel junto às pernas."
+    },
+    {
+      "character_id": "LUFA",
+      "severity": "MINOR",
+      "observed": "Cabelo negro com florais e manto verde, compatível com Lufa.",
+      "result": "PASS",
+      "evidence": "P04, figura parcial no primeiro plano à margem esquerda",
+      "panel_id": "P04",
+      "expected": "Lufa observa Fernanda e Miku na margem."
+    },
+    {
+      "character_id": "LUFA",
+      "severity": "MINOR",
+      "observed": "Cabelo negro com florais, olhos dourado-acastanhados e roupa verde/creme/marrom; expressão intrigada.",
+      "result": "PASS",
+      "evidence": "P05, close de Lufa com balão “Hm...?”",
+      "panel_id": "P05",
+      "expected": "Close de Lufa curiosa, sem compreender; perfil LUFA-12-ARQUEIRA."
+    }
+  ],
+  "correction_plan": null,
+  "preflight": {
+    "recorded_fingerprint": "",
+    "status": "PRONTO"
+  }
+}

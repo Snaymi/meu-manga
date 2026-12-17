@@ -1,0 +1,703 @@
+{
+  "protocol_version": "1.5",
+  "batch_id": "T2-C12-P050-P054-v1.5",
+  "source_path": "fonte/Texto colado.txt",
+  "source_sha256": "9C6D39FD5D9CF6C3AA3244B69775C3AE00DAFAABE71C2F6A35E000AAFED0B16A",
+  "authorization": "Pedido explícito do usuário para organizar o trecho em P050–P054.",
+  "sequence": {
+    "last_final_image": 37,
+    "last_planned_page": 49,
+    "planned_range": [
+      50,
+      54
+    ],
+    "braincheck_next_image_number": 38,
+    "planning_reservations": [
+      "P038-P040",
+      "P041-P049"
+    ]
+  },
+  "pages": [
+    {
+      "page": 50,
+      "panels": 8,
+      "panel_ids": [
+        "P050-P01",
+        "P050-P02",
+        "P050-P03",
+        "P050-P04",
+        "P050-P05",
+        "P050-P06",
+        "P050-P07",
+        "P050-P08"
+      ]
+    },
+    {
+      "page": 51,
+      "panels": 8,
+      "panel_ids": [
+        "P051-P01",
+        "P051-P02",
+        "P051-P03",
+        "P051-P04",
+        "P051-P05",
+        "P051-P06",
+        "P051-P07",
+        "P051-P08"
+      ]
+    },
+    {
+      "page": 52,
+      "panels": 9,
+      "panel_ids": [
+        "P052-P01",
+        "P052-P02",
+        "P052-P03",
+        "P052-P04",
+        "P052-P05",
+        "P052-P06",
+        "P052-P07",
+        "P052-P08",
+        "P052-P09"
+      ]
+    },
+    {
+      "page": 53,
+      "panels": 9,
+      "panel_ids": [
+        "P053-P01",
+        "P053-P02",
+        "P053-P03",
+        "P053-P04",
+        "P053-P05",
+        "P053-P06",
+        "P053-P07",
+        "P053-P08",
+        "P053-P09"
+      ]
+    },
+    {
+      "page": 54,
+      "panels": 9,
+      "panel_ids": [
+        "P054-P01",
+        "P054-P02",
+        "P054-P03",
+        "P054-P04",
+        "P054-P05",
+        "P054-P06",
+        "P054-P07",
+        "P054-P08",
+        "P054-P09"
+      ]
+    }
+  ],
+  "literal_text_coverage": [
+    {
+      "page": 50,
+      "panel": "P050-P01",
+      "id": "SFX09",
+      "category": "SFX",
+      "speaker": null,
+      "text": "Shhhhhhhhh...",
+      "literal_source_match": true
+    },
+    {
+      "page": 50,
+      "panel": "P050-P03",
+      "id": "D75",
+      "category": "FALA",
+      "speaker": "Fernanda",
+      "text": "Caramba... Parece que a chuva vai piorar.",
+      "literal_source_match": true
+    },
+    {
+      "page": 50,
+      "panel": "P050-P04",
+      "id": "D76",
+      "category": "FALA",
+      "speaker": "Snaymi",
+      "text": "Sim, mas isso é bom.",
+      "literal_source_match": true
+    },
+    {
+      "page": 50,
+      "panel": "P050-P05",
+      "id": "D77",
+      "category": "FALA",
+      "speaker": "Fernanda",
+      "text": "Bom? Por quê?",
+      "literal_source_match": true
+    },
+    {
+      "page": 50,
+      "panel": "P050-P06",
+      "id": "D78",
+      "category": "FALA",
+      "speaker": "Snaymi",
+      "text": "Porque não precisamos andar debaixo daquele sol quente! 😁😂",
+      "literal_source_match": true
+    },
+    {
+      "page": 50,
+      "panel": "P050-P07",
+      "id": "D79",
+      "category": "FALA",
+      "speaker": "Fernanda",
+      "text": "😑",
+      "literal_source_match": true
+    },
+    {
+      "page": 50,
+      "panel": "P050-P08",
+      "id": "D80",
+      "category": "FALA",
+      "speaker": "Snaymi",
+      "text": "Oh! Oh! E se a gente ficar muito molhado, você pode criar aquele fogo pra secar a gente! 😆😆😆",
+      "literal_source_match": true
+    },
+    {
+      "page": 51,
+      "panel": "P051-P01",
+      "id": "D81",
+      "category": "FALA",
+      "speaker": "Fernanda",
+      "text": "😑😑😑😑😑",
+      "literal_source_match": true
+    },
+    {
+      "page": 51,
+      "panel": "P051-P01",
+      "id": "D82",
+      "category": "FALA",
+      "speaker": "Snaymi",
+      "text": "Hehehehe...",
+      "literal_source_match": true
+    },
+    {
+      "page": 51,
+      "panel": "P051-P02",
+      "id": "D83",
+      "category": "FALA",
+      "speaker": "Fernanda",
+      "text": "Seu bobo! 😆",
+      "literal_source_match": true
+    },
+    {
+      "page": 51,
+      "panel": "P051-P04",
+      "id": "D84",
+      "category": "FALA",
+      "speaker": "Fernanda",
+      "text": "Quanto tempo ainda temos?",
+      "literal_source_match": true
+    },
+    {
+      "page": 51,
+      "panel": "P051-P06",
+      "id": "D85",
+      "category": "FALA",
+      "speaker": "Snaymi",
+      "text": "Umas duas horas, talvez.",
+      "literal_source_match": true
+    },
+    {
+      "page": 51,
+      "panel": "P051-P07",
+      "id": "D86",
+      "category": "FALA",
+      "speaker": "Fernanda",
+      "text": "Hm...",
+      "literal_source_match": true
+    },
+    {
+      "page": 51,
+      "panel": "P051-P08",
+      "id": "D87",
+      "category": "FALA",
+      "speaker": "Fernanda",
+      "text": "Tomara que a Merlin termine o anel a tempo.",
+      "literal_source_match": true
+    },
+    {
+      "page": 51,
+      "panel": "P051-P08",
+      "id": "D88",
+      "category": "FALA",
+      "speaker": "Snaymi",
+      "text": "Ela vai. 😁",
+      "literal_source_match": true
+    },
+    {
+      "page": 52,
+      "panel": "P052-P01",
+      "id": "SFX10",
+      "category": "SFX",
+      "speaker": null,
+      "text": "SHHHHHHHHHHHHHHH...",
+      "literal_source_match": true
+    },
+    {
+      "page": 52,
+      "panel": "P052-P06",
+      "id": "SFX11",
+      "category": "SFX",
+      "speaker": null,
+      "text": "KRAKATOOOOOOM!!!",
+      "literal_source_match": true
+    },
+    {
+      "page": 52,
+      "panel": "P052-P07",
+      "id": "D89",
+      "category": "FALA",
+      "speaker": "Fernanda",
+      "text": "KYAAAH!!!",
+      "literal_source_match": true
+    },
+    {
+      "page": 52,
+      "panel": "P052-P08",
+      "id": "D90",
+      "category": "FALA",
+      "speaker": "Snaymi",
+      "text": "Opa!",
+      "literal_source_match": true
+    },
+    {
+      "page": 52,
+      "panel": "P052-P09",
+      "id": "D91",
+      "category": "FALA",
+      "speaker": "Fernanda",
+      "text": "... 😵😳",
+      "literal_source_match": true
+    },
+    {
+      "page": 53,
+      "panel": "P053-P01",
+      "id": "D92",
+      "category": "FALA",
+      "speaker": "Fernanda",
+      "text": "D-Desculpa!",
+      "literal_source_match": true
+    },
+    {
+      "page": 53,
+      "panel": "P053-P02",
+      "id": "D93",
+      "category": "FALA",
+      "speaker": "Snaymi",
+      "text": "Pelo quê?",
+      "literal_source_match": true
+    },
+    {
+      "page": 53,
+      "panel": "P053-P04",
+      "id": "D94",
+      "category": "FALA",
+      "speaker": "Fernanda",
+      "text": "E-Eu...",
+      "literal_source_match": true
+    },
+    {
+      "page": 53,
+      "panel": "P053-P05",
+      "id": "D95",
+      "category": "FALA",
+      "speaker": "Snaymi",
+      "text": "Ei...",
+      "literal_source_match": true
+    },
+    {
+      "page": 53,
+      "panel": "P053-P06",
+      "id": "D96",
+      "category": "FALA",
+      "speaker": "Snaymi",
+      "text": "Eu não disse aquilo brincando, tá?",
+      "literal_source_match": true
+    },
+    {
+      "page": 53,
+      "panel": "P053-P07",
+      "id": "D97",
+      "category": "FALA",
+      "speaker": "Fernanda",
+      "text": "Ah...?",
+      "literal_source_match": true
+    },
+    {
+      "page": 53,
+      "panel": "P053-P08",
+      "id": "D98",
+      "category": "FALA",
+      "speaker": "Snaymi",
+      "text": "Eu te amo.",
+      "literal_source_match": true
+    },
+    {
+      "page": 53,
+      "panel": "P053-P09",
+      "id": "D99",
+      "category": "FALA",
+      "speaker": "Fernanda",
+      "text": "Mas... 😳😳😳",
+      "literal_source_match": true
+    },
+    {
+      "page": 53,
+      "panel": "P053-P09",
+      "id": "SFX12",
+      "category": "SFX",
+      "speaker": null,
+      "text": "THUMP! THUMP! THUMP!",
+      "literal_source_match": true
+    },
+    {
+      "page": 54,
+      "panel": "P054-P01",
+      "id": "M03",
+      "category": "LEMBRANÇA",
+      "speaker": "Snaymi",
+      "text": "Fernanda... Eu te amo... Por favor... Eu não posso perder você também...",
+      "literal_source_match": true
+    },
+    {
+      "page": 54,
+      "panel": "P054-P04",
+      "id": "D100",
+      "category": "FALA",
+      "speaker": "Fernanda",
+      "text": "Eu...",
+      "literal_source_match": true
+    },
+    {
+      "page": 54,
+      "panel": "P054-P05",
+      "id": "D101",
+      "category": "FALA",
+      "speaker": "Fernanda",
+      "text": "Também... Te amo.",
+      "literal_source_match": true
+    },
+    {
+      "page": 54,
+      "panel": "P054-P05",
+      "id": "ORN01",
+      "category": "ORNAMENTO_DIALOGO",
+      "speaker": null,
+      "text": "❤️",
+      "literal_source_match": true
+    },
+    {
+      "page": 54,
+      "panel": "P054-P08",
+      "id": "SFX13",
+      "category": "SFX",
+      "speaker": null,
+      "text": "Shhhhhhhhhhhhh...",
+      "literal_source_match": true
+    },
+    {
+      "page": 54,
+      "panel": "P054-P09",
+      "id": "N06",
+      "category": "NARRAÇÃO",
+      "speaker": null,
+      "text": "Snaymi e Fernanda deram seu primeiro beijo como um casal oficial.",
+      "literal_source_match": true
+    },
+    {
+      "page": 54,
+      "panel": "P054-P09",
+      "id": "N07",
+      "category": "ORNAMENTO_FINAL",
+      "speaker": null,
+      "text": "❤️",
+      "literal_source_match": true
+    },
+    {
+      "page": 54,
+      "panel": "P054-P09",
+      "id": "SFX14",
+      "category": "SFX",
+      "speaker": null,
+      "text": "BRUUUUUUUUUUUM...",
+      "literal_source_match": true
+    }
+  ],
+  "visual_event_coverage": [
+    {
+      "event_id": "E69",
+      "panels": [
+        "P050-P01",
+        "P050-P02"
+      ],
+      "description": "chuva suave, poças, gotas nas folhas, caminhada e umidade inicial"
+    },
+    {
+      "event_id": "E70",
+      "panels": [
+        "P050-P03",
+        "P050-P04",
+        "P050-P05",
+        "P050-P06",
+        "P050-P07",
+        "P050-P08"
+      ],
+      "description": "pergunta sobre chuva, resposta sobre calor, reação e piada do fogo sem manifestação"
+    },
+    {
+      "event_id": "E71",
+      "panels": [
+        "P051-P01",
+        "P051-P02"
+      ],
+      "description": "riso, cutucada de ombro e continuação da caminhada"
+    },
+    {
+      "event_id": "E72",
+      "panels": [
+        "P051-P03",
+        "P051-P04",
+        "P051-P05",
+        "P051-P06",
+        "P051-P07",
+        "P051-P08"
+      ],
+      "description": "pausa de minutos, lembrança, estimativa e comentário sobre o anel"
+    },
+    {
+      "event_id": "E73",
+      "panels": [
+        "P052-P01",
+        "P052-P02",
+        "P052-P03",
+        "P052-P04"
+      ],
+      "description": "chuva forte, roupas molhadas, corrente fria e Fernanda olha para cima"
+    },
+    {
+      "event_id": "E74",
+      "panels": [
+        "P052-P05",
+        "P052-P06",
+        "P052-P07",
+        "P052-P08",
+        "P052-P09"
+      ],
+      "description": "relâmpago, trovão, grito, salto, captura e reconhecimento"
+    },
+    {
+      "event_id": "E75",
+      "panels": [
+        "P053-P01",
+        "P053-P02",
+        "P053-P03",
+        "P053-P04"
+      ],
+      "description": "desculpa, abraço, olhos, cicatrizes discretas e hesitação"
+    },
+    {
+      "event_id": "E76",
+      "panels": [
+        "P053-P05",
+        "P053-P06",
+        "P053-P07"
+      ],
+      "description": "atenção sincera, interrupção, aproximação leve e reação"
+    },
+    {
+      "event_id": "E77",
+      "panels": [
+        "P053-P08",
+        "P053-P09"
+      ],
+      "description": "declaração de amor, batimentos e resposta suspensa"
+    },
+    {
+      "event_id": "E78",
+      "panels": [
+        "P054-P01",
+        "P054-P02",
+        "P054-P03",
+        "P054-P04"
+      ],
+      "description": "memória da fala anterior e contraste com a segurança presente"
+    },
+    {
+      "event_id": "E79",
+      "panels": [
+        "P054-P05",
+        "P054-P06"
+      ],
+      "description": "resposta recíproca, transição do casal e reação de Snaymi"
+    },
+    {
+      "event_id": "E80",
+      "panels": [
+        "P054-P07",
+        "P054-P08",
+        "P054-P09"
+      ],
+      "description": "aproximação, beijo, chuva, trovão distante e encerramento"
+    }
+  ],
+  "excluded_editorial": [
+    "títulos/seções editoriais",
+    "observação da pesquisa meteorológica",
+    "favicon/link externo",
+    "comentário do autor sobre o momento",
+    "nota sobre a cena posterior"
+  ],
+  "continuity": {
+    "state_source": "049.manifest.json, planejado e não visualmente aprovado",
+    "relationship_transition_page_panel": "P054-P05",
+    "ring_mechanism": "desconhecido e não representado",
+    "scar_reference_limit": "somente posição e desenho das cicatrizes permanentes; sem luminosidade, chama, espada, roupa, pose ou texto"
+  },
+  "generation": {
+    "images_generated": false,
+    "credits_consumed": false,
+    "references_sent": false
+  },
+  "validation": {
+    "validated_at_local": "2026-12-16 22:08:03 -03:00",
+    "protocol_version": "1.5",
+    "braincheck_path": "K:\\meu-manga\\Cérebro para o CODEX\\Protocolo de Produção\\ferramentas\\braincheck.py",
+    "sequence": {
+      "status": "PRONTO",
+      "contiguous_pages": [
+        1,
+        37
+      ],
+      "last_final_image": 37,
+      "max_image": 37,
+      "next_raw_image_number": 38,
+      "gaps": [],
+      "issues": [],
+      "planning_reservations": [
+        "P038-P040",
+        "P041-P049"
+      ],
+      "last_planned_page": 49,
+      "new_batch": [
+        50,
+        54
+      ]
+    },
+    "manifests": [
+      {
+        "page": 50,
+        "status": "PRONTO",
+        "fingerprint": "89F66374462BDD478FD6C5B0D6266012FA3187D4A3FFC57B52375C8A9073A82D",
+        "panel_count": 8,
+        "invalid": [],
+        "blockers": [],
+        "not_verifiable": [
+          "bloqueio técnico da chamada de imagem não comprovado; gate operacional do Gerador necessário",
+          "limite técnico de referências simultâneas não confirmado"
+        ],
+        "expected_fingerprint_rerun": "PRONTO"
+      },
+      {
+        "page": 51,
+        "status": "PRONTO",
+        "fingerprint": "15E0F17C7D012D394C0E8DBB940A1F7C345631ADBAA8A0CE09E96D3A78F6649A",
+        "panel_count": 8,
+        "invalid": [],
+        "blockers": [],
+        "not_verifiable": [
+          "bloqueio técnico da chamada de imagem não comprovado; gate operacional do Gerador necessário",
+          "limite técnico de referências simultâneas não confirmado"
+        ],
+        "expected_fingerprint_rerun": "PRONTO"
+      },
+      {
+        "page": 52,
+        "status": "PRONTO",
+        "fingerprint": "18B6CD982B6E06D2D0E1831ED22B3009D0CF81C868B538EECA13035786CD7BCB",
+        "panel_count": 9,
+        "invalid": [],
+        "blockers": [],
+        "not_verifiable": [
+          "bloqueio técnico da chamada de imagem não comprovado; gate operacional do Gerador necessário",
+          "limite técnico de referências simultâneas não confirmado"
+        ],
+        "expected_fingerprint_rerun": "PRONTO"
+      },
+      {
+        "page": 53,
+        "status": "PRONTO",
+        "fingerprint": "BD6ACA6FC9032B3368A1F63F980B147261594F9A02AF34115103E8DDE5959C87",
+        "panel_count": 9,
+        "invalid": [],
+        "blockers": [],
+        "not_verifiable": [
+          "bloqueio técnico da chamada de imagem não comprovado; gate operacional do Gerador necessário",
+          "limite técnico de referências simultâneas não confirmado"
+        ],
+        "expected_fingerprint_rerun": "PRONTO"
+      },
+      {
+        "page": 54,
+        "status": "PRONTO",
+        "fingerprint": "5E2AA6E3EAF85401304847F2A6526171F4A654B22CE07952C900188FB9D41755",
+        "panel_count": 9,
+        "invalid": [],
+        "blockers": [],
+        "not_verifiable": [
+          "bloqueio técnico da chamada de imagem não comprovado; gate operacional do Gerador necessário",
+          "limite técnico de referências simultâneas não confirmado"
+        ],
+        "expected_fingerprint_rerun": "PRONTO"
+      }
+    ],
+    "custom_checks": {
+      "storyboard_manifest_correspondence": "PASS",
+      "panel_counts": {
+        "expected": [
+          8,
+          8,
+          9,
+          9,
+          9
+        ],
+        "total_pages": 5,
+        "total_panels": 43,
+        "result": "PASS"
+      },
+      "reading_order_and_unique_ids": "PASS",
+      "geometry_bounds_1000x1500": "PASS",
+      "literal_source_coverage": {
+        "literal_items": 37,
+        "all_match_source": true,
+        "result": "PASS"
+      },
+      "source_copy_sha256_match": "PASS",
+      "canonical_reference_hashes": "PASS",
+      "identity_reference_mapping": "PASS",
+      "wetness_and_relationship_transitions": "PASS",
+      "visual_state_continuity": "PASS",
+      "ring_secret_and_scars_restrictions": "PASS",
+      "editorial_material_excluded": "PASS"
+    },
+    "not_applicable": [
+      "braincheck review: nenhuma imagem final/candidata foi gerada para P050-P054",
+      "braincheck metrics: não há registros de geração para este lote"
+    ],
+    "generation": {
+      "images_generated": false,
+      "credits_consumed": false,
+      "references_sent": false
+    },
+    "resolved_input_metadata_conflict": {
+      "field": "SNAYMI.temporary_state.mana_control",
+      "conflict": "P049 repete estado antigo dizendo que o controle ainda não havia sido declarado.",
+      "resolution": "P042-P06 contém a fala literal D48 e transição E45 para mana sob controle; P044 registra o estado persistido com manifestação ausente. O pacote usa a sequência narrativa específica e cita esses manifestos como PREVIOUS_PAGE.",
+      "prior_files_modified": false
+    },
+    "overall": "PRONTO PARA HANDOFF; nenhum invalid ou blocker. O Gerador deve executar os dois gates operacionais não verificáveis antes da chamada de imagem."
+  }
+}

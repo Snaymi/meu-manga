@@ -1,0 +1,12 @@
+{
+  "status": "PRONTO",
+  "source_fingerprint": "0B6DC57E471ED6B5D058CF15324F744CDEE9B1B3AF2D9394F3EEB1D56966D0FB",
+  "sequence_next_page": 40,
+  "execution_manifest_fingerprint": "008360A0E22B7D04B3E46AB6B8FAFB23DE68D7732A096ECCEE6D60BFE6780293",
+  "references_inspected": true,
+  "references_transmitted": false,
+  "tool_instruction": "Omitir referências em geração nova",
+  "prompt_sha256": "1A7199D598F14DB6F0113E67BB4F08D178A597835345EC6D9CC5F3FFBBFEB202",
+  "candidate_sha256": "957DE1911D9BE32581E8B01492D5231C248114933ADA87F49740CBB9204FF8DC",
+  "timestamp": "2026-12-17T01:56:54.057Z"
+}

@@ -1,0 +1,26 @@
+{
+  "page": 38,
+  "status": "PRONTO",
+  "fingerprint": "654545BE589735D216EEADC5B5C627011A5BBB5B9769764EA2DEB5FAE40909BB",
+  "sequence_next": 38,
+  "references": [
+    {
+      "id": "R-FERNANDA",
+      "path": "K:\\meu-manga\\2° temporada\\Capitulo 12 - Paz pós-tempestade\\_execucao-v1.5-P033-P040-20261216\\referencias\\R-FERNANDA.png",
+      "exists": true,
+      "expected": "9485C44C10D361724847EBB897CABDE6ED6FCC26DE0FA0BA11D5B38E07EE27B9",
+      "actual": "9485C44C10D361724847EBB897CABDE6ED6FCC26DE0FA0BA11D5B38E07EE27B9",
+      "match": true
+    },
+    {
+      "id": "R-RILEY",
+      "path": "K:\\meu-manga\\2° temporada\\Capitulo 12 - Paz pós-tempestade\\_execucao-v1.5-P033-P040-20261216\\referencias\\R-RILEY.png",
+      "exists": true,
+      "expected": "3B44C582722A831244C46641D25FAFA4D46D252C8757F4046D4889F0F84784F9",
+      "actual": "3B44C582722A831244C46641D25FAFA4D46D252C8757F4046D4889F0F84784F9",
+      "match": true
+    }
+  ],
+  "prompt_sha256": "63D921C9C1B4308DB907011EA2408A2E8A77BAF618D96235BC695CD3D8FA0820",
+  "timestamp": "2026-12-16T22:08:59.5143096-03:00"
+}

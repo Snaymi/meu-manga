@@ -3,8 +3,9 @@ id: protocolo-00-leitura-obrigatoria
 tipo: protocolo-producao
 agente: organizador-de-paginas
 status: ATIVO
-versao: 1.2
-revisado_em: 2026-12-11
+versao: 1.5
+compatibilidade_operacional: 1.5
+revisado_em: 2026-12-16
 tags: [producao-manga, protocolo, organizador]
 ---
 
@@ -21,9 +22,15 @@ Módulos: [[Organizador de Páginas/01 - Fluxo de Trabalho]] · [[Organizador de
 ## Versão 1.1 — Matriz de leitura
 Núcleo obrigatório em cada tarefa: permissões (Protocolo/01), hierarquia e identificação de fonte (02–03), contrato (04), continuidade (05), numeração (06), perfil gráfico (07), inconsistências (08), contagem/geometria (09), manifesto (11), validação (18), modelo de storyboard (17) e fichas visuais/AGENTS locais dos personagens e locais do elenco. Não leia documentos sem relação com a tarefa.
 
-Módulos condicionais: combate (11), diálogo (09–10), emoção (12), comédia (13), flashback/transição (14), poder/transformação (15), ambiente (16), câmera/identidade/posição (05–08) conforme a cena. Exemplos geométricos (19) são consulta. Registre quais arquivos foram encontrados, abertos/lidos e aplicados; não declare leitura por mera localização. A nova tarefa começa na raiz H:\meu-manga\Cérebro para o CODEX.
+Módulos condicionais: combate (11), diálogo (09–10), emoção (12), comédia (13), flashback/transição (14), poder/transformação (15), ambiente (16), câmera/identidade/posição (05–08) conforme a cena. Exemplos geométricos (19) são consulta. Registre quais arquivos foram encontrados, abertos/lidos e aplicados; não declare leitura por mera localização. A nova tarefa começa na raiz K:\meu-manga\Cérebro para o CODEX.
 
 ## Versão 1.2 — Preparação visual e composição
-Antes das primeiras páginas do capítulo, identifique elenco do trecho e personagens que continuam no ambiente mesmo fora de cena, recupere os estados herdados, e prepare no pacote externo o manifesto operacional da versão 1.2. Cada pessoa recebe perfil visual ativo com ID único, fontes por característica, figurino e penteado vigentes, itens, condição e validade. Inclua ausentes e retornos; ausência nunca reinicia o estado.
+Antes das primeiras páginas do capítulo, identifique elenco do trecho e personagens que continuam no ambiente mesmo fora de cena, recupere os estados herdados, e prepare no pacote externo o manifesto operacional da versão 1.3. Cada pessoa recebe perfil visual ativo com ID único, fontes por característica, figurino e penteado vigentes, itens, condição e validade. Inclua ausentes e retornos; ausência nunca reinicia o estado.
 
 Escolha autonomamente de 1 a 9 painéis por página depois de interpretar a cena. Não peça que o autor escolha a contagem, não use mínimo ou padrão preferencial e não aplique quotas de formatos que invalidem páginas de poucos quadros. O storyboard registra intenção narrativa, contagem exata, justificativa, geometria e estados. Preserve o Cérebro como somente leitura.
+
+## Versão 1.3 — Direção artística obrigatória
+Leia [[Protocolo de Produção/13 - Direção Artística, Ritmo e Composição Narrativa]] antes de paginar. Interprete intenção, emoção, foco, ritmo e sequência antes da contagem; escolha 1–9 sem preferência ou cota. Planeje hierarquia/painel dominante, geometria, câmera e virada, e compare as últimas cinco páginas disponíveis para decidir se uma repetição tem função. Entregue uma justificativa artística breve. Splash é opção legítima; exemplos são repertório, não moldes. Auditoria do capítulo anterior: [[Protocolo de Produção/14 - Auditoria Visual do Capítulo 11]].
+
+## Aplicação operacional v1.5
+Leia [[Protocolo de Produção/15 - Identidade Visual e Confiabilidade Operacional]] e [[Protocolo de Produção/17 - Aprovação Artística e Economia de Gerações v1.5]]. Para cada página, entregue storyboard e manifesto JSON externo com IDs, perfis, fontes/âncoras, elenco por painel, posição, estados, objetos e transições. Escolha 1–9 painéis conforme a narrativa; proporções/coordenadas são referências, não tolerâncias de aprovação. Use a sequência real; não declare referências enviadas. Rode braincheck.py validate e resolva bloqueios documentais. Cérebro permanece somente leitura durante a organização.

@@ -1,0 +1,65 @@
+{
+  "page": 39,
+  "attempt": 3,
+  "status": "PRONTO",
+  "organizer_fingerprint": "9AF727BF4FE79AF24FF8ABB7C1043B952C8BD4A4E46F5EA241772E8F27B8217A",
+  "execution_copy_fingerprint": "95474C9E0C68BF8FBC1B886EDD5987FCC8293B94CC348476790D9178D3F24F7B",
+  "sequence_next": 39,
+  "references": [
+    {
+      "id": "R-FERNANDA",
+      "purpose": "IDENTITY",
+      "exists": true,
+      "expected": "9485C44C10D361724847EBB897CABDE6ED6FCC26DE0FA0BA11D5B38E07EE27B9",
+      "actual": "9485C44C10D361724847EBB897CABDE6ED6FCC26DE0FA0BA11D5B38E07EE27B9",
+      "match": true
+    },
+    {
+      "id": "R-RILEY",
+      "purpose": "IDENTITY",
+      "exists": true,
+      "expected": "3B44C582722A831244C46641D25FAFA4D46D252C8757F4046D4889F0F84784F9",
+      "actual": "3B44C582722A831244C46641D25FAFA4D46D252C8757F4046D4889F0F84784F9",
+      "match": true
+    },
+    {
+      "id": "R-P038-CONTINUITY",
+      "purpose": "CONTINUITY",
+      "exists": true,
+      "expected": "1195FB3845E2EF3E40D3CEE0A8FE85591CA9ACEB1AF0C3CD4C3B95F6F97E211E",
+      "actual": "1195FB3845E2EF3E40D3CEE0A8FE85591CA9ACEB1AF0C3CD4C3B95F6F97E211E",
+      "match": true
+    },
+    {
+      "id": "R-P038-RILEY-STATE",
+      "purpose": "TEMPORARY_STATE",
+      "exists": true,
+      "expected": "C5433E99E027D44F01A9023367273E1EBB4CF741859EFBA82DD7ED3259352249",
+      "actual": "C5433E99E027D44F01A9023367273E1EBB4CF741859EFBA82DD7ED3259352249",
+      "match": true
+    }
+  ],
+  "edit_target_sha256": "ACA637E51A21C2197531F5FB5E7A20D94103BC80D1FFB7B36359C8D9BF51C615",
+  "prepared_prompt_sha256": "30D3C21CA55D66B8107F54F2E84E678C7968272A1070A9D2F14F6939EF1C3B54",
+  "rejection_reason": "P08 ear exposure remains after attempt 2",
+  "correction_plan": {
+    "target_character_id": "RILEY",
+    "panel_ids": [
+      "P08"
+    ],
+    "method": "LOCAL_EDIT",
+    "capability_confirmed": true,
+    "protected_character_ids": [
+      "FERNANDA"
+    ],
+    "revalidate_all": true,
+    "error": "P08 mantém uma orelha pontuda fora do capuz verde.",
+    "correction_method": "Edição localizada da região da orelha sob o capuz/cabelo, guiada pelo recorte de estado aprovado P038-Riley-state.",
+    "correction_justification": "Erro MAJOR de estado canônico. Preservar todos os outros painéis, textos, personagens e luz.",
+    "failure_categories": [
+      "CANONICAL_STATE"
+    ],
+    "strategy_id": "P039-OCCLUSION-WITH-APPROVED-STATE-CROP"
+  },
+  "timestamp": "2026-12-16T22:38:34.5362577-03:00"
+}

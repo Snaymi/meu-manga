@@ -7,7 +7,7 @@ fontes:
   - "[[99 - Fontes Originais/Quem é Snaymi.txt]]"
   - "[[Lufa/99 - Fontes Originais/Ficha Canônica Consolidada - Lufa.txt]]"
 tags: [snaymi, lufa, relacionamento]
-revisado_em: 2026-12-11
+revisado_em: 2026-12-15
 ---
 
 # Snaymi e Lufa
@@ -42,3 +42,8 @@ Lufa permanece preocupada com a segurança de Snaymi durante a jornada em Sparro
 ## Capítulo 10 — estado após a libertação
 
 Fonte: [[Temporada 2/Capítulo 10 - Quem é você]]. Lufa sobrevive ao choque do encantamento que a controlava, fica inconsciente e depois desperta com dor de cabeça. Reconhece Fernanda, mas não reconhece Snaymi e pergunta “Quem... é... você?”. O motivo autoral é registrado em [[Lufa/05 - Continuidade e Segredos/Lufa - Segredos e Conhecimento]]; não atribuir à personagem conhecimento sobre a causa, nem inferir extensão, duração ou recuperação das lembranças.
+
+<!-- t2-cap11-snaymi-lufa -->
+## Capítulo 11 — vínculo durante a amnésia
+
+Lufa ainda não reconhece Snaymi e não recupera as lembranças sobre ele. Ela termina a fuga com Fernanda e Miku, enquanto Snaymi permanece com Syrax até ser levado ao túnel. O vínculo prévio permanece canônico, mas não é reconhecido ou verbalizado por Lufa no capítulo. Ainda não ocorreu reencontro com Brick, Riley e Zack. [[Temporada 2/Capítulo 11 - Uma Vingança Fraternal]]

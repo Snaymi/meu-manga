@@ -6,7 +6,7 @@ status_canon: CANÔNICO PRELIMINAR; PENDENTE
 fontes:
   - "[[99 - Fontes Originais/Quem é miku.txt]]"
 tags: [miku, meu-manga]
-revisado_em: 2026-11-09
+revisado_em: 2026-12-15
 ---
 
 # Miku e Érebo
@@ -40,3 +40,7 @@ Motivo da capacidade de absorção e história compartilhada desconhecidos.
 ## Cérebro narrativo de Érebo
 Para a referência consolidada da entidade, consulte [[Érebo/00 - Central/Painel - Érebo]].
 
+<!-- t2-cap11-miku-erebo -->
+## Capítulo 11 — energia recebida durante a fuga
+
+Miku primeiro carregava energia de Érebo quando Jamie a sobrecarregou. Snaymi absorveu essa energia e ela se acalmou, retornando à forma de pequena gatinha. Mais tarde, Érebo enviou a Miku outra corrente azul-negativa; ela a absorveu e voltou à forma humanoide. As duas ocorrências não esclarecem a natureza exata da energia, seus efeitos sobre Érebo ou se Miku compreendeu quem a enviou. [[Temporada 2/Capítulo 11 - Uma Vingança Fraternal]]

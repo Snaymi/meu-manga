@@ -1,0 +1,214 @@
+{
+  "candidate_id": "T2-C12-P043-CAND-01",
+  "candidate_path": "candidatas/043-tentativa-01.png",
+  "candidate_sha256": "1DD2544E0DC49A26CB685D06C233254E485A9FCB622D0C08942D5F6E1F7808C3",
+  "visual_review": [
+    {
+      "panel_id": "P043-P01",
+      "character_id": "RILEY",
+      "expected": "Elfa, cabelos/olhos verdes, capuz cobrindo orelhas, roupa verde/branco/dourado, sem cajado.",
+      "observed": "Identidade/roupa reconhecíveis, orelhas cobertas; sem cajado.",
+      "evidence": "revisoes/043-tentativa-01/043-tentativa-01-01.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P043-P01",
+      "character_id": "SNAYMI",
+      "expected": "Somente mão esquerda/antebraço com chama azul-negativa pequena e contida; sem adaga.",
+      "observed": "Mão esquerda aberta; chama azul-negativa localizada na palma, sem expansão.",
+      "evidence": "revisoes/043-tentativa-01/043-tentativa-01-01.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "STATE",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P043-P02",
+      "character_id": "MIKU",
+      "expected": "Humanoide felina; cabelo escuro/violeta, olhos dourados, orelhas erguidas, cauda balançando.",
+      "observed": "Rosto/olhos/cabelos corretos; orelhas felinas e cauda com guizo presentes.",
+      "evidence": "revisoes/043-tentativa-01/043-tentativa-01-02.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P043-P03",
+      "character_id": "MIKU",
+      "expected": "Cabelo escuro/violeta, olhos dourados, traje preto/violeta/dourado; fascinada, orelhas erguidas.",
+      "observed": "Identidade/expressão e estado correspondem.",
+      "evidence": "revisoes/043-tentativa-01/043-tentativa-01-03.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P043-P03",
+      "character_id": "SNAYMI",
+      "expected": "Somente mão esquerda visível, palma estável com pequena chama; sem adaga.",
+      "observed": "Mão aberta estável; chama permanece localizada.",
+      "evidence": "revisoes/043-tentativa-01/043-tentativa-01-03.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "STATE",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P043-P04",
+      "character_id": "SNAYMI",
+      "expected": "Mão esquerda fecha; manifestação desaparece completamente.",
+      "observed": "Punho fechado, chama ausente; gesto preciso.",
+      "evidence": "revisoes/043-tentativa-01/043-tentativa-01-04.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "STATE",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P043-P05",
+      "character_id": "SNAYMI",
+      "expected": "Cabelo/olhos castanhos/âmbar; casaco escuro com gola castanha; ferimento no ombro direito.",
+      "observed": "Identidade/ferimento visíveis, mas gola de pelo aparece branca/creme.",
+      "evidence": "revisoes/043-tentativa-01/043-tentativa-01-05.png",
+      "severity": "MAJOR",
+      "result": "FAIL",
+      "reason": "Cor de gola diverge do figurino ativo e P041/P042.",
+      "category": "OUTFIT",
+      "impact_material": true
+    },
+    {
+      "panel_id": "P043-P05",
+      "character_id": "MIKU",
+      "expected": "Humanoide felina, traje preto/violeta/dourado, olhos dourados; orelhas erguidas, cauda em movimento.",
+      "observed": "Identidade e estado temporário correspondem.",
+      "evidence": "revisoes/043-tentativa-01/043-tentativa-01-05.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P043-P06",
+      "character_id": "MIKU",
+      "expected": "Mãos na cintura, bochechas infladas; orelhas erguidas, cauda balançando; traje preto/violeta/dourado.",
+      "observed": "Pose, expressão, identidade e traje correspondem.",
+      "evidence": "revisoes/043-tentativa-01/043-tentativa-01-06.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P043-P07",
+      "character_id": "FERNANDA",
+      "expected": "Cabelo ruivo alto com tranças, olhos âmbar, uniforme escuro/dourado; face sem marcas, cicatrizes discretas sobretudo abaixo do pescoço.",
+      "observed": "Identidade/cabelo/uniforme reconhecíveis, mas marca cicatricial escura e extensa atravessa a bochecha.",
+      "evidence": "revisoes/043-tentativa-01/043-tentativa-01-07.png",
+      "severity": "MAJOR",
+      "result": "FAIL",
+      "reason": "Marca facial não sustentada pela referência canônica do rosto nem pelas páginas 041/042.",
+      "category": "IDENTITY",
+      "impact_material": true
+    },
+    {
+      "panel_id": "P043-P07",
+      "character_id": "MIKU",
+      "expected": "Humanoide felina, olhos dourados, cabelos violeta-escuros; continua próxima de Snaymi.",
+      "observed": "Identidade e proximidade correspondem.",
+      "evidence": "revisoes/043-tentativa-01/043-tentativa-01-07.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P043-P07",
+      "character_id": "SNAYMI",
+      "expected": "Cabelo/olhos castanhos/âmbar, gola castanha, ferimento no ombro direito; chama ausente.",
+      "observed": "Cabelo e ombro ferido, chama ausente; gola branca/creme.",
+      "evidence": "revisoes/043-tentativa-01/043-tentativa-01-07.png",
+      "severity": "MAJOR",
+      "result": "FAIL",
+      "reason": "Divergência da gola ativa.",
+      "category": "OUTFIT",
+      "impact_material": true
+    }
+  ],
+  "page_review": {
+    "candidate_id": "T2-C12-P043-CAND-01",
+    "panel_count_expected": 7,
+    "panel_count_observed": 7,
+    "checks": [
+      {
+        "category": "PANEL_COUNT",
+        "expected": "7 painéis",
+        "observed": "7 painéis claramente separados",
+        "result": "PASS",
+        "severity": "INFO",
+        "impact_material": false,
+        "evidence": "Imagem completa; inspeção individual dos quadros."
+      },
+      {
+        "category": "READING_ORDER",
+        "expected": "Painéis 1–7 na ordem RTL.",
+        "observed": "P01 à direita de P02 e P04 à direita de P05; ordem visual 1–7 preservada.",
+        "result": "PASS",
+        "severity": "INFO",
+        "impact_material": false,
+        "evidence": "Imagem completa."
+      },
+      {
+        "category": "NARRATIVE",
+        "expected": "Chama presente em P01–P03, extinta em P04, ausente em P05–P07; diálogos/ações seguem o manifesto.",
+        "observed": "Progressão da chama e acontecimentos corretos; D49–D51 legíveis.",
+        "result": "PASS",
+        "severity": "INFO",
+        "impact_material": false,
+        "evidence": "Recortes P01–P07."
+      },
+      {
+        "category": "DIALOGUE_LEGIBILITY",
+        "expected": "D49, D50 e D51 exatos.",
+        "observed": "Três falas legíveis com texto/emoji corretos e sem pontuação terminal extra.",
+        "result": "PASS",
+        "severity": "INFO",
+        "impact_material": false,
+        "evidence": "Recortes P02/P05/P06."
+      },
+      {
+        "category": "CONTINUITY",
+        "expected": "Gola marrom de Snaymi; face de Fernanda conforme identidade canônica.",
+        "observed": "Gola clara em P05/P07 e marca facial forte em Fernanda P07.",
+        "result": "FAIL",
+        "severity": "MAJOR",
+        "impact_material": true,
+        "evidence": "P041.png, P042.png e recortes P05/P07."
+      },
+      {
+        "category": "GEOMETRY",
+        "expected": "Composição flexível preserva quantidade e ordem RTL.",
+        "observed": "P01/P02 e P04/P05 posicionados para a leitura direita-para-esquerda.",
+        "result": "PASS",
+        "severity": "INFO",
+        "impact_material": false,
+        "evidence": "Imagem completa."
+      }
+    ]
+  },
+  "status": "REJECTED",
+  "reviewed_at": "2026-12-17T00:13:36.9222714-03:00"
+}

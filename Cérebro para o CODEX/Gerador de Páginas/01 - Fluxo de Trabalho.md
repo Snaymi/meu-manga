@@ -3,8 +3,9 @@ id: protocolo-01-fluxo-de-trabalho
 tipo: protocolo-producao
 agente: gerador-de-paginas
 status: ATIVO
-versao: 1.2
-revisado_em: 2026-12-11
+versao: 1.5
+compatibilidade_operacional: 1.5
+revisado_em: 2026-12-16
 tags: [producao-manga, protocolo, gerador]
 ---
 
@@ -32,7 +33,13 @@ Faça checkpoint a cada quatro páginas e em mudança de local/cena/forma/figuri
 ## Versão 1.2 — Recuperação do estado antes de cada lote
 Antes da primeira geração, confirme que o manifesto externo acompanha a fonte, o storyboard e os perfis ativos. Para cada personagem, carregue o último estado válido, inclusive quem não aparece há várias páginas ou retorna em outra conversa. Leia as fontes associadas à identidade, roupa e penteado; anote a condição e os elementos que não mudaram. Se fonte essencial não puder ser recuperada, investigue os registros acessíveis e suspenda somente as páginas dependentes quando a lacuna não for resolvida.
 
-A contagem planejada entre 1 e 9 é exata. A ferramenta não tem autorização para mudar geometria, criar quadros, restaurar visual padrão ou escolher uma referência mais recente por preferência estética. Na validação final, confronte o resultado com perfil ativo e referências vigentes.
+A contagem planejada entre 1 e 9 é exata; a planta geométrica é referência artística, não especificação numérica inflexível. A ferramenta não pode criar/fundir quadros, restaurar visual padrão ou escolher referência mais recente por preferência estética. Aprove variações geométricas sem consequência material; confronte identidade e estado com perfil ativo e referências vigentes.
 
 ## Checkpoints da versão 1.2
 Mantenha o checkpoint a cada quatro páginas e acrescente: início de capítulo/lote; retorno de personagem ausente; mudança de ambiente, figurino ou penteado; transformação; passagem de tempo; encerramento de combate; e início/retorno de flashback. Reconcilie perfil e transições com o manifesto e a fonte narrativa; não use somente a página imediatamente anterior. Registre o resultado sem pedir nova autorização por página.
+
+## Direção e checkpoint de sequência — v1.3
+Antes da geração, reconcilie a intenção/hierarquia, planta e painel dominante com o storyboard. Execute contagem/ordem exatas, inclusive splash page de um painel; refine somente acabamento compatível. A cada quatro páginas e em transição, revise sequência, repetição funcional, continuidade de estado e perfil visual contra as fontes ativas; não use o layout anterior como molde. Anote planejado/observado, desvios e limitações reais no manifesto. Consulte [[Protocolo de Produção/13 - Direção Artística, Ritmo e Composição Narrativa]].
+
+## PGG v1.5 por página
+Antes de cada chamada, valide o JSON e o fingerprint do pedido/referências; qualquer edição posterior exige nova execução. BLOQUEADO impede operacionalmente a página. Depois, valide visualmente pessoa, figurino, estado, contagem, texto, leitura e continuidade; registre tentativas e limites observáveis no GTL. Geometria só bloqueia se gerar consequência material. Fonte: [[Protocolo de Produção/15 - Identidade Visual e Confiabilidade Operacional]] e [[Protocolo de Produção/17 - Aprovação Artística e Economia de Gerações v1.5]].

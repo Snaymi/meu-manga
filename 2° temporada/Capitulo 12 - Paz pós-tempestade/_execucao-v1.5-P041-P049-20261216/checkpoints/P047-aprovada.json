@@ -1,0 +1,18 @@
+{
+  "page": 47,
+  "manifest": "manifestos-execucao/047.manifest.json",
+  "candidate_id": "T2-C12-P047-CAND-02",
+  "final_path": "047.png",
+  "sha256": "9165B645E9191A94693B9E981188B8E3EBCF0BF473F30F9EBD48E398DE43030B",
+  "panel_count_expected": 9,
+  "panel_count_observed": 9,
+  "generation_calls": 2,
+  "images_generated": 2,
+  "approved_on_first_attempt": false,
+  "additional_attempts": 1,
+  "geometry_only_regenerations": 0,
+  "review": "PRONTO",
+  "minor_variations": [],
+  "saved_at": "2026-12-17T01:09:19.6533460-03:00",
+  "next_page": 48
+}

@@ -1,0 +1,31 @@
+Create ONE finished vertical full-color manga page for Meu Mangá 2.0, Season 2 Chapter 12. Portrait 2:3, exactly FIVE distinct narrative panels in the order P01→P02→P03→P04→P05, read right-to-left across each row then top-to-bottom. Header exactly “Capítulo 12 – Paz pós-tempestade”; folio “037”. No other title or text anywhere. This whole page is a memory montage from Chapter 11: use slightly softened panel edges and a slightly muted palette while preserving canonical skin, hair, outfit and eye colors. Do not show any memory title/cartouche or captions. The montage makes explicit jumps between confirmed moments; do not imply durations or causal links between them.
+
+REFERENCE ORDER AND SCOPE (five images due an observed five-path limit):
+1 R-SNAYMI: identity/outfit only.
+2 R-FERNANDA: identity/outfit only.
+3 R-LUFA: identity/outfit only; ignore the bow because possession is unconfirmed.
+4 R-FERNANDA-SCARS: ONLY the blue scar pattern, placement and glow state. Ignore the reference sword, cloak, pose, armor and all other objects; no sword or cloak in this page.
+5 R-MIKU: identity and both distinct forms. It includes a small black cat with violet bow and golden bell as well as the humanoid form; never combine the forms. R-MIKU-SMALL was prepared but omitted to respect the observed limit of five references; use the clear small-cat depiction in R-MIKU plus the explicit description below.
+
+Keep each character matched to the correct form, face, hair, eyes and outfit:
+• Snaymi: human male, messy voluminous brown hair, amber eyes, long dark adventure coat with fur collar/gold trim, dark tunic, brown belt, trousers and boots. No dagger, no magic, no wings, no new weapon. Panel 1 is the earlier request-to-evacuate moment; do not invent detailed injuries there. Panels 2–3 depict the fall and fortress threat without gore. Panel 5 is later: very badly injured and unable to move, no invented facial expression.
+• Fernanda: human female, long red hair in high ponytail with side braids, amber eyes, dark/gold combat uniform, gloves and high boots. No sword, no cape. In P01 and P05 her healed permanent scars are discreet and unlit; only P04 shows their blue glow fading.
+• Lufa: human-like archer, long black hair with floral ornaments, amber/gold-brown eyes, green/cream/brown outfit and green cloak. No bow or quiver.
+• Miku P01 ONLY: a small sleeping black cat, with violet bow and golden bell, no humanoid body/face/ears/armor.
+• Miku P05 ONLY: humanoid feline woman with long very dark hair and violet highlights, gold eyes, feline ears and tail, fitted black/violet/gold combat suit, fur trim and golden bell on tail; no small-cat bow. Do not add or merge features between forms.
+No Syrax. No extra characters.
+
+Layout to guarantee order:
+P01 full-width intimate panel at top.
+Row 2: P02 is on the RIGHT; P03 is on the LEFT. This ensures P02 falling is read before P03 fortress collapse under right-to-left reading.
+P04 is a separate isolated full-width scar insert, separated by a clear gutter and a visual jump cut from P03. Do not connect it to the fortress with rubble, a beam, matching blue effects, a continuous backdrop, or other causal visual bridge.
+P05 is the wide bottom tunnel-return panel.
+All five panels remain separate. The order and montage jumps are mandatory; geometry within this order is flexible.
+
+P01: in the Inverted World, Snaymi kneels/crouches low in front of Fernanda with an urgent pleading gesture, asking her nonverbally to take Miku and Lufa somewhere safe; no dialogue or invented words. Fernanda kneels/leans toward him, alarmed, holding the sleeping small black-cat Miku (violet bow and gold bell). Lufa stands close beside Fernanda, silent and alert. Miku is only the small cat in this panel.
+P02 RIGHT: Snaymi alone, small in deep space, falling through layered clouds; coat and limbs react naturally to the airflow. No wings, power effects, weapons or other characters.
+P03 LEFT: broad dramatic view of the fortress collapsing above Snaymi, who is tiny below the threat. Convey scale and danger without gore, invented explosion, or other characters. This panel is a separate montage instant after the fall; it must not visually continue into P04.
+P04: isolated extreme close insert of Fernanda’s neck/shoulder/arm only; no face required. Show the specific pale-blue permanent scars from the scar reference, their glow diminishing until the physical marks are discreet. No open wound. This is a different, time-separated memory moment of uncertain interval; do not indicate the fortress caused or triggered it.
+P05: later return in a dark tunnel. Humanoid Miku carries an extremely injured, limp and unresponsive Snaymi, holding him with effort; his established clothes/hair and serious injuries remain, with no invented expression. Fernanda and Lufa are visible in the background beside the tunnel axis, alert and still. Miku is only humanoid here. Fernanda’s scars are discreet and unlit; Lufa carries no bow. No Syrax.
+
+No speech balloons, no sound effects, no narration, no extra words. Prioritize exact five-panel count, distinct time jumps, character identity, and the strict difference between Miku’s sleeping cat form and humanoid form.

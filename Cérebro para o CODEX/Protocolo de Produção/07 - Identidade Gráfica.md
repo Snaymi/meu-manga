@@ -3,8 +3,9 @@ id: protocolo-07-identidade-grafica
 tipo: protocolo-producao
 agente: compartilhado
 status: ATIVO
-versao: 1.2
-revisado_em: 2026-12-11
+versao: 1.4
+compatibilidade_operacional: 1.4
+revisado_em: 2026-12-16
 tags: [producao-manga, protocolo, protocolo]
 ---
 
@@ -19,3 +20,9 @@ Preserve o lugar e seus pontos fixos sem repetir automaticamente a mesma composi
 
 ## Versão 1.2 — Liberdade geométrica orientada pela cena
 Escolha a composição depois de identificar intenção narrativa, emoção, ritmo, duração, foco, reações e virada de página. Uma página pode conter de 1 a 9 painéis, sem quantidade preferida. A liberdade de enquadramento, iluminação, escala, espaço negativo e acabamento serve à cena e nunca altera identidade, roupa, penteado, fala ou acontecimento canônico. Páginas de painel único ou poucos quadros podem usar a identidade gráfica aprovada; não introduza quadros decorativos como painéis narrativos.
+
+## Versão 1.3 — Atmosfera compatível
+Direção de luz, sombra, reflexo, profundidade, clima e movimento de cabelo/tecido pode ser refinada se compatível com a cena e com o perfil aprovado. Cor de iluminação não muda cor canônica de cabelo/olhos; tecido molhado não troca figurino; efeito decorativo não sugere poder inexistente. Moldura, título, número, tipografia e identidade editorial autorizados permanecem.
+
+## v1.4 — Identidade visual operacional
+Use âncoras discriminativas derivadas das fontes e vinculadas a um perfil ativo; não fixe pose, expressão, câmera, iluminação ou atuação. Associe referências individualmente e confira pessoa/perfil/finalidade. O VIL/RBS oficial e seus critérios verificáveis estão em [[Protocolo de Produção/15 - Identidade Visual e Confiabilidade Operacional]].

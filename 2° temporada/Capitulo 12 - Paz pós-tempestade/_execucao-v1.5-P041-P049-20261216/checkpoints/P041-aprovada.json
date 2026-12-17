@@ -1,0 +1,18 @@
+{
+  "page": 41,
+  "manifest": "manifestos-execucao/041.manifest.json",
+  "candidate_id": "T2-C12-P041-CAND-03",
+  "final_path": "041.png",
+  "sha256": "130DCB4B81C0A5842F094918B3CEB87E7582AD09CC3B343D82E42E92A962D807",
+  "panel_count_expected": 7,
+  "panel_count_observed": 7,
+  "generation_calls": 3,
+  "images_generated": 3,
+  "approved_on_first_attempt": false,
+  "additional_attempts": 2,
+  "geometry_only_regenerations": 0,
+  "minor_variation": "D44 renderizou dois pontos finais em “partir..”; classificada MINOR, não material.",
+  "braincheck_review": "PRONTO",
+  "saved_at": "2026-12-16T23:52:15.9188189-03:00",
+  "next_page": 42
+}

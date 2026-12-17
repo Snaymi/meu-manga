@@ -1,0 +1,340 @@
+{
+  "candidate_id": "T2-C12-P044-CAND-01",
+  "visual_review": [
+    {
+      "panel_id": "P044-P01",
+      "character_id": "MIKU",
+      "expected": "Humanoide felina, cabelo escuro/violeta, olhos dourados, orelhas erguidas, traje preto/violeta/dourado; sino dourado junto à orelha.",
+      "observed": "Identidade/cores corretas; pequeno sino auricular visível; guizo de cauda fora do quadro.",
+      "evidence": "revisoes/044-tentativa-01/044-tentativa-01-01.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P044-P02",
+      "character_id": "SNAYMI",
+      "expected": "Cabelo/olhos castanhos/âmbar, gola marrom, ombro direito ferido; face sem lesão nova.",
+      "observed": "Gola marrom e ferimento presentes, mas riscos/manchas vermelhas extensas no rosto.",
+      "evidence": "revisoes/044-tentativa-01/044-tentativa-01-02.png",
+      "severity": "MAJOR",
+      "result": "FAIL",
+      "reason": "Face estava sem essas marcas em P043; nova lesão não autorizada.",
+      "category": "CANONICAL_STATE",
+      "impact_material": true
+    },
+    {
+      "panel_id": "P044-P02",
+      "character_id": "MIKU",
+      "expected": "Miku próxima, com cabelo escuro/violeta e orelha felina; sino de orelha canônico/autorizado.",
+      "observed": "Parte posterior/cabelo/orelha aparece no limite esquerdo; nenhum conflito de identidade.",
+      "evidence": "revisoes/044-tentativa-01/044-tentativa-01-02.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P044-P03",
+      "character_id": "MIKU",
+      "expected": "Miku rindo; orelhas erguidas, cauda balançando; sino junto à orelha e guizo na cauda.",
+      "observed": "Ambos os sinos visíveis; SFX “Tlim! Tlim!” autorizado e correto.",
+      "evidence": "revisoes/044-tentativa-01/044-tentativa-01-03.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P044-P04",
+      "character_id": "BRICK",
+      "expected": "Humano muito musculoso, cabelo/olhos castanhos, roupa vermelho-alaranjada/dourada, contas escuras; braços cruzados.",
+      "observed": "Porte, roupa, contas e pose correspondem.",
+      "evidence": "revisoes/044-tentativa-01/044-tentativa-01-04.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P044-P05",
+      "character_id": "LUFA",
+      "expected": "Humana, cabelos negros longos, olhos âmbar, roupa verde/creme/couro marrom; sem arco.",
+      "observed": "Identidade/figurino reconhecíveis, sem arco.",
+      "evidence": "revisoes/044-tentativa-01/044-tentativa-01-05.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P044-P06",
+      "character_id": "LUFA",
+      "expected": "Lufa se aproxima de Snaymi e pede licença; sem arco.",
+      "observed": "Identidade, roupa e ação correspondem; sem arco.",
+      "evidence": "revisoes/044-tentativa-01/044-tentativa-01-06.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "NARRATIVE",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P044-P06",
+      "character_id": "SNAYMI",
+      "expected": "Vista parcial por trás; gola marrom, ombro direito ferido, chama ausente.",
+      "observed": "Gola e ferimento visíveis; nenhuma chama.",
+      "evidence": "revisoes/044-tentativa-01/044-tentativa-01-06.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "CONTINUITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P044-P07",
+      "character_id": "LUFA",
+      "expected": "Presença lateral; roupa verde e cabelo preto.",
+      "observed": "Presença lateral coerente.",
+      "evidence": "revisoes/044-tentativa-01/044-tentativa-01-07.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P044-P07",
+      "character_id": "SNAYMI",
+      "expected": "Cabelo/olhos castanhos/âmbar, gola marrom, ombro direito ferido; face sem nova lesão.",
+      "observed": "Gola e ombro correspondem; riscos/manchas vermelhas continuam no rosto.",
+      "evidence": "revisoes/044-tentativa-01/044-tentativa-01-07.png",
+      "severity": "MAJOR",
+      "result": "FAIL",
+      "reason": "Inconsistência com P043 e estado ativo sem lesão facial.",
+      "category": "CANONICAL_STATE",
+      "impact_material": true
+    },
+    {
+      "panel_id": "P044-P01",
+      "character_id": "MIKU",
+      "expected": "Humanoide felina, cabelo escuro/violeta, olhos dourados, orelhas erguidas, traje preto/violeta/dourado; sino dourado junto à orelha.",
+      "observed": "Identidade, cores, orelhas, traje e pequeno sino auricular correspondem.",
+      "evidence": "revisoes/044-tentativa-02/044-tentativa-02-01.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P044-P02",
+      "character_id": "SNAYMI",
+      "expected": "Cabelo/olhos castanhos/âmbar, gola marrom, ombro direito ferido; face sem lesão nova.",
+      "observed": "Rosto limpo sem riscos ou manchas novas; cabelo/olhos, gola marrom e ferimento direito no ombro correspondem.",
+      "evidence": "revisoes/044-tentativa-02/044-tentativa-02-02.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "CANONICAL_STATE",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P044-P02",
+      "character_id": "MIKU",
+      "expected": "Miku próxima, com cabelo escuro/violeta e orelha felina; sem conflito de identidade.",
+      "observed": "Parte posterior/cabelo/orelha no limite do quadro; cores e traços coerentes.",
+      "evidence": "revisoes/044-tentativa-02/044-tentativa-02-02.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P044-P03",
+      "character_id": "MIKU",
+      "expected": "Miku rindo; orelhas erguidas, cauda balançando; sino junto à orelha e guizo na cauda.",
+      "observed": "Identidade e traje corretos; os dois sinos estão visíveis e SFX “Tlim! Tlim!” corresponde.",
+      "evidence": "revisoes/044-tentativa-02/044-tentativa-02-03.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P044-P04",
+      "character_id": "BRICK",
+      "expected": "Humano muito musculoso, cabelo/olhos castanhos, roupa vermelho-alaranjada/dourada, contas escuras; braços cruzados.",
+      "observed": "Porte, cabelo, roupa, contas e pose correspondem; sem equipamento indevido.",
+      "evidence": "revisoes/044-tentativa-02/044-tentativa-02-04.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P044-P04",
+      "character_id": "SNAYMI",
+      "expected": "Snaymi desfocado ao fundo, cabelo castanho, gola marrom, ferimento no ombro; sem chama.",
+      "observed": "Figura de cabelo castanho, roupa e gola escura no fundo; nenhum poder visível.",
+      "evidence": "revisoes/044-tentativa-02/044-tentativa-02-04.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "CONTINUITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P044-P04",
+      "character_id": "MIKU",
+      "expected": "Miku desfocada ao fundo, cabelo escuro/violeta e traços felinos.",
+      "observed": "Figura de cabelos violetas e orelhas felinas reconhecível; sem conflito visível.",
+      "evidence": "revisoes/044-tentativa-02/044-tentativa-02-04.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P044-P05",
+      "character_id": "LUFA",
+      "expected": "Humana, cabelos negros longos, olhos âmbar, roupa verde/creme/couro marrom; sem arco.",
+      "observed": "Identidade, olhos, roupa, cabelo e flor correspondem; sem arco.",
+      "evidence": "revisoes/044-tentativa-02/044-tentativa-02-05.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P044-P06",
+      "character_id": "LUFA",
+      "expected": "Lufa se aproxima de Snaymi e pede licença; sem arco.",
+      "observed": "Lufa reconhecível, roupa correta, ação e fala correspondem; sem arco.",
+      "evidence": "revisoes/044-tentativa-02/044-tentativa-02-06.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "NARRATIVE",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P044-P06",
+      "character_id": "SNAYMI",
+      "expected": "Vista parcial por trás; gola marrom, ombro direito ferido, chama ausente.",
+      "observed": "Vista de costas coerente, gola marrom e ombro ferido visíveis; nenhuma chama.",
+      "evidence": "revisoes/044-tentativa-02/044-tentativa-02-06.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "CONTINUITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P044-P07",
+      "character_id": "SNAYMI",
+      "expected": "Cabelo/olhos castanhos/âmbar, gola marrom, ombro direito ferido; face sem nova lesão.",
+      "observed": "Rosto limpo sem marcas; cabelo/olhos, gola marrom e ombro ferido correspondem.",
+      "evidence": "revisoes/044-tentativa-02/044-tentativa-02-07.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "CANONICAL_STATE",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P044-P07",
+      "character_id": "LUFA",
+      "expected": "Presença lateral, cabelo negro e roupa verde.",
+      "observed": "Perfil lateral com cabelo e roupa coerentes.",
+      "evidence": "revisoes/044-tentativa-02/044-tentativa-02-07.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    }
+  ],
+  "page_review": {
+    "candidate_id": "T2-C12-P044-CAND-02",
+    "panel_count_expected": 7,
+    "panel_count_observed": 7,
+    "checks": [
+      {
+        "category": "PANEL_COUNT",
+        "expected": "7 painéis planejados",
+        "observed": "7 painéis separados",
+        "result": "PASS",
+        "severity": "INFO",
+        "impact_material": false,
+        "evidence": "Imagem completa e inspeção dos sete recortes P01–P07."
+      },
+      {
+        "category": "READING_ORDER",
+        "expected": "Ordem RTL P01–P07.",
+        "observed": "P01 à direita de P02; P04 à direita de P05; P06 à direita de P07; sequência 1–7.",
+        "result": "PASS",
+        "severity": "INFO",
+        "impact_material": false,
+        "evidence": "Imagem completa e recortes dos sete painéis."
+      },
+      {
+        "category": "NARRATIVE",
+        "expected": "Miku fala e ri; Brick observa; Lufa se levanta e se aproxima; Snaymi responde.",
+        "observed": "Eventos, gestos, dois sinos e SFX aparecem na sequência prevista.",
+        "result": "PASS",
+        "severity": "INFO",
+        "impact_material": false,
+        "evidence": "Inspeção individual P01–P07."
+      },
+      {
+        "category": "DIALOGUE_LEGIBILITY",
+        "expected": "D52–D56 e SFX05 exatos e legíveis.",
+        "observed": "D52, D53, D54, D55, D56 e “Tlim! Tlim!” legíveis e correspondentes, sem pontuação terminal extra.",
+        "result": "PASS",
+        "severity": "INFO",
+        "impact_material": false,
+        "evidence": "Recortes P01/P02/P03/P06/P07."
+      },
+      {
+        "category": "IDENTITY",
+        "expected": "Miku, Snaymi, Brick e Lufa com identidade e figurino ativos.",
+        "observed": "Identidade, cores e vestimentas reconhecíveis e coerentes; sem armas/equipamentos não autorizados.",
+        "result": "PASS",
+        "severity": "INFO",
+        "impact_material": false,
+        "evidence": "Inspeção individual dos personagens visíveis nos sete painéis."
+      },
+      {
+        "category": "CONTINUITY",
+        "expected": "Face de Snaymi sem lesão nova; gola marrom e ombro direito ferido; mana ausente.",
+        "observed": "Face limpa em P02/P07, gola marrom e ombro ferido; nenhuma chama. Estado contínuo com P043.",
+        "result": "PASS",
+        "severity": "INFO",
+        "impact_material": false,
+        "evidence": "P043.png e recortes P02/P04/P06/P07."
+      },
+      {
+        "category": "GEOMETRY",
+        "expected": "Geometria flexível preserva leitura RTL e contagem.",
+        "observed": "Sete quadros claramente separados; pares em ordem de leitura RTL.",
+        "result": "PASS",
+        "severity": "INFO",
+        "impact_material": false,
+        "evidence": "Imagem completa."
+      }
+    ]
+  },
+  "trace_id": "T2-C12-P044-ATT-01"
+}

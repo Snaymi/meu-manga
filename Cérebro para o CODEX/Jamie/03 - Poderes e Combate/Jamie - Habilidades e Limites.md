@@ -2,12 +2,13 @@
 id: jamie-habilidades-e-limites
 personagem: Jamie
 tipo: combate
-status_canon: CARTÃO VISUAL E DEMONSTRAÇÕES DO CAPÍTULO 9
+status_canon: "CARTÃO VISUAL E EVENTOS ATÉ O CAPÍTULO 11; DESTINO DE JAMIE DESCONHECIDO"
 fontes:
   - '[[Temporada 2/Capítulo 9 - O Terror de um Caçador]]'
+  - '[[Temporada 2/Capítulo 11 - Uma Vingança Fraternal]]'
   - '[[Jamie/06 - Referências Visuais/Jamie - Guia Visual]]'
   - '[[Jamie/99 - Fontes Originais/Fontes e Proveniência]]'
-revisado_em: 2026-12-09
+revisado_em: 2026-12-15
 tags: [jamie, meu-manga]
 ---
 
@@ -22,3 +23,8 @@ Jamie também reconhece que Lufa não é o receptáculo e retorna pelo portal co
 Marcas arcanas, magia violeta, intimidação, controle preciso, percepção aguçada e poder destrutivo são descritos no cartão. Nome, mecânica, alcance, custo e limite das técnicas não foram fornecidos. Não converter esses rótulos em capacidades ilimitadas.
 
 Fonte: [[Temporada 2/Capítulo 9 - O Terror de um Caçador]].
+
+<!-- t2-cap11-jamie-powers -->
+## Atualização — revelações e limites observados no capítulo 11
+
+Jamie restaurou o corpo, inclusive o coração, por meio de centenas de cubos e afirmou ser o “cérebro” enquanto o Mundo Invertido era o “coração”. O mecanismo e a extensão desse vínculo permanecem por esclarecer. A regeneração foi interrompida quando Unleash the Beast desestabilizou o ambiente/dimensão; Jamie ainda manteve magia ofensiva depois que a regeneração parou. Isso não prova que toda a sua magia dependa do Mundo Invertido. Syrax destruiu o cubo final com uma esfera não nomeada e Snaymi o venceu fisicamente. Jamie terminou inconsciente ao cair da montanha; não confirmar morte nem sobrevivência. [[Temporada 2/Capítulo 11 - Uma Vingança Fraternal]]

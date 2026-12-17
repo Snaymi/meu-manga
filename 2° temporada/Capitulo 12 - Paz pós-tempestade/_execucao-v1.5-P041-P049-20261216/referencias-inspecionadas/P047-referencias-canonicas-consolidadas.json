@@ -1,0 +1,47 @@
+{
+  "page": 47,
+  "purpose": "Character identity/form/outfit references; each labeled cell maps to its canonical source",
+  "attachment": "K:\\meu-manga\\2° temporada\\Capitulo 12 - Paz pós-tempestade\\_execucao-v1.5-P041-P049-20261216\\referencias-inspecionadas\\P047-referencias-canonicas-consolidadas.png",
+  "attachment_sha256": "3AA8FD32DAC0AAD7795950985662D92EE921D8FEFF04B1D3247EC5CC962A9397",
+  "layout": [
+    "Top row, left-to-right: R-MIKU, R-SNAYMI, R-FERNANDA, R-BRICK",
+    "Bottom row, left-to-right: R-ZACK, R-RILEY, R-SYRAX"
+  ],
+  "source_refs": [
+    {
+      "reference_id": "R-MIKU",
+      "path": "K:\\meu-manga\\2° temporada\\Capitulo 12 - Paz pós-tempestade\\_execucao-v1.5-P041-P049-20261216\\referencias-inspecionadas\\referencias\\R-MIKU.png",
+      "sha256": "7CAA400BC62985D1EE5F56EE6DA5083D4B467F9A4352D59B8C51BF3C9227F63C"
+    },
+    {
+      "reference_id": "R-SNAYMI",
+      "path": "K:\\meu-manga\\2° temporada\\Capitulo 12 - Paz pós-tempestade\\_execucao-v1.5-P041-P049-20261216\\referencias-inspecionadas\\referencias\\R-SNAYMI.png",
+      "sha256": "2D1A3BEDFDE5E8544B9CE854A1A29D72B616DF8FAF96AD7C8B9E30735D36A4D0"
+    },
+    {
+      "reference_id": "R-FERNANDA",
+      "path": "K:\\meu-manga\\2° temporada\\Capitulo 12 - Paz pós-tempestade\\_execucao-v1.5-P041-P049-20261216\\referencias-inspecionadas\\referencias\\R-FERNANDA.png",
+      "sha256": "9485C44C10D361724847EBB897CABDE6ED6FCC26DE0FA0BA11D5B38E07EE27B9"
+    },
+    {
+      "reference_id": "R-BRICK",
+      "path": "K:\\meu-manga\\2° temporada\\Capitulo 12 - Paz pós-tempestade\\_execucao-v1.5-P041-P049-20261216\\referencias-inspecionadas\\referencias\\R-BRICK.png",
+      "sha256": "83BCFA585A7DD236B784294AD3501B49C8CF8A1826F01C943D882CFBDB826740"
+    },
+    {
+      "reference_id": "R-ZACK",
+      "path": "K:\\meu-manga\\2° temporada\\Capitulo 12 - Paz pós-tempestade\\_execucao-v1.5-P041-P049-20261216\\referencias-inspecionadas\\referencias\\R-ZACK.png",
+      "sha256": "C8706DF32CFE465CDD1FCCA77C1368BFF0E3B94AE5C0F577FF0C9F899D0D52F1"
+    },
+    {
+      "reference_id": "R-RILEY",
+      "path": "K:\\meu-manga\\2° temporada\\Capitulo 12 - Paz pós-tempestade\\_execucao-v1.5-P041-P049-20261216\\referencias-inspecionadas\\referencias\\R-RILEY.png",
+      "sha256": "3B44C582722A831244C46641D25FAFA4D46D252C8757F4046D4889F0F84784F9"
+    },
+    {
+      "reference_id": "R-SYRAX",
+      "path": "K:\\meu-manga\\2° temporada\\Capitulo 12 - Paz pós-tempestade\\_execucao-v1.5-P041-P049-20261216\\referencias-inspecionadas\\referencias\\R-SYRAX.png",
+      "sha256": "13617838CFE0DF2047450952FADDFC1666A562C846BB6B23D12D3E5C9A50878E"
+    }
+  ]
+}

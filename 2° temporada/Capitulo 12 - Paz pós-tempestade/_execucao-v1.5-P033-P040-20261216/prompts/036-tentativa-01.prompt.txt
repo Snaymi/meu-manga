@@ -1,0 +1,16 @@
+Create one finished vertical full-color manga page for Meu Mangá 2.0, Season 2, Chapter 12, portrait 2:3. Header exactly “Capítulo 12 – Paz pós-tempestade”; folio “036”; no other header or footer text. Polished anime manga illustration, restrained black-and-gold border, six distinct panels with soft cinematic depth, read right-to-left across each row and then downward, in order P01→P02→P03→P04→P05→P06. This page leaves the cabin bedroom and continues outside at night/evening on the dirt path by Sparrow village fields. Background villagers are distant, generic silhouettes repairing damaged structures with quiet hammering and conversation; do not give them faces, readable signs, speech balloons, lettering, or any specific new structure. Gentle breeze moves field plants. No visible new light sources, lanterns, torches or invented props. Do not show Merlin, Meliodas, Brick, Snaymi, Lufa, Miku, or any flashback image; Merlin and Meliodas are mentioned only in dialogue.
+
+Use the two attached images strictly as distinct canonical identity references:
+Fernanda: human young woman, long red hair in a high ponytail with side braids, amber eyes, active dark combat uniform with gold details, gloves/protective pieces and high boots. Permanent healed scars remain subtle and unlit in the present; tired from the prior battle, not fully recovered. No sword, no cape, no active glow.
+Riley: elven young woman, long green hair, green eyes, active green/white/gold traveler outfit; green hood always covers her elven ears. No staff, no wings, no extra gear.
+Never swap their hair, eyes, species, outfits or features. Fernanda wears the red hair; Riley wears the green hood. No other foreground characters.
+
+Panel plan:
+P01: wide establishing view. Fernanda and Riley walk slowly together along the dirt path, Fernanda on the left, head lowered and thoughtful; damaged village structures and tiny repairing villagers far behind.
+P02: close detail of Fernanda’s restless hands, lowered head and red ponytail moving with her step; Riley watches patiently in the soft-focus background, hood covering ears.
+P03: both stop after a few meters. Fernanda on the right hesitates, mouth slightly open; Riley on the left turns her whole body toward Fernanda, attentive. Fernanda balloon: “Riley, eu...” Riley’s short response: “Hm?”
+P04: intimate pause. Fernanda looks down, vulnerable and searching for words; Riley waits silently in profile. Fernanda says exactly: “Aconteceu tanta coisa lá dentro...”
+P05: Fernanda looks toward the ground and reflects on their training, without looking at Riley; Riley listens silently, supportive. Fernanda says exactly: “Nós treinamos com a Merlin, com o Meliodas... Ficamos mais fortes.”
+P06: Fernanda closes her fists against her palms, closes her eyes, visibly anguished but controlled; Riley watches from behind. Fernanda says exactly: “Eu consegui fazer coisas que nunca imaginei que conseguiria...” End the image with the feeling of a transition beginning into a memory, but do not show any memory image, cartouche or extra text.
+
+Exact Portuguese dialogue only as quoted, with the correct speaker tails. No narration, no extra text, no readable background words. Keep all six panels separate and preserve the gradual vulnerable rhythm.

@@ -6,7 +6,7 @@ status_canon: CANÔNICO PRELIMINAR; PENDENTE
 fontes:
   - "[[99 - Fontes Originais/Quem é miku.txt]]"
 tags: [miku, meu-manga]
-revisado_em: 2026-11-28
+revisado_em: 2026-12-15
 ---
 
 # Miku e Snaymi
@@ -50,3 +50,8 @@ Fonte de continuidade [[Temporada 2/Capítulo 4 - Dimensão Paralela]]
 Miku Selvagem escolhe Snaymi por causa da energia de Érebo dentro dele e o fere sem discernir adequadamente a pessoa da energia desejada. Ao recuperar o controle, lembra-se do ocorrido e teme ter perdido seu lugar no grupo. Snaymi confirma que doeu, mas diz que está preocupado com ela; depois a acolhe com Fernanda. O vínculo permanece de amizade, sem romance.
 
 [[Temporada 2/Capítulo 7 - Sol Ardente]]
+
+<!-- t2-cap11-miku-snaymi -->
+## Atualização — capítulo 11
+
+Jamie sobrecarrega Miku até ela perder consciência e controle. Snaymi a acolhe, absorve a energia de Érebo que ela carregava e a acalma. Depois, Miku ajuda a fuga e carrega Snaymi, que está exausto e ferido, até o túnel. O cuidado é recíproco; a relação permanece fraterna, sem romance. [[Temporada 2/Capítulo 11 - Uma Vingança Fraternal]]

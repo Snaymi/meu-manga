@@ -3,8 +3,9 @@ id: protocolo-06-continuidade-visual
 tipo: protocolo-producao
 agente: gerador-de-paginas
 status: ATIVO
-versao: 1.2
-revisado_em: 2026-12-11
+versao: 1.5
+compatibilidade_operacional: 1.5
+revisado_em: 2026-12-16
 tags: [producao-manga, protocolo, gerador]
 ---
 
@@ -23,3 +24,6 @@ Compare cada página também à ficha/guia canônico, não só à página anteri
 A comparação com a página anterior é complementar; a fonte principal é o perfil ativo e o último estado narrativamente válido no manifesto. Isso é obrigatório para personagem que retorna depois de páginas, lotes ou conversas. A ausência não altera roupa, penteado, acessórios, arma, forma, ferimentos, sujeira ou danos.
 
 Antes de validar, confirme o status do personagem (visível, fora de quadro, fora da cena, ausente temporariamente, retornando) e aplique as transições posteriores documentadas. Se uma página passada estiver errada, não use a candidata como nova autoridade. Sem evidência suficiente, declare NÃO VERIFICÁVEL e não propague o estado duvidoso.
+
+## Ledger v1.4
+Recupere perfil ativo mesmo após ausência e carregue estado de entrada/saída e propriedade de objetos entre painéis. Mude apenas com evento/fonte registrada; erro em página anterior não atualiza cânone. O PGG verifica os dados e o GTL registra a tentativa: [[Protocolo de Produção/15 - Identidade Visual e Confiabilidade Operacional]].

@@ -1,0 +1,11 @@
+{
+  "source_status": "PRONTO",
+  "source_fingerprint": "0B6DC57E471ED6B5D058CF15324F744CDEE9B1B3AF2D9394F3EEB1D56966D0FB",
+  "execution_status": "PRONTO",
+  "execution_fingerprint": "CE9D877407E3A036917E6251535D850FFA71D822A0BE904F784CF72148A53B19",
+  "sequence_status": "PRONTO",
+  "sequence_next_page": 40,
+  "candidate_absent": true,
+  "prompt_sha256": "3ABA947547B0A656E7C9775357C8EF6B4E9CBB3302A8D92AA23F3B7569639280",
+  "timestamp": "2026-12-17T02:05:01.8424944Z"
+}

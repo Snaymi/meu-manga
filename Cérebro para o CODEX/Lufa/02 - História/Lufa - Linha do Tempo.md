@@ -41,3 +41,8 @@ Insiste em despertar Brick e recorda as competições de infância. Tenta deter 
 ## 2ª temporada, capítulo 10 — resgate e lacuna de reconhecimento
 
 Fonte: [[Temporada 2/Capítulo 10 - Quem é você]]. Lufa permanece controlada por magia até Snaymi redirecionar para si o choque que poderia atingi-la. Ela sobrevive, fica inconsciente e desperta com dor de cabeça. Reconhece Fernanda, mas não reconhece Snaymi, perguntando “Quem... é... você?”. O capítulo termina sem mostrar a resposta ou qualquer recuperação de memória.
+
+<!-- t2-cap11-lufa-timeline -->
+## 2ª temporada, capítulo 11 — fuga da fortaleza
+
+Ainda sem reconhecer Snaymi, protege Fernanda e Miku no refúgio quando a fortaleza cai. Deixa o Mundo Invertido com elas pelo portal de Sparrow e termina viva no túnel. Reconhece outras pessoas e conserva sua personalidade, reflexos e habilidades; as lembranças relacionadas a Snaymi e Érebo não voltam neste capítulo. A dor de cabeça não recebe resolução final. Ainda não reencontra Brick, Riley ou Zack. [[Temporada 2/Capítulo 11 - Uma Vingança Fraternal]]

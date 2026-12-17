@@ -6,7 +6,7 @@ status_canon: CANÔNICO; PENDENTE
 fontes:
   - "[[99 - Fontes Originais/Fernanda - Ficha Canônica Consolidada.txt]]"
 tags: [fernanda, meu-manga]
-revisado_em: 2026-11-25
+revisado_em: 2026-12-15
 ---
 
 # Segredos e Conhecimento
@@ -57,3 +57,8 @@ Fonte: [[Temporada 2/Capítulo 7 - Sol Ardente]]
 ## 2ª temporada, capítulo 8
 
 Fernanda ouviu da versão futura de Snaymi que ela e Miku morreram por culpa dele naquela linha temporal, sem receber explicação das circunstâncias. Também soube por Riley que um caçador a descobriu como elfa e quer capturá-la. A mensagem não revela o nome do caçador. [[Temporada 2/Capítulo 8 - Um Futuro Sombrio]]
+
+<!-- t2-cap11-fernanda-knowledge -->
+## Capítulo 11 — conhecimento de Érebo
+
+Fernanda viu Érebo assumir o corpo de Snaymi por um minuto, ouviu o aviso de que o Mundo Invertido seria destruído e presenciou a energia azul-negativa enviada a Miku. Sabe que Érebo disse não ter obrigação de ajudá-las. Seu agradecimento foi ouvido; ela não sabe que a entidade o recordou nem que isso motivou internamente a ajuda. Não está confirmado o que Snaymi percebeu ou lembrará do período de controle. [[Temporada 2/Capítulo 11 - Uma Vingança Fraternal]]

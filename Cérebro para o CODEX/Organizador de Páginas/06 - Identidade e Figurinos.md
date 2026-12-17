@@ -3,8 +3,9 @@ id: protocolo-06-identidade-e-figurinos
 tipo: protocolo-producao
 agente: organizador-de-paginas
 status: ATIVO
-versao: 1.2
-revisado_em: 2026-12-11
+versao: 1.5
+compatibilidade_operacional: 1.5
+revisado_em: 2026-12-16
 tags: [producao-manga, protocolo, organizador]
 ---
 
@@ -27,3 +28,6 @@ Registre penteado como estado: cor, comprimento, volume, textura, franja/divisã
 Mantenha inventário por peça com ID/proprietário, cor, tipo/camada, localização corporal, referência, estado, condição e validade. Oculto pelo enquadramento não significa removido; roupa danificada não vira outro traje e não se restaura sem evento. Para troca intencional, registre roupa e penteado anteriores, acontecimento e ponto de transição, novo perfil e elementos que permanecem. A nova combinação só vale após a transição. Use referências específicas da cena e não propague erro de página anterior; páginas 102 e 117 do capítulo 10 são um caso preventivo, sem escolher uma delas como cânone.
 
 Quando existirem várias combinações de roupa/penteado no mesmo capítulo, atribua um ID operacional diferente a cada perfil e registre o intervalo de validade ou painel de transição. Novas referências fornecidas pelo autor para o capítulo são avaliadas conforme a hierarquia canônica e passam a valer no escopo narrativo que o autor definiu; não alteram retroativamente cenas já estabelecidas.
+
+## VIL/RBS v1.4
+Derive âncoras e perfis ativos das fontes já existentes, preserve identidade permanente e aparência por intervalo, e associe referências por finalidade/personagem/perfil. Não crie uma ficha canônica paralela nem transforme inferência em fato. Campos e validação: [[Protocolo de Produção/15 - Identidade Visual e Confiabilidade Operacional]].

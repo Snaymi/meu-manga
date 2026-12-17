@@ -2,14 +2,14 @@
 id: miku-miku-estado-atual
 personagem: Miku
 tipo: continuidade
-status_canon: "CANÔNICO; ESTADO ATUALIZADO NO CAPÍTULO 10"
+status_canon: "CANÔNICO; ESTADO ATUALIZADO NO CAPÍTULO 11"
 fontes:
   - "[[Temporada 2/Capítulo 4 - Dimensão Paralela]]"
   - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
   - "E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt"
   - "[[99 - Fontes Originais/Quem é miku.txt]]"
 tags: [miku, meu-manga]
-revisado_em: 2026-12-11
+revisado_em: 2026-12-15
 ---
 
 # Estado Atual de Miku
@@ -121,3 +121,10 @@ Fonte: [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]. Em Sparrow, Miku p
 ## 2ª temporada, capítulo 10 — Forma Selvagem consciente
 
 Fonte: [[Temporada 2/Capítulo 10 - Quem é você]]. Miku progride gradualmente até a Forma Selvagem 100% humanoide e, nessa cena, permanece consciente, orienta as próprias ações e neutraliza os seguidores que atacam o grupo. No salão principal, os trinta seguidores ficam fora de combate; mortes individuais não são confirmadas. Miku ainda está transformada e consciente no corte final, e oferece as costas como apoio para Snaymi. A cena comprova controle consciente nesta ocorrência, sem estabelecer duração, controle permanente ou ausência de custo posterior.
+
+<!-- t2-cap11-miku-state -->
+## 2ª temporada, capítulo 11 — duas recuperações da forma
+
+Jamie força energia negativa ambiental a convergir para Miku, excedendo sua capacidade de processamento e fazendo-a perder consciência/controle. Snaymi absorve a energia de Érebo que ela carregava; Miku se acalma, volta à forma já conhecida de pequena gatinha e adormece. Isso não prova remoção de seu poder natural. Mais tarde, Miku absorve a energia azul-negativa enviada por Érebo, retorna à forma humanoide habitual e ajuda na fuga. Durante o combate, derruba um Demogorgon com garras e energia violeta breve, sem morte confirmada.
+
+Termina consciente no túnel de Sparrow, com energia suficiente para carregar Snaymi. Não está em Forma Selvagem nem em BIOCOLOR. O capítulo 10 havia demonstrado controle consciente da Forma Selvagem; a perda de controle neste capítulo vem da sobrecarga externa de Jamie, não de falha do treino de Merlin. [[Temporada 2/Capítulo 11 - Uma Vingança Fraternal]]

@@ -7,7 +7,7 @@ fontes:
   - "[[99 - Fontes Originais/Quem é Snaymi.txt]]"
   - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
 tags: [snaymi, meu-manga]
-revisado_em: 2026-12-01
+revisado_em: 2026-12-15
 ---
 
 # Condição Física e Regeneração
@@ -37,3 +37,8 @@ Miku Selvagem fere os dois antebraços de Snaymi. Antes de Elizabeth aplicar dir
 O autor confirmou que Snaymi deixou de ser 100% humano quando rompeu o selo de Érebo do nível 5 para o nível 4. Não foram definidos a natureza exata dessa alteração, o mecanismo que inicia a recuperação, sua velocidade máxima, custo, alcance ou garantia futura. Não atribuir o fenômeno automaticamente a BIOCOLOR, Zenkai ou imortalidade.
 
 Fonte: [[Temporada 2/Capítulo 7 - Sol Ardente]]
+
+<!-- t2-cap11-physical-state -->
+## Atualização — capítulo 11
+
+Snaymi entrou no confronto ferido e debilitado pelo choque que redirecionou a si mesmo para salvar Lufa. Durante o minuto de controle de Érebo, os ferimentos anteriores foram restaurados; isso não estabelece regeneração permanente. Depois, ficou com espasmos e incapacidade de usar magia, sem causa ou duração explicadas. Um cubo o atingiu perto do ombro direito; o Slime consertou o sobretudo, mas não o corpo. Ao final, está consciente, extremamente exausto, sem força para se locomover normalmente e ainda com esse ferimento. Mover os dedos para fechar a fenda, com Fernanda sustentando seu braço esquerdo, não comprova recuperação física nem mágica. [[Temporada 2/Capítulo 11 - Uma Vingança Fraternal]]

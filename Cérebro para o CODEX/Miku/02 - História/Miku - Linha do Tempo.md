@@ -2,13 +2,13 @@
 id: miku-miku-linha-do-tempo
 personagem: Miku
 tipo: cronologia
-status_canon: "EVENTOS NARRADOS ATÉ CAPÍTULO 10"
+status_canon: "EVENTOS NARRADOS ATÉ CAPÍTULO 11"
 fontes:
   - "E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt"
   - "[[99 - Fontes Originais/Quem é miku.txt]]"
   - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
 tags: [miku, meu-manga]
-revisado_em: 2026-12-11
+revisado_em: 2026-12-15
 ---
 
 # Linha do Tempo
@@ -82,3 +82,8 @@ Percebe Zack vivo e o impede de se levantar ferido, participa da evacuação de 
 ## 2ª temporada, capítulo 10 — Forma Selvagem
 
 Fonte: [[Temporada 2/Capítulo 10 - Quem é você]]. Depois do treino gradual, Miku alcança a Forma Selvagem 100% humanoide e permanece consciente, dirigindo suas ações. Combate os seguidores na fortaleza e deixa os trinta atacantes do salão fora de combate; o capítulo não confirma mortes individuais. A forma permanece ativa no corte final, quando ela oferece apoio a Snaymi. Isso atualiza o estado anterior, em que a transformação humanoide selvagem era incontrolável, mas não estabelece duração, domínio permanente, custo ou segurança em todas as situações.
+
+<!-- t2-cap11-miku-timeline -->
+## 2ª temporada, capítulo 11 — sobrecarga e fuga
+
+Jamie força energia negativa do ambiente para dentro de Miku, que perde o controle após a sobrecarga. Snaymi a abraça e absorve a energia de Érebo que ela transportava; Miku retorna à forma conhecida de pequena gata e adormece. Depois do aviso de Érebo, absorve a energia enviada por ele, recupera a forma humanoide habitual e foge com Fernanda e Lufa. Derruba um Demogorgon durante a fuga, sem morte confirmada. No túnel, carrega Snaymi ferido. A sobrecarga não invalida o controle consciente da forma humanoide demonstrado no capítulo 10. [[Temporada 2/Capítulo 11 - Uma Vingança Fraternal]]

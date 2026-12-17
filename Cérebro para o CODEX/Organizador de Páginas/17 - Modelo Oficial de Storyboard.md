@@ -3,16 +3,17 @@ id: protocolo-17-modelo-oficial-de-storyboard
 tipo: protocolo-producao
 agente: organizador-de-paginas
 status: ATIVO
-versao: 1.2
-revisado_em: 2026-12-11
+versao: 1.5
+compatibilidade_operacional: 1.5
+revisado_em: 2026-12-16
 tags: [producao-manga, protocolo, organizador]
 ---
 
-# Modelo Oficial de Storyboard — versão 1.2
+# Modelo Oficial de Storyboard — versão 1.5
 Copie para a pasta externa autorizada. Um storyboard por página ou lote explicitamente solicitado. Fonte e autorização são rastreáveis; estados são operacionais, não cânone.
 
 ## A. Identificação e autorização
-Temporada/capítulo/título: · página/arquivo: · protocolo: 1.2 · estado: RASCUNHO / EM VALIDAÇÃO / VALIDADO TECNICAMENTE / AUTORIZADO PARA GERAÇÃO / BLOQUEADO POR INCONSISTÊNCIA · escopo da solicitação autoral: · ID da mensagem/autorização:
+Temporada/capítulo/título: · página/arquivo: · protocolo: 1.5 · estado: RASCUNHO / EM VALIDAÇÃO / VALIDADO TECNICAMENTE / AUTORIZADO PARA GERAÇÃO / BLOQUEADO POR INCONSISTÊNCIA · escopo da solicitação autoral: · ID da mensagem/autorização:
 
 Fonte/ID: · nome/caminho: · versão/data: · primeira frase narrativa: · última frase narrativa: · intervalo autorizado: · ID do anexo/conversa: · SHA-256 (se bytes acessíveis): · proporção/perfil: · página anterior conferida: · sequência real:
 
@@ -32,7 +33,7 @@ Estados de peça: vestida, empunhada, carregada, guardada, removida, danificada,
 Local/tempo/clima/luz/pontos fixos: · eixo: · posição física e distância relativa: · lado da imagem: · orientação do corpo/rosto/olhos: · câmera e profundidade: · fora de quadro: · objetos/membros ocupados: · simultaneidade por frente: · estado inicial: · estados de conhecimento: · restrições e duração.
 
 ## E. Geometria
-Proporção e tamanho: · área útil e margem: · X/Y/W/H em escala 0–1000 ou vértices ordenados: · gutters: · áreas reservadas: · ordem de leitura enumerada: · contagem exata: · justificativa artística da contagem 1–9: · função/hierarquia narrativa de cada painel: · variedade relativa à página anterior.
+Proporção/perfil previsto (referência): · área útil e margens: · X/Y/W/H aproximados ou diagrama: · gutters/áreas reservadas: · ordem de leitura enumerada: · contagem exata (1–9): · justificativa artística: · função/hierarquia por painel: · auditoria das últimas cinco páginas. Medidas orientam a composição e não fixam tolerância de aprovação.
 
 ## F. Registro por painel (repetir)
 ### P01 — leitura N
@@ -63,10 +64,18 @@ Para cada requisito essencial: CONFORME / NÃO CONFORME / NÃO VERIFICÁVEL / N�
 
 Adjetivos não substituem ação, fonte, posição, geometria, texto ou estado. Campo essencial vazio bloqueia apenas a parte dependente; não autoriza o Gerador a inventar.
 
-## H. Perfil visual ativo e estado persistente — versão 1.2
-Use o manifesto da versão 1.2, mantido fora do Cérebro. Para cada ID de personagem, declare o ID operacional do perfil ativo, fontes de identidade/figurino/penteado, validade e estado na página. Inclua quem está fora do enquadramento, fora da cena, ausente temporariamente ou retornando. Antes de um retorno, recupere o último perfil válido e transições autorizadas; ausência não restaura roupa padrão nem penteado antigo.
+## H. Perfil visual ativo e estado persistente — regra vigente na versão 1.3
+Use o manifesto operacional da versão 1.3, mantido fora do Cérebro. Para cada ID de personagem, declare o ID operacional do perfil ativo, fontes de identidade/figurino/penteado, validade e estado na página. Inclua quem está fora do enquadramento, fora da cena, ausente temporariamente ou retornando. Antes de um retorno, recupere o último perfil válido e transições autorizadas; ausência não restaura roupa padrão nem penteado antigo.
 
-## Campos da página — versão 1.2
+## Campos-base da página — versão 1.2 preservados
 Intenção narrativa/emocional: · objetivo da página: · acontecimento de maior destaque: · tempo/ritmo: · contagem exata escolhida (1–9): · justificativa artística breve: · relação com página anterior/seguinte e virada: · estado inicial/final:
 
-Em cada painel, acrescente: perfil visual ativo referenciado por ID; penteado vigente; roupa por peça e estado; visibilidade separada da presença/condição; fonte das características visíveis; elemento alterado e evento/ponto autorizador. A contagem e a geometria são exatas para o Gerador; não criar subdivisões ou quadros de preenchimento.
+Em cada painel, acrescente: perfil visual ativo referenciado por ID; penteado vigente; roupa por peça e estado; visibilidade separada da presença/condição; fonte das características visíveis; elemento alterado e evento/ponto autorizador. A contagem e a ordem são exatas para o Gerador; não criar, fundir ou subdividir painéis. A geometria é referência compositiva flexível; aceitar variação sem consequência material.
+
+## Campos de direção artística — versão 1.3
+Intenção narrativa/emocional: · atmosfera: · objetivo/foco visual: · acontecimento principal: · ritmo/tempo: · painel dominante (ID/área) ou composição equilibrada: · composição escolhida: · estratégia de leitura: · comparação com últimas cinco páginas: · repetição mantida e função (se aplicável): · relação com a anterior: · preparação/virada da seguinte: · justificativa artística breve:
+
+Para cada painel, registre enquadramento, altura/ângulo, foco/profundidade, eixo, silhueta/linha de olhar, proporção hierárquica e espaço negativo conforme necessário. Declare sobreposição ou recorte intencional e suas camadas. Se a página for splash, marque **1 painel narrativo único** e descreva como os elementos internos permanecem uma só composição.
+
+## Handoff v1.5
+Mantenha storyboard como fonte narrativa/compositiva e prepare ao lado um JSON por página baseado em [[Protocolo de Produção/ferramentas/manifesto-pagina-v1.5.template.json]]. IDs/perfis/fontes, elenco/posição/ação/estado por painel, transições/objetos e blocos individuais de identidade são estruturados no JSON; não replique fichas completas nem declare envio de referências. Rode o PGG antes do handoff. A revisão pós-geração segue [[Protocolo de Produção/17 - Aprovação Artística e Economia de Gerações v1.5]].

@@ -3,8 +3,9 @@ id: protocolo-02-hierarquia-canonica
 tipo: protocolo-producao
 agente: compartilhado
 status: ATIVO
-versao: 1.2
-revisado_em: 2026-12-11
+versao: 1.4
+compatibilidade_operacional: 1.4
+revisado_em: 2026-12-16
 tags: [producao-manga, protocolo, protocolo]
 ---
 
@@ -38,3 +39,9 @@ História: correção autoral explícita mais recente > roteiro autorizado ident
 O perfil visual ativo é um registro operacional derivado dessas fontes, não uma nova autoridade canônica. Ele combina identidade permanente com a aparência válida no ponto narrativo, identifica referências e intervalo de validade e persiste entre aparições. Substitua-o somente quando roteiro autorizado ou instrução autoral estabelecer a transição. Uma página recente com erro não atualiza nem supera o perfil.
 
 Em caso de divergência visual como a observada historicamente nas páginas 102 e 117 do capítulo 10, não presuma que uma delas seja referência definitiva. Compare o perfil e as fontes aprovadas; registre pendência se a hierarquia não resolver. Não altere essas páginas nem propague seu erro.
+
+## Versão 1.3 — Liberdade visual sem mudança de cânone
+Luz, câmera, composição, expressão compatível e atmosfera são escolhas artísticas, não autorização para alterar identidade, aparência canônica, roupa, estado, poderes ou eventos. Referência de composição não substitui fonte canônica. Consulte [[Protocolo de Produção/13 - Direção Artística, Ritmo e Composição Narrativa]].
+
+## v1.4 — Perfil derivado e âncoras
+Perfil visual operacional e âncoras são derivados das fontes desta hierarquia; não criam cânone. O manifesto deve apontar a fonte por campo. Identificadores operacionais desambiguam homônimos sem alterar nome/ficha. Aplicação, dados e gate: [[Protocolo de Produção/15 - Identidade Visual e Confiabilidade Operacional]].

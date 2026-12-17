@@ -1,0 +1,20 @@
+EDIT THE FIRST ATTACHED IMAGE, the current P039 page. Keep the entire existing page unchanged except for these two corrections. The late-sunset environment, nine-panel structure, reading order, all other character art, exact dialogue, narration text, header and folio already pass review. Preserve them exactly. Do not redraw or rewrite any words.
+
+CORRECTION 1 — RILEY'S ACTIVE OCCLUSION STATE: Riley is an elf, but her green hood is up and completely covers both pointed ears in this scene. In P08, remove the exposed pointed ear and cover that area naturally with the existing hood edge and hair. Do not create a human ear. Do not show any ear tip, ear silhouette, or pointed shape outside the hood in any panel. Keep her elf identity, pale sage-green hair, green eyes, face, expression, and green/white/gold outfit unchanged. P05 is already correct; preserve it. P09 also remains as currently drawn unless any pointed ear is visible; if so, fully hide that ear under the hood and hair.
+
+CORRECTION 2 — P08 NARRATION READING ORDER: The two rectangular narration boxes currently read in the wrong order for right-to-left manga. Move only the boxes, preserving every word and their visual style: place N03 on the RIGHT and N04 on the LEFT so N03 is read first, then N04. Keep them distinct from Riley's speech balloon “Entendi...”; position the speech balloon by Riley's mouth without interrupting the N03→N04 caption order. Do not switch, edit, omit, duplicate, or paraphrase their text.
+
+All exact dialogue and narration must remain:
+D27 Fernanda: “E a Lufa...”
+D28 Fernanda, two sequential balloons: “As memórias que ela tinha do Snaymi... Ela esqueceu tudo.”
+D29 Fernanda, two sequential balloons: “Toda a infância que eles viveram juntos... Tudo que passaram...”
+D30 Fernanda: “Pra ela, ele é só um desconhecido que ajudou a resgatá-la.”
+D31 Riley: “Mas como?!”
+D32 Fernanda: “Não sabemos exatamente... Mas toda vez que ela tenta se lembrar, a cabeça dela começa a doer.”
+D33 Fernanda, one or two sequential balloons: “E o Snaymi não quer isso. Ele prefere que ela continue sem se lembrar do que ver ela sentindo dor.”
+D34 Riley: “Entendi...”
+N03 rectangular narration box: “Agora compreendia o motivo do grito de Brick e das expressões entristecidas de Miku e Fernanda.”
+N04 rectangular narration box: “Também compreendia por que Snaymi havia decidido não insistir nas lembranças de Lufa.”
+D35 Fernanda: “Riley...”
+D36 Fernanda: “O que eu faço...?”
+Keep exactly 9 panels and the current page title “Capítulo 12 – Paz pós-tempestade” with folio “039”. Keep the same dusk palette as the third attached continuity image, and use the second and third attachments only as character references. The first image is the edit target; the next images are Fernanda, Riley, and page 038 continuity. Canonical identity references remain primary. Do not add or remove characters, props, frames, speech, captions, signs, or symbols.

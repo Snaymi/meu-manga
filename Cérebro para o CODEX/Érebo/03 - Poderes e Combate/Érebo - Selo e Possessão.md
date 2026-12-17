@@ -6,6 +6,7 @@ status_canon: CANÔNICO
 fontes:
   - '[[Érebo/99 - Fontes Originais/Ficha Canônica Consolidada - Érebo.txt]]'
   - '[[Temporada 2/Capítulo 4 - Dimensão Paralela]]'
+  - '[[Temporada 2/Capítulo 11 - Uma Vingança Fraternal]]'
 tags: [erebo, snaymi, selo, possessao, meu-manga]
 ---
 
@@ -40,6 +41,11 @@ Snaymi cedeu o controle conscientemente para uma investigação de cinco minutos
 - Não tratar a regeneração de Snaymi como intenção consciente de protegê-lo.
 - A entidade não está completamente livre no estado atual.
 
-## Capítulo 9 — proposta ainda não ativada
+## Capítulo 9 — proposta aceita; situação naquele momento
 
-A proposta aceita verbalmente por Érebo previa até 60 segundos de controle e a possibilidade de reduzir o selo ao nível 3. Não foi executada: o nível 4 continua sendo o último nível confirmado, o anel de Merlin não foi usado e não houve transferência de controle corporal. [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]
+A proposta aceita verbalmente por Érebo previa até 60 segundos de controle e a possibilidade de reduzir o selo ao nível 3. Naquele capítulo ainda não havia sido executada: o nível 4 era então o último nível confirmado, o anel de Merlin não foi usado e não houve transferência de controle corporal. A primeira execução ocorreu no capítulo 11. [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]
+
+<!-- t2-cap11-erebo-pact-execution -->
+## Atualização — primeiro uso do pacto no capítulo 11
+
+O pacto foi executado: Snaymi entregou voluntariamente o controle corporal por 60 segundos para que Érebo o ajudasse no confronto com Jamie. Nesse ato, o selo passou do nível 4 ao nível 3. Érebo devolveu o corpo no limite do minuto; a contenção continua ativa, e o primeiro período integral de 60 segundos foi consumido. A regra que proíbe ferir amigos e inocentes permanece válida. A transferência do corpo não equivale à libertação da entidade nem autoriza novos minutos consecutivos. [[Temporada 2/Capítulo 11 - Uma Vingança Fraternal]]

@@ -1,0 +1,967 @@
+{
+  "protocol_version": "1.5",
+  "chapter": {
+    "id": "T2-C12",
+    "season": 2,
+    "number": 12,
+    "title": "Paz Pós-Tempestade"
+  },
+  "page_number": 34,
+  "storyboard": {
+    "id": "T2-C12-P033-P040-v1.5",
+    "path": "storyboard-P033-P040-v1.5.md",
+    "status": "APPROVED"
+  },
+  "panel_count": 7,
+  "roster": [
+    "BRICK",
+    "SNAYMI"
+  ],
+  "characters": [
+    {
+      "id": "BRICK",
+      "name": "Brick",
+      "aliases": []
+    },
+    {
+      "id": "SNAYMI",
+      "name": "Snaymi",
+      "aliases": []
+    }
+  ],
+  "profiles": [
+    {
+      "id": "BRICK-12-BASE",
+      "character_id": "BRICK",
+      "status": "ACTIVE",
+      "valid_from_page": 1,
+      "valid_to_page": null,
+      "form": "humano",
+      "outfit_id": "BRICK-BASE",
+      "hairstyle_id": "BRICK-CASTANHO-CURTO",
+      "temporary_state": {
+        "scene_condition": "não há nova condição corporal estabelecida; fonte mostra que fica de pé e golpeia a mesa"
+      },
+      "sources": [
+        {
+          "id": "S1",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Brick\\01 - Identidade\\Brick - Ficha Mestre.md",
+          "kind": "CANONICAL",
+          "field": "identidade e anatomia",
+          "sha256": "8FA57070EB766DD4816BAF85BD36557BF3029656081AF799297071C870E75EAC"
+        },
+        {
+          "id": "S2",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Brick\\06 - Referências Visuais\\Brick - Guia Visual.md",
+          "kind": "CANONICAL",
+          "field": "aparência, roupa e cabelo",
+          "sha256": "E206CBCA49BB49490ADE4A03DD0613EB8944CFADE042B569BB245D136F514C1C"
+        },
+        {
+          "id": "S3",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Brick\\05 - Continuidade e Segredos\\Brick - Estado Atual.md",
+          "kind": "CANONICAL",
+          "field": "último estado narrativo válido",
+          "sha256": "9C11736CC65AAEE06F8A35F7EDBF6EEDF5F52AD68DAB917170E3B67C8AA3D510"
+        },
+        {
+          "id": "S4",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Capítulo 12 - Preparação.md",
+          "kind": "CANONICAL",
+          "field": "perfil ativo no Capítulo 12",
+          "sha256": "BF3E3B0CC841DBB681863D8376B472282380C68B71C31110B5FF51E61BE53850"
+        }
+      ],
+      "anchors": [
+        {
+          "id": "BRICK-A1",
+          "text": "cabelos castanhos volumosos, olhos castanhos e corpo muito musculoso",
+          "source_id": "S2"
+        },
+        {
+          "id": "BRICK-A2",
+          "text": "roupa tradicional vermelho-alaranjada com detalhes dourados e contas escuras no pescoço",
+          "source_id": "S2"
+        }
+      ]
+    },
+    {
+      "id": "SNAYMI-12-BASE",
+      "character_id": "SNAYMI",
+      "status": "ACTIVE",
+      "valid_from_page": 1,
+      "valid_to_page": null,
+      "form": "humano",
+      "outfit_id": "SNAYMI-12-AVENTURA",
+      "hairstyle_id": "SNAYMI-CASTANHO-DESALINHADO",
+      "temporary_state": {
+        "condition": "Capítulo 12: extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; sentado e capaz de falar",
+        "modes": "BIOCOLOR e Assassin Mode inativos; sem uso de magia confirmado",
+        "dagger": "localização não confirmada; não desenhar"
+      },
+      "sources": [
+        {
+          "id": "S1",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Snaymi\\01 - Identidade\\Snaymi - Ficha Mestre.md",
+          "kind": "CANONICAL",
+          "field": "identidade e anatomia",
+          "sha256": "1B113F8D4864C0D5BED6D5DCBD7E9B9F489BB96CA64AC0AC416D2AA89BC3B87E"
+        },
+        {
+          "id": "S2",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Snaymi\\06 - Referências Visuais\\Snaymi - Guia Visual.md",
+          "kind": "CANONICAL",
+          "field": "aparência e figurino",
+          "sha256": "176C4E82DE7A5BCEED50392C1C41AE9867DD375A3431C009DF711CA2F8DC461E"
+        },
+        {
+          "id": "S3",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Snaymi\\05 - Continuidade e Segredos\\Snaymi - Estado Atual.md",
+          "kind": "CANONICAL",
+          "field": "estado atual",
+          "sha256": "8EABE8EB294DC24F263E9BFCBF1DB89BD0BD5107AA0A704DE4C21FC139747456"
+        },
+        {
+          "id": "S4",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Snaymi\\03 - Poderes e Combate\\Snaymi - Condição Física e Regeneração.md",
+          "kind": "CANONICAL",
+          "field": "ferimento e condição física",
+          "sha256": "EB70F280B8EEF8A15D65282B0586E5EC94864375FEB379C70FB97D13FE8EBA88"
+        },
+        {
+          "id": "S5",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Capítulo 11 - Uma Vingança Fraternal.md",
+          "kind": "CANONICAL",
+          "field": "estados e figurino ao fim do Capítulo 11",
+          "sha256": "2700E1B9A18BC98B753654A7F78C6188E9B2E3B47D24ADEC0AB98724D5FD6648"
+        },
+        {
+          "id": "S6",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Capítulo 12 - Preparação.md",
+          "kind": "CANONICAL",
+          "field": "continuidade visual do Capítulo 12",
+          "sha256": "BF3E3B0CC841DBB681863D8376B472282380C68B71C31110B5FF51E61BE53850"
+        }
+      ],
+      "anchors": [
+        {
+          "id": "SNAYMI-A1",
+          "text": "cabelos castanhos volumosos e desalinhados, olhos âmbar",
+          "source_id": "S2"
+        },
+        {
+          "id": "SNAYMI-A2",
+          "text": "casaco de aventura escuro com gola de pelo e detalhes dourados, túnica escura, cinto marrom, calças e botas",
+          "source_id": "S6"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "R-SNAYMI",
+      "path": "referencias/R-SNAYMI.png",
+      "character_id": "SNAYMI",
+      "profile_id": "SNAYMI-12-BASE",
+      "purpose": "IDENTITY",
+      "active": true,
+      "selected": true,
+      "essential": true,
+      "deliverability": "AVAILABLE",
+      "sha256": "2D1A3BEDFDE5E8544B9CE854A1A29D72B616DF8FAF96AD7C8B9E30735D36A4D0",
+      "origin_path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Referências Visuais\\Capítulo 11\\Snaymi - figurino de aventura.png",
+      "source_sha256": "2D1A3BEDFDE5E8544B9CE854A1A29D72B616DF8FAF96AD7C8B9E30735D36A4D0",
+      "status": "PREPARADA PARA ENVIO",
+      "history": [
+        "LOCALIZADA",
+        "LIDA",
+        "INSPECIONADA",
+        "SELECIONADA",
+        "PREPARADA PARA ENVIO"
+      ],
+      "inspection": {
+        "status": "PASS",
+        "visual_subject_id": "SNAYMI",
+        "evidence": "Quadro principal identifica Snaymi por cabelos castanhos volumosos, olhos âmbar e casaco escuro comprido com gola de pelo e detalhes dourados; os demais textos da arte são ignorados."
+      }
+    },
+    {
+      "id": "R-BRICK",
+      "path": "referencias/R-BRICK.png",
+      "character_id": "BRICK",
+      "profile_id": "BRICK-12-BASE",
+      "purpose": "IDENTITY",
+      "active": true,
+      "selected": true,
+      "essential": true,
+      "deliverability": "AVAILABLE",
+      "sha256": "83BCFA585A7DD236B784294AD3501B49C8CF8A1826F01C943D882CFBDB826740",
+      "origin_path": "K:\\meu-manga\\Cérebro para o CODEX\\Brick\\06 - Referências Visuais\\Imagens\\BRICK.png",
+      "source_sha256": "83BCFA585A7DD236B784294AD3501B49C8CF8A1826F01C943D882CFBDB826740",
+      "status": "PREPARADA PARA ENVIO",
+      "history": [
+        "LOCALIZADA",
+        "LIDA",
+        "INSPECIONADA",
+        "SELECIONADA",
+        "PREPARADA PARA ENVIO"
+      ],
+      "inspection": {
+        "status": "PASS",
+        "visual_subject_id": "BRICK",
+        "evidence": "Imagem mostra Brick com cabelo castanho volumoso, olhos castanhos, corpo muito musculoso, roupa tradicional vermelho-alaranjada/dourada, calças claras e contas escuras. O bastão visível na referência não é autorizado neste trecho e não aparece nos painéis."
+      }
+    }
+  ],
+  "panels": [
+    {
+      "id": "P01",
+      "timeline_id": "BEDROOM_PARALLEL",
+      "composition": {
+        "type": "quiet_call",
+        "geometry": {
+          "x": 520,
+          "y": 0,
+          "width": 480,
+          "height": 220,
+          "coordinate_space": "1000x1500"
+        },
+        "camera": "Close de Snaymi; Brick em segundo plano.",
+        "visual_description": "Snaymi chama Brick pelo nome. Brick começa a erguer lentamente o rosto depois do golpe. Ambiente: Britannia, Vila Sparrow, interior da cabana, quarto privado de Snaymi e Brick; continuidade imediata da noite de P029–P032. Porta do quarto permanece fechada. Luz ambiente coerente com o interior já estabelecido, sem adicionar luminárias."
+      },
+      "cast": [
+        {
+          "character_id": "SNAYMI",
+          "profile_id": "SNAYMI-12-BASE",
+          "reference_ids": [
+            "R-SNAYMI"
+          ],
+          "position": "sentado à direita",
+          "action": "chama Brick em voz baixa",
+          "expression": "cansado, gentil",
+          "form": "humano",
+          "outfit_id": "SNAYMI-12-AVENTURA",
+          "hairstyle_id": "SNAYMI-CASTANHO-DESALINHADO",
+          "temporary_state": {
+            "condition": "Capítulo 12: extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; sentado e capaz de falar",
+            "modes": "BIOCOLOR e Assassin Mode inativos; sem uso de magia confirmado",
+            "dagger": "localização não confirmada; não desenhar"
+          },
+          "prompt_anchor_ids": [
+            "SNAYMI-A1",
+            "SNAYMI-A2"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        },
+        {
+          "character_id": "BRICK",
+          "profile_id": "BRICK-12-BASE",
+          "reference_ids": [
+            "R-BRICK"
+          ],
+          "position": "em pé à esquerda, ao fundo",
+          "action": "ergue o rosto lentamente",
+          "expression": "indignação começando a ceder",
+          "form": "humano",
+          "outfit_id": "BRICK-BASE",
+          "hairstyle_id": "BRICK-CASTANHO-CURTO",
+          "temporary_state": {
+            "scene_condition": "não há nova condição corporal estabelecida; fonte mostra que fica de pé e golpeia a mesa"
+          },
+          "prompt_anchor_ids": [
+            "BRICK-A1",
+            "BRICK-A2"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        }
+      ],
+      "objects": [],
+      "transitions": [],
+      "dialogue": [
+        {
+          "id": "D06",
+          "speaker": "Snaymi",
+          "text": "Brick...",
+          "delivery": "baixo, chamando a atenção",
+          "kind": "FALA"
+        }
+      ],
+      "narration": [],
+      "sound_effects": [],
+      "source_ids": [
+        "E08",
+        "D06"
+      ],
+      "mentioned_not_visible": [],
+      "offscreen_presence": [],
+      "text_area": "balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade",
+      "geometry_note": "referência compositiva flexível; contagem e ordem são fixas"
+    },
+    {
+      "id": "P02",
+      "timeline_id": "BEDROOM_PARALLEL",
+      "composition": {
+        "type": "two_shot_pause",
+        "geometry": {
+          "x": 0,
+          "y": 0,
+          "width": 510,
+          "height": 270,
+          "coordinate_space": "1000x1500"
+        },
+        "camera": "Plano médio de frente, Snaymi sentado e Brick de pé.",
+        "visual_description": "Snaymi diz que não quer forçar Lufa a lembrar. Brick volta a olhar para ele; nenhum dos dois se aproxima da porta. Ambiente: Britannia, Vila Sparrow, interior da cabana, quarto privado de Snaymi e Brick; continuidade imediata da noite de P029–P032. Porta do quarto permanece fechada. Luz ambiente coerente com o interior já estabelecido, sem adicionar luminárias."
+      },
+      "cast": [
+        {
+          "character_id": "SNAYMI",
+          "profile_id": "SNAYMI-12-BASE",
+          "reference_ids": [
+            "R-SNAYMI"
+          ],
+          "position": "sentado na cama, olhar baixo",
+          "action": "fala sem gesto brusco",
+          "expression": "resoluto, triste",
+          "form": "humano",
+          "outfit_id": "SNAYMI-12-AVENTURA",
+          "hairstyle_id": "SNAYMI-CASTANHO-DESALINHADO",
+          "temporary_state": {
+            "condition": "Capítulo 12: extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; sentado e capaz de falar",
+            "modes": "BIOCOLOR e Assassin Mode inativos; sem uso de magia confirmado",
+            "dagger": "localização não confirmada; não desenhar"
+          },
+          "prompt_anchor_ids": [
+            "SNAYMI-A1",
+            "SNAYMI-A2"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        },
+        {
+          "character_id": "BRICK",
+          "profile_id": "BRICK-12-BASE",
+          "reference_ids": [
+            "R-BRICK"
+          ],
+          "position": "diante dele",
+          "action": "ouve em silêncio",
+          "expression": "atento, indignação suavizada",
+          "form": "humano",
+          "outfit_id": "BRICK-BASE",
+          "hairstyle_id": "BRICK-CASTANHO-CURTO",
+          "temporary_state": {
+            "scene_condition": "não há nova condição corporal estabelecida; fonte mostra que fica de pé e golpeia a mesa"
+          },
+          "prompt_anchor_ids": [
+            "BRICK-A1",
+            "BRICK-A2"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        }
+      ],
+      "objects": [],
+      "transitions": [],
+      "dialogue": [
+        {
+          "id": "D07",
+          "speaker": "Snaymi",
+          "text": "Não quero fazer ela se lembrar à força.",
+          "delivery": "sereno, firme",
+          "kind": "FALA"
+        }
+      ],
+      "narration": [],
+      "sound_effects": [],
+      "source_ids": [
+        "E09",
+        "D07"
+      ],
+      "mentioned_not_visible": [
+        "LUFA — mencionada, não aparece"
+      ],
+      "offscreen_presence": [],
+      "text_area": "balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade",
+      "geometry_note": "referência compositiva flexível; contagem e ordem são fixas"
+    },
+    {
+      "id": "P03",
+      "timeline_id": "BEDROOM_PARALLEL",
+      "composition": {
+        "type": "hands_and_face_detail",
+        "geometry": {
+          "x": 0,
+          "y": 280,
+          "width": 1000,
+          "height": 250,
+          "coordinate_space": "1000x1500"
+        },
+        "camera": "Detalhe horizontal das mãos de Snaymi entrelaçadas e do rosto parcialmente visível.",
+        "visual_description": "Snaymi apoia as mãos entre os joelhos e explica que as dores de cabeça de Lufa ficavam mais intensas ao tentar lembrar de algo ligado a ele. Não definir causa além da fala. Ambiente: Britannia, Vila Sparrow, interior da cabana, quarto privado de Snaymi e Brick; continuidade imediata da noite de P029–P032. Porta do quarto permanece fechada. Luz ambiente coerente com o interior já estabelecido, sem adicionar luminárias."
+      },
+      "cast": [
+        {
+          "character_id": "SNAYMI",
+          "profile_id": "SNAYMI-12-BASE",
+          "reference_ids": [
+            "R-SNAYMI"
+          ],
+          "position": "sentado, mãos no centro do quadro",
+          "action": "entrelaça os dedos e explica",
+          "expression": "preocupado com o bem-estar dela",
+          "form": "humano",
+          "outfit_id": "SNAYMI-12-AVENTURA",
+          "hairstyle_id": "SNAYMI-CASTANHO-DESALINHADO",
+          "temporary_state": {
+            "condition": "Capítulo 12: extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; sentado e capaz de falar",
+            "modes": "BIOCOLOR e Assassin Mode inativos; sem uso de magia confirmado",
+            "dagger": "localização não confirmada; não desenhar"
+          },
+          "prompt_anchor_ids": [
+            "SNAYMI-A1",
+            "SNAYMI-A2"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        },
+        {
+          "character_id": "BRICK",
+          "profile_id": "BRICK-12-BASE",
+          "reference_ids": [
+            "R-BRICK"
+          ],
+          "position": "fundo, dentro do eixo",
+          "action": "escuta sem interromper",
+          "expression": "sério, contido",
+          "form": "humano",
+          "outfit_id": "BRICK-BASE",
+          "hairstyle_id": "BRICK-CASTANHO-CURTO",
+          "temporary_state": {
+            "scene_condition": "não há nova condição corporal estabelecida; fonte mostra que fica de pé e golpeia a mesa"
+          },
+          "prompt_anchor_ids": [
+            "BRICK-A1",
+            "BRICK-A2"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        }
+      ],
+      "objects": [],
+      "transitions": [],
+      "dialogue": [
+        {
+          "id": "D08",
+          "speaker": "Snaymi",
+          "text": "As dores de cabeça dela foram ficando mais intensas sempre que tentava lembrar de alguma coisa relacionada a mim.",
+          "delivery": "explicativo, contido",
+          "kind": "FALA"
+        }
+      ],
+      "narration": [],
+      "sound_effects": [],
+      "source_ids": [
+        "E10",
+        "D08"
+      ],
+      "mentioned_not_visible": [
+        "LUFA — mencionada, não aparece"
+      ],
+      "offscreen_presence": [],
+      "text_area": "balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade",
+      "geometry_note": "referência compositiva flexível; contagem e ordem são fixas"
+    },
+    {
+      "id": "P04",
+      "timeline_id": "BEDROOM_PARALLEL",
+      "composition": {
+        "type": "medium_snaymi",
+        "geometry": {
+          "x": 520,
+          "y": 540,
+          "width": 480,
+          "height": 310,
+          "coordinate_space": "1000x1500"
+        },
+        "camera": "Close médio de Snaymi; mãos entrelaçadas ainda visíveis.",
+        "visual_description": "Snaymi propõe evitar que Lufa force as lembranças. As mãos permanecem entre os joelhos. Ambiente: Britannia, Vila Sparrow, interior da cabana, quarto privado de Snaymi e Brick; continuidade imediata da noite de P029–P032. Porta do quarto permanece fechada. Luz ambiente coerente com o interior já estabelecido, sem adicionar luminárias."
+      },
+      "cast": [
+        {
+          "character_id": "SNAYMI",
+          "profile_id": "SNAYMI-12-BASE",
+          "reference_ids": [
+            "R-SNAYMI"
+          ],
+          "position": "sentado à direita",
+          "action": "mantém as mãos entrelaçadas e propõe evitar novas tentativas",
+          "expression": "cuidadoso",
+          "form": "humano",
+          "outfit_id": "SNAYMI-12-AVENTURA",
+          "hairstyle_id": "SNAYMI-CASTANHO-DESALINHADO",
+          "temporary_state": {
+            "condition": "Capítulo 12: extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; sentado e capaz de falar",
+            "modes": "BIOCOLOR e Assassin Mode inativos; sem uso de magia confirmado",
+            "dagger": "localização não confirmada; não desenhar"
+          },
+          "prompt_anchor_ids": [
+            "SNAYMI-A1",
+            "SNAYMI-A2"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        },
+        {
+          "character_id": "BRICK",
+          "profile_id": "BRICK-12-BASE",
+          "reference_ids": [
+            "R-BRICK"
+          ],
+          "position": "à esquerda, em segundo plano",
+          "action": "ouve sem fala",
+          "expression": "pensativo",
+          "form": "humano",
+          "outfit_id": "BRICK-BASE",
+          "hairstyle_id": "BRICK-CASTANHO-CURTO",
+          "temporary_state": {
+            "scene_condition": "não há nova condição corporal estabelecida; fonte mostra que fica de pé e golpeia a mesa"
+          },
+          "prompt_anchor_ids": [
+            "BRICK-A1",
+            "BRICK-A2"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        }
+      ],
+      "objects": [],
+      "transitions": [],
+      "dialogue": [
+        {
+          "id": "D09",
+          "speaker": "Snaymi",
+          "text": "Então vamos evitar isso, tá?",
+          "delivery": "calmo",
+          "kind": "FALA"
+        }
+      ],
+      "narration": [],
+      "sound_effects": [],
+      "source_ids": [
+        "E11",
+        "D09"
+      ],
+      "mentioned_not_visible": [],
+      "offscreen_presence": [],
+      "text_area": "balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade",
+      "geometry_note": "referência compositiva flexível; contagem e ordem são fixas"
+    },
+    {
+      "id": "P05",
+      "timeline_id": "BEDROOM_PARALLEL",
+      "composition": {
+        "type": "held_pause_two_shot",
+        "geometry": {
+          "x": 0,
+          "y": 540,
+          "width": 510,
+          "height": 310,
+          "coordinate_space": "1000x1500"
+        },
+        "camera": "Plano médio dos dois com espaço negativo entre eles.",
+        "visual_description": "Após uma pausa curta, Snaymi completa que ele próprio evitará insistir. Brick perde parte da expressão de indignação. Ambiente: Britannia, Vila Sparrow, interior da cabana, quarto privado de Snaymi e Brick; continuidade imediata da noite de P029–P032. Porta do quarto permanece fechada. Luz ambiente coerente com o interior já estabelecido, sem adicionar luminárias."
+      },
+      "cast": [
+        {
+          "character_id": "SNAYMI",
+          "profile_id": "SNAYMI-12-BASE",
+          "reference_ids": [
+            "R-SNAYMI"
+          ],
+          "position": "sentado, cabeça baixa",
+          "action": "completa a frase após a pausa",
+          "expression": "decidido, triste",
+          "form": "humano",
+          "outfit_id": "SNAYMI-12-AVENTURA",
+          "hairstyle_id": "SNAYMI-CASTANHO-DESALINHADO",
+          "temporary_state": {
+            "condition": "Capítulo 12: extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; sentado e capaz de falar",
+            "modes": "BIOCOLOR e Assassin Mode inativos; sem uso de magia confirmado",
+            "dagger": "localização não confirmada; não desenhar"
+          },
+          "prompt_anchor_ids": [
+            "SNAYMI-A1",
+            "SNAYMI-A2"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        },
+        {
+          "character_id": "BRICK",
+          "profile_id": "BRICK-12-BASE",
+          "reference_ids": [
+            "R-BRICK"
+          ],
+          "position": "em pé diante dele",
+          "action": "relaxa parcialmente a mandíbula",
+          "expression": "indignação em queda",
+          "form": "humano",
+          "outfit_id": "BRICK-BASE",
+          "hairstyle_id": "BRICK-CASTANHO-CURTO",
+          "temporary_state": {
+            "scene_condition": "não há nova condição corporal estabelecida; fonte mostra que fica de pé e golpeia a mesa"
+          },
+          "prompt_anchor_ids": [
+            "BRICK-A1",
+            "BRICK-A2"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        }
+      ],
+      "objects": [],
+      "transitions": [],
+      "dialogue": [
+        {
+          "id": "D10",
+          "speaker": "Snaymi",
+          "text": "Principalmente eu.",
+          "delivery": "pausa antes da frase",
+          "kind": "FALA"
+        }
+      ],
+      "narration": [],
+      "sound_effects": [],
+      "source_ids": [
+        "E12",
+        "D10"
+      ],
+      "mentioned_not_visible": [],
+      "offscreen_presence": [],
+      "text_area": "balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade",
+      "geometry_note": "referência compositiva flexível; contagem e ordem são fixas"
+    },
+    {
+      "id": "P06",
+      "timeline_id": "BEDROOM_PARALLEL",
+      "composition": {
+        "type": "vertical_breath_close",
+        "geometry": {
+          "x": 0,
+          "y": 860,
+          "width": 1000,
+          "height": 250,
+          "coordinate_space": "1000x1500"
+        },
+        "camera": "Close de Brick; a mão cobre os olhos e desliza devagar pela testa.",
+        "visual_description": "Brick cobre os olhos e desliza os dedos pela testa, soltando uma longa respiração. Sustentar a pausa antes da resposta. Ambiente: Britannia, Vila Sparrow, interior da cabana, quarto privado de Snaymi e Brick; continuidade imediata da noite de P029–P032. Porta do quarto permanece fechada. Luz ambiente coerente com o interior já estabelecido, sem adicionar luminárias."
+      },
+      "cast": [
+        {
+          "character_id": "BRICK",
+          "profile_id": "BRICK-12-BASE",
+          "reference_ids": [
+            "R-BRICK"
+          ],
+          "position": "em primeiro plano",
+          "action": "cobre os olhos e desliza a mão pela testa enquanto solta uma longa respiração",
+          "expression": "frustrado, cedendo",
+          "form": "humano",
+          "outfit_id": "BRICK-BASE",
+          "hairstyle_id": "BRICK-CASTANHO-CURTO",
+          "temporary_state": {
+            "scene_condition": "não há nova condição corporal estabelecida; fonte mostra que fica de pé e golpeia a mesa"
+          },
+          "prompt_anchor_ids": [
+            "BRICK-A1",
+            "BRICK-A2"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        }
+      ],
+      "objects": [],
+      "transitions": [],
+      "dialogue": [
+        {
+          "id": "D11",
+          "speaker": "Brick",
+          "text": "Ahhhhh...",
+          "delivery": "longa expiração",
+          "kind": "FALA"
+        }
+      ],
+      "narration": [],
+      "sound_effects": [],
+      "source_ids": [
+        "E13",
+        "D11"
+      ],
+      "mentioned_not_visible": [],
+      "offscreen_presence": [],
+      "text_area": "balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade",
+      "geometry_note": "referência compositiva flexível; contagem e ordem são fixas"
+    },
+    {
+      "id": "P07",
+      "timeline_id": "BEDROOM_PARALLEL",
+      "composition": {
+        "type": "quiet_acceptance_with_narration",
+        "geometry": {
+          "x": 0,
+          "y": 1120,
+          "width": 1000,
+          "height": 380,
+          "coordinate_space": "1000x1500"
+        },
+        "camera": "Plano horizontal aberto: Brick baixa a mão e olha Snaymi; duas caixas narrativas pequenas ficam em área limpa.",
+        "visual_description": "Brick aceita. A narração registra a dificuldade de aceitar o esquecimento e a prioridade que Snaymi dá ao bem-estar de Lufa. A voz narradora não vira fala de personagem. Ambiente: Britannia, Vila Sparrow, interior da cabana, quarto privado de Snaymi e Brick; continuidade imediata da noite de P029–P032. Porta do quarto permanece fechada. Luz ambiente coerente com o interior já estabelecido, sem adicionar luminárias."
+      },
+      "cast": [
+        {
+          "character_id": "BRICK",
+          "profile_id": "BRICK-12-BASE",
+          "reference_ids": [
+            "R-BRICK"
+          ],
+          "position": "à esquerda, de pé",
+          "action": "abaixa a mão e observa Snaymi",
+          "expression": "resignado, fraterno",
+          "form": "humano",
+          "outfit_id": "BRICK-BASE",
+          "hairstyle_id": "BRICK-CASTANHO-CURTO",
+          "temporary_state": {
+            "scene_condition": "não há nova condição corporal estabelecida; fonte mostra que fica de pé e golpeia a mesa"
+          },
+          "prompt_anchor_ids": [
+            "BRICK-A1",
+            "BRICK-A2"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        },
+        {
+          "character_id": "SNAYMI",
+          "profile_id": "SNAYMI-12-BASE",
+          "reference_ids": [
+            "R-SNAYMI"
+          ],
+          "position": "sentado à direita",
+          "action": "mantém o olhar baixo",
+          "expression": "preocupado, cuidadoso",
+          "form": "humano",
+          "outfit_id": "SNAYMI-12-AVENTURA",
+          "hairstyle_id": "SNAYMI-CASTANHO-DESALINHADO",
+          "temporary_state": {
+            "condition": "Capítulo 12: extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; sentado e capaz de falar",
+            "modes": "BIOCOLOR e Assassin Mode inativos; sem uso de magia confirmado",
+            "dagger": "localização não confirmada; não desenhar"
+          },
+          "prompt_anchor_ids": [
+            "SNAYMI-A1",
+            "SNAYMI-A2"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        }
+      ],
+      "objects": [],
+      "transitions": [],
+      "dialogue": [
+        {
+          "id": "D12",
+          "speaker": "Brick",
+          "text": "Tudo bem...",
+          "delivery": "aceita com dificuldade",
+          "kind": "FALA"
+        }
+      ],
+      "narration": [
+        {
+          "id": "N01",
+          "text": "Após tudo que havia acontecido, ainda era difícil aceitar que Lufa simplesmente não se lembrava daquele que havia arriscado tanto para resgatá-la.",
+          "kind": "NARRAÇÃO"
+        },
+        {
+          "id": "N02",
+          "text": "Entretanto, Snaymi parecia mais preocupado com o bem-estar da arqueira do que com suas próprias lembranças esquecidas.",
+          "kind": "NARRAÇÃO"
+        }
+      ],
+      "sound_effects": [],
+      "source_ids": [
+        "E14",
+        "D12",
+        "N01",
+        "N02"
+      ],
+      "mentioned_not_visible": [
+        "LUFA — mencionada; não aparece"
+      ],
+      "offscreen_presence": [],
+      "text_area": "balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade",
+      "geometry_note": "referência compositiva flexível; contagem e ordem são fixas"
+    }
+  ],
+  "request": {
+    "prepared_text": "Capítulo 12, página 034. Mangá 2:3, página vertical 1000x1500 de referência; manter cabeçalho e fólio. Leitura da direita para a esquerda. Preservar exatamente quantidade e ordem dos painéis, acontecimentos e texto literal. Geometria aproximada orienta ritmo; tolerar variações não materiais. Não acrescentar texto, poderes, personagens, armas ou estados não autorizados.\nCONTINUIDADE: o quadro P029-P03 já contém o grito de Brick \"A LUFA O QUÊ?!?!?!\"; este lote não repete esse balão. Identidade visual vem apenas dos perfis e referências associadas no bloco de cada personagem. Não misturar referências nem copiar texto impresso nas imagens.\nINTENÇÃO DA PÁGINA: Mudar a conversa da raiva para o cuidado: Snaymi decide não pressionar Lufa, e Brick aceita, embora ainda seja difícil.\n\nP01 — quadro 1 de 7; área x=520, y=0, largura=480, altura=220 (referência flexível). Câmera: Close de Snaymi; Brick em segundo plano. Ação e composição: Snaymi chama Brick pelo nome. Brick começa a erguer lentamente o rosto depois do golpe. Ambiente: Britannia, Vila Sparrow, interior da cabana, quarto privado de Snaymi e Brick; continuidade imediata da noite de P029–P032. Porta do quarto permanece fechada. Luz ambiente coerente com o interior já estabelecido, sem adicionar luminárias.\n[Snaymi | SNAYMI-12-BASE] Âncoras visuais: cabelos castanhos volumosos e desalinhados, olhos âmbar; casaco de aventura escuro com gola de pelo e detalhes dourados, túnica escura, cinto marrom, calças e botas. Referência(s) associada(s): R-SNAYMI (IDENTITY). Posição: sentado à direita; ação: chama Brick em voz baixa; expressão: cansado, gentil; forma: humano; figurino: SNAYMI-12-AVENTURA; penteado: SNAYMI-CASTANHO-DESALINHADO; estado temporário: {\"condition\": \"Capítulo 12: extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; sentado e capaz de falar\", \"modes\": \"BIOCOLOR e Assassin Mode inativos; sem uso de magia confirmado\", \"dagger\": \"localização não confirmada; não desenhar\"}.\n[Brick | BRICK-12-BASE] Âncoras visuais: cabelos castanhos volumosos, olhos castanhos e corpo muito musculoso; roupa tradicional vermelho-alaranjada com detalhes dourados e contas escuras no pescoço. Referência(s) associada(s): R-BRICK (IDENTITY). Posição: em pé à esquerda, ao fundo; ação: ergue o rosto lentamente; expressão: indignação começando a ceder; forma: humano; figurino: BRICK-BASE; penteado: BRICK-CASTANHO-CURTO; estado temporário: {\"scene_condition\": \"não há nova condição corporal estabelecida; fonte mostra que fica de pé e golpeia a mesa\"}.\nFala literal [D06] — Snaymi: Brick... (baixo, chamando a atenção).\nÁrea para texto: balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade.\n\nP02 — quadro 2 de 7; área x=0, y=0, largura=510, altura=270 (referência flexível). Câmera: Plano médio de frente, Snaymi sentado e Brick de pé. Ação e composição: Snaymi diz que não quer forçar Lufa a lembrar. Brick volta a olhar para ele; nenhum dos dois se aproxima da porta. Ambiente: Britannia, Vila Sparrow, interior da cabana, quarto privado de Snaymi e Brick; continuidade imediata da noite de P029–P032. Porta do quarto permanece fechada. Luz ambiente coerente com o interior já estabelecido, sem adicionar luminárias.\n[Snaymi | SNAYMI-12-BASE] Âncoras visuais: cabelos castanhos volumosos e desalinhados, olhos âmbar; casaco de aventura escuro com gola de pelo e detalhes dourados, túnica escura, cinto marrom, calças e botas. Referência(s) associada(s): R-SNAYMI (IDENTITY). Posição: sentado na cama, olhar baixo; ação: fala sem gesto brusco; expressão: resoluto, triste; forma: humano; figurino: SNAYMI-12-AVENTURA; penteado: SNAYMI-CASTANHO-DESALINHADO; estado temporário: {\"condition\": \"Capítulo 12: extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; sentado e capaz de falar\", \"modes\": \"BIOCOLOR e Assassin Mode inativos; sem uso de magia confirmado\", \"dagger\": \"localização não confirmada; não desenhar\"}.\n[Brick | BRICK-12-BASE] Âncoras visuais: cabelos castanhos volumosos, olhos castanhos e corpo muito musculoso; roupa tradicional vermelho-alaranjada com detalhes dourados e contas escuras no pescoço. Referência(s) associada(s): R-BRICK (IDENTITY). Posição: diante dele; ação: ouve em silêncio; expressão: atento, indignação suavizada; forma: humano; figurino: BRICK-BASE; penteado: BRICK-CASTANHO-CURTO; estado temporário: {\"scene_condition\": \"não há nova condição corporal estabelecida; fonte mostra que fica de pé e golpeia a mesa\"}.\nFala literal [D07] — Snaymi: Não quero fazer ela se lembrar à força. (sereno, firme).\nApenas mencionados, não desenhar: LUFA — mencionada, não aparece.\nÁrea para texto: balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade.\n\nP03 — quadro 3 de 7; área x=0, y=280, largura=1000, altura=250 (referência flexível). Câmera: Detalhe horizontal das mãos de Snaymi entrelaçadas e do rosto parcialmente visível. Ação e composição: Snaymi apoia as mãos entre os joelhos e explica que as dores de cabeça de Lufa ficavam mais intensas ao tentar lembrar de algo ligado a ele. Não definir causa além da fala. Ambiente: Britannia, Vila Sparrow, interior da cabana, quarto privado de Snaymi e Brick; continuidade imediata da noite de P029–P032. Porta do quarto permanece fechada. Luz ambiente coerente com o interior já estabelecido, sem adicionar luminárias.\n[Snaymi | SNAYMI-12-BASE] Âncoras visuais: cabelos castanhos volumosos e desalinhados, olhos âmbar; casaco de aventura escuro com gola de pelo e detalhes dourados, túnica escura, cinto marrom, calças e botas. Referência(s) associada(s): R-SNAYMI (IDENTITY). Posição: sentado, mãos no centro do quadro; ação: entrelaça os dedos e explica; expressão: preocupado com o bem-estar dela; forma: humano; figurino: SNAYMI-12-AVENTURA; penteado: SNAYMI-CASTANHO-DESALINHADO; estado temporário: {\"condition\": \"Capítulo 12: extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; sentado e capaz de falar\", \"modes\": \"BIOCOLOR e Assassin Mode inativos; sem uso de magia confirmado\", \"dagger\": \"localização não confirmada; não desenhar\"}.\n[Brick | BRICK-12-BASE] Âncoras visuais: cabelos castanhos volumosos, olhos castanhos e corpo muito musculoso; roupa tradicional vermelho-alaranjada com detalhes dourados e contas escuras no pescoço. Referência(s) associada(s): R-BRICK (IDENTITY). Posição: fundo, dentro do eixo; ação: escuta sem interromper; expressão: sério, contido; forma: humano; figurino: BRICK-BASE; penteado: BRICK-CASTANHO-CURTO; estado temporário: {\"scene_condition\": \"não há nova condição corporal estabelecida; fonte mostra que fica de pé e golpeia a mesa\"}.\nFala literal [D08] — Snaymi: As dores de cabeça dela foram ficando mais intensas sempre que tentava lembrar de alguma coisa relacionada a mim. (explicativo, contido).\nApenas mencionados, não desenhar: LUFA — mencionada, não aparece.\nÁrea para texto: balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade.\n\nP04 — quadro 4 de 7; área x=520, y=540, largura=480, altura=310 (referência flexível). Câmera: Close médio de Snaymi; mãos entrelaçadas ainda visíveis. Ação e composição: Snaymi propõe evitar que Lufa force as lembranças. As mãos permanecem entre os joelhos. Ambiente: Britannia, Vila Sparrow, interior da cabana, quarto privado de Snaymi e Brick; continuidade imediata da noite de P029–P032. Porta do quarto permanece fechada. Luz ambiente coerente com o interior já estabelecido, sem adicionar luminárias.\n[Snaymi | SNAYMI-12-BASE] Âncoras visuais: cabelos castanhos volumosos e desalinhados, olhos âmbar; casaco de aventura escuro com gola de pelo e detalhes dourados, túnica escura, cinto marrom, calças e botas. Referência(s) associada(s): R-SNAYMI (IDENTITY). Posição: sentado à direita; ação: mantém as mãos entrelaçadas e propõe evitar novas tentativas; expressão: cuidadoso; forma: humano; figurino: SNAYMI-12-AVENTURA; penteado: SNAYMI-CASTANHO-DESALINHADO; estado temporário: {\"condition\": \"Capítulo 12: extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; sentado e capaz de falar\", \"modes\": \"BIOCOLOR e Assassin Mode inativos; sem uso de magia confirmado\", \"dagger\": \"localização não confirmada; não desenhar\"}.\n[Brick | BRICK-12-BASE] Âncoras visuais: cabelos castanhos volumosos, olhos castanhos e corpo muito musculoso; roupa tradicional vermelho-alaranjada com detalhes dourados e contas escuras no pescoço. Referência(s) associada(s): R-BRICK (IDENTITY). Posição: à esquerda, em segundo plano; ação: ouve sem fala; expressão: pensativo; forma: humano; figurino: BRICK-BASE; penteado: BRICK-CASTANHO-CURTO; estado temporário: {\"scene_condition\": \"não há nova condição corporal estabelecida; fonte mostra que fica de pé e golpeia a mesa\"}.\nFala literal [D09] — Snaymi: Então vamos evitar isso, tá? (calmo).\nÁrea para texto: balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade.\n\nP05 — quadro 5 de 7; área x=0, y=540, largura=510, altura=310 (referência flexível). Câmera: Plano médio dos dois com espaço negativo entre eles. Ação e composição: Após uma pausa curta, Snaymi completa que ele próprio evitará insistir. Brick perde parte da expressão de indignação. Ambiente: Britannia, Vila Sparrow, interior da cabana, quarto privado de Snaymi e Brick; continuidade imediata da noite de P029–P032. Porta do quarto permanece fechada. Luz ambiente coerente com o interior já estabelecido, sem adicionar luminárias.\n[Snaymi | SNAYMI-12-BASE] Âncoras visuais: cabelos castanhos volumosos e desalinhados, olhos âmbar; casaco de aventura escuro com gola de pelo e detalhes dourados, túnica escura, cinto marrom, calças e botas. Referência(s) associada(s): R-SNAYMI (IDENTITY). Posição: sentado, cabeça baixa; ação: completa a frase após a pausa; expressão: decidido, triste; forma: humano; figurino: SNAYMI-12-AVENTURA; penteado: SNAYMI-CASTANHO-DESALINHADO; estado temporário: {\"condition\": \"Capítulo 12: extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; sentado e capaz de falar\", \"modes\": \"BIOCOLOR e Assassin Mode inativos; sem uso de magia confirmado\", \"dagger\": \"localização não confirmada; não desenhar\"}.\n[Brick | BRICK-12-BASE] Âncoras visuais: cabelos castanhos volumosos, olhos castanhos e corpo muito musculoso; roupa tradicional vermelho-alaranjada com detalhes dourados e contas escuras no pescoço. Referência(s) associada(s): R-BRICK (IDENTITY). Posição: em pé diante dele; ação: relaxa parcialmente a mandíbula; expressão: indignação em queda; forma: humano; figurino: BRICK-BASE; penteado: BRICK-CASTANHO-CURTO; estado temporário: {\"scene_condition\": \"não há nova condição corporal estabelecida; fonte mostra que fica de pé e golpeia a mesa\"}.\nFala literal [D10] — Snaymi: Principalmente eu. (pausa antes da frase).\nÁrea para texto: balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade.\n\nP06 — quadro 6 de 7; área x=0, y=860, largura=1000, altura=250 (referência flexível). Câmera: Close de Brick; a mão cobre os olhos e desliza devagar pela testa. Ação e composição: Brick cobre os olhos e desliza os dedos pela testa, soltando uma longa respiração. Sustentar a pausa antes da resposta. Ambiente: Britannia, Vila Sparrow, interior da cabana, quarto privado de Snaymi e Brick; continuidade imediata da noite de P029–P032. Porta do quarto permanece fechada. Luz ambiente coerente com o interior já estabelecido, sem adicionar luminárias.\n[Brick | BRICK-12-BASE] Âncoras visuais: cabelos castanhos volumosos, olhos castanhos e corpo muito musculoso; roupa tradicional vermelho-alaranjada com detalhes dourados e contas escuras no pescoço. Referência(s) associada(s): R-BRICK (IDENTITY). Posição: em primeiro plano; ação: cobre os olhos e desliza a mão pela testa enquanto solta uma longa respiração; expressão: frustrado, cedendo; forma: humano; figurino: BRICK-BASE; penteado: BRICK-CASTANHO-CURTO; estado temporário: {\"scene_condition\": \"não há nova condição corporal estabelecida; fonte mostra que fica de pé e golpeia a mesa\"}.\nFala literal [D11] — Brick: Ahhhhh... (longa expiração).\nÁrea para texto: balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade.\n\nP07 — quadro 7 de 7; área x=0, y=1120, largura=1000, altura=380 (referência flexível). Câmera: Plano horizontal aberto: Brick baixa a mão e olha Snaymi; duas caixas narrativas pequenas ficam em área limpa. Ação e composição: Brick aceita. A narração registra a dificuldade de aceitar o esquecimento e a prioridade que Snaymi dá ao bem-estar de Lufa. A voz narradora não vira fala de personagem. Ambiente: Britannia, Vila Sparrow, interior da cabana, quarto privado de Snaymi e Brick; continuidade imediata da noite de P029–P032. Porta do quarto permanece fechada. Luz ambiente coerente com o interior já estabelecido, sem adicionar luminárias.\n[Brick | BRICK-12-BASE] Âncoras visuais: cabelos castanhos volumosos, olhos castanhos e corpo muito musculoso; roupa tradicional vermelho-alaranjada com detalhes dourados e contas escuras no pescoço. Referência(s) associada(s): R-BRICK (IDENTITY). Posição: à esquerda, de pé; ação: abaixa a mão e observa Snaymi; expressão: resignado, fraterno; forma: humano; figurino: BRICK-BASE; penteado: BRICK-CASTANHO-CURTO; estado temporário: {\"scene_condition\": \"não há nova condição corporal estabelecida; fonte mostra que fica de pé e golpeia a mesa\"}.\n[Snaymi | SNAYMI-12-BASE] Âncoras visuais: cabelos castanhos volumosos e desalinhados, olhos âmbar; casaco de aventura escuro com gola de pelo e detalhes dourados, túnica escura, cinto marrom, calças e botas. Referência(s) associada(s): R-SNAYMI (IDENTITY). Posição: sentado à direita; ação: mantém o olhar baixo; expressão: preocupado, cuidadoso; forma: humano; figurino: SNAYMI-12-AVENTURA; penteado: SNAYMI-CASTANHO-DESALINHADO; estado temporário: {\"condition\": \"Capítulo 12: extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; sentado e capaz de falar\", \"modes\": \"BIOCOLOR e Assassin Mode inativos; sem uso de magia confirmado\", \"dagger\": \"localização não confirmada; não desenhar\"}.\nFala literal [D12] — Brick: Tudo bem... (aceita com dificuldade).\nNarração literal [N01]: Após tudo que havia acontecido, ainda era difícil aceitar que Lufa simplesmente não se lembrava daquele que havia arriscado tanto para resgatá-la.\nNarração literal [N02]: Entretanto, Snaymi parecia mais preocupado com o bem-estar da arqueira do que com suas próprias lembranças esquecidas.\nApenas mencionados, não desenhar: LUFA — mencionada; não aparece.\nÁrea para texto: balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade.",
+    "prepared_sha256": "4EFE02F210C6FA4631AC7669BBBA4E05435444E0D62664ED91857E33CB4FEDE7",
+    "character_blocks": [
+      {
+        "panel_id": "P01",
+        "character_id": "SNAYMI",
+        "text": "[Snaymi | SNAYMI-12-BASE] Âncoras visuais: cabelos castanhos volumosos e desalinhados, olhos âmbar; casaco de aventura escuro com gola de pelo e detalhes dourados, túnica escura, cinto marrom, calças e botas. Referência(s) associada(s): R-SNAYMI (IDENTITY). Posição: sentado à direita; ação: chama Brick em voz baixa; expressão: cansado, gentil; forma: humano; figurino: SNAYMI-12-AVENTURA; penteado: SNAYMI-CASTANHO-DESALINHADO; estado temporário: {\"condition\": \"Capítulo 12: extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; sentado e capaz de falar\", \"modes\": \"BIOCOLOR e Assassin Mode inativos; sem uso de magia confirmado\", \"dagger\": \"localização não confirmada; não desenhar\"}.",
+        "anchor_ids": [
+          "SNAYMI-A1",
+          "SNAYMI-A2"
+        ]
+      },
+      {
+        "panel_id": "P01",
+        "character_id": "BRICK",
+        "text": "[Brick | BRICK-12-BASE] Âncoras visuais: cabelos castanhos volumosos, olhos castanhos e corpo muito musculoso; roupa tradicional vermelho-alaranjada com detalhes dourados e contas escuras no pescoço. Referência(s) associada(s): R-BRICK (IDENTITY). Posição: em pé à esquerda, ao fundo; ação: ergue o rosto lentamente; expressão: indignação começando a ceder; forma: humano; figurino: BRICK-BASE; penteado: BRICK-CASTANHO-CURTO; estado temporário: {\"scene_condition\": \"não há nova condição corporal estabelecida; fonte mostra que fica de pé e golpeia a mesa\"}.",
+        "anchor_ids": [
+          "BRICK-A1",
+          "BRICK-A2"
+        ]
+      },
+      {
+        "panel_id": "P02",
+        "character_id": "SNAYMI",
+        "text": "[Snaymi | SNAYMI-12-BASE] Âncoras visuais: cabelos castanhos volumosos e desalinhados, olhos âmbar; casaco de aventura escuro com gola de pelo e detalhes dourados, túnica escura, cinto marrom, calças e botas. Referência(s) associada(s): R-SNAYMI (IDENTITY). Posição: sentado na cama, olhar baixo; ação: fala sem gesto brusco; expressão: resoluto, triste; forma: humano; figurino: SNAYMI-12-AVENTURA; penteado: SNAYMI-CASTANHO-DESALINHADO; estado temporário: {\"condition\": \"Capítulo 12: extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; sentado e capaz de falar\", \"modes\": \"BIOCOLOR e Assassin Mode inativos; sem uso de magia confirmado\", \"dagger\": \"localização não confirmada; não desenhar\"}.",
+        "anchor_ids": [
+          "SNAYMI-A1",
+          "SNAYMI-A2"
+        ]
+      },
+      {
+        "panel_id": "P02",
+        "character_id": "BRICK",
+        "text": "[Brick | BRICK-12-BASE] Âncoras visuais: cabelos castanhos volumosos, olhos castanhos e corpo muito musculoso; roupa tradicional vermelho-alaranjada com detalhes dourados e contas escuras no pescoço. Referência(s) associada(s): R-BRICK (IDENTITY). Posição: diante dele; ação: ouve em silêncio; expressão: atento, indignação suavizada; forma: humano; figurino: BRICK-BASE; penteado: BRICK-CASTANHO-CURTO; estado temporário: {\"scene_condition\": \"não há nova condição corporal estabelecida; fonte mostra que fica de pé e golpeia a mesa\"}.",
+        "anchor_ids": [
+          "BRICK-A1",
+          "BRICK-A2"
+        ]
+      },
+      {
+        "panel_id": "P03",
+        "character_id": "SNAYMI",
+        "text": "[Snaymi | SNAYMI-12-BASE] Âncoras visuais: cabelos castanhos volumosos e desalinhados, olhos âmbar; casaco de aventura escuro com gola de pelo e detalhes dourados, túnica escura, cinto marrom, calças e botas. Referência(s) associada(s): R-SNAYMI (IDENTITY). Posição: sentado, mãos no centro do quadro; ação: entrelaça os dedos e explica; expressão: preocupado com o bem-estar dela; forma: humano; figurino: SNAYMI-12-AVENTURA; penteado: SNAYMI-CASTANHO-DESALINHADO; estado temporário: {\"condition\": \"Capítulo 12: extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; sentado e capaz de falar\", \"modes\": \"BIOCOLOR e Assassin Mode inativos; sem uso de magia confirmado\", \"dagger\": \"localização não confirmada; não desenhar\"}.",
+        "anchor_ids": [
+          "SNAYMI-A1",
+          "SNAYMI-A2"
+        ]
+      },
+      {
+        "panel_id": "P03",
+        "character_id": "BRICK",
+        "text": "[Brick | BRICK-12-BASE] Âncoras visuais: cabelos castanhos volumosos, olhos castanhos e corpo muito musculoso; roupa tradicional vermelho-alaranjada com detalhes dourados e contas escuras no pescoço. Referência(s) associada(s): R-BRICK (IDENTITY). Posição: fundo, dentro do eixo; ação: escuta sem interromper; expressão: sério, contido; forma: humano; figurino: BRICK-BASE; penteado: BRICK-CASTANHO-CURTO; estado temporário: {\"scene_condition\": \"não há nova condição corporal estabelecida; fonte mostra que fica de pé e golpeia a mesa\"}.",
+        "anchor_ids": [
+          "BRICK-A1",
+          "BRICK-A2"
+        ]
+      },
+      {
+        "panel_id": "P04",
+        "character_id": "SNAYMI",
+        "text": "[Snaymi | SNAYMI-12-BASE] Âncoras visuais: cabelos castanhos volumosos e desalinhados, olhos âmbar; casaco de aventura escuro com gola de pelo e detalhes dourados, túnica escura, cinto marrom, calças e botas. Referência(s) associada(s): R-SNAYMI (IDENTITY). Posição: sentado à direita; ação: mantém as mãos entrelaçadas e propõe evitar novas tentativas; expressão: cuidadoso; forma: humano; figurino: SNAYMI-12-AVENTURA; penteado: SNAYMI-CASTANHO-DESALINHADO; estado temporário: {\"condition\": \"Capítulo 12: extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; sentado e capaz de falar\", \"modes\": \"BIOCOLOR e Assassin Mode inativos; sem uso de magia confirmado\", \"dagger\": \"localização não confirmada; não desenhar\"}.",
+        "anchor_ids": [
+          "SNAYMI-A1",
+          "SNAYMI-A2"
+        ]
+      },
+      {
+        "panel_id": "P04",
+        "character_id": "BRICK",
+        "text": "[Brick | BRICK-12-BASE] Âncoras visuais: cabelos castanhos volumosos, olhos castanhos e corpo muito musculoso; roupa tradicional vermelho-alaranjada com detalhes dourados e contas escuras no pescoço. Referência(s) associada(s): R-BRICK (IDENTITY). Posição: à esquerda, em segundo plano; ação: ouve sem fala; expressão: pensativo; forma: humano; figurino: BRICK-BASE; penteado: BRICK-CASTANHO-CURTO; estado temporário: {\"scene_condition\": \"não há nova condição corporal estabelecida; fonte mostra que fica de pé e golpeia a mesa\"}.",
+        "anchor_ids": [
+          "BRICK-A1",
+          "BRICK-A2"
+        ]
+      },
+      {
+        "panel_id": "P05",
+        "character_id": "SNAYMI",
+        "text": "[Snaymi | SNAYMI-12-BASE] Âncoras visuais: cabelos castanhos volumosos e desalinhados, olhos âmbar; casaco de aventura escuro com gola de pelo e detalhes dourados, túnica escura, cinto marrom, calças e botas. Referência(s) associada(s): R-SNAYMI (IDENTITY). Posição: sentado, cabeça baixa; ação: completa a frase após a pausa; expressão: decidido, triste; forma: humano; figurino: SNAYMI-12-AVENTURA; penteado: SNAYMI-CASTANHO-DESALINHADO; estado temporário: {\"condition\": \"Capítulo 12: extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; sentado e capaz de falar\", \"modes\": \"BIOCOLOR e Assassin Mode inativos; sem uso de magia confirmado\", \"dagger\": \"localização não confirmada; não desenhar\"}.",
+        "anchor_ids": [
+          "SNAYMI-A1",
+          "SNAYMI-A2"
+        ]
+      },
+      {
+        "panel_id": "P05",
+        "character_id": "BRICK",
+        "text": "[Brick | BRICK-12-BASE] Âncoras visuais: cabelos castanhos volumosos, olhos castanhos e corpo muito musculoso; roupa tradicional vermelho-alaranjada com detalhes dourados e contas escuras no pescoço. Referência(s) associada(s): R-BRICK (IDENTITY). Posição: em pé diante dele; ação: relaxa parcialmente a mandíbula; expressão: indignação em queda; forma: humano; figurino: BRICK-BASE; penteado: BRICK-CASTANHO-CURTO; estado temporário: {\"scene_condition\": \"não há nova condição corporal estabelecida; fonte mostra que fica de pé e golpeia a mesa\"}.",
+        "anchor_ids": [
+          "BRICK-A1",
+          "BRICK-A2"
+        ]
+      },
+      {
+        "panel_id": "P06",
+        "character_id": "BRICK",
+        "text": "[Brick | BRICK-12-BASE] Âncoras visuais: cabelos castanhos volumosos, olhos castanhos e corpo muito musculoso; roupa tradicional vermelho-alaranjada com detalhes dourados e contas escuras no pescoço. Referência(s) associada(s): R-BRICK (IDENTITY). Posição: em primeiro plano; ação: cobre os olhos e desliza a mão pela testa enquanto solta uma longa respiração; expressão: frustrado, cedendo; forma: humano; figurino: BRICK-BASE; penteado: BRICK-CASTANHO-CURTO; estado temporário: {\"scene_condition\": \"não há nova condição corporal estabelecida; fonte mostra que fica de pé e golpeia a mesa\"}.",
+        "anchor_ids": [
+          "BRICK-A1",
+          "BRICK-A2"
+        ]
+      },
+      {
+        "panel_id": "P07",
+        "character_id": "BRICK",
+        "text": "[Brick | BRICK-12-BASE] Âncoras visuais: cabelos castanhos volumosos, olhos castanhos e corpo muito musculoso; roupa tradicional vermelho-alaranjada com detalhes dourados e contas escuras no pescoço. Referência(s) associada(s): R-BRICK (IDENTITY). Posição: à esquerda, de pé; ação: abaixa a mão e observa Snaymi; expressão: resignado, fraterno; forma: humano; figurino: BRICK-BASE; penteado: BRICK-CASTANHO-CURTO; estado temporário: {\"scene_condition\": \"não há nova condição corporal estabelecida; fonte mostra que fica de pé e golpeia a mesa\"}.",
+        "anchor_ids": [
+          "BRICK-A1",
+          "BRICK-A2"
+        ]
+      },
+      {
+        "panel_id": "P07",
+        "character_id": "SNAYMI",
+        "text": "[Snaymi | SNAYMI-12-BASE] Âncoras visuais: cabelos castanhos volumosos e desalinhados, olhos âmbar; casaco de aventura escuro com gola de pelo e detalhes dourados, túnica escura, cinto marrom, calças e botas. Referência(s) associada(s): R-SNAYMI (IDENTITY). Posição: sentado à direita; ação: mantém o olhar baixo; expressão: preocupado, cuidadoso; forma: humano; figurino: SNAYMI-12-AVENTURA; penteado: SNAYMI-CASTANHO-DESALINHADO; estado temporário: {\"condition\": \"Capítulo 12: extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; sentado e capaz de falar\", \"modes\": \"BIOCOLOR e Assassin Mode inativos; sem uso de magia confirmado\", \"dagger\": \"localização não confirmada; não desenhar\"}.",
+        "anchor_ids": [
+          "SNAYMI-A1",
+          "SNAYMI-A2"
+        ]
+      }
+    ],
+    "transmitted_text": null,
+    "transmitted_sha256": null
+  },
+  "tool": {
+    "name": "image_gen.imagegen",
+    "reference_limit": null,
+    "api_gate_supported": false
+  },
+  "candidates": [],
+  "final_candidate_id": null,
+  "trace": [],
+  "visual_review": [],
+  "correction_plan": null,
+  "preflight": {
+    "recorded_fingerprint": "DEBE8D79252F44ECE3582FE4BCB9071FBE993C81277B3CB9E533DA856714E5D7",
+    "status": "PRONTO"
+  },
+  "generation_policy": {
+    "max_generation_images_per_page": 3,
+    "max_additional_attempts": 2,
+    "retry_requires_material_critical_or_major_failure": true,
+    "stop_after_three_without_approval": true
+  },
+  "page_review": null
+}

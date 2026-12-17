@@ -8,8 +8,9 @@ fontes:
   - "[[Temporada 2/Capítulo 3 - Adaptação]]"
   - "[[Temporada 2/Capítulo 4 - Dimensão Paralela]]"
   - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
+  - "[[Temporada 2/Capítulo 11 - Uma Vingança Fraternal]]"
 tags: [snaymi, meu-manga, energia-bicolor, continuidade]
-revisado_em: 2026-12-01
+revisado_em: 2026-12-15
 ---
 
 # Energia Bicolor — BIOCOLOR
@@ -45,10 +46,15 @@ Alcance, mecanismo completo, comunicação no sentido inverso e diferença entre
 
 ## Duração e limites
 
-No capítulo 3 uma manifestação durou aproximadamente um minuto. No capítulo 5 o cronômetro indicou 00:32 / 01:00, isto é, 32 segundos transcorridos. A referência de um minuto não prova duração universal nem desligamento automático; o instante final da técnica no combate não foi informado.
+No capítulo 3 uma manifestação durou aproximadamente um minuto. No capítulo 5 o cronômetro indicou 00:32 / 01:00, isto é, 32 segundos transcorridos. A referência anterior de um minuto descreve ocorrências mais antigas. O capítulo 11 confirma um limite máximo de cinco minutos (300 segundos) para o BIOCOLOR; a duração consumida e o motivo exato do desligamento na luta continuam desconhecidos.
 
 O desequilíbrio pode permitir influência de Érebo, mas o capítulo 5 não confirma possessão completa. Não confundir o azul-claro equilibrado com a energia azul-negativa regenerativa, nem o BIOCOLOR com Assassin Mode.
 
 ## Referências
 
 [[Temporada 2/Capítulo 3 - Adaptação]] · [[Temporada 2/Capítulo 4 - Dimensão Paralela]] · [[Temporada 2/Capítulo 5 - Explorando opções]] · [[03 - Poderes e Combate/Snaymi - Assassin Mode]] · [[03 - Poderes e Combate/Snaymi - Zenkai]] · [[05 - Continuidade e Segredos/Snaymi - Estado Atual]]
+
+<!-- t2-cap11-biocolor -->
+## Atualização — limite e uso no capítulo 11
+
+O capítulo 11 confirma em cena o limite máximo de cinco minutos (300 segundos) do BIOCOLOR. Snaymi o ativa enquanto o Assassin Mode já está ativo; o aumento de capacidade física, mágica, velocidade, controle e precisão é atribuído ao BIOCOLOR. Não foi cronometrado quanto dos cinco minutos foi consumido. O BIOCOLOR sobrevive ao término do Assassin Mode após a breve inconsciência e desaparece depois do impacto da fortaleza, sem causa exata estabelecida. [[Temporada 2/Capítulo 11 - Uma Vingança Fraternal]]

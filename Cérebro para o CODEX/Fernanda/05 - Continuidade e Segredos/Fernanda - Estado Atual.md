@@ -2,14 +2,14 @@
 id: fernanda-fernanda-estado-atual
 personagem: Fernanda
 tipo: continuidade
-status_canon: "CANÔNICO; ESTADO ATUALIZADO NO CAPÍTULO 10"
+status_canon: "CANÔNICO; ESTADO ATUALIZADO NO CAPÍTULO 11"
 fontes:
   - "[[Temporada 2/Capítulo 4 - Dimensão Paralela]]"
   - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
   - "E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt"
   - "[[99 - Fontes Originais/Fernanda - Ficha Canônica Consolidada.txt]]"
 tags: [fernanda, meu-manga]
-revisado_em: 2026-12-11
+revisado_em: 2026-12-15
 ---
 
 # Estado Atual de Fernanda
@@ -128,3 +128,8 @@ Fonte: [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]. Em Sparrow, Fernan
 ## 2ª temporada, capítulo 10 — confronto e resgate
 
 Fonte: [[Temporada 2/Capítulo 10 - Quem é você]]. Fernanda usa a Espada do Rei Caído para cortar as fixações das correntes de Syrax com precisão, sem ferir o dragão. Na fortaleza, combate Rubus e prepara duas bolas de fogo em órbita como defesa contra as correntes; isso não recebe nome de técnica e não constitui proteção absoluta. Depois de ser desarmada, detona as bolas preparadas e concentra quase toda a mana restante num disparo flamejante pelo indicador, que destrói a cabeça de Rubus e atravessa o teto. Rubus morre. Fernanda termina muito exausta, com pouca mana, e ajoelhada para amparar Lufa; a espada está no chão e não é mostrada recolhida. A vitória contra Rubus é dela, sem BIOCOLOR ou intervenção de Snaymi.
+
+<!-- t2-cap11-fernanda-state -->
+## 2ª temporada, capítulo 11 — estado ao fim
+
+Fernanda está com Snaymi, Miku, Lufa e Syrax no túnel subterrâneo de Sparrow. Continua exausta e com mana reduzida após o capítulo anterior; recuperação plena não foi mostrada. Levou Lufa e Miku até a saída, presenciou Érebo assumir o corpo de Snaymi e agradeceu a ele diretamente. Depois, apoiou o braço esquerdo de Snaymi para que ele fechasse a fenda. A localização atual da Espada do Rei Caído não é confirmada; ela não é mostrada sendo recuperada nem usada no capítulo. Snaymi declarou “Eu te amo”; Fernanda respondeu pedindo que voltasse para o grupo. Não houve resposta verbal equivalente, beijo ou oficialização de namoro. [[Temporada 2/Capítulo 11 - Uma Vingança Fraternal]]

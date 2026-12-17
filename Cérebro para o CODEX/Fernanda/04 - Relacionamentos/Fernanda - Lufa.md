@@ -2,11 +2,11 @@
 id: fernanda-fernanda-lufa
 personagem: Fernanda
 tipo: relacionamento
-status_canon: "CANÔNICO; RELAÇÃO ATUALIZADA NO CAPÍTULO 10"
+status_canon: "CANÔNICO; RELAÇÃO ATUALIZADA NO CAPÍTULO 11"
 fontes:
   - "[[99 - Fontes Originais/Fernanda - Ficha Canônica Consolidada.txt]]"
 tags: [fernanda, meu-manga]
-revisado_em: 2026-12-11
+revisado_em: 2026-12-15
 ---
 
 # Fernanda e Lufa
@@ -41,3 +41,8 @@ Encontros compartilhados e estado do vínculo não detalhados.
 ## Capítulo 10 — reconhecimento após o resgate
 
 Fonte: [[Temporada 2/Capítulo 10 - Quem é você]]. Fernanda ampara Lufa quando o encantamento é interrompido e ela desmaia. Ao acordar, Lufa reconhece Fernanda, mas não reconhece Snaymi. O vínculo de amizade e apoio entre Fernanda e Lufa segue confirmado; não atribuir a Lufa conhecimento da causa autoral da perda de lembranças.
+
+<!-- t2-cap11-fernanda-lufa -->
+## Capítulo 11 — proteção durante a fuga
+
+Lufa e Fernanda fogem juntas da fortaleza, com Miku, enquanto o Mundo Invertido colapsa. Lufa protege as companheiras no refúgio; Fernanda a acompanha e mantém o vínculo de amizade. A amnésia de Lufa sobre Snaymi não apaga, no estado observado, o reconhecimento das outras amigas. [[Temporada 2/Capítulo 11 - Uma Vingança Fraternal]]

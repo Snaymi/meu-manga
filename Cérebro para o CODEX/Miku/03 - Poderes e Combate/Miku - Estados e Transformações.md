@@ -2,11 +2,11 @@
 id: miku-miku-estados-e-transformacoes
 personagem: Miku
 tipo: poder
-status_canon: "CANÔNICO PRELIMINAR; TRANSFORMAÇÃO ATUALIZADA NO CAPÍTULO 10"
+status_canon: "CANÔNICO PRELIMINAR; TRANSFORMAÇÃO ATUALIZADA NO CAPÍTULO 11"
 fontes:
   - "[[99 - Fontes Originais/Quem é miku.txt]]"
 tags: [miku, meu-manga]
-revisado_em: 2026-12-11
+revisado_em: 2026-12-15
 ---
 
 # Estados e Transformações
@@ -46,3 +46,8 @@ Fonte: [[Temporada 2/Capítulo 7 - Sol Ardente]]
 ## Capítulo 10 — primeiro controle consciente observado
 
 Fonte: [[Temporada 2/Capítulo 10 - Quem é você]]. Miku alcança a Forma Selvagem 100% humanoide, mantém consciência e dirige os próprios movimentos para enfrentar os seguidores da fortaleza. Os trinta atacantes no salão ficam fora de combate, sem confirmação de mortes individuais. Miku permanece transformada no final e oferece apoio a Snaymi. Registrar como avanço visto nessa ocorrência; duração, custo, estabilidade e repetibilidade continuam desconhecidos.
+
+<!-- t2-cap11-miku-forms -->
+## Capítulo 11 — sobrecarga e mudança de forma
+
+A perda de controle de Miku no Mundo Invertido acontece depois que Jamie força grande quantidade de energia negativa a convergir para ela em velocidade excessiva. Snaymi absorve a energia de Érebo que ela transportava; Miku se acalma, encolhe para a forma conhecida de pequena gata e adormece. Mais tarde, absorve energia azul-negativa enviada por Érebo e volta à forma humanoide habitual. O acontecimento não invalida a consciência e o controle da Forma Selvagem 100% humanoide vistos no capítulo 10; tampouco estabelece controle permanente sobre as transformações, duração ou custo. [[Temporada 2/Capítulo 11 - Uma Vingança Fraternal]]

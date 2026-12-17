@@ -8,7 +8,7 @@ fontes:
   - '[[Temporada 2/Capítulo 3 - Adaptação]]'
   - '[[Temporada 2/Capítulo 4 - Dimensão Paralela]]'
   - '[[Temporada 2/Capítulo 5 - Explorando opções]]'
-revisado_em: 2026-12-01
+revisado_em: 2026-12-15
 tags: [erebo, conhecimento, continuidade, meu-manga]
 ---
 
@@ -41,3 +41,8 @@ Esta matriz reúne o conhecimento confirmado na ficha histórica e as revelaçõ
 
 ## Regra de cena
 Uma pessoa ter presenciado uma possessão ou ouvido uma explicação no capítulo 34 não significa que conheça automaticamente toda a cosmologia, o passado de Érebo, os fragmentos, a falsa forma angelical ou o segredo de Miku. Use apenas o conhecimento atribuído a cada personagem ou adquirido em cena.
+
+<!-- t2-cap11-erebo-knowledge -->
+## Capítulo 11 — quem presenciou a manifestação
+
+Fernanda, Lufa e Miku viram Érebo manifestar-se por meio do corpo de Snaymi, ouviram seu aviso de que o Mundo Invertido seria destruído e sabem que ele disse não ser obrigado a ajudá-las. As três presenciaram a ajuda enviada a Miku. Fernanda sabe que seu agradecimento foi ouvido, mas não conhece o efeito interno que teve sobre Érebo. Não há cena que confirme quanto Snaymi recordará ou percebeu durante o minuto. Os personagens dos outros núcleos não testemunharam o evento nem receberam notícia até o fim do capítulo. [[Temporada 2/Capítulo 11 - Uma Vingança Fraternal]]

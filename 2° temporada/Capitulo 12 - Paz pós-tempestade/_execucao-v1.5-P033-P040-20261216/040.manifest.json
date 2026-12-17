@@ -1,0 +1,2197 @@
+{
+  "protocol_version": "1.5",
+  "chapter": {
+    "id": "T2-C12",
+    "season": 2,
+    "number": 12,
+    "title": "Paz Pós-Tempestade"
+  },
+  "page_number": 40,
+  "storyboard": {
+    "id": "T2-C12-P033-P040-v1.5",
+    "path": "storyboard-P033-P040-v1.5.md",
+    "status": "APPROVED"
+  },
+  "panel_count": 8,
+  "roster": [
+    "FERNANDA",
+    "RILEY",
+    "SNAYMI"
+  ],
+  "characters": [
+    {
+      "id": "FERNANDA",
+      "name": "Fernanda",
+      "aliases": []
+    },
+    {
+      "id": "RILEY",
+      "name": "Riley",
+      "aliases": []
+    },
+    {
+      "id": "SNAYMI",
+      "name": "Snaymi",
+      "aliases": []
+    }
+  ],
+  "profiles": [
+    {
+      "id": "FERNANDA-12-COMBATE",
+      "character_id": "FERNANDA",
+      "status": "ACTIVE",
+      "valid_from_page": 1,
+      "valid_to_page": null,
+      "form": "humana",
+      "outfit_id": "FERNANDA-12-COMBATE",
+      "hairstyle_id": "FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS",
+      "temporary_state": {
+        "scars": "marcas permanentes discretas, sem brilho ou fogo; emoção visível, sem novos ferimentos"
+      },
+      "sources": [
+        {
+          "id": "S1",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Fernanda\\01 - Identidade\\Fernanda - Ficha Mestre.md",
+          "kind": "CANONICAL",
+          "field": "identidade, anatomia e cabelo",
+          "sha256": "D80DA16A45FA2BAC8E4C60064FA09B73A61F70DB1DF99F3871DDBF86048F24ED"
+        },
+        {
+          "id": "S2",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Fernanda\\06 - Referências Visuais\\Fernanda - Guia Visual.md",
+          "kind": "CANONICAL",
+          "field": "aparência e figurino",
+          "sha256": "47A17A3720BA2033BC74DAB0F5E4B4189F5E18D701F59437F46479EAC269FDA8"
+        },
+        {
+          "id": "S3",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Fernanda\\05 - Continuidade e Segredos\\Fernanda - Estado Atual.md",
+          "kind": "CANONICAL",
+          "field": "estado atual",
+          "sha256": "C3E8B7BCA812D9BD7AAEA9AE84B4DDD951E1B248E5F8AA7C849A0E147E8D00E4"
+        },
+        {
+          "id": "S4",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Fernanda\\03 - Poderes e Combate\\Fernanda - Cicatrizes e Chamas Azuis.md",
+          "kind": "CANONICAL",
+          "field": "cicatrizes e estados de luminosidade",
+          "sha256": "11D621B5BE31F672E190F82F5D7176F0A51C1E12077719373790C23983DE37C3"
+        },
+        {
+          "id": "S5",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Capítulo 11 - Uma Vingança Fraternal.md",
+          "kind": "CANONICAL",
+          "field": "continuidade de roupa e efeitos no Capítulo 11",
+          "sha256": "2700E1B9A18BC98B753654A7F78C6188E9B2E3B47D24ADEC0AB98724D5FD6648"
+        },
+        {
+          "id": "S6",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Capítulo 12 - Preparação.md",
+          "kind": "CANONICAL",
+          "field": "perfil visual ativo do Capítulo 12",
+          "sha256": "BF3E3B0CC841DBB681863D8376B472282380C68B71C31110B5FF51E61BE53850"
+        }
+      ],
+      "anchors": [
+        {
+          "id": "FERNANDA-A1",
+          "text": "cabelos ruivos longos em rabo de cavalo alto com tranças laterais, olhos âmbar",
+          "source_id": "S2"
+        },
+        {
+          "id": "FERNANDA-A2",
+          "text": "uniforme imperial de combate escuro com detalhes dourados, luvas, proteções e botas altas",
+          "source_id": "S6"
+        },
+        {
+          "id": "FERNANDA-A3",
+          "text": "cicatrizes de queimadura permanentes, sem feridas abertas; discretas em repouso e luminosas somente no estado de memória indicado",
+          "source_id": "S4"
+        }
+      ]
+    },
+    {
+      "id": "RILEY-12-VIAJANTE",
+      "character_id": "RILEY",
+      "status": "ACTIVE",
+      "valid_from_page": 1,
+      "valid_to_page": null,
+      "form": "elfa",
+      "outfit_id": "RILEY-12-VIAJANTE",
+      "hairstyle_id": "RILEY-CABELO-VERDE",
+      "temporary_state": {
+        "identity_cover": "capuz verde cobrindo orelhas élficas; sem cajado confirmado"
+      },
+      "sources": [
+        {
+          "id": "S1",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Riley\\01 - Identidade\\Riley - Ficha Mestre.md",
+          "kind": "CANONICAL",
+          "field": "identidade, raça e anatomia",
+          "sha256": "3D0016D34293B04F8DFB0632D172AD1B2CA427C0D4744CC9AA842B2DB3597FF8"
+        },
+        {
+          "id": "S2",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Riley\\06 - Referências Visuais\\Riley - Guia Visual.md",
+          "kind": "CANONICAL",
+          "field": "cabelo, capuz e figurino",
+          "sha256": "6BF3F39DE7F541336FC80A9E7DAE9FB55EEB734DB48CB0F47AB9860B9EAE347C"
+        },
+        {
+          "id": "S3",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Riley\\05 - Continuidade e Segredos\\Riley - Estado Atual.md",
+          "kind": "CANONICAL",
+          "field": "último estado narrativo válido",
+          "sha256": "88017D067A502709D1D904EC7CEFC545B1397D70F3E3737D6A4FA0B70D7D7431"
+        },
+        {
+          "id": "S4",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Capítulo 12 - Preparação.md",
+          "kind": "CANONICAL",
+          "field": "perfil visual ativo do Capítulo 12",
+          "sha256": "BF3E3B0CC841DBB681863D8376B472282380C68B71C31110B5FF51E61BE53850"
+        }
+      ],
+      "anchors": [
+        {
+          "id": "RILEY-A1",
+          "text": "cabelos verdes longos e olhos verdes",
+          "source_id": "S2"
+        },
+        {
+          "id": "RILEY-A2",
+          "text": "capuz verde cobre as orelhas élficas; vestes de viagem verdes e brancas com detalhes dourados",
+          "source_id": "S2"
+        }
+      ]
+    },
+    {
+      "id": "SNAYMI-12-BASE",
+      "character_id": "SNAYMI",
+      "status": "ACTIVE",
+      "valid_from_page": 1,
+      "valid_to_page": null,
+      "form": "humano",
+      "outfit_id": "SNAYMI-12-AVENTURA",
+      "hairstyle_id": "SNAYMI-CASTANHO-DESALINHADO",
+      "temporary_state": {
+        "condition": "lembrança pouco antes de enfrentar Jamie; pose e condição corporal não especificadas no trecho; não inferir ferimentos",
+        "modes": "não inferir manifestação de poder",
+        "dagger": "posição não especificada; não mostrar"
+      },
+      "sources": [
+        {
+          "id": "S1",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Snaymi\\01 - Identidade\\Snaymi - Ficha Mestre.md",
+          "kind": "CANONICAL",
+          "field": "identidade e anatomia",
+          "sha256": "1B113F8D4864C0D5BED6D5DCBD7E9B9F489BB96CA64AC0AC416D2AA89BC3B87E"
+        },
+        {
+          "id": "S2",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Snaymi\\06 - Referências Visuais\\Snaymi - Guia Visual.md",
+          "kind": "CANONICAL",
+          "field": "aparência e figurino",
+          "sha256": "176C4E82DE7A5BCEED50392C1C41AE9867DD375A3431C009DF711CA2F8DC461E"
+        },
+        {
+          "id": "S3",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Snaymi\\05 - Continuidade e Segredos\\Snaymi - Estado Atual.md",
+          "kind": "CANONICAL",
+          "field": "estado atual",
+          "sha256": "8EABE8EB294DC24F263E9BFCBF1DB89BD0BD5107AA0A704DE4C21FC139747456"
+        },
+        {
+          "id": "S4",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Snaymi\\03 - Poderes e Combate\\Snaymi - Condição Física e Regeneração.md",
+          "kind": "CANONICAL",
+          "field": "ferimento e condição física",
+          "sha256": "EB70F280B8EEF8A15D65282B0586E5EC94864375FEB379C70FB97D13FE8EBA88"
+        },
+        {
+          "id": "S5",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Capítulo 11 - Uma Vingança Fraternal.md",
+          "kind": "CANONICAL",
+          "field": "estados e figurino ao fim do Capítulo 11",
+          "sha256": "2700E1B9A18BC98B753654A7F78C6188E9B2E3B47D24ADEC0AB98724D5FD6648"
+        },
+        {
+          "id": "S6",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Capítulo 12 - Preparação.md",
+          "kind": "CANONICAL",
+          "field": "continuidade visual do Capítulo 12",
+          "sha256": "BF3E3B0CC841DBB681863D8376B472282380C68B71C31110B5FF51E61BE53850"
+        }
+      ],
+      "anchors": [
+        {
+          "id": "SNAYMI-A1",
+          "text": "cabelos castanhos volumosos e desalinhados, olhos âmbar",
+          "source_id": "S2"
+        },
+        {
+          "id": "SNAYMI-A2",
+          "text": "casaco de aventura escuro com gola de pelo e detalhes dourados, túnica escura, cinto marrom, calças e botas",
+          "source_id": "S6"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "R-RILEY",
+      "path": "referencias/R-RILEY.png",
+      "character_id": "RILEY",
+      "profile_id": "RILEY-12-VIAJANTE",
+      "purpose": "IDENTITY",
+      "active": true,
+      "selected": true,
+      "essential": true,
+      "deliverability": "AVAILABLE",
+      "sha256": "3B44C582722A831244C46641D25FAFA4D46D252C8757F4046D4889F0F84784F9",
+      "origin_path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Referências Visuais\\Capítulo 9\\Riley com capuz.png",
+      "source_sha256": "3B44C582722A831244C46641D25FAFA4D46D252C8757F4046D4889F0F84784F9",
+      "status": "PREPARADA PARA ENVIO",
+      "history": [
+        "LOCALIZADA",
+        "LIDA",
+        "INSPECIONADA",
+        "SELECIONADA",
+        "PREPARADA PARA ENVIO"
+      ],
+      "inspection": {
+        "status": "PASS",
+        "visual_subject_id": "RILEY",
+        "evidence": "Imagem mostra Riley de cabelos verdes, com capuz verde cobrindo as orelhas élficas e vestes verde/brancas com dourado. O cajado visível na imagem não é autorizado nem mostrado neste trecho; texto embutido ignorado."
+      }
+    },
+    {
+      "id": "R-FERNANDA",
+      "path": "referencias/R-FERNANDA.png",
+      "character_id": "FERNANDA",
+      "profile_id": "FERNANDA-12-COMBATE",
+      "purpose": "IDENTITY",
+      "active": true,
+      "selected": true,
+      "essential": true,
+      "deliverability": "AVAILABLE",
+      "sha256": "9485C44C10D361724847EBB897CABDE6ED6FCC26DE0FA0BA11D5B38E07EE27B9",
+      "origin_path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Referências Visuais\\Capítulo 11\\Fernanda - uniforme imperial de combate.png",
+      "source_sha256": "9485C44C10D361724847EBB897CABDE6ED6FCC26DE0FA0BA11D5B38E07EE27B9",
+      "status": "PREPARADA PARA ENVIO",
+      "history": [
+        "LOCALIZADA",
+        "LIDA",
+        "INSPECIONADA",
+        "SELECIONADA",
+        "PREPARADA PARA ENVIO"
+      ],
+      "inspection": {
+        "status": "PASS",
+        "visual_subject_id": "FERNANDA",
+        "evidence": "Imagem corrigida do perfil mostra Fernanda de cabelos ruivos presos com tranças laterais, olhos âmbar e uniforme imperial escuro/dourado com luvas e proteções. Textos da arte não são conteúdo do mangá."
+      }
+    },
+    {
+      "id": "R-SNAYMI",
+      "path": "referencias/R-SNAYMI.png",
+      "character_id": "SNAYMI",
+      "profile_id": "SNAYMI-12-BASE",
+      "purpose": "IDENTITY",
+      "active": true,
+      "selected": true,
+      "essential": true,
+      "deliverability": "AVAILABLE",
+      "sha256": "2D1A3BEDFDE5E8544B9CE854A1A29D72B616DF8FAF96AD7C8B9E30735D36A4D0",
+      "origin_path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Referências Visuais\\Capítulo 11\\Snaymi - figurino de aventura.png",
+      "source_sha256": "2D1A3BEDFDE5E8544B9CE854A1A29D72B616DF8FAF96AD7C8B9E30735D36A4D0",
+      "status": "PREPARADA PARA ENVIO",
+      "history": [
+        "LOCALIZADA",
+        "LIDA",
+        "INSPECIONADA",
+        "SELECIONADA",
+        "PREPARADA PARA ENVIO"
+      ],
+      "inspection": {
+        "status": "PASS",
+        "visual_subject_id": "SNAYMI",
+        "evidence": "Quadro principal identifica Snaymi por cabelos castanhos volumosos, olhos âmbar e casaco escuro comprido com gola de pelo e detalhes dourados; os demais textos da arte são ignorados."
+      }
+    },
+    {
+      "id": "R-P039-ENVIRONMENT",
+      "path": "referencias/P039-entardecer-continuidade.png",
+      "character_id": null,
+      "profile_id": null,
+      "purpose": "CONTINUITY",
+      "active": true,
+      "selected": true,
+      "essential": false,
+      "deliverability": "AVAILABLE",
+      "sha256": "2075BA31015E1646F87760DEB62D0079F329913E8C08ED058B2E2897CD34F38C",
+      "origin_path": "K:\\meu-manga\\2° temporada\\Capitulo 12 - Paz pós-tempestade\\039.png",
+      "source_sha256": "2A2928853D98B7C337964756804A172B1E6FF7129A0118F25D1F95CD0BBDCC50",
+      "status": "PREPARADA PARA ENVIO",
+      "history": [
+        "LOCALIZADA",
+        "LIDA",
+        "INSPECIONADA",
+        "SELECIONADA",
+        "PREPARADA PARA ENVIO"
+      ],
+      "inspection": {
+        "status": "PASS",
+        "visual_subject_id": "CONTINUITY-P039",
+        "evidence": "Recorte da paisagem da página 039 final, sem personagens ou balões: caminho/cercas e entardecer rosa/laranja/violeta. Uso apenas para continuidade ambiental, não para copiar composição ou identidade."
+      }
+    },
+    {
+      "id": "R-P038-RILEY-STATE",
+      "path": "referencias/P038-Riley-state.png",
+      "character_id": "RILEY",
+      "profile_id": "RILEY-12-VIAJANTE",
+      "purpose": "TEMPORARY_STATE",
+      "active": true,
+      "selected": true,
+      "essential": false,
+      "deliverability": "AVAILABLE",
+      "sha256": "C5433E99E027D44F01A9023367273E1EBB4CF741859EFBA82DD7ED3259352249",
+      "origin_path": "K:\\meu-manga\\2° temporada\\Capitulo 12 - Paz pós-tempestade\\038.png",
+      "source_sha256": "1195FB3845E2EF3E40D3CEE0A8FE85591CA9ACEB1AF0C3CD4C3B95F6F97E211E",
+      "status": "PREPARADA PARA ENVIO",
+      "history": [
+        "LOCALIZADA",
+        "LIDA",
+        "INSPECIONADA",
+        "SELECIONADA",
+        "PREPARADA PARA ENVIO"
+      ],
+      "inspection": {
+        "status": "PASS",
+        "visual_subject_id": "RILEY",
+        "evidence": "Recorte aberto e inspecionado da página 038 aprovada tecnicamente: mostra capuz sobre as orelhas, sem impor identidade em lugar da referência canônica."
+      }
+    }
+  ],
+  "panels": [
+    {
+      "id": "P01",
+      "timeline_id": "OUTSIDE_AFTER_EXIT",
+      "composition": {
+        "type": "hand_support",
+        "geometry": {
+          "x": 0,
+          "y": 0,
+          "width": 1000,
+          "height": 180,
+          "coordinate_space": "1000x1500"
+        },
+        "camera": "Close horizontal das mãos no centro; mãos livres e naturais; rostos parcialmente no eixo superior.",
+        "visual_description": "Riley segura a mão de Fernanda em gesto de apoio. Sem objeto novo. Ambiente: Britannia, Vila Sparrow, caminho de terra junto às plantações e às estruturas danificadas; continuidade da caminhada; sem acrescentar hora do dia ou fonte de luz."
+      },
+      "cast": [
+        {
+          "character_id": "RILEY",
+          "profile_id": "RILEY-12-VIAJANTE",
+          "reference_ids": [
+            "R-RILEY"
+          ],
+          "position": "à esquerda, mão visível",
+          "action": "segura gentilmente a mão de Fernanda",
+          "expression": "acolhedora",
+          "form": "elfa",
+          "outfit_id": "RILEY-12-VIAJANTE",
+          "hairstyle_id": "RILEY-CABELO-VERDE",
+          "temporary_state": {
+            "identity_cover": "capuz verde cobrindo orelhas élficas; sem cajado confirmado"
+          },
+          "prompt_anchor_ids": [
+            "RILEY-A1",
+            "RILEY-A2"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        },
+        {
+          "character_id": "FERNANDA",
+          "profile_id": "FERNANDA-12-COMBATE",
+          "reference_ids": [
+            "R-FERNANDA"
+          ],
+          "position": "à direita, mão visível",
+          "action": "recebe o gesto, surpresa",
+          "expression": "vulnerável",
+          "form": "humana",
+          "outfit_id": "FERNANDA-12-COMBATE",
+          "hairstyle_id": "FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS",
+          "temporary_state": {
+            "scars": "marcas permanentes discretas, sem brilho ou fogo; emoção visível, sem novos ferimentos"
+          },
+          "prompt_anchor_ids": [
+            "FERNANDA-A1",
+            "FERNANDA-A2",
+            "FERNANDA-A3"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        }
+      ],
+      "objects": [],
+      "transitions": [],
+      "dialogue": [],
+      "narration": [],
+      "sound_effects": [],
+      "source_ids": [
+        "E33"
+      ],
+      "mentioned_not_visible": [],
+      "offscreen_presence": [],
+      "text_area": "balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade",
+      "geometry_note": "referência compositiva flexível; contagem e ordem são fixas"
+    },
+    {
+      "id": "P02",
+      "timeline_id": "OUTSIDE_AFTER_EXIT",
+      "composition": {
+        "type": "short_advice",
+        "geometry": {
+          "x": 520,
+          "y": 190,
+          "width": 480,
+          "height": 190,
+          "coordinate_space": "1000x1500"
+        },
+        "camera": "Close de Riley, mão ainda ligada à de Fernanda fora do foco.",
+        "visual_description": "Riley responde com uma orientação direta. Ambiente: Britannia, Vila Sparrow, caminho de terra junto às plantações e às estruturas danificadas; continuidade da caminhada; sem acrescentar hora do dia ou fonte de luz."
+      },
+      "cast": [
+        {
+          "character_id": "RILEY",
+          "profile_id": "RILEY-12-VIAJANTE",
+          "reference_ids": [
+            "R-RILEY"
+          ],
+          "position": "primeiro plano",
+          "action": "diz para apoiá-lo",
+          "expression": "serena, firme",
+          "form": "elfa",
+          "outfit_id": "RILEY-12-VIAJANTE",
+          "hairstyle_id": "RILEY-CABELO-VERDE",
+          "temporary_state": {
+            "identity_cover": "capuz verde cobrindo orelhas élficas; sem cajado confirmado"
+          },
+          "prompt_anchor_ids": [
+            "RILEY-A1",
+            "RILEY-A2"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        },
+        {
+          "character_id": "FERNANDA",
+          "profile_id": "FERNANDA-12-COMBATE",
+          "reference_ids": [
+            "R-FERNANDA"
+          ],
+          "position": "limite do quadro",
+          "action": "reage em silêncio",
+          "expression": "surpresa",
+          "form": "humana",
+          "outfit_id": "FERNANDA-12-COMBATE",
+          "hairstyle_id": "FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS",
+          "temporary_state": {
+            "scars": "marcas permanentes discretas, sem brilho ou fogo; emoção visível, sem novos ferimentos"
+          },
+          "prompt_anchor_ids": [
+            "FERNANDA-A1",
+            "FERNANDA-A2",
+            "FERNANDA-A3"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        }
+      ],
+      "objects": [],
+      "transitions": [],
+      "dialogue": [
+        {
+          "id": "D37",
+          "speaker": "Riley",
+          "text": "Apoie ele.",
+          "delivery": "calma, direta",
+          "kind": "FALA"
+        }
+      ],
+      "narration": [],
+      "sound_effects": [],
+      "source_ids": [
+        "D37"
+      ],
+      "mentioned_not_visible": [],
+      "offscreen_presence": [],
+      "text_area": "balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade",
+      "geometry_note": "referência compositiva flexível; contagem e ordem são fixas"
+    },
+    {
+      "id": "P03",
+      "timeline_id": "OUTSIDE_AFTER_EXIT",
+      "composition": {
+        "type": "questioning_look",
+        "geometry": {
+          "x": 0,
+          "y": 190,
+          "width": 510,
+          "height": 190,
+          "coordinate_space": "1000x1500"
+        },
+        "camera": "Close de Fernanda, sobrancelha levemente levantada; mão permanece apoiada.",
+        "visual_description": "Fernanda responde apenas com interrogação silenciosa. Ambiente: Britannia, Vila Sparrow, caminho de terra junto às plantações e às estruturas danificadas; continuidade da caminhada; sem acrescentar hora do dia ou fonte de luz."
+      },
+      "cast": [
+        {
+          "character_id": "FERNANDA",
+          "profile_id": "FERNANDA-12-COMBATE",
+          "reference_ids": [
+            "R-FERNANDA"
+          ],
+          "position": "centro",
+          "action": "olha Riley em busca de explicação",
+          "expression": "questionadora",
+          "form": "humana",
+          "outfit_id": "FERNANDA-12-COMBATE",
+          "hairstyle_id": "FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS",
+          "temporary_state": {
+            "scars": "marcas permanentes discretas, sem brilho ou fogo; emoção visível, sem novos ferimentos"
+          },
+          "prompt_anchor_ids": [
+            "FERNANDA-A1",
+            "FERNANDA-A2",
+            "FERNANDA-A3"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        }
+      ],
+      "objects": [],
+      "transitions": [],
+      "dialogue": [
+        {
+          "id": "D38",
+          "speaker": "Fernanda",
+          "text": "...?",
+          "delivery": "sem fala audível",
+          "kind": "FALA"
+        }
+      ],
+      "narration": [],
+      "sound_effects": [],
+      "source_ids": [
+        "D38"
+      ],
+      "mentioned_not_visible": [],
+      "offscreen_presence": [],
+      "text_area": "balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade",
+      "geometry_note": "referência compositiva flexível; contagem e ordem são fixas"
+    },
+    {
+      "id": "P04",
+      "timeline_id": "OUTSIDE_AFTER_EXIT",
+      "composition": {
+        "type": "support_without_battles",
+        "geometry": {
+          "x": 0,
+          "y": 390,
+          "width": 1000,
+          "height": 260,
+          "coordinate_space": "1000x1500"
+        },
+        "camera": "Plano conjunto lateral, caminho e campos recuam na profundidade.",
+        "visual_description": "Riley explica que Fernanda não precisa vencer todas as batalhas ao lado de Snaymi para ajudá-lo. Ele é somente mencionado. Ambiente: Britannia, Vila Sparrow, caminho de terra junto às plantações e às estruturas danificadas; continuidade da caminhada; sem acrescentar hora do dia ou fonte de luz."
+      },
+      "cast": [
+        {
+          "character_id": "RILEY",
+          "profile_id": "RILEY-12-VIAJANTE",
+          "reference_ids": [
+            "R-RILEY"
+          ],
+          "position": "à esquerda, voltada a Fernanda",
+          "action": "fala sem soltar a mão",
+          "expression": "compreensiva, segura",
+          "form": "elfa",
+          "outfit_id": "RILEY-12-VIAJANTE",
+          "hairstyle_id": "RILEY-CABELO-VERDE",
+          "temporary_state": {
+            "identity_cover": "capuz verde cobrindo orelhas élficas; sem cajado confirmado"
+          },
+          "prompt_anchor_ids": [
+            "RILEY-A1",
+            "RILEY-A2"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        },
+        {
+          "character_id": "FERNANDA",
+          "profile_id": "FERNANDA-12-COMBATE",
+          "reference_ids": [
+            "R-FERNANDA"
+          ],
+          "position": "à direita, escutando",
+          "action": "mantém o olhar em Riley",
+          "expression": "atenta, emocionada",
+          "form": "humana",
+          "outfit_id": "FERNANDA-12-COMBATE",
+          "hairstyle_id": "FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS",
+          "temporary_state": {
+            "scars": "marcas permanentes discretas, sem brilho ou fogo; emoção visível, sem novos ferimentos"
+          },
+          "prompt_anchor_ids": [
+            "FERNANDA-A1",
+            "FERNANDA-A2",
+            "FERNANDA-A3"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        }
+      ],
+      "objects": [],
+      "transitions": [],
+      "dialogue": [
+        {
+          "id": "D39",
+          "speaker": "Riley",
+          "text": "Você não precisa vencer todas as batalhas ao lado dele pra conseguir ajudá-lo, Fernanda.",
+          "delivery": "conselheira",
+          "kind": "FALA"
+        }
+      ],
+      "narration": [],
+      "sound_effects": [],
+      "source_ids": [
+        "D39"
+      ],
+      "mentioned_not_visible": [
+        "SNAYMI — mencionado; não aparece"
+      ],
+      "offscreen_presence": [],
+      "text_area": "balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade",
+      "geometry_note": "referência compositiva flexível; contagem e ordem são fixas"
+    },
+    {
+      "id": "P05",
+      "timeline_id": "OUTSIDE_AFTER_EXIT",
+      "composition": {
+        "type": "presence_over_fighting",
+        "geometry": {
+          "x": 0,
+          "y": 660,
+          "width": 510,
+          "height": 250,
+          "coordinate_space": "1000x1500"
+        },
+        "camera": "Close médio em Riley, cabelo verde se move com a brisa; capuz ainda cobre as orelhas.",
+        "visual_description": "Riley diz que estar ao lado de alguém pode importar mais do que lutar por essa pessoa. Ambiente: Britannia, Vila Sparrow, caminho de terra junto às plantações e às estruturas danificadas; continuidade da caminhada; sem acrescentar hora do dia ou fonte de luz."
+      },
+      "cast": [
+        {
+          "character_id": "RILEY",
+          "profile_id": "RILEY-12-VIAJANTE",
+          "reference_ids": [
+            "R-RILEY"
+          ],
+          "position": "primeiro plano",
+          "action": "mantém contato visual e aconselha",
+          "expression": "calorosa, convicta",
+          "form": "elfa",
+          "outfit_id": "RILEY-12-VIAJANTE",
+          "hairstyle_id": "RILEY-CABELO-VERDE",
+          "temporary_state": {
+            "identity_cover": "capuz verde cobrindo orelhas élficas; sem cajado confirmado"
+          },
+          "prompt_anchor_ids": [
+            "RILEY-A1",
+            "RILEY-A2"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        }
+      ],
+      "objects": [],
+      "transitions": [],
+      "dialogue": [
+        {
+          "id": "D40",
+          "speaker": "Riley",
+          "text": "Às vezes, estar ao lado de alguém é mais importante do que conseguir lutar por essa pessoa.",
+          "delivery": "tom gentil",
+          "kind": "FALA"
+        }
+      ],
+      "narration": [],
+      "sound_effects": [],
+      "source_ids": [
+        "D40"
+      ],
+      "mentioned_not_visible": [],
+      "offscreen_presence": [],
+      "text_area": "balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade",
+      "geometry_note": "referência compositiva flexível; contagem e ordem são fixas"
+    },
+    {
+      "id": "P06",
+      "timeline_id": "OUTSIDE_AFTER_EXIT",
+      "composition": {
+        "type": "he_needs_you",
+        "geometry": {
+          "x": 520,
+          "y": 660,
+          "width": 480,
+          "height": 250,
+          "coordinate_space": "1000x1500"
+        },
+        "camera": "Plano médio de Fernanda recebendo o conselho; uma brisa leve move cabelo e roupas.",
+        "visual_description": "Riley conclui que Snaymi precisa dela agora mais do que nunca. A brisa desloca discretamente os cabelos de ambas, sem mudar figurinos. Ambiente: Britannia, Vila Sparrow, caminho de terra junto às plantações e às estruturas danificadas; continuidade da caminhada; sem acrescentar hora do dia ou fonte de luz."
+      },
+      "cast": [
+        {
+          "character_id": "RILEY",
+          "profile_id": "RILEY-12-VIAJANTE",
+          "reference_ids": [
+            "R-RILEY"
+          ],
+          "position": "à esquerda",
+          "action": "conclui o conselho e sustenta o apoio da mão",
+          "expression": "firme, afetuosa",
+          "form": "elfa",
+          "outfit_id": "RILEY-12-VIAJANTE",
+          "hairstyle_id": "RILEY-CABELO-VERDE",
+          "temporary_state": {
+            "identity_cover": "capuz verde cobrindo orelhas élficas; sem cajado confirmado"
+          },
+          "prompt_anchor_ids": [
+            "RILEY-A1",
+            "RILEY-A2"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        },
+        {
+          "character_id": "FERNANDA",
+          "profile_id": "FERNANDA-12-COMBATE",
+          "reference_ids": [
+            "R-FERNANDA"
+          ],
+          "position": "à direita",
+          "action": "ouve, olhos úmidos, sem desviar",
+          "expression": "comovida",
+          "form": "humana",
+          "outfit_id": "FERNANDA-12-COMBATE",
+          "hairstyle_id": "FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS",
+          "temporary_state": {
+            "scars": "marcas permanentes discretas, sem brilho ou fogo; emoção visível, sem novos ferimentos"
+          },
+          "prompt_anchor_ids": [
+            "FERNANDA-A1",
+            "FERNANDA-A2",
+            "FERNANDA-A3"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        }
+      ],
+      "objects": [],
+      "transitions": [],
+      "dialogue": [
+        {
+          "id": "D41",
+          "speaker": "Riley",
+          "text": "Apoie o Snaymi... Ele precisa de você mais do que nunca agora.",
+          "delivery": "gentil, convicta",
+          "kind": "FALA"
+        }
+      ],
+      "narration": [],
+      "sound_effects": [],
+      "source_ids": [
+        "D41",
+        "E34"
+      ],
+      "mentioned_not_visible": [],
+      "offscreen_presence": [],
+      "text_area": "balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade",
+      "geometry_note": "referência compositiva flexível; contagem e ordem são fixas"
+    },
+    {
+      "id": "P07",
+      "timeline_id": "OUTSIDE_AFTER_EXIT",
+      "composition": {
+        "type": "remembered_confession",
+        "geometry": {
+          "x": 0,
+          "y": 920,
+          "width": 1000,
+          "height": 300,
+          "coordinate_space": "1000x1500"
+        },
+        "camera": "Close emocional de Snaymi em lembrança subjetiva; fundo suavizado sem elementos que fixem cenário ou pose corporal.",
+        "visual_description": "A brisa conduz Fernanda à lembrança de Snaymi pouco antes de enfrentar Jamie. Balão de lembrança distinto, fala em itálico na composição final, texto literal preservado. Enquadrar só o rosto e manter cenário/condição física sem definição; Jamie não aparece. Ambiente: Lembrança do Mundo Invertido, Capítulo 11: painéis com borda levemente suavizada e paleta um pouco atenuada, preservando cabelo, pele, roupa e cores canônicas; nenhum título/cartela visível. A montagem salta entre momentos confirmados, sem afirmar duração ou causalidade."
+      },
+      "cast": [
+        {
+          "character_id": "SNAYMI",
+          "profile_id": "SNAYMI-12-BASE",
+          "reference_ids": [
+            "R-SNAYMI"
+          ],
+          "position": "lembrança em primeiro plano, deitado e ferido",
+          "action": "fala a Fernanda na lembrança; enquadramento restrito ao rosto, sem afirmar pose ou condição física",
+          "expression": "vulnerável, suplicante",
+          "form": "humano",
+          "outfit_id": "SNAYMI-12-AVENTURA",
+          "hairstyle_id": "SNAYMI-CASTANHO-DESALINHADO",
+          "temporary_state": {
+            "condition": "lembrança pouco antes de enfrentar Jamie; pose e condição corporal não especificadas no trecho; não inferir ferimentos",
+            "modes": "não inferir manifestação de poder",
+            "dagger": "posição não especificada; não mostrar"
+          },
+          "prompt_anchor_ids": [
+            "SNAYMI-A1"
+          ],
+          "occluded_anchor_ids": [
+            "SNAYMI-A2"
+          ],
+          "occlusion_reason": "close restrito ao rosto; figurino fora do enquadramento",
+          "visibility": "VISÍVEL"
+        }
+      ],
+      "objects": [],
+      "transitions": [],
+      "dialogue": [
+        {
+          "id": "D42",
+          "speaker": "Snaymi",
+          "text": "Fernanda... Eu te amo... Por favor... Eu não posso perder você também...",
+          "delivery": "lembrança; itálico",
+          "kind": "LEMBRANÇA"
+        }
+      ],
+      "narration": [],
+      "sound_effects": [],
+      "source_ids": [
+        "D42"
+      ],
+      "mentioned_not_visible": [
+        "FERNANDA — destinatária da fala; não é necessário mostrá-la",
+        "JAMIE — evento posterior; não aparece"
+      ],
+      "offscreen_presence": [],
+      "text_area": "balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade",
+      "geometry_note": "estado de lembrança e fala literal são fixos; nenhum terceiro pode ser mostrado"
+    },
+    {
+      "id": "P08",
+      "timeline_id": "OUTSIDE_AFTER_EXIT",
+      "composition": {
+        "type": "gratitude_return",
+        "geometry": {
+          "x": 0,
+          "y": 1230,
+          "width": 1000,
+          "height": 270,
+          "coordinate_space": "1000x1500"
+        },
+        "camera": "Retorno ao presente, close de Fernanda; mãos permanecem juntas no limite inferior.",
+        "visual_description": "Fernanda volta ao presente; seus lábios tremem. Ela aperta delicadamente a mão de Riley e um pequeno sorriso surge entre as lágrimas enquanto agradece. Ambiente: Britannia, Vila Sparrow, caminho de terra junto às plantações e às estruturas danificadas; continuidade da caminhada; sem acrescentar hora do dia ou fonte de luz."
+      },
+      "cast": [
+        {
+          "character_id": "FERNANDA",
+          "profile_id": "FERNANDA-12-COMBATE",
+          "reference_ids": [
+            "R-FERNANDA"
+          ],
+          "position": "primeiro plano",
+          "action": "aperta delicadamente a mão de Riley; lábios tremem e pequeno sorriso surge entre lágrimas",
+          "expression": "aliviada, agradecida, emocionada entre lágrimas",
+          "form": "humana",
+          "outfit_id": "FERNANDA-12-COMBATE",
+          "hairstyle_id": "FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS",
+          "temporary_state": {
+            "scars": "marcas permanentes discretas, sem brilho ou fogo; emoção visível, sem novos ferimentos"
+          },
+          "prompt_anchor_ids": [
+            "FERNANDA-A1",
+            "FERNANDA-A2",
+            "FERNANDA-A3"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        },
+        {
+          "character_id": "RILEY",
+          "profile_id": "RILEY-12-VIAJANTE",
+          "reference_ids": [
+            "R-RILEY"
+          ],
+          "position": "ao lado",
+          "action": "acolhe o agradecimento sem fala adicional",
+          "expression": "terna",
+          "form": "elfa",
+          "outfit_id": "RILEY-12-VIAJANTE",
+          "hairstyle_id": "RILEY-CABELO-VERDE",
+          "temporary_state": {
+            "identity_cover": "capuz verde cobrindo orelhas élficas; sem cajado confirmado"
+          },
+          "prompt_anchor_ids": [
+            "RILEY-A1",
+            "RILEY-A2"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        }
+      ],
+      "objects": [],
+      "transitions": [],
+      "dialogue": [
+        {
+          "id": "D43",
+          "speaker": "Fernanda",
+          "text": "Obrigada...",
+          "delivery": "baixo, emocionado",
+          "kind": "FALA"
+        }
+      ],
+      "narration": [],
+      "sound_effects": [],
+      "source_ids": [
+        "D43",
+        "E35"
+      ],
+      "mentioned_not_visible": [],
+      "offscreen_presence": [],
+      "text_area": "balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade",
+      "geometry_note": "referência compositiva flexível; contagem e ordem são fixas"
+    }
+  ],
+  "request": {
+    "prepared_text": "Capítulo 12, página 040. Mangá 2:3, página vertical 1000x1500 de referência; manter cabeçalho e fólio. Leitura da direita para a esquerda. Preservar exatamente quantidade e ordem dos painéis, acontecimentos e texto literal. Geometria aproximada orienta ritmo; tolerar variações não materiais. Não acrescentar texto, poderes, personagens, armas ou estados não autorizados.\nCONTINUIDADE: o quadro P029-P03 já contém o grito de Brick \"A LUFA O QUÊ?!?!?!\"; este lote não repete esse balão. Identidade visual vem apenas dos perfis e referências associadas no bloco de cada personagem. Não misturar referências nem copiar texto impresso nas imagens.\nINTENÇÃO DA PÁGINA: Riley oferece apoio concreto sem exigir que Fernanda vença todas as batalhas; a memória da declaração de Snaymi conduz ao agradecimento.\n\nP01 — quadro 1 de 8; área x=0, y=0, largura=1000, altura=180 (referência flexível). Câmera: Close horizontal das mãos no centro; mãos livres e naturais; rostos parcialmente no eixo superior. Ação e composição: Riley segura a mão de Fernanda em gesto de apoio. Sem objeto novo. Ambiente: Britannia, Vila Sparrow, caminho de terra junto às plantações e às estruturas danificadas; continuidade da caminhada; sem acrescentar hora do dia ou fonte de luz.\n[Riley | RILEY-12-VIAJANTE] Âncoras visuais: cabelos verdes longos e olhos verdes; capuz verde cobre as orelhas élficas; vestes de viagem verdes e brancas com detalhes dourados. Referência(s) associada(s): R-RILEY (IDENTITY). Posição: à esquerda, mão visível; ação: segura gentilmente a mão de Fernanda; expressão: acolhedora; forma: elfa; figurino: RILEY-12-VIAJANTE; penteado: RILEY-CABELO-VERDE; estado temporário: {\"identity_cover\": \"capuz verde cobrindo orelhas élficas; sem cajado confirmado\"}.\n[Fernanda | FERNANDA-12-COMBATE] Âncoras visuais: cabelos ruivos longos em rabo de cavalo alto com tranças laterais, olhos âmbar; uniforme imperial de combate escuro com detalhes dourados, luvas, proteções e botas altas; cicatrizes de queimadura permanentes, sem feridas abertas; discretas em repouso e luminosas somente no estado de memória indicado. Referência(s) associada(s): R-FERNANDA (IDENTITY). Posição: à direita, mão visível; ação: recebe o gesto, surpresa; expressão: vulnerável; forma: humana; figurino: FERNANDA-12-COMBATE; penteado: FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS; estado temporário: {\"scars\": \"marcas permanentes discretas, sem brilho ou fogo; emoção visível, sem novos ferimentos\"}.\nÁrea para texto: balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade.\n\nP02 — quadro 2 de 8; área x=520, y=190, largura=480, altura=190 (referência flexível). Câmera: Close de Riley, mão ainda ligada à de Fernanda fora do foco. Ação e composição: Riley responde com uma orientação direta. Ambiente: Britannia, Vila Sparrow, caminho de terra junto às plantações e às estruturas danificadas; continuidade da caminhada; sem acrescentar hora do dia ou fonte de luz.\n[Riley | RILEY-12-VIAJANTE] Âncoras visuais: cabelos verdes longos e olhos verdes; capuz verde cobre as orelhas élficas; vestes de viagem verdes e brancas com detalhes dourados. Referência(s) associada(s): R-RILEY (IDENTITY). Posição: primeiro plano; ação: diz para apoiá-lo; expressão: serena, firme; forma: elfa; figurino: RILEY-12-VIAJANTE; penteado: RILEY-CABELO-VERDE; estado temporário: {\"identity_cover\": \"capuz verde cobrindo orelhas élficas; sem cajado confirmado\"}.\n[Fernanda | FERNANDA-12-COMBATE] Âncoras visuais: cabelos ruivos longos em rabo de cavalo alto com tranças laterais, olhos âmbar; uniforme imperial de combate escuro com detalhes dourados, luvas, proteções e botas altas; cicatrizes de queimadura permanentes, sem feridas abertas; discretas em repouso e luminosas somente no estado de memória indicado. Referência(s) associada(s): R-FERNANDA (IDENTITY). Posição: limite do quadro; ação: reage em silêncio; expressão: surpresa; forma: humana; figurino: FERNANDA-12-COMBATE; penteado: FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS; estado temporário: {\"scars\": \"marcas permanentes discretas, sem brilho ou fogo; emoção visível, sem novos ferimentos\"}.\nFala literal [D37] — Riley: Apoie ele. (calma, direta).\nÁrea para texto: balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade.\n\nP03 — quadro 3 de 8; área x=0, y=190, largura=510, altura=190 (referência flexível). Câmera: Close de Fernanda, sobrancelha levemente levantada; mão permanece apoiada. Ação e composição: Fernanda responde apenas com interrogação silenciosa. Ambiente: Britannia, Vila Sparrow, caminho de terra junto às plantações e às estruturas danificadas; continuidade da caminhada; sem acrescentar hora do dia ou fonte de luz.\n[Fernanda | FERNANDA-12-COMBATE] Âncoras visuais: cabelos ruivos longos em rabo de cavalo alto com tranças laterais, olhos âmbar; uniforme imperial de combate escuro com detalhes dourados, luvas, proteções e botas altas; cicatrizes de queimadura permanentes, sem feridas abertas; discretas em repouso e luminosas somente no estado de memória indicado. Referência(s) associada(s): R-FERNANDA (IDENTITY). Posição: centro; ação: olha Riley em busca de explicação; expressão: questionadora; forma: humana; figurino: FERNANDA-12-COMBATE; penteado: FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS; estado temporário: {\"scars\": \"marcas permanentes discretas, sem brilho ou fogo; emoção visível, sem novos ferimentos\"}.\nFala literal [D38] — Fernanda: ...? (sem fala audível).\nÁrea para texto: balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade.\n\nP04 — quadro 4 de 8; área x=0, y=390, largura=1000, altura=260 (referência flexível). Câmera: Plano conjunto lateral, caminho e campos recuam na profundidade. Ação e composição: Riley explica que Fernanda não precisa vencer todas as batalhas ao lado de Snaymi para ajudá-lo. Ele é somente mencionado. Ambiente: Britannia, Vila Sparrow, caminho de terra junto às plantações e às estruturas danificadas; continuidade da caminhada; sem acrescentar hora do dia ou fonte de luz.\n[Riley | RILEY-12-VIAJANTE] Âncoras visuais: cabelos verdes longos e olhos verdes; capuz verde cobre as orelhas élficas; vestes de viagem verdes e brancas com detalhes dourados. Referência(s) associada(s): R-RILEY (IDENTITY). Posição: à esquerda, voltada a Fernanda; ação: fala sem soltar a mão; expressão: compreensiva, segura; forma: elfa; figurino: RILEY-12-VIAJANTE; penteado: RILEY-CABELO-VERDE; estado temporário: {\"identity_cover\": \"capuz verde cobrindo orelhas élficas; sem cajado confirmado\"}.\n[Fernanda | FERNANDA-12-COMBATE] Âncoras visuais: cabelos ruivos longos em rabo de cavalo alto com tranças laterais, olhos âmbar; uniforme imperial de combate escuro com detalhes dourados, luvas, proteções e botas altas; cicatrizes de queimadura permanentes, sem feridas abertas; discretas em repouso e luminosas somente no estado de memória indicado. Referência(s) associada(s): R-FERNANDA (IDENTITY). Posição: à direita, escutando; ação: mantém o olhar em Riley; expressão: atenta, emocionada; forma: humana; figurino: FERNANDA-12-COMBATE; penteado: FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS; estado temporário: {\"scars\": \"marcas permanentes discretas, sem brilho ou fogo; emoção visível, sem novos ferimentos\"}.\nFala literal [D39] — Riley: Você não precisa vencer todas as batalhas ao lado dele pra conseguir ajudá-lo, Fernanda. (conselheira).\nApenas mencionados, não desenhar: SNAYMI — mencionado; não aparece.\nÁrea para texto: balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade.\n\nP05 — quadro 5 de 8; área x=0, y=660, largura=510, altura=250 (referência flexível). Câmera: Close médio em Riley, cabelo verde se move com a brisa; capuz ainda cobre as orelhas. Ação e composição: Riley diz que estar ao lado de alguém pode importar mais do que lutar por essa pessoa. Ambiente: Britannia, Vila Sparrow, caminho de terra junto às plantações e às estruturas danificadas; continuidade da caminhada; sem acrescentar hora do dia ou fonte de luz.\n[Riley | RILEY-12-VIAJANTE] Âncoras visuais: cabelos verdes longos e olhos verdes; capuz verde cobre as orelhas élficas; vestes de viagem verdes e brancas com detalhes dourados. Referência(s) associada(s): R-RILEY (IDENTITY). Posição: primeiro plano; ação: mantém contato visual e aconselha; expressão: calorosa, convicta; forma: elfa; figurino: RILEY-12-VIAJANTE; penteado: RILEY-CABELO-VERDE; estado temporário: {\"identity_cover\": \"capuz verde cobrindo orelhas élficas; sem cajado confirmado\"}.\nFala literal [D40] — Riley: Às vezes, estar ao lado de alguém é mais importante do que conseguir lutar por essa pessoa. (tom gentil).\nÁrea para texto: balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade.\n\nP06 — quadro 6 de 8; área x=520, y=660, largura=480, altura=250 (referência flexível). Câmera: Plano médio de Fernanda recebendo o conselho; uma brisa leve move cabelo e roupas. Ação e composição: Riley conclui que Snaymi precisa dela agora mais do que nunca. A brisa desloca discretamente os cabelos de ambas, sem mudar figurinos. Ambiente: Britannia, Vila Sparrow, caminho de terra junto às plantações e às estruturas danificadas; continuidade da caminhada; sem acrescentar hora do dia ou fonte de luz.\n[Riley | RILEY-12-VIAJANTE] Âncoras visuais: cabelos verdes longos e olhos verdes; capuz verde cobre as orelhas élficas; vestes de viagem verdes e brancas com detalhes dourados. Referência(s) associada(s): R-RILEY (IDENTITY). Posição: à esquerda; ação: conclui o conselho e sustenta o apoio da mão; expressão: firme, afetuosa; forma: elfa; figurino: RILEY-12-VIAJANTE; penteado: RILEY-CABELO-VERDE; estado temporário: {\"identity_cover\": \"capuz verde cobrindo orelhas élficas; sem cajado confirmado\"}.\n[Fernanda | FERNANDA-12-COMBATE] Âncoras visuais: cabelos ruivos longos em rabo de cavalo alto com tranças laterais, olhos âmbar; uniforme imperial de combate escuro com detalhes dourados, luvas, proteções e botas altas; cicatrizes de queimadura permanentes, sem feridas abertas; discretas em repouso e luminosas somente no estado de memória indicado. Referência(s) associada(s): R-FERNANDA (IDENTITY). Posição: à direita; ação: ouve, olhos úmidos, sem desviar; expressão: comovida; forma: humana; figurino: FERNANDA-12-COMBATE; penteado: FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS; estado temporário: {\"scars\": \"marcas permanentes discretas, sem brilho ou fogo; emoção visível, sem novos ferimentos\"}.\nFala literal [D41] — Riley: Apoie o Snaymi... Ele precisa de você mais do que nunca agora. (gentil, convicta).\nÁrea para texto: balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade.\n\nP07 — quadro 7 de 8; área x=0, y=920, largura=1000, altura=300 (referência flexível). Câmera: Close emocional de Snaymi em lembrança subjetiva; fundo suavizado sem elementos que fixem cenário ou pose corporal. Ação e composição: A brisa conduz Fernanda à lembrança de Snaymi pouco antes de enfrentar Jamie. Balão de lembrança distinto, fala em itálico na composição final, texto literal preservado. Enquadrar só o rosto e manter cenário/condição física sem definição; Jamie não aparece. Ambiente: Lembrança do Mundo Invertido, Capítulo 11: painéis com borda levemente suavizada e paleta um pouco atenuada, preservando cabelo, pele, roupa e cores canônicas; nenhum título/cartela visível. A montagem salta entre momentos confirmados, sem afirmar duração ou causalidade.\n[Snaymi | SNAYMI-12-BASE] Âncoras visuais: cabelos castanhos volumosos e desalinhados, olhos âmbar. Referência(s) associada(s): R-SNAYMI (IDENTITY). Posição: lembrança em primeiro plano, deitado e ferido; ação: fala a Fernanda na lembrança; enquadramento restrito ao rosto, sem afirmar pose ou condição física; expressão: vulnerável, suplicante; forma: humano; figurino: SNAYMI-12-AVENTURA; penteado: SNAYMI-CASTANHO-DESALINHADO; estado temporário: {\"condition\": \"lembrança pouco antes de enfrentar Jamie; pose e condição corporal não especificadas no trecho; não inferir ferimentos\", \"modes\": \"não inferir manifestação de poder\", \"dagger\": \"posição não especificada; não mostrar\"}. Âncoras fora do enquadramento: casaco de aventura escuro com gola de pelo e detalhes dourados, túnica escura, cinto marrom, calças e botas. Motivo: close restrito ao rosto; figurino fora do enquadramento\nFala literal [D42] — Snaymi: *Fernanda... Eu te amo... Por favor... Eu não posso perder você também...* (lembrança; itálico).\nApenas mencionados, não desenhar: FERNANDA — destinatária da fala; não é necessário mostrá-la; JAMIE — evento posterior; não aparece.\nÁrea para texto: balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade.\n\nP08 — quadro 8 de 8; área x=0, y=1230, largura=1000, altura=270 (referência flexível). Câmera: Retorno ao presente, close de Fernanda; mãos permanecem juntas no limite inferior. Ação e composição: Fernanda volta ao presente; seus lábios tremem. Ela aperta delicadamente a mão de Riley e um pequeno sorriso surge entre as lágrimas enquanto agradece. Ambiente: Britannia, Vila Sparrow, caminho de terra junto às plantações e às estruturas danificadas; continuidade da caminhada; sem acrescentar hora do dia ou fonte de luz.\n[Fernanda | FERNANDA-12-COMBATE] Âncoras visuais: cabelos ruivos longos em rabo de cavalo alto com tranças laterais, olhos âmbar; uniforme imperial de combate escuro com detalhes dourados, luvas, proteções e botas altas; cicatrizes de queimadura permanentes, sem feridas abertas; discretas em repouso e luminosas somente no estado de memória indicado. Referência(s) associada(s): R-FERNANDA (IDENTITY). Posição: primeiro plano; ação: aperta delicadamente a mão de Riley; lábios tremem e pequeno sorriso surge entre lágrimas; expressão: aliviada, agradecida, emocionada entre lágrimas; forma: humana; figurino: FERNANDA-12-COMBATE; penteado: FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS; estado temporário: {\"scars\": \"marcas permanentes discretas, sem brilho ou fogo; emoção visível, sem novos ferimentos\"}.\n[Riley | RILEY-12-VIAJANTE] Âncoras visuais: cabelos verdes longos e olhos verdes; capuz verde cobre as orelhas élficas; vestes de viagem verdes e brancas com detalhes dourados. Referência(s) associada(s): R-RILEY (IDENTITY). Posição: ao lado; ação: acolhe o agradecimento sem fala adicional; expressão: terna; forma: elfa; figurino: RILEY-12-VIAJANTE; penteado: RILEY-CABELO-VERDE; estado temporário: {\"identity_cover\": \"capuz verde cobrindo orelhas élficas; sem cajado confirmado\"}.\nFala literal [D43] — Fernanda: Obrigada... (baixo, emocionado).\nÁrea para texto: balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade.\n\nADENDO DE EXECUÇÃO v1.5 PARA EDIÇÃO: a primeira imagem anexada é a base CAND-02 já corrigida. Preserve-a integralmente, alterando apenas o necessário para manter Fernanda visível na borda esquerda de P02, com cabelo ruivo/trançado, olho âmbar surpreso e parte do ombro do uniforme escuro/dourado. Ela reage em silêncio; Riley permanece em close e diz D37 exatamente “Apoie ele.” Referências canônicas individuais estão anexadas depois da base e definem somente identidade; não copiar texto editorial das fichas. Preserve todos os outros painéis, falas, título, folio, identidades e cores sem regressões. Mantenha oito quadros distintos e a leitura direita-para-esquerda: P02 à direita antes de P03 à esquerda; P05 à direita antes de P06 à esquerda. Variações de lado servem somente para a ordem de leitura.\nRESOLUÇÃO P07: o campo de posição «deitado e ferido» conflita com a câmera/ação e o estado ativo, que mandam enquadrar somente o rosto e não inferir pose ou ferimentos. Para esta imagem, mostrar somente rosto de Snaymi, sem corpo, roupa, pose, sangue, lesão, bandagem, adaga, poder, Jamie ou cenário. Manter D42 literal e em itálico. Não alterar a memória ou o restante da página.",
+    "prepared_sha256": "3ABA947547B0A656E7C9775357C8EF6B4E9CBB3302A8D92AA23F3B7569639280",
+    "character_blocks": [
+      {
+        "panel_id": "P01",
+        "character_id": "RILEY",
+        "text": "[Riley | RILEY-12-VIAJANTE] Âncoras visuais: cabelos verdes longos e olhos verdes; capuz verde cobre as orelhas élficas; vestes de viagem verdes e brancas com detalhes dourados. Referência(s) associada(s): R-RILEY (IDENTITY). Posição: à esquerda, mão visível; ação: segura gentilmente a mão de Fernanda; expressão: acolhedora; forma: elfa; figurino: RILEY-12-VIAJANTE; penteado: RILEY-CABELO-VERDE; estado temporário: {\"identity_cover\": \"capuz verde cobrindo orelhas élficas; sem cajado confirmado\"}.",
+        "anchor_ids": [
+          "RILEY-A1",
+          "RILEY-A2"
+        ]
+      },
+      {
+        "panel_id": "P01",
+        "character_id": "FERNANDA",
+        "text": "[Fernanda | FERNANDA-12-COMBATE] Âncoras visuais: cabelos ruivos longos em rabo de cavalo alto com tranças laterais, olhos âmbar; uniforme imperial de combate escuro com detalhes dourados, luvas, proteções e botas altas; cicatrizes de queimadura permanentes, sem feridas abertas; discretas em repouso e luminosas somente no estado de memória indicado. Referência(s) associada(s): R-FERNANDA (IDENTITY). Posição: à direita, mão visível; ação: recebe o gesto, surpresa; expressão: vulnerável; forma: humana; figurino: FERNANDA-12-COMBATE; penteado: FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS; estado temporário: {\"scars\": \"marcas permanentes discretas, sem brilho ou fogo; emoção visível, sem novos ferimentos\"}.",
+        "anchor_ids": [
+          "FERNANDA-A1",
+          "FERNANDA-A2",
+          "FERNANDA-A3"
+        ]
+      },
+      {
+        "panel_id": "P02",
+        "character_id": "RILEY",
+        "text": "[Riley | RILEY-12-VIAJANTE] Âncoras visuais: cabelos verdes longos e olhos verdes; capuz verde cobre as orelhas élficas; vestes de viagem verdes e brancas com detalhes dourados. Referência(s) associada(s): R-RILEY (IDENTITY). Posição: primeiro plano; ação: diz para apoiá-lo; expressão: serena, firme; forma: elfa; figurino: RILEY-12-VIAJANTE; penteado: RILEY-CABELO-VERDE; estado temporário: {\"identity_cover\": \"capuz verde cobrindo orelhas élficas; sem cajado confirmado\"}.",
+        "anchor_ids": [
+          "RILEY-A1",
+          "RILEY-A2"
+        ]
+      },
+      {
+        "panel_id": "P02",
+        "character_id": "FERNANDA",
+        "text": "[Fernanda | FERNANDA-12-COMBATE] Âncoras visuais: cabelos ruivos longos em rabo de cavalo alto com tranças laterais, olhos âmbar; uniforme imperial de combate escuro com detalhes dourados, luvas, proteções e botas altas; cicatrizes de queimadura permanentes, sem feridas abertas; discretas em repouso e luminosas somente no estado de memória indicado. Referência(s) associada(s): R-FERNANDA (IDENTITY). Posição: limite do quadro; ação: reage em silêncio; expressão: surpresa; forma: humana; figurino: FERNANDA-12-COMBATE; penteado: FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS; estado temporário: {\"scars\": \"marcas permanentes discretas, sem brilho ou fogo; emoção visível, sem novos ferimentos\"}.",
+        "anchor_ids": [
+          "FERNANDA-A1",
+          "FERNANDA-A2",
+          "FERNANDA-A3"
+        ]
+      },
+      {
+        "panel_id": "P03",
+        "character_id": "FERNANDA",
+        "text": "[Fernanda | FERNANDA-12-COMBATE] Âncoras visuais: cabelos ruivos longos em rabo de cavalo alto com tranças laterais, olhos âmbar; uniforme imperial de combate escuro com detalhes dourados, luvas, proteções e botas altas; cicatrizes de queimadura permanentes, sem feridas abertas; discretas em repouso e luminosas somente no estado de memória indicado. Referência(s) associada(s): R-FERNANDA (IDENTITY). Posição: centro; ação: olha Riley em busca de explicação; expressão: questionadora; forma: humana; figurino: FERNANDA-12-COMBATE; penteado: FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS; estado temporário: {\"scars\": \"marcas permanentes discretas, sem brilho ou fogo; emoção visível, sem novos ferimentos\"}.",
+        "anchor_ids": [
+          "FERNANDA-A1",
+          "FERNANDA-A2",
+          "FERNANDA-A3"
+        ]
+      },
+      {
+        "panel_id": "P04",
+        "character_id": "RILEY",
+        "text": "[Riley | RILEY-12-VIAJANTE] Âncoras visuais: cabelos verdes longos e olhos verdes; capuz verde cobre as orelhas élficas; vestes de viagem verdes e brancas com detalhes dourados. Referência(s) associada(s): R-RILEY (IDENTITY). Posição: à esquerda, voltada a Fernanda; ação: fala sem soltar a mão; expressão: compreensiva, segura; forma: elfa; figurino: RILEY-12-VIAJANTE; penteado: RILEY-CABELO-VERDE; estado temporário: {\"identity_cover\": \"capuz verde cobrindo orelhas élficas; sem cajado confirmado\"}.",
+        "anchor_ids": [
+          "RILEY-A1",
+          "RILEY-A2"
+        ]
+      },
+      {
+        "panel_id": "P04",
+        "character_id": "FERNANDA",
+        "text": "[Fernanda | FERNANDA-12-COMBATE] Âncoras visuais: cabelos ruivos longos em rabo de cavalo alto com tranças laterais, olhos âmbar; uniforme imperial de combate escuro com detalhes dourados, luvas, proteções e botas altas; cicatrizes de queimadura permanentes, sem feridas abertas; discretas em repouso e luminosas somente no estado de memória indicado. Referência(s) associada(s): R-FERNANDA (IDENTITY). Posição: à direita, escutando; ação: mantém o olhar em Riley; expressão: atenta, emocionada; forma: humana; figurino: FERNANDA-12-COMBATE; penteado: FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS; estado temporário: {\"scars\": \"marcas permanentes discretas, sem brilho ou fogo; emoção visível, sem novos ferimentos\"}.",
+        "anchor_ids": [
+          "FERNANDA-A1",
+          "FERNANDA-A2",
+          "FERNANDA-A3"
+        ]
+      },
+      {
+        "panel_id": "P05",
+        "character_id": "RILEY",
+        "text": "[Riley | RILEY-12-VIAJANTE] Âncoras visuais: cabelos verdes longos e olhos verdes; capuz verde cobre as orelhas élficas; vestes de viagem verdes e brancas com detalhes dourados. Referência(s) associada(s): R-RILEY (IDENTITY). Posição: primeiro plano; ação: mantém contato visual e aconselha; expressão: calorosa, convicta; forma: elfa; figurino: RILEY-12-VIAJANTE; penteado: RILEY-CABELO-VERDE; estado temporário: {\"identity_cover\": \"capuz verde cobrindo orelhas élficas; sem cajado confirmado\"}.",
+        "anchor_ids": [
+          "RILEY-A1",
+          "RILEY-A2"
+        ]
+      },
+      {
+        "panel_id": "P06",
+        "character_id": "RILEY",
+        "text": "[Riley | RILEY-12-VIAJANTE] Âncoras visuais: cabelos verdes longos e olhos verdes; capuz verde cobre as orelhas élficas; vestes de viagem verdes e brancas com detalhes dourados. Referência(s) associada(s): R-RILEY (IDENTITY). Posição: à esquerda; ação: conclui o conselho e sustenta o apoio da mão; expressão: firme, afetuosa; forma: elfa; figurino: RILEY-12-VIAJANTE; penteado: RILEY-CABELO-VERDE; estado temporário: {\"identity_cover\": \"capuz verde cobrindo orelhas élficas; sem cajado confirmado\"}.",
+        "anchor_ids": [
+          "RILEY-A1",
+          "RILEY-A2"
+        ]
+      },
+      {
+        "panel_id": "P06",
+        "character_id": "FERNANDA",
+        "text": "[Fernanda | FERNANDA-12-COMBATE] Âncoras visuais: cabelos ruivos longos em rabo de cavalo alto com tranças laterais, olhos âmbar; uniforme imperial de combate escuro com detalhes dourados, luvas, proteções e botas altas; cicatrizes de queimadura permanentes, sem feridas abertas; discretas em repouso e luminosas somente no estado de memória indicado. Referência(s) associada(s): R-FERNANDA (IDENTITY). Posição: à direita; ação: ouve, olhos úmidos, sem desviar; expressão: comovida; forma: humana; figurino: FERNANDA-12-COMBATE; penteado: FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS; estado temporário: {\"scars\": \"marcas permanentes discretas, sem brilho ou fogo; emoção visível, sem novos ferimentos\"}.",
+        "anchor_ids": [
+          "FERNANDA-A1",
+          "FERNANDA-A2",
+          "FERNANDA-A3"
+        ]
+      },
+      {
+        "panel_id": "P07",
+        "character_id": "SNAYMI",
+        "text": "[Snaymi | SNAYMI-12-BASE] Âncoras visuais: cabelos castanhos volumosos e desalinhados, olhos âmbar. Referência(s) associada(s): R-SNAYMI (IDENTITY). Posição: lembrança em primeiro plano, deitado e ferido; ação: fala a Fernanda na lembrança; enquadramento restrito ao rosto, sem afirmar pose ou condição física; expressão: vulnerável, suplicante; forma: humano; figurino: SNAYMI-12-AVENTURA; penteado: SNAYMI-CASTANHO-DESALINHADO; estado temporário: {\"condition\": \"lembrança pouco antes de enfrentar Jamie; pose e condição corporal não especificadas no trecho; não inferir ferimentos\", \"modes\": \"não inferir manifestação de poder\", \"dagger\": \"posição não especificada; não mostrar\"}. Âncoras fora do enquadramento: casaco de aventura escuro com gola de pelo e detalhes dourados, túnica escura, cinto marrom, calças e botas. Motivo: close restrito ao rosto; figurino fora do enquadramento",
+        "anchor_ids": [
+          "SNAYMI-A1"
+        ]
+      },
+      {
+        "panel_id": "P08",
+        "character_id": "FERNANDA",
+        "text": "[Fernanda | FERNANDA-12-COMBATE] Âncoras visuais: cabelos ruivos longos em rabo de cavalo alto com tranças laterais, olhos âmbar; uniforme imperial de combate escuro com detalhes dourados, luvas, proteções e botas altas; cicatrizes de queimadura permanentes, sem feridas abertas; discretas em repouso e luminosas somente no estado de memória indicado. Referência(s) associada(s): R-FERNANDA (IDENTITY). Posição: primeiro plano; ação: aperta delicadamente a mão de Riley; lábios tremem e pequeno sorriso surge entre lágrimas; expressão: aliviada, agradecida, emocionada entre lágrimas; forma: humana; figurino: FERNANDA-12-COMBATE; penteado: FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS; estado temporário: {\"scars\": \"marcas permanentes discretas, sem brilho ou fogo; emoção visível, sem novos ferimentos\"}.",
+        "anchor_ids": [
+          "FERNANDA-A1",
+          "FERNANDA-A2",
+          "FERNANDA-A3"
+        ]
+      },
+      {
+        "panel_id": "P08",
+        "character_id": "RILEY",
+        "text": "[Riley | RILEY-12-VIAJANTE] Âncoras visuais: cabelos verdes longos e olhos verdes; capuz verde cobre as orelhas élficas; vestes de viagem verdes e brancas com detalhes dourados. Referência(s) associada(s): R-RILEY (IDENTITY). Posição: ao lado; ação: acolhe o agradecimento sem fala adicional; expressão: terna; forma: elfa; figurino: RILEY-12-VIAJANTE; penteado: RILEY-CABELO-VERDE; estado temporário: {\"identity_cover\": \"capuz verde cobrindo orelhas élficas; sem cajado confirmado\"}.",
+        "anchor_ids": [
+          "RILEY-A1",
+          "RILEY-A2"
+        ]
+      }
+    ],
+    "transmitted_text": "Capítulo 12, página 040. Mangá 2:3, página vertical 1000x1500 de referência; manter cabeçalho e fólio. Leitura da direita para a esquerda. Preservar exatamente quantidade e ordem dos painéis, acontecimentos e texto literal. Geometria aproximada orienta ritmo; tolerar variações não materiais. Não acrescentar texto, poderes, personagens, armas ou estados não autorizados.\nCONTINUIDADE: o quadro P029-P03 já contém o grito de Brick \"A LUFA O QUÊ?!?!?!\"; este lote não repete esse balão. Identidade visual vem apenas dos perfis e referências associadas no bloco de cada personagem. Não misturar referências nem copiar texto impresso nas imagens.\nINTENÇÃO DA PÁGINA: Riley oferece apoio concreto sem exigir que Fernanda vença todas as batalhas; a memória da declaração de Snaymi conduz ao agradecimento.\n\nP01 — quadro 1 de 8; área x=0, y=0, largura=1000, altura=180 (referência flexível). Câmera: Close horizontal das mãos no centro; mãos livres e naturais; rostos parcialmente no eixo superior. Ação e composição: Riley segura a mão de Fernanda em gesto de apoio. Sem objeto novo. Ambiente: Britannia, Vila Sparrow, caminho de terra junto às plantações e às estruturas danificadas; continuidade da caminhada; sem acrescentar hora do dia ou fonte de luz.\n[Riley | RILEY-12-VIAJANTE] Âncoras visuais: cabelos verdes longos e olhos verdes; capuz verde cobre as orelhas élficas; vestes de viagem verdes e brancas com detalhes dourados. Referência(s) associada(s): R-RILEY (IDENTITY). Posição: à esquerda, mão visível; ação: segura gentilmente a mão de Fernanda; expressão: acolhedora; forma: elfa; figurino: RILEY-12-VIAJANTE; penteado: RILEY-CABELO-VERDE; estado temporário: {\"identity_cover\": \"capuz verde cobrindo orelhas élficas; sem cajado confirmado\"}.\n[Fernanda | FERNANDA-12-COMBATE] Âncoras visuais: cabelos ruivos longos em rabo de cavalo alto com tranças laterais, olhos âmbar; uniforme imperial de combate escuro com detalhes dourados, luvas, proteções e botas altas; cicatrizes de queimadura permanentes, sem feridas abertas; discretas em repouso e luminosas somente no estado de memória indicado. Referência(s) associada(s): R-FERNANDA (IDENTITY). Posição: à direita, mão visível; ação: recebe o gesto, surpresa; expressão: vulnerável; forma: humana; figurino: FERNANDA-12-COMBATE; penteado: FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS; estado temporário: {\"scars\": \"marcas permanentes discretas, sem brilho ou fogo; emoção visível, sem novos ferimentos\"}.\nÁrea para texto: balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade.\n\nP02 — quadro 2 de 8; área x=520, y=190, largura=480, altura=190 (referência flexível). Câmera: Close de Riley, mão ainda ligada à de Fernanda fora do foco. Ação e composição: Riley responde com uma orientação direta. Ambiente: Britannia, Vila Sparrow, caminho de terra junto às plantações e às estruturas danificadas; continuidade da caminhada; sem acrescentar hora do dia ou fonte de luz.\n[Riley | RILEY-12-VIAJANTE] Âncoras visuais: cabelos verdes longos e olhos verdes; capuz verde cobre as orelhas élficas; vestes de viagem verdes e brancas com detalhes dourados. Referência(s) associada(s): R-RILEY (IDENTITY). Posição: primeiro plano; ação: diz para apoiá-lo; expressão: serena, firme; forma: elfa; figurino: RILEY-12-VIAJANTE; penteado: RILEY-CABELO-VERDE; estado temporário: {\"identity_cover\": \"capuz verde cobrindo orelhas élficas; sem cajado confirmado\"}.\n[Fernanda | FERNANDA-12-COMBATE] Âncoras visuais: cabelos ruivos longos em rabo de cavalo alto com tranças laterais, olhos âmbar; uniforme imperial de combate escuro com detalhes dourados, luvas, proteções e botas altas; cicatrizes de queimadura permanentes, sem feridas abertas; discretas em repouso e luminosas somente no estado de memória indicado. Referência(s) associada(s): R-FERNANDA (IDENTITY). Posição: limite do quadro; ação: reage em silêncio; expressão: surpresa; forma: humana; figurino: FERNANDA-12-COMBATE; penteado: FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS; estado temporário: {\"scars\": \"marcas permanentes discretas, sem brilho ou fogo; emoção visível, sem novos ferimentos\"}.\nFala literal [D37] — Riley: Apoie ele. (calma, direta).\nÁrea para texto: balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade.\n\nP03 — quadro 3 de 8; área x=0, y=190, largura=510, altura=190 (referência flexível). Câmera: Close de Fernanda, sobrancelha levemente levantada; mão permanece apoiada. Ação e composição: Fernanda responde apenas com interrogação silenciosa. Ambiente: Britannia, Vila Sparrow, caminho de terra junto às plantações e às estruturas danificadas; continuidade da caminhada; sem acrescentar hora do dia ou fonte de luz.\n[Fernanda | FERNANDA-12-COMBATE] Âncoras visuais: cabelos ruivos longos em rabo de cavalo alto com tranças laterais, olhos âmbar; uniforme imperial de combate escuro com detalhes dourados, luvas, proteções e botas altas; cicatrizes de queimadura permanentes, sem feridas abertas; discretas em repouso e luminosas somente no estado de memória indicado. Referência(s) associada(s): R-FERNANDA (IDENTITY). Posição: centro; ação: olha Riley em busca de explicação; expressão: questionadora; forma: humana; figurino: FERNANDA-12-COMBATE; penteado: FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS; estado temporário: {\"scars\": \"marcas permanentes discretas, sem brilho ou fogo; emoção visível, sem novos ferimentos\"}.\nFala literal [D38] — Fernanda: ...? (sem fala audível).\nÁrea para texto: balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade.\n\nP04 — quadro 4 de 8; área x=0, y=390, largura=1000, altura=260 (referência flexível). Câmera: Plano conjunto lateral, caminho e campos recuam na profundidade. Ação e composição: Riley explica que Fernanda não precisa vencer todas as batalhas ao lado de Snaymi para ajudá-lo. Ele é somente mencionado. Ambiente: Britannia, Vila Sparrow, caminho de terra junto às plantações e às estruturas danificadas; continuidade da caminhada; sem acrescentar hora do dia ou fonte de luz.\n[Riley | RILEY-12-VIAJANTE] Âncoras visuais: cabelos verdes longos e olhos verdes; capuz verde cobre as orelhas élficas; vestes de viagem verdes e brancas com detalhes dourados. Referência(s) associada(s): R-RILEY (IDENTITY). Posição: à esquerda, voltada a Fernanda; ação: fala sem soltar a mão; expressão: compreensiva, segura; forma: elfa; figurino: RILEY-12-VIAJANTE; penteado: RILEY-CABELO-VERDE; estado temporário: {\"identity_cover\": \"capuz verde cobrindo orelhas élficas; sem cajado confirmado\"}.\n[Fernanda | FERNANDA-12-COMBATE] Âncoras visuais: cabelos ruivos longos em rabo de cavalo alto com tranças laterais, olhos âmbar; uniforme imperial de combate escuro com detalhes dourados, luvas, proteções e botas altas; cicatrizes de queimadura permanentes, sem feridas abertas; discretas em repouso e luminosas somente no estado de memória indicado. Referência(s) associada(s): R-FERNANDA (IDENTITY). Posição: à direita, escutando; ação: mantém o olhar em Riley; expressão: atenta, emocionada; forma: humana; figurino: FERNANDA-12-COMBATE; penteado: FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS; estado temporário: {\"scars\": \"marcas permanentes discretas, sem brilho ou fogo; emoção visível, sem novos ferimentos\"}.\nFala literal [D39] — Riley: Você não precisa vencer todas as batalhas ao lado dele pra conseguir ajudá-lo, Fernanda. (conselheira).\nApenas mencionados, não desenhar: SNAYMI — mencionado; não aparece.\nÁrea para texto: balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade.\n\nP05 — quadro 5 de 8; área x=0, y=660, largura=510, altura=250 (referência flexível). Câmera: Close médio em Riley, cabelo verde se move com a brisa; capuz ainda cobre as orelhas. Ação e composição: Riley diz que estar ao lado de alguém pode importar mais do que lutar por essa pessoa. Ambiente: Britannia, Vila Sparrow, caminho de terra junto às plantações e às estruturas danificadas; continuidade da caminhada; sem acrescentar hora do dia ou fonte de luz.\n[Riley | RILEY-12-VIAJANTE] Âncoras visuais: cabelos verdes longos e olhos verdes; capuz verde cobre as orelhas élficas; vestes de viagem verdes e brancas com detalhes dourados. Referência(s) associada(s): R-RILEY (IDENTITY). Posição: primeiro plano; ação: mantém contato visual e aconselha; expressão: calorosa, convicta; forma: elfa; figurino: RILEY-12-VIAJANTE; penteado: RILEY-CABELO-VERDE; estado temporário: {\"identity_cover\": \"capuz verde cobrindo orelhas élficas; sem cajado confirmado\"}.\nFala literal [D40] — Riley: Às vezes, estar ao lado de alguém é mais importante do que conseguir lutar por essa pessoa. (tom gentil).\nÁrea para texto: balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade.\n\nP06 — quadro 6 de 8; área x=520, y=660, largura=480, altura=250 (referência flexível). Câmera: Plano médio de Fernanda recebendo o conselho; uma brisa leve move cabelo e roupas. Ação e composição: Riley conclui que Snaymi precisa dela agora mais do que nunca. A brisa desloca discretamente os cabelos de ambas, sem mudar figurinos. Ambiente: Britannia, Vila Sparrow, caminho de terra junto às plantações e às estruturas danificadas; continuidade da caminhada; sem acrescentar hora do dia ou fonte de luz.\n[Riley | RILEY-12-VIAJANTE] Âncoras visuais: cabelos verdes longos e olhos verdes; capuz verde cobre as orelhas élficas; vestes de viagem verdes e brancas com detalhes dourados. Referência(s) associada(s): R-RILEY (IDENTITY). Posição: à esquerda; ação: conclui o conselho e sustenta o apoio da mão; expressão: firme, afetuosa; forma: elfa; figurino: RILEY-12-VIAJANTE; penteado: RILEY-CABELO-VERDE; estado temporário: {\"identity_cover\": \"capuz verde cobrindo orelhas élficas; sem cajado confirmado\"}.\n[Fernanda | FERNANDA-12-COMBATE] Âncoras visuais: cabelos ruivos longos em rabo de cavalo alto com tranças laterais, olhos âmbar; uniforme imperial de combate escuro com detalhes dourados, luvas, proteções e botas altas; cicatrizes de queimadura permanentes, sem feridas abertas; discretas em repouso e luminosas somente no estado de memória indicado. Referência(s) associada(s): R-FERNANDA (IDENTITY). Posição: à direita; ação: ouve, olhos úmidos, sem desviar; expressão: comovida; forma: humana; figurino: FERNANDA-12-COMBATE; penteado: FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS; estado temporário: {\"scars\": \"marcas permanentes discretas, sem brilho ou fogo; emoção visível, sem novos ferimentos\"}.\nFala literal [D41] — Riley: Apoie o Snaymi... Ele precisa de você mais do que nunca agora. (gentil, convicta).\nÁrea para texto: balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade.\n\nP07 — quadro 7 de 8; área x=0, y=920, largura=1000, altura=300 (referência flexível). Câmera: Close emocional de Snaymi em lembrança subjetiva; fundo suavizado sem elementos que fixem cenário ou pose corporal. Ação e composição: A brisa conduz Fernanda à lembrança de Snaymi pouco antes de enfrentar Jamie. Balão de lembrança distinto, fala em itálico na composição final, texto literal preservado. Enquadrar só o rosto e manter cenário/condição física sem definição; Jamie não aparece. Ambiente: Lembrança do Mundo Invertido, Capítulo 11: painéis com borda levemente suavizada e paleta um pouco atenuada, preservando cabelo, pele, roupa e cores canônicas; nenhum título/cartela visível. A montagem salta entre momentos confirmados, sem afirmar duração ou causalidade.\n[Snaymi | SNAYMI-12-BASE] Âncoras visuais: cabelos castanhos volumosos e desalinhados, olhos âmbar. Referência(s) associada(s): R-SNAYMI (IDENTITY). Posição: lembrança em primeiro plano, deitado e ferido; ação: fala a Fernanda na lembrança; enquadramento restrito ao rosto, sem afirmar pose ou condição física; expressão: vulnerável, suplicante; forma: humano; figurino: SNAYMI-12-AVENTURA; penteado: SNAYMI-CASTANHO-DESALINHADO; estado temporário: {\"condition\": \"lembrança pouco antes de enfrentar Jamie; pose e condição corporal não especificadas no trecho; não inferir ferimentos\", \"modes\": \"não inferir manifestação de poder\", \"dagger\": \"posição não especificada; não mostrar\"}. Âncoras fora do enquadramento: casaco de aventura escuro com gola de pelo e detalhes dourados, túnica escura, cinto marrom, calças e botas. Motivo: close restrito ao rosto; figurino fora do enquadramento\nFala literal [D42] — Snaymi: *Fernanda... Eu te amo... Por favor... Eu não posso perder você também...* (lembrança; itálico).\nApenas mencionados, não desenhar: FERNANDA — destinatária da fala; não é necessário mostrá-la; JAMIE — evento posterior; não aparece.\nÁrea para texto: balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade.\n\nP08 — quadro 8 de 8; área x=0, y=1230, largura=1000, altura=270 (referência flexível). Câmera: Retorno ao presente, close de Fernanda; mãos permanecem juntas no limite inferior. Ação e composição: Fernanda volta ao presente; seus lábios tremem. Ela aperta delicadamente a mão de Riley e um pequeno sorriso surge entre as lágrimas enquanto agradece. Ambiente: Britannia, Vila Sparrow, caminho de terra junto às plantações e às estruturas danificadas; continuidade da caminhada; sem acrescentar hora do dia ou fonte de luz.\n[Fernanda | FERNANDA-12-COMBATE] Âncoras visuais: cabelos ruivos longos em rabo de cavalo alto com tranças laterais, olhos âmbar; uniforme imperial de combate escuro com detalhes dourados, luvas, proteções e botas altas; cicatrizes de queimadura permanentes, sem feridas abertas; discretas em repouso e luminosas somente no estado de memória indicado. Referência(s) associada(s): R-FERNANDA (IDENTITY). Posição: primeiro plano; ação: aperta delicadamente a mão de Riley; lábios tremem e pequeno sorriso surge entre lágrimas; expressão: aliviada, agradecida, emocionada entre lágrimas; forma: humana; figurino: FERNANDA-12-COMBATE; penteado: FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS; estado temporário: {\"scars\": \"marcas permanentes discretas, sem brilho ou fogo; emoção visível, sem novos ferimentos\"}.\n[Riley | RILEY-12-VIAJANTE] Âncoras visuais: cabelos verdes longos e olhos verdes; capuz verde cobre as orelhas élficas; vestes de viagem verdes e brancas com detalhes dourados. Referência(s) associada(s): R-RILEY (IDENTITY). Posição: ao lado; ação: acolhe o agradecimento sem fala adicional; expressão: terna; forma: elfa; figurino: RILEY-12-VIAJANTE; penteado: RILEY-CABELO-VERDE; estado temporário: {\"identity_cover\": \"capuz verde cobrindo orelhas élficas; sem cajado confirmado\"}.\nFala literal [D43] — Fernanda: Obrigada... (baixo, emocionado).\nÁrea para texto: balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade.\n\nADENDO DE EXECUÇÃO v1.5 PARA EDIÇÃO: a primeira imagem anexada é a base CAND-02 já corrigida. Preserve-a integralmente, alterando apenas o necessário para manter Fernanda visível na borda esquerda de P02, com cabelo ruivo/trançado, olho âmbar surpreso e parte do ombro do uniforme escuro/dourado. Ela reage em silêncio; Riley permanece em close e diz D37 exatamente “Apoie ele.” Referências canônicas individuais estão anexadas depois da base e definem somente identidade; não copiar texto editorial das fichas. Preserve todos os outros painéis, falas, título, folio, identidades e cores sem regressões. Mantenha oito quadros distintos e a leitura direita-para-esquerda: P02 à direita antes de P03 à esquerda; P05 à direita antes de P06 à esquerda. Variações de lado servem somente para a ordem de leitura.\nRESOLUÇÃO P07: o campo de posição «deitado e ferido» conflita com a câmera/ação e o estado ativo, que mandam enquadrar somente o rosto e não inferir pose ou ferimentos. Para esta imagem, mostrar somente rosto de Snaymi, sem corpo, roupa, pose, sangue, lesão, bandagem, adaga, poder, Jamie ou cenário. Manter D42 literal e em itálico. Não alterar a memória ou o restante da página.",
+    "transmitted_sha256": "3ABA947547B0A656E7C9775357C8EF6B4E9CBB3302A8D92AA23F3B7569639280"
+  },
+  "tool": {
+    "name": "image_gen.imagegen",
+    "reference_limit": null,
+    "api_gate_supported": false
+  },
+  "candidates": [
+    {
+      "id": "T2-C12-P040-CAND-01",
+      "path": "K:/meu-manga/2° temporada/Capitulo 12 - Paz pós-tempestade/_execucao-v1.5-P033-P040-20261216/candidatas/040-tentativa-01.png",
+      "sha256": "957DE1911D9BE32581E8B01492D5231C248114933ADA87F49740CBB9204FF8DC",
+      "dimensions": "1024x1536",
+      "status": "REJECTED",
+      "canonical": false,
+      "attempt_number": 1,
+      "panel_count_observed": 8,
+      "rejection_reason": "MAJOR material: Fernanda deveria estar visível no limite do P02 reagindo em silêncio; a imagem mostra somente Riley.",
+      "inspection": {
+        "status": "FAIL",
+        "timestamp": "2026-12-17T01:56:54.057Z",
+        "image_sha256": "957DE1911D9BE32581E8B01492D5231C248114933ADA87F49740CBB9204FF8DC",
+        "visual_review": [
+          {
+            "panel_id": "P01",
+            "character_id": "RILEY",
+            "category": "IDENTITY",
+            "expected": "Elfa de cabelo e olhos verdes; capuz verde cobre as orelhas; roupa de viagem verde/branca/dourada; sem cajado.",
+            "observed": "Cabelo e olhos verdes; capuz cobre as orelhas; roupa de viagem compatível; sem equipamento.",
+            "evidence": "Inspeção visual direta do painel salvo 040-tentativa-01.png; comparação com o perfil ativo e as referências canônicas inspecionadas.",
+            "severity": "INFO",
+            "result": "PASS",
+            "impact_material": false
+          },
+          {
+            "panel_id": "P01",
+            "character_id": "FERNANDA",
+            "category": "IDENTITY",
+            "expected": "Humana, cabelo ruivo em rabo alto com tranças laterais, olhos âmbar; uniforme escuro/dourado e luva completa; cicatrizes discretas.",
+            "observed": "Cabelo, tranças, olhos e uniforme correspondem; mão enluvada; sem chama ou ferida.",
+            "evidence": "Inspeção visual direta do painel salvo 040-tentativa-01.png; comparação com o perfil ativo e as referências canônicas inspecionadas.",
+            "severity": "INFO",
+            "result": "PASS",
+            "impact_material": false
+          },
+          {
+            "panel_id": "P02",
+            "character_id": "RILEY",
+            "category": "IDENTITY",
+            "expected": "Cabelo e olhos verdes, capuz cobre as orelhas, roupa de viagem; close sereno e fala D37.",
+            "observed": "Close de Riley com cabelo/olhos verdes, capuz cobrindo orelhas, roupa compatível e D37 legível.",
+            "evidence": "Inspeção visual direta do painel salvo 040-tentativa-01.png; comparação com o perfil ativo e as referências canônicas inspecionadas.",
+            "severity": "INFO",
+            "result": "PASS",
+            "impact_material": false
+          },
+          {
+            "panel_id": "P02",
+            "character_id": "FERNANDA",
+            "category": "CAST_PRESENCE",
+            "expected": "Visível no limite do quadro, reagindo em silêncio com surpresa.",
+            "observed": "Fernanda ausente do painel; apenas Riley aparece.",
+            "evidence": "Inspeção visual direta do painel salvo 040-tentativa-01.png; comparação com o perfil ativo e as referências canônicas inspecionadas.",
+            "severity": "MAJOR",
+            "result": "FAIL",
+            "impact_material": true
+          },
+          {
+            "panel_id": "P03",
+            "character_id": "FERNANDA",
+            "category": "IDENTITY",
+            "expected": "Close humano, cabelo ruivo/trançado, olhos âmbar, uniforme escuro/dourado; reação questionadora e D38.",
+            "observed": "Fernanda aparece com cabelo/olhos/traje corretos; expressão questionadora; D38 legível.",
+            "evidence": "Inspeção visual direta do painel salvo 040-tentativa-01.png; comparação com o perfil ativo e as referências canônicas inspecionadas.",
+            "severity": "INFO",
+            "result": "PASS",
+            "impact_material": false
+          },
+          {
+            "panel_id": "P04",
+            "character_id": "RILEY",
+            "category": "IDENTITY",
+            "expected": "Elfa de cabelo/olhos verdes sob capuz cobrindo orelhas, roupa de viagem; segura a mão e fala D39.",
+            "observed": "Riley corresponde ao perfil, capuz cobre as orelhas, mão ligada e D39 legível.",
+            "evidence": "Inspeção visual direta do painel salvo 040-tentativa-01.png; comparação com o perfil ativo e as referências canônicas inspecionadas.",
+            "severity": "INFO",
+            "result": "PASS",
+            "impact_material": false
+          },
+          {
+            "panel_id": "P04",
+            "character_id": "FERNANDA",
+            "category": "IDENTITY",
+            "expected": "Cabelo ruivo/trançado, olhos âmbar, uniforme escuro/dourado, ouvindo Riley.",
+            "observed": "Fernanda corresponde ao perfil e uniforme, expressão atenta.",
+            "evidence": "Inspeção visual direta do painel salvo 040-tentativa-01.png; comparação com o perfil ativo e as referências canônicas inspecionadas.",
+            "severity": "INFO",
+            "result": "PASS",
+            "impact_material": false
+          },
+          {
+            "panel_id": "P05",
+            "character_id": "RILEY",
+            "category": "IDENTITY",
+            "expected": "Cabelo/olhos verdes, capuz cobrindo orelhas e roupa de viagem; fala D40.",
+            "observed": "Close corresponde ao cabelo/olhos/roupa; capuz cobre orelhas; D40 legível.",
+            "evidence": "Inspeção visual direta do painel salvo 040-tentativa-01.png; comparação com o perfil ativo e as referências canônicas inspecionadas.",
+            "severity": "INFO",
+            "result": "PASS",
+            "impact_material": false
+          },
+          {
+            "panel_id": "P06",
+            "character_id": "RILEY",
+            "category": "IDENTITY",
+            "expected": "À esquerda, cabelo/olhos verdes, capuz cobrindo orelhas, apoio contínuo; fala D41.",
+            "observed": "Riley à esquerda, perfil/roupa corretos e apoio contínuo; D41 legível.",
+            "evidence": "Inspeção visual direta do painel salvo 040-tentativa-01.png; comparação com o perfil ativo e as referências canônicas inspecionadas.",
+            "severity": "INFO",
+            "result": "PASS",
+            "impact_material": false
+          },
+          {
+            "panel_id": "P06",
+            "character_id": "FERNANDA",
+            "category": "IDENTITY",
+            "expected": "À direita, cabelo ruivo/trançado, olhos âmbar, uniforme escuro/dourado; olhos úmidos.",
+            "observed": "Fernanda à direita com cabelo/traje/olhos compatíveis, expressão comovida.",
+            "evidence": "Inspeção visual direta do painel salvo 040-tentativa-01.png; comparação com o perfil ativo e as referências canônicas inspecionadas.",
+            "severity": "INFO",
+            "result": "PASS",
+            "impact_material": false
+          },
+          {
+            "panel_id": "P07",
+            "character_id": "SNAYMI",
+            "category": "IDENTITY",
+            "expected": "Homem de cabelo castanho volumoso/desalinhado e olhos âmbar; somente rosto, expressão vulnerável; sem pose/condição inferida.",
+            "observed": "Close do rosto, cabelo castanho desalinhado e olhos âmbar; expressão suplicante; sem corpo, ferida, sangue, bandagem, adaga ou Jamie.",
+            "evidence": "Inspeção visual direta do painel salvo 040-tentativa-01.png; comparação com o perfil ativo e as referências canônicas inspecionadas.",
+            "severity": "INFO",
+            "result": "PASS",
+            "impact_material": false
+          },
+          {
+            "panel_id": "P08",
+            "character_id": "FERNANDA",
+            "category": "IDENTITY",
+            "expected": "Cabelo ruivo/trançado, olhos âmbar, uniforme escuro/dourado e luvas; lágrimas/sorriso; aperta mão de Riley.",
+            "observed": "Fernanda corresponde ao perfil; lágrimas e pequeno sorriso; mãos enluvadas unidas; cicatrizes sem brilho.",
+            "evidence": "Inspeção visual direta do painel salvo 040-tentativa-01.png; comparação com o perfil ativo e as referências canônicas inspecionadas.",
+            "severity": "INFO",
+            "result": "PASS",
+            "impact_material": false
+          },
+          {
+            "panel_id": "P08",
+            "character_id": "RILEY",
+            "category": "IDENTITY",
+            "expected": "Cabelo/olhos verdes sob capuz cobrindo orelhas; roupa de viagem; acolhe sem fala.",
+            "observed": "Riley corresponde ao perfil, orelhas cobertas, roupa de viagem; sem fala ou equipamento.",
+            "evidence": "Inspeção visual direta do painel salvo 040-tentativa-01.png; comparação com o perfil ativo e as referências canônicas inspecionadas.",
+            "severity": "INFO",
+            "result": "PASS",
+            "impact_material": false
+          }
+        ],
+        "panel_audit": [
+          {
+            "panel_id": "P01",
+            "severity": "INFO",
+            "result": "PASS",
+            "evidence": "O gesto de apoio com mãos livres está presente; sem objeto/fala nova."
+          },
+          {
+            "panel_id": "P02",
+            "severity": "MAJOR",
+            "result": "FAIL",
+            "evidence": "D37 está legível e atribuído a Riley; Fernanda ausente apesar da presença visível prevista — falha material."
+          },
+          {
+            "panel_id": "P03",
+            "severity": "INFO",
+            "result": "PASS",
+            "evidence": "Fernanda reage com “...?”; D38 legível."
+          },
+          {
+            "panel_id": "P04",
+            "severity": "INFO",
+            "result": "PASS",
+            "evidence": "Plano conjunto mantém as mãos ligadas; D39 literal e legível."
+          },
+          {
+            "panel_id": "P05",
+            "severity": "INFO",
+            "result": "PASS",
+            "evidence": "Riley aconselha; D40 literal e legível; capuz cobre orelhas."
+          },
+          {
+            "panel_id": "P06",
+            "severity": "INFO",
+            "result": "PASS",
+            "evidence": "Riley e Fernanda no plano; D41 literal e legível."
+          },
+          {
+            "panel_id": "P07",
+            "severity": "INFO",
+            "result": "PASS",
+            "evidence": "Flashback suavizado; D42 em itálico e legível; somente rosto de Snaymi."
+          },
+          {
+            "panel_id": "P08",
+            "severity": "INFO",
+            "result": "PASS",
+            "evidence": "Retorno ao presente, mãos juntas, Fernanda agradece; D43 literal e legível."
+          }
+        ],
+        "text_and_editorial": "D37–D43 estão literais e legíveis, incluindo D42 em itálico; título e folio corretos; leitura RTL correta. Rejeição por omissão da personagem planejada em P02."
+      }
+    },
+    {
+      "id": "T2-C12-P040-CAND-02",
+      "path": "K:/meu-manga/2° temporada/Capitulo 12 - Paz pós-tempestade/_execucao-v1.5-P033-P040-20261216/candidatas/040-tentativa-02.png",
+      "sha256": "ED05E85B8AE1F633F5B12F3EE02E14644828A53B6B8F85A93976052E1AC6CC92",
+      "dimensions": "1024x1536",
+      "status": "REJECTED",
+      "canonical": false,
+      "attempt_number": 2,
+      "panel_count_observed": 8,
+      "inspection": {
+        "status": "PASS",
+        "timestamp": "2026-12-17T02:01:35.383Z",
+        "image_sha256": "ED05E85B8AE1F633F5B12F3EE02E14644828A53B6B8F85A93976052E1AC6CC92",
+        "visual_review": [
+          {
+            "panel_id": "P01",
+            "character_id": "RILEY",
+            "category": "IDENTITY",
+            "expected": "Elfa de cabelo verde e olhos verdes; capuz cobre as orelhas; roupa de viagem verde/branca/dourada.",
+            "observed": "Cabelo e olhos verdes; capuz cobre as orelhas; roupa de viagem compatível; sem cajado.",
+            "evidence": "Inspeção visual direta da candidata final 040-tentativa-02.png, ampliando os quadros necessários e comparando com o perfil ativo e as referências canônicas abertas/inspecionadas.",
+            "severity": "INFO",
+            "result": "PASS",
+            "impact_material": false
+          },
+          {
+            "panel_id": "P01",
+            "character_id": "FERNANDA",
+            "category": "IDENTITY",
+            "expected": "Humana, cabelo ruivo preso alto com tranças, olhos âmbar, uniforme escuro/dourado e luva completa.",
+            "observed": "Cabelo, olhos, penteado, uniforme e luva correspondem; sem chama/ferimento.",
+            "evidence": "Inspeção visual direta da candidata final 040-tentativa-02.png, ampliando os quadros necessários e comparando com o perfil ativo e as referências canônicas abertas/inspecionadas.",
+            "severity": "INFO",
+            "result": "PASS",
+            "impact_material": false
+          },
+          {
+            "panel_id": "P02",
+            "character_id": "RILEY",
+            "category": "IDENTITY",
+            "expected": "Cabelo e olhos verdes, capuz cobrindo orelhas, roupa de viagem; D37 atribuído a Riley.",
+            "observed": "Riley em close com identidade/traje corretos; capuz cobre orelhas e D37 legível.",
+            "evidence": "Inspeção visual direta da candidata final 040-tentativa-02.png, ampliando os quadros necessários e comparando com o perfil ativo e as referências canônicas abertas/inspecionadas.",
+            "severity": "INFO",
+            "result": "PASS",
+            "impact_material": false
+          },
+          {
+            "panel_id": "P02",
+            "character_id": "FERNANDA",
+            "category": "IDENTITY",
+            "expected": "Visível na borda, cabelo ruivo/trançado, olho âmbar, uniforme escuro/dourado; reage surpresa em silêncio.",
+            "observed": "Parte do rosto com olho âmbar, tranças/cabelo ruivo e ombro escuro/dourado aparecem na borda esquerda; surpresa visível, sem fala.",
+            "evidence": "Inspeção visual direta da candidata final 040-tentativa-02.png, ampliando os quadros necessários e comparando com o perfil ativo e as referências canônicas abertas/inspecionadas.",
+            "severity": "INFO",
+            "result": "PASS",
+            "impact_material": false
+          },
+          {
+            "panel_id": "P03",
+            "character_id": "FERNANDA",
+            "category": "IDENTITY",
+            "expected": "Humana, ruiva/trançada, olhos âmbar, uniforme escuro/dourado; olha Riley com interrogação e D38.",
+            "observed": "Close mantém rosto, cabelo, olhos e uniforme coerentes; D38 “...?” legível.",
+            "evidence": "Inspeção visual direta da candidata final 040-tentativa-02.png, ampliando os quadros necessários e comparando com o perfil ativo e as referências canônicas abertas/inspecionadas.",
+            "severity": "INFO",
+            "result": "PASS",
+            "impact_material": false
+          },
+          {
+            "panel_id": "P04",
+            "character_id": "RILEY",
+            "category": "IDENTITY",
+            "expected": "Elfa verde sob capuz que cobre orelhas, roupa verde/branca/dourada, segura a mão e diz D39.",
+            "observed": "Riley à esquerda, identidade/traje corretos; mão conectada; D39 legível.",
+            "evidence": "Inspeção visual direta da candidata final 040-tentativa-02.png, ampliando os quadros necessários e comparando com o perfil ativo e as referências canônicas abertas/inspecionadas.",
+            "severity": "INFO",
+            "result": "PASS",
+            "impact_material": false
+          },
+          {
+            "panel_id": "P04",
+            "character_id": "FERNANDA",
+            "category": "IDENTITY",
+            "expected": "Ruiva/trançada, olhos âmbar, uniforme escuro/dourado; escuta Riley.",
+            "observed": "Fernanda à direita com identidade/traje coerentes e expressão atenta.",
+            "evidence": "Inspeção visual direta da candidata final 040-tentativa-02.png, ampliando os quadros necessários e comparando com o perfil ativo e as referências canônicas abertas/inspecionadas.",
+            "severity": "INFO",
+            "result": "PASS",
+            "impact_material": false
+          },
+          {
+            "panel_id": "P05",
+            "character_id": "RILEY",
+            "category": "IDENTITY",
+            "expected": "Cabelo/olhos verdes, capuz cobre orelhas, roupa de viagem; D40.",
+            "observed": "Close de Riley corresponde; orelhas cobertas; D40 legível.",
+            "evidence": "Inspeção visual direta da candidata final 040-tentativa-02.png, ampliando os quadros necessários e comparando com o perfil ativo e as referências canônicas abertas/inspecionadas.",
+            "severity": "INFO",
+            "result": "PASS",
+            "impact_material": false
+          },
+          {
+            "panel_id": "P06",
+            "character_id": "RILEY",
+            "category": "IDENTITY",
+            "expected": "À esquerda, cabelo/olhos verdes sob capuz, roupa de viagem; apoia Fernanda durante D41.",
+            "observed": "Riley à esquerda, identidade/traje e apoio corretos; D41 legível.",
+            "evidence": "Inspeção visual direta da candidata final 040-tentativa-02.png, ampliando os quadros necessários e comparando com o perfil ativo e as referências canônicas abertas/inspecionadas.",
+            "severity": "INFO",
+            "result": "PASS",
+            "impact_material": false
+          },
+          {
+            "panel_id": "P06",
+            "character_id": "FERNANDA",
+            "category": "IDENTITY",
+            "expected": "À direita, cabelo ruivo/trançado, olhos âmbar, uniforme escuro/dourado; olhos úmidos.",
+            "observed": "Fernanda à direita com cabelo/olhos/traje corretos; expressão comovida.",
+            "evidence": "Inspeção visual direta da candidata final 040-tentativa-02.png, ampliando os quadros necessários e comparando com o perfil ativo e as referências canônicas abertas/inspecionadas.",
+            "severity": "INFO",
+            "result": "PASS",
+            "impact_material": false
+          },
+          {
+            "panel_id": "P07",
+            "character_id": "SNAYMI",
+            "category": "IDENTITY",
+            "expected": "Homem de cabelo castanho volumoso/desalinhado, olhos âmbar; somente rosto, vulnerável; nenhuma condição corporal inferida.",
+            "observed": "Rosto apenas; cabelo e olhos corretos, expressão suplicante; sem pose, corpo, roupa, ferimentos, sangue, bandagem, adaga, poder, Jamie ou cenário identificável.",
+            "evidence": "Inspeção visual direta da candidata final 040-tentativa-02.png, ampliando os quadros necessários e comparando com o perfil ativo e as referências canônicas abertas/inspecionadas.",
+            "severity": "INFO",
+            "result": "PASS",
+            "impact_material": false
+          },
+          {
+            "panel_id": "P08",
+            "character_id": "FERNANDA",
+            "category": "IDENTITY",
+            "expected": "Ruiva/trançada, olhos âmbar, uniforme escuro/dourado e luvas; aperta a mão de Riley, lágrimas e pequeno sorriso.",
+            "observed": "Identidade/traje coerentes; lágrimas e sorriso discretos; mãos enluvadas juntas; sem brilho/ferida.",
+            "evidence": "Inspeção visual direta da candidata final 040-tentativa-02.png, ampliando os quadros necessários e comparando com o perfil ativo e as referências canônicas abertas/inspecionadas.",
+            "severity": "INFO",
+            "result": "PASS",
+            "impact_material": false
+          },
+          {
+            "panel_id": "P08",
+            "character_id": "RILEY",
+            "category": "IDENTITY",
+            "expected": "Cabelo/olhos verdes sob capuz que cobre orelhas, roupa de viagem; acolhe sem falar.",
+            "observed": "Riley ao lado, identidade/traje corretos, orelhas cobertas; sem fala/cajado.",
+            "evidence": "Inspeção visual direta da candidata final 040-tentativa-02.png, ampliando os quadros necessários e comparando com o perfil ativo e as referências canônicas abertas/inspecionadas.",
+            "severity": "INFO",
+            "result": "PASS",
+            "impact_material": false
+          }
+        ],
+        "panel_audit": [
+          {
+            "panel_id": "P01",
+            "severity": "INFO",
+            "result": "PASS",
+            "evidence": "Faixa superior mostra mãos livres unidas; surpresa vulnerável; sem objeto/fala nova."
+          },
+          {
+            "panel_id": "P02",
+            "severity": "INFO",
+            "result": "PASS",
+            "evidence": "Riley fala D37; Fernanda está visível na borda e reage sem fala; painel à direita precede P03."
+          },
+          {
+            "panel_id": "P03",
+            "severity": "INFO",
+            "result": "PASS",
+            "evidence": "Fernanda olha Riley; D38 literal e legível."
+          },
+          {
+            "panel_id": "P04",
+            "severity": "INFO",
+            "result": "PASS",
+            "evidence": "Plano conjunto com caminho/campos; D39 literal e legível."
+          },
+          {
+            "panel_id": "P05",
+            "severity": "INFO",
+            "result": "PASS",
+            "evidence": "Painel à direita lido antes de P06; Riley diz D40 literalmente."
+          },
+          {
+            "panel_id": "P06",
+            "severity": "INFO",
+            "result": "PASS",
+            "evidence": "Plano conjunto e brisa discreta; Riley diz D41 literalmente."
+          },
+          {
+            "panel_id": "P07",
+            "severity": "INFO",
+            "result": "PASS",
+            "evidence": "Flashback suave; Snaymi somente rosto; D42 literal em itálico; Jamie ausente."
+          },
+          {
+            "panel_id": "P08",
+            "severity": "INFO",
+            "result": "PASS",
+            "evidence": "Retorno ao entardecer presente; Fernanda aperta mão de Riley e diz D43."
+          }
+        ],
+        "text_and_editorial": "D37–D43 literais e legíveis, D42 em itálico; cabeçalho e folio 040 corretos; ordem RTL preservada; oito painéis distintos."
+      },
+      "rejection_reason": "Bloqueio de validação: a candidata foi aprovada visualmente, mas o texto transmitido divergiu do pedido preparado no manifesto de execução; não promovida."
+    },
+    {
+      "id": "T2-C12-P040-CAND-03",
+      "path": "K:/meu-manga/2° temporada/Capitulo 12 - Paz pós-tempestade/_execucao-v1.5-P033-P040-20261216/candidatas/040-tentativa-03.png",
+      "sha256": "D92CCB864E80387DCA8889FBDC6993BB067FD1C6B6C5872316E0EE1C5487A834",
+      "dimensions": "1024x1536",
+      "status": "APPROVED_TECHNICAL",
+      "canonical": false,
+      "attempt_number": 3,
+      "panel_count_observed": 8,
+      "inspection": {
+        "status": "PASS",
+        "timestamp": "2026-12-17T02:08:02.962Z",
+        "image_sha256": "D92CCB864E80387DCA8889FBDC6993BB067FD1C6B6C5872316E0EE1C5487A834",
+        "visual_review": [
+          {
+            "panel_id": "P01",
+            "character_id": "RILEY",
+            "category": "IDENTITY",
+            "expected": "Elfa, cabelo/olhos verdes; capuz cobre orelhas; roupa verde/branca/dourada.",
+            "observed": "Cabelo e olhos verdes, capuz cobrindo orelhas e roupa de viagem compatíveis; sem cajado.",
+            "evidence": "Inspeção visual direta da candidata P040 tentativa 03, exibida integralmente e ampliada nos quadros P02 e P07; comparação com o perfil ativo e referências canônicas inspecionadas.",
+            "severity": "INFO",
+            "result": "PASS",
+            "impact_material": false
+          },
+          {
+            "panel_id": "P01",
+            "character_id": "FERNANDA",
+            "category": "IDENTITY",
+            "expected": "Humana, cabelo ruivo preso com tranças, olhos âmbar, uniforme escuro/dourado, luva completa.",
+            "observed": "Traços, tranças, uniforme e luva correspondem; sem chama ou ferimento.",
+            "evidence": "Inspeção visual direta da candidata P040 tentativa 03, exibida integralmente e ampliada nos quadros P02 e P07; comparação com o perfil ativo e referências canônicas inspecionadas.",
+            "severity": "INFO",
+            "result": "PASS",
+            "impact_material": false
+          },
+          {
+            "panel_id": "P02",
+            "character_id": "RILEY",
+            "category": "IDENTITY",
+            "expected": "Cabelo/olhos verdes, capuz cobrindo orelhas, roupa de viagem; D37.",
+            "observed": "Close corresponde ao perfil; orelhas cobertas; D37 legível.",
+            "evidence": "Inspeção visual direta da candidata P040 tentativa 03, exibida integralmente e ampliada nos quadros P02 e P07; comparação com o perfil ativo e referências canônicas inspecionadas.",
+            "severity": "INFO",
+            "result": "PASS",
+            "impact_material": false
+          },
+          {
+            "panel_id": "P02",
+            "character_id": "FERNANDA",
+            "category": "IDENTITY",
+            "expected": "Parcialmente visível na borda, ruiva/trançada, olho âmbar, uniforme escuro/dourado; surpresa silenciosa.",
+            "observed": "Olho âmbar, cabelo ruivo/trançado e ombro do uniforme aparecem na borda; surpresa visível, sem fala.",
+            "evidence": "Inspeção visual direta da candidata P040 tentativa 03, exibida integralmente e ampliada nos quadros P02 e P07; comparação com o perfil ativo e referências canônicas inspecionadas.",
+            "severity": "INFO",
+            "result": "PASS",
+            "impact_material": false
+          },
+          {
+            "panel_id": "P03",
+            "character_id": "FERNANDA",
+            "category": "IDENTITY",
+            "expected": "Close humano, ruiva/trançada, olhos âmbar e uniforme escuro/dourado; questionadora e D38.",
+            "observed": "Identidade/roupa corretas, expressão questionadora e D38 legível.",
+            "evidence": "Inspeção visual direta da candidata P040 tentativa 03, exibida integralmente e ampliada nos quadros P02 e P07; comparação com o perfil ativo e referências canônicas inspecionadas.",
+            "severity": "INFO",
+            "result": "PASS",
+            "impact_material": false
+          },
+          {
+            "panel_id": "P04",
+            "character_id": "RILEY",
+            "category": "IDENTITY",
+            "expected": "Elfa verde sob capuz cobrindo orelhas, roupa de viagem; segura a mão, diz D39.",
+            "observed": "Riley à esquerda, traços/roupa corretos, mão conectada, D39 legível.",
+            "evidence": "Inspeção visual direta da candidata P040 tentativa 03, exibida integralmente e ampliada nos quadros P02 e P07; comparação com o perfil ativo e referências canônicas inspecionadas.",
+            "severity": "INFO",
+            "result": "PASS",
+            "impact_material": false
+          },
+          {
+            "panel_id": "P04",
+            "character_id": "FERNANDA",
+            "category": "IDENTITY",
+            "expected": "Ruiva/trançada, olhos âmbar, uniforme escuro/dourado, escuta Riley.",
+            "observed": "Fernanda à direita, perfil e figurino coerentes.",
+            "evidence": "Inspeção visual direta da candidata P040 tentativa 03, exibida integralmente e ampliada nos quadros P02 e P07; comparação com o perfil ativo e referências canônicas inspecionadas.",
+            "severity": "INFO",
+            "result": "PASS",
+            "impact_material": false
+          },
+          {
+            "panel_id": "P05",
+            "character_id": "RILEY",
+            "category": "IDENTITY",
+            "expected": "Cabelo/olhos verdes sob capuz que cobre orelhas; roupa de viagem e D40.",
+            "observed": "Close corresponde; orelhas cobertas; D40 legível.",
+            "evidence": "Inspeção visual direta da candidata P040 tentativa 03, exibida integralmente e ampliada nos quadros P02 e P07; comparação com o perfil ativo e referências canônicas inspecionadas.",
+            "severity": "INFO",
+            "result": "PASS",
+            "impact_material": false
+          },
+          {
+            "panel_id": "P06",
+            "character_id": "RILEY",
+            "category": "IDENTITY",
+            "expected": "À esquerda, perfil/roupa verde sob capuz; sustenta apoio e diz D41.",
+            "observed": "Riley à esquerda com perfil/traje corretos; D41 legível.",
+            "evidence": "Inspeção visual direta da candidata P040 tentativa 03, exibida integralmente e ampliada nos quadros P02 e P07; comparação com o perfil ativo e referências canônicas inspecionadas.",
+            "severity": "INFO",
+            "result": "PASS",
+            "impact_material": false
+          },
+          {
+            "panel_id": "P06",
+            "character_id": "FERNANDA",
+            "category": "IDENTITY",
+            "expected": "À direita, ruiva/trançada, olhos âmbar, uniforme escuro/dourado, olhos úmidos.",
+            "observed": "Fernanda à direita com identidade/traje corretos e emoção comovida.",
+            "evidence": "Inspeção visual direta da candidata P040 tentativa 03, exibida integralmente e ampliada nos quadros P02 e P07; comparação com o perfil ativo e referências canônicas inspecionadas.",
+            "severity": "INFO",
+            "result": "PASS",
+            "impact_material": false
+          },
+          {
+            "panel_id": "P07",
+            "character_id": "SNAYMI",
+            "category": "IDENTITY",
+            "expected": "Humano, cabelo castanho volumoso/desalinhado e olhos âmbar; só rosto, vulnerável; sem condição corporal inferida.",
+            "observed": "Rosto apenas, cabelo e olhos corretos, expressão suplicante; sem corpo, roupa, pose, lesão, sangue, bandagem, adaga, poder, Jamie ou cenário.",
+            "evidence": "Inspeção visual direta da candidata P040 tentativa 03, exibida integralmente e ampliada nos quadros P02 e P07; comparação com o perfil ativo e referências canônicas inspecionadas.",
+            "severity": "INFO",
+            "result": "PASS",
+            "impact_material": false
+          },
+          {
+            "panel_id": "P08",
+            "character_id": "FERNANDA",
+            "category": "IDENTITY",
+            "expected": "Ruiva/trançada, olhos âmbar, uniforme/luvas; aperta mão de Riley, lágrimas e pequeno sorriso.",
+            "observed": "Identidade/roupa corretas; mãos enluvadas juntas, lágrimas e sorriso sutil; sem brilho/ferida.",
+            "evidence": "Inspeção visual direta da candidata P040 tentativa 03, exibida integralmente e ampliada nos quadros P02 e P07; comparação com o perfil ativo e referências canônicas inspecionadas.",
+            "severity": "INFO",
+            "result": "PASS",
+            "impact_material": false
+          },
+          {
+            "panel_id": "P08",
+            "character_id": "RILEY",
+            "category": "IDENTITY",
+            "expected": "Cabelo/olhos verdes, capuz sobre orelhas, roupa de viagem; acolhe sem fala.",
+            "observed": "Riley identificável, orelhas cobertas, roupa correta; sem cajado ou fala.",
+            "evidence": "Inspeção visual direta da candidata P040 tentativa 03, exibida integralmente e ampliada nos quadros P02 e P07; comparação com o perfil ativo e referências canônicas inspecionadas.",
+            "severity": "INFO",
+            "result": "PASS",
+            "impact_material": false
+          }
+        ],
+        "panel_audit": [
+          {
+            "panel_id": "P01",
+            "severity": "INFO",
+            "result": "PASS",
+            "evidence": "Faixa superior: gesto de mãos livres e naturais unidas; sem fala ou objeto novo."
+          },
+          {
+            "panel_id": "P02",
+            "severity": "INFO",
+            "result": "PASS",
+            "evidence": "Riley diz D37; Fernanda aparece no limite com reação silenciosa; ordem antes de P03."
+          },
+          {
+            "panel_id": "P03",
+            "severity": "INFO",
+            "result": "PASS",
+            "evidence": "Fernanda olha Riley; D38 “...?” literal."
+          },
+          {
+            "panel_id": "P04",
+            "severity": "INFO",
+            "result": "PASS",
+            "evidence": "Plano conjunto e continuidade do caminho; D39 literal."
+          },
+          {
+            "panel_id": "P05",
+            "severity": "INFO",
+            "result": "PASS",
+            "evidence": "Riley close no lado direito; D40 literal; precede P06 em RTL."
+          },
+          {
+            "panel_id": "P06",
+            "severity": "INFO",
+            "result": "PASS",
+            "evidence": "Plano médio conjunto no lado esquerdo; D41 literal."
+          },
+          {
+            "panel_id": "P07",
+            "severity": "INFO",
+            "result": "PASS",
+            "evidence": "Flashback com borda suave; rosto de Snaymi somente, D42 em itálico, Jamie ausente."
+          },
+          {
+            "panel_id": "P08",
+            "severity": "INFO",
+            "result": "PASS",
+            "evidence": "Retorno ao presente; mão apertada; D43 literal, sorriso entre lágrimas."
+          }
+        ],
+        "text_and_editorial": "D37–D43 literais e legíveis; D42 em itálico; título e fólio 040 corretos; oito molduras distintas e ordem de leitura RTL preservada."
+      },
+      "promoted_path": "K:\\meu-manga\\2° temporada\\Capitulo 12 - Paz pós-tempestade\\040.png"
+    }
+  ],
+  "final_candidate_id": "T2-C12-P040-CAND-03",
+  "trace": [
+    {
+      "attempt_id": "T2-C12-P040-T01-CANDIDATE",
+      "chapter_id": "T2-C12",
+      "page_id": "T2-C12-P040",
+      "page_number": 40,
+      "attempt_number": 1,
+      "page_started": true,
+      "generation_called": true,
+      "image_generated": true,
+      "tool_rejected": false,
+      "rejected_candidates": 1,
+      "corrections": 0,
+      "author_intervention": false,
+      "visual_review_done": true,
+      "failure_categories": [
+        "CAST_PRESENCE",
+        "NARRATIVE"
+      ],
+      "regeneration_reason_categories": [],
+      "recurrence": false,
+      "credits_consumed": null,
+      "timestamp": "2026-12-17T01:56:54.057Z",
+      "manifest_id": "T2-C12-P040-v1.5",
+      "preflight_status": "PRONTO",
+      "preflight_fingerprint": "0B6DC57E471ED6B5D058CF15324F744CDEE9B1B3AF2D9394F3EEB1D56966D0FB",
+      "prepared_prompt_sha256": "1A7199D598F14DB6F0113E67BB4F08D178A597835345EC6D9CC5F3FFBBFEB202",
+      "transmitted_prompt_sha256": "1A7199D598F14DB6F0113E67BB4F08D178A597835345EC6D9CC5F3FFBBFEB202",
+      "prepared_reference_ids": [
+        "R-FERNANDA",
+        "R-RILEY",
+        "R-SNAYMI",
+        "R-P038-RILEY-STATE",
+        "R-P039-ENVIRONMENT"
+      ],
+      "sent_reference_ids": [],
+      "attachment_order": [],
+      "omitted_reference_ids": [
+        "R-FERNANDA",
+        "R-RILEY",
+        "R-SNAYMI",
+        "R-P038-RILEY-STATE",
+        "R-P039-ENVIRONMENT"
+      ],
+      "acceptance_receipt": null,
+      "reference_acceptance": "NÃO ENVIADAS: criação nova; instrução da interface exige omitir arquivos de referência",
+      "tool_name": "image_gen.imagegen",
+      "tool_version": null,
+      "tool_response": "Imagem retornada e salva localmente; sem recibo de referências ou informação de créditos.",
+      "candidate_path": "K:/meu-manga/2° temporada/Capitulo 12 - Paz pós-tempestade/_execucao-v1.5-P033-P040-20261216/candidatas/040-tentativa-01.png",
+      "candidate_sha256": "957DE1911D9BE32581E8B01492D5231C248114933ADA87F49740CBB9204FF8DC",
+      "visual_review_id": "T2-C12-P040-CAND-01-VIV",
+      "rejection_reason": "Fernanda prevista visível no limite de P02 e reação silenciosa omitida; P02 contém apenas Riley.",
+      "correction_method": null,
+      "correction_justification": null,
+      "outcome": "REJECTED"
+    },
+    {
+      "attempt_id": "T2-C12-P040-T02-EDIT",
+      "chapter_id": "T2-C12",
+      "page_id": "T2-C12-P040",
+      "page_number": 40,
+      "attempt_number": 2,
+      "page_started": true,
+      "generation_called": true,
+      "image_generated": true,
+      "tool_rejected": false,
+      "rejected_candidates": 1,
+      "corrections": 1,
+      "author_intervention": false,
+      "visual_review_done": true,
+      "failure_categories": [
+        "OPERATIONAL_CONFORMANCE"
+      ],
+      "regeneration_reason_categories": [
+        "CAST_PRESENCE",
+        "NARRATIVE"
+      ],
+      "recurrence": false,
+      "credits_consumed": null,
+      "timestamp": "2026-12-17T02:01:35.383Z",
+      "manifest_id": "T2-C12-P040-v1.5",
+      "preflight_status": "PRONTO",
+      "preflight_fingerprint": "0B6DC57E471ED6B5D058CF15324F744CDEE9B1B3AF2D9394F3EEB1D56966D0FB",
+      "prepared_prompt_sha256": "47588030E367857092C7449B8541B7ACFD6F124BA32AC06C69147622CA8B773C",
+      "transmitted_prompt_sha256": "47588030E367857092C7449B8541B7ACFD6F124BA32AC06C69147622CA8B773C",
+      "prepared_reference_ids": [
+        "R-FERNANDA",
+        "R-RILEY",
+        "R-SNAYMI"
+      ],
+      "sent_reference_ids": [
+        "R-FERNANDA",
+        "R-RILEY",
+        "R-SNAYMI"
+      ],
+      "attachment_order": [
+        "CAND-01 (alvo de edição)",
+        "R-FERNANDA",
+        "R-RILEY",
+        "R-SNAYMI"
+      ],
+      "omitted_reference_ids": [
+        "R-P038-RILEY-STATE",
+        "R-P039-ENVIRONMENT"
+      ],
+      "edit_target_candidate_id": "T2-C12-P040-CAND-01",
+      "acceptance_receipt": null,
+      "reference_acceptance": "NÃO VERIFICÁVEL",
+      "tool_name": "image_gen.imagegen",
+      "tool_version": null,
+      "tool_response": "Candidata editada retornada e salva; sem recibos de aceitação de referências nem informação de créditos.",
+      "candidate_path": "K:/meu-manga/2° temporada/Capitulo 12 - Paz pós-tempestade/_execucao-v1.5-P033-P040-20261216/candidatas/040-tentativa-02.png",
+      "candidate_sha256": "ED05E85B8AE1F633F5B12F3EE02E14644828A53B6B8F85A93976052E1AC6CC92",
+      "visual_review_id": "T2-C12-P040-CAND-02-VIV",
+      "rejection_reason": "braincheck validate bloqueou a promoção porque pedido transmitido e pedido preparado divergiam.",
+      "correction_method": "LOCAL_EDIT",
+      "correction_justification": {
+        "error": "Fernanda prevista visível no limite de P02 e reação silenciosa omitida na candidata inicial.",
+        "error_id": "P040-P02-FERNANDA-OMITTED",
+        "severity": "MAJOR",
+        "impact": "O beat de reação silenciosa de Fernanda planejado no painel não aparecia; o elenco visível do P02 estava incompleto.",
+        "impact_material": true,
+        "hypothesis": "O close de Riley ocupou o quadro e o pedido inicial permitiu que Fernanda surgisse apenas opcionalmente na borda.",
+        "change": "Editar somente P02 para acrescentar parte reconhecível de Fernanda no limite esquerdo: cabelo ruivo/trançado, olho âmbar surpreso e ombro do uniforme escuro/dourado; manter Riley, fala e os outros sete painéis.",
+        "protected_elements": [
+          "oito painéis e ordem RTL",
+          "D37–D43 literais, com D42 em itálico",
+          "Riley verde sob capuz cobrindo as orelhas",
+          "uniforme, luvas e cicatrizes discretas de Fernanda",
+          "close de Snaymi só pelo rosto sem ferimentos/pose",
+          "cenário, entardecer, título, folio e divisórias"
+        ],
+        "strategy_id": "P040-LOCAL-EDIT-P02-FERNANDA-EDGE"
+      },
+      "outcome": "REJECTED"
+    },
+    {
+      "attempt_id": "T2-C12-P040-T03-EDIT",
+      "chapter_id": "T2-C12",
+      "page_id": "T2-C12-P040",
+      "page_number": 40,
+      "attempt_number": 3,
+      "page_started": true,
+      "generation_called": true,
+      "image_generated": true,
+      "tool_rejected": false,
+      "rejected_candidates": 0,
+      "corrections": 1,
+      "author_intervention": false,
+      "visual_review_done": true,
+      "failure_categories": [],
+      "regeneration_reason_categories": [
+        "OPERATIONAL_CONFORMANCE"
+      ],
+      "recurrence": false,
+      "credits_consumed": null,
+      "timestamp": "2026-12-17T02:08:02.962Z",
+      "manifest_id": "T2-C12-P040-v1.5",
+      "preflight_status": "PRONTO",
+      "preflight_fingerprint": "0B6DC57E471ED6B5D058CF15324F744CDEE9B1B3AF2D9394F3EEB1D56966D0FB",
+      "prepared_prompt_sha256": "3ABA947547B0A656E7C9775357C8EF6B4E9CBB3302A8D92AA23F3B7569639280",
+      "transmitted_prompt_sha256": "3ABA947547B0A656E7C9775357C8EF6B4E9CBB3302A8D92AA23F3B7569639280",
+      "prepared_reference_ids": [
+        "R-FERNANDA",
+        "R-RILEY",
+        "R-SNAYMI"
+      ],
+      "sent_reference_ids": [
+        "R-FERNANDA",
+        "R-RILEY",
+        "R-SNAYMI"
+      ],
+      "attachment_order": [
+        "CAND-02 (alvo de edição)",
+        "R-FERNANDA",
+        "R-RILEY",
+        "R-SNAYMI"
+      ],
+      "omitted_reference_ids": [
+        "R-P038-RILEY-STATE",
+        "R-P039-ENVIRONMENT"
+      ],
+      "edit_target_candidate_id": "T2-C12-P040-CAND-02",
+      "acceptance_receipt": null,
+      "reference_acceptance": "NÃO VERIFICÁVEL",
+      "tool_name": "image_gen.imagegen",
+      "tool_version": null,
+      "tool_response": "Candidata editada retornada e salva; sem recibos de aceitação de referências nem informação de créditos.",
+      "candidate_path": "K:/meu-manga/2° temporada/Capitulo 12 - Paz pós-tempestade/_execucao-v1.5-P033-P040-20261216/candidatas/040-tentativa-03.png",
+      "candidate_sha256": "D92CCB864E80387DCA8889FBDC6993BB067FD1C6B6C5872316E0EE1C5487A834",
+      "visual_review_id": "T2-C12-P040-CAND-03-VIV",
+      "rejection_reason": null,
+      "correction_method": "LOCAL_EDIT",
+      "correction_justification": {
+        "error": "A chamada anterior foi bloqueada na validação documental porque o texto transmitido não coincidia com o pedido preparado.",
+        "error_id": "P040-PROMPT-MISMATCH-T02",
+        "severity": "MAJOR",
+        "impact": "A candidata visualmente aprovada não podia ser promovida com proveniência incompatível; requisito de gate v1.5 é material.",
+        "impact_material": true,
+        "hypothesis": "O pedido curto de edição não foi anexado ao texto autocontido do manifesto, fazendo o braincheck detectar divergência.",
+        "change": "Recompor o pedido externo com todo o texto do Organizador mais adendo de correção; calcular o hash, validar e transmitir exatamente a mesma cadeia.",
+        "protected_elements": [
+          "oito painéis e ordem RTL",
+          "D37–D43 exatos, D42 em itálico",
+          "Fernanda visível em P02",
+          "identidade e figurino de Riley, Fernanda e Snaymi",
+          "P07 só o rosto sem condição corporal",
+          "entardecer, caminho, título e fólio"
+        ],
+        "strategy_id": "P040-ALIGN-PREPARED-AND-TRANSMITTED-TEXT"
+      },
+      "outcome": "APPROVED_TECHNICAL",
+      "acceptable_art_variation": true,
+      "page_review_status": "PRONTO_COM_VARIACOES_ARTISTICAS"
+    }
+  ],
+  "visual_review": [
+    {
+      "panel_id": "P01",
+      "character_id": "RILEY",
+      "category": "IDENTITY",
+      "expected": "Elfa, cabelo/olhos verdes; capuz cobre orelhas; roupa verde/branca/dourada.",
+      "observed": "Cabelo e olhos verdes, capuz cobrindo orelhas e roupa de viagem compatíveis; sem cajado.",
+      "evidence": "Inspeção visual direta da candidata P040 tentativa 03, exibida integralmente e ampliada nos quadros P02 e P07; comparação com o perfil ativo e referências canônicas inspecionadas.",
+      "severity": "INFO",
+      "result": "PASS",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P01",
+      "character_id": "FERNANDA",
+      "category": "IDENTITY",
+      "expected": "Humana, cabelo ruivo preso com tranças, olhos âmbar, uniforme escuro/dourado, luva completa.",
+      "observed": "Traços, tranças, uniforme e luva correspondem; sem chama ou ferimento.",
+      "evidence": "Inspeção visual direta da candidata P040 tentativa 03, exibida integralmente e ampliada nos quadros P02 e P07; comparação com o perfil ativo e referências canônicas inspecionadas.",
+      "severity": "INFO",
+      "result": "PASS",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P02",
+      "character_id": "RILEY",
+      "category": "IDENTITY",
+      "expected": "Cabelo/olhos verdes, capuz cobrindo orelhas, roupa de viagem; D37.",
+      "observed": "Close corresponde ao perfil; orelhas cobertas; D37 legível.",
+      "evidence": "Inspeção visual direta da candidata P040 tentativa 03, exibida integralmente e ampliada nos quadros P02 e P07; comparação com o perfil ativo e referências canônicas inspecionadas.",
+      "severity": "INFO",
+      "result": "PASS",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P02",
+      "character_id": "FERNANDA",
+      "category": "IDENTITY",
+      "expected": "Parcialmente visível na borda, ruiva/trançada, olho âmbar, uniforme escuro/dourado; surpresa silenciosa.",
+      "observed": "Olho âmbar, cabelo ruivo/trançado e ombro do uniforme aparecem na borda; surpresa visível, sem fala.",
+      "evidence": "Inspeção visual direta da candidata P040 tentativa 03, exibida integralmente e ampliada nos quadros P02 e P07; comparação com o perfil ativo e referências canônicas inspecionadas.",
+      "severity": "INFO",
+      "result": "PASS",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P03",
+      "character_id": "FERNANDA",
+      "category": "IDENTITY",
+      "expected": "Close humano, ruiva/trançada, olhos âmbar e uniforme escuro/dourado; questionadora e D38.",
+      "observed": "Identidade/roupa corretas, expressão questionadora e D38 legível.",
+      "evidence": "Inspeção visual direta da candidata P040 tentativa 03, exibida integralmente e ampliada nos quadros P02 e P07; comparação com o perfil ativo e referências canônicas inspecionadas.",
+      "severity": "INFO",
+      "result": "PASS",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P04",
+      "character_id": "RILEY",
+      "category": "IDENTITY",
+      "expected": "Elfa verde sob capuz cobrindo orelhas, roupa de viagem; segura a mão, diz D39.",
+      "observed": "Riley à esquerda, traços/roupa corretos, mão conectada, D39 legível.",
+      "evidence": "Inspeção visual direta da candidata P040 tentativa 03, exibida integralmente e ampliada nos quadros P02 e P07; comparação com o perfil ativo e referências canônicas inspecionadas.",
+      "severity": "INFO",
+      "result": "PASS",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P04",
+      "character_id": "FERNANDA",
+      "category": "IDENTITY",
+      "expected": "Ruiva/trançada, olhos âmbar, uniforme escuro/dourado, escuta Riley.",
+      "observed": "Fernanda à direita, perfil e figurino coerentes.",
+      "evidence": "Inspeção visual direta da candidata P040 tentativa 03, exibida integralmente e ampliada nos quadros P02 e P07; comparação com o perfil ativo e referências canônicas inspecionadas.",
+      "severity": "INFO",
+      "result": "PASS",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P05",
+      "character_id": "RILEY",
+      "category": "IDENTITY",
+      "expected": "Cabelo/olhos verdes sob capuz que cobre orelhas; roupa de viagem e D40.",
+      "observed": "Close corresponde; orelhas cobertas; D40 legível.",
+      "evidence": "Inspeção visual direta da candidata P040 tentativa 03, exibida integralmente e ampliada nos quadros P02 e P07; comparação com o perfil ativo e referências canônicas inspecionadas.",
+      "severity": "INFO",
+      "result": "PASS",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P06",
+      "character_id": "RILEY",
+      "category": "IDENTITY",
+      "expected": "À esquerda, perfil/roupa verde sob capuz; sustenta apoio e diz D41.",
+      "observed": "Riley à esquerda com perfil/traje corretos; D41 legível.",
+      "evidence": "Inspeção visual direta da candidata P040 tentativa 03, exibida integralmente e ampliada nos quadros P02 e P07; comparação com o perfil ativo e referências canônicas inspecionadas.",
+      "severity": "INFO",
+      "result": "PASS",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P06",
+      "character_id": "FERNANDA",
+      "category": "IDENTITY",
+      "expected": "À direita, ruiva/trançada, olhos âmbar, uniforme escuro/dourado, olhos úmidos.",
+      "observed": "Fernanda à direita com identidade/traje corretos e emoção comovida.",
+      "evidence": "Inspeção visual direta da candidata P040 tentativa 03, exibida integralmente e ampliada nos quadros P02 e P07; comparação com o perfil ativo e referências canônicas inspecionadas.",
+      "severity": "INFO",
+      "result": "PASS",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P07",
+      "character_id": "SNAYMI",
+      "category": "IDENTITY",
+      "expected": "Humano, cabelo castanho volumoso/desalinhado e olhos âmbar; só rosto, vulnerável; sem condição corporal inferida.",
+      "observed": "Rosto apenas, cabelo e olhos corretos, expressão suplicante; sem corpo, roupa, pose, lesão, sangue, bandagem, adaga, poder, Jamie ou cenário.",
+      "evidence": "Inspeção visual direta da candidata P040 tentativa 03, exibida integralmente e ampliada nos quadros P02 e P07; comparação com o perfil ativo e referências canônicas inspecionadas.",
+      "severity": "INFO",
+      "result": "PASS",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P08",
+      "character_id": "FERNANDA",
+      "category": "IDENTITY",
+      "expected": "Ruiva/trançada, olhos âmbar, uniforme/luvas; aperta mão de Riley, lágrimas e pequeno sorriso.",
+      "observed": "Identidade/roupa corretas; mãos enluvadas juntas, lágrimas e sorriso sutil; sem brilho/ferida.",
+      "evidence": "Inspeção visual direta da candidata P040 tentativa 03, exibida integralmente e ampliada nos quadros P02 e P07; comparação com o perfil ativo e referências canônicas inspecionadas.",
+      "severity": "INFO",
+      "result": "PASS",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P08",
+      "character_id": "RILEY",
+      "category": "IDENTITY",
+      "expected": "Cabelo/olhos verdes, capuz sobre orelhas, roupa de viagem; acolhe sem fala.",
+      "observed": "Riley identificável, orelhas cobertas, roupa correta; sem cajado ou fala.",
+      "evidence": "Inspeção visual direta da candidata P040 tentativa 03, exibida integralmente e ampliada nos quadros P02 e P07; comparação com o perfil ativo e referências canônicas inspecionadas.",
+      "severity": "INFO",
+      "result": "PASS",
+      "impact_material": false
+    }
+  ],
+  "correction_plan": null,
+  "preflight": {
+    "recorded_fingerprint": "0B6DC57E471ED6B5D058CF15324F744CDEE9B1B3AF2D9394F3EEB1D56966D0FB",
+    "status": "PRONTO",
+    "last_attempt": {
+      "status": "PRONTO",
+      "recorded_fingerprint": "0B6DC57E471ED6B5D058CF15324F744CDEE9B1B3AF2D9394F3EEB1D56966D0FB",
+      "execution_fingerprint": "CE9D877407E3A036917E6251535D850FFA71D822A0BE904F784CF72148A53B19",
+      "sequence_next_page": 40,
+      "attempt": 3,
+      "tool_gate_passed": true
+    }
+  },
+  "generation_policy": {
+    "max_generation_images_per_page": 3,
+    "max_additional_attempts": 2,
+    "retry_requires_material_critical_or_major_failure": true,
+    "stop_after_three_without_approval": true
+  },
+  "page_review": {
+    "candidate_id": "T2-C12-P040-CAND-03",
+    "panel_count_expected": 8,
+    "panel_count_observed": 8,
+    "checks": [
+      {
+        "category": "READING_ORDER",
+        "expected": "P01→P02→P03→P04→P05→P06→P07→P08; faixas bilaterais lidas RTL.",
+        "observed": "P02 à direita precede P03 à esquerda; P05 à direita precede P06 à esquerda; as faixas largas seguem em ordem.",
+        "evidence": "Inspeção visual das molduras, balões e sequência.",
+        "severity": "INFO",
+        "result": "PASS",
+        "impact_material": false
+      },
+      {
+        "category": "NARRATIVE",
+        "expected": "Apoio e aconselhamento de Riley; lembrança subjetiva de Snaymi; retorno e agradecimento de Fernanda.",
+        "observed": "Oito acontecimentos estão presentes; Fernanda reage no P02, Snaymi só aparece no flashback e Jamie não aparece.",
+        "evidence": "Conferência painel a painel contra storyboard e manifesto.",
+        "severity": "INFO",
+        "result": "PASS",
+        "impact_material": false
+      },
+      {
+        "category": "DIALOGUE_LEGIBILITY",
+        "expected": "D37–D43 literais e atribuídos corretamente; D42 em itálico; título e fólio.",
+        "observed": "Todas as falas estão corretas e legíveis; D42 em itálico; título e 040 presentes.",
+        "evidence": "Leitura direta de todos os balões, cabeçalho e rodapé.",
+        "severity": "INFO",
+        "result": "PASS",
+        "impact_material": false
+      },
+      {
+        "category": "CONTINUITY",
+        "expected": "Mesmo caminho e entardecer rosa/laranja/violeta; Riley verde sob capuz cobrindo orelhas; Fernanda com uniforme e luvas; Snaymi sem inferir ferimentos.",
+        "observed": "Ambiente e luz mantidos; perfis/roupas coerentes; orelhas de Riley ocultas; P07 só rosto de Snaymi sem pose/feridas; mãos unidas mantidas.",
+        "evidence": "Comparação com páginas 038–039, perfis ativos e referências canônicas inspecionadas.",
+        "severity": "INFO",
+        "result": "PASS",
+        "impact_material": false
+      },
+      {
+        "category": "GEOMETRY",
+        "expected": "Oito painéis separados e ordem composta da direita para a esquerda.",
+        "observed": "Oito painéis; P05/P06 ajustados de lado para a leitura RTL sem perda de conteúdo.",
+        "evidence": "Contagem visual e leitura das faixas; ajuste compositivo sem impacto narrativo.",
+        "severity": "ART_VARIATION",
+        "result": "ACCEPTABLE_VARIATION",
+        "impact_material": false
+      }
+    ]
+  }
+}

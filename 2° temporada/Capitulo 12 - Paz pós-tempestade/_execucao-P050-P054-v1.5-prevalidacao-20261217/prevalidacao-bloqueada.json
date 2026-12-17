@@ -1,0 +1,94 @@
+{
+  "protocol_version": "1.5",
+  "batch_id": "T2-C12-P050-P054-v1.5",
+  "source_package": "_storyboard-P050-P054-v1.5",
+  "status": "BLOCKED_BY_SEQUENCE_BEFORE_GENERATION",
+  "validated_at": "2026-12-17T01:18:30-03:00",
+  "source_sha256": {
+    "storyboard": "48A0D83CC1EAF7DCD60F90726031CC73623D82637B95CEBD3E179392FB311646",
+    "source_text": "9C6D39FD5D9CF6C3AA3244B69775C3AE00DAFAABE71C2F6A35E000AAFED0B16A",
+    "coverage": "E3174A575A9AD5283116BFDAC1983B45F4F4FB472D162A5D4EABCED9DA19441F"
+  },
+  "pages": {
+    "050": {
+      "panels": 8,
+      "fingerprint": "89F66374462BDD478FD6C5B0D6266012FA3187D4A3FFC57B52375C8A9073A82D",
+      "braincheck_validate": "PRONTO",
+      "invalid": [],
+      "blockers": [],
+      "not_verifiable": [
+        "bloqueio técnico da chamada de imagem não comprovado; usar gate operacional",
+        "limite técnico de referências simultâneas não confirmado"
+      ],
+      "images_generated": 0,
+      "observed_panels": null
+    },
+    "051": {
+      "panels": 8,
+      "fingerprint": "15E0F17C7D012D394C0E8DBB940A1F7C345631ADBAA8A0CE09E96D3A78F6649A",
+      "braincheck_validate": "PRONTO",
+      "invalid": [],
+      "blockers": [],
+      "not_verifiable": [
+        "bloqueio técnico da chamada de imagem não comprovado; usar gate operacional",
+        "limite técnico de referências simultâneas não confirmado"
+      ],
+      "images_generated": 0,
+      "observed_panels": null
+    },
+    "052": {
+      "panels": 9,
+      "fingerprint": "18B6CD982B6E06D2D0E1831ED22B3009D0CF81C868B538EECA13035786CD7BCB",
+      "braincheck_validate": "PRONTO",
+      "invalid": [],
+      "blockers": [],
+      "not_verifiable": [
+        "bloqueio técnico da chamada de imagem não comprovado; usar gate operacional",
+        "limite técnico de referências simultâneas não confirmado"
+      ],
+      "images_generated": 0,
+      "observed_panels": null
+    },
+    "053": {
+      "panels": 9,
+      "fingerprint": "BD6ACA6FC9032B3368A1F63F980B147261594F9A02AF34115103E8DDE5959C87",
+      "braincheck_validate": "PRONTO",
+      "invalid": [],
+      "blockers": [],
+      "not_verifiable": [
+        "bloqueio técnico da chamada de imagem não comprovado; usar gate operacional",
+        "limite técnico de referências simultâneas não confirmado"
+      ],
+      "images_generated": 0,
+      "observed_panels": null
+    },
+    "054": {
+      "panels": 9,
+      "fingerprint": "5E2AA6E3EAF85401304847F2A6526171F4A654B22CE07952C900188FB9D41755",
+      "braincheck_validate": "PRONTO",
+      "invalid": [],
+      "blockers": [],
+      "not_verifiable": [
+        "bloqueio técnico da chamada de imagem não comprovado; usar gate operacional",
+        "limite técnico de referências simultâneas não confirmado"
+      ],
+      "images_generated": 0,
+      "observed_panels": null
+    }
+  },
+  "actual_sequence": {
+    "status": "PRONTO",
+    "last_contiguous_page": 47,
+    "max_page": 47,
+    "gaps": [],
+    "issues": [],
+    "next_page": 48,
+    "official_pages_048_049_present": false
+  },
+  "package_snapshot_note": "VALIDACAO.md do pacote registra um retrato anterior (P001-P037, próxima P038) e reservas planejadas P038-P049; não substitui a consulta atual da rota.",
+  "blocker": "O pacote autorizado começa em P050, mas a rota oficial tem a página P048 como próximo número. P048 permanece bloqueada e P049 não foi produzida no lote anterior. P050 retoma Snaymi e Fernanda caminhando na estrada após a saída da cabana, portanto saltar P048-P049 quebraria a progressão e a continuidade. Esta autorização não abrange páginas 048-049; nenhuma imagem deste lote foi gerada.",
+  "generation_tool_invocations": 0,
+  "images_generated": 0,
+  "geometry_only_regenerations": 0,
+  "next_action": "Resolver/produzir as páginas 048-049 dentro de autorização apropriada; então retomar P050-P054 mantendo este pacote-fonte intacto."
+}

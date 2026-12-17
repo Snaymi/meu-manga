@@ -1,0 +1,60 @@
+{
+  "assessment_type": "RETROSPECTIVE_NOT_APPROVAL",
+  "candidate_id": "T2-C12-P029-CAND-04",
+  "policy_version": "1.5",
+  "source_manifest_sha256": "4EBAD3170EDAACB1C7F4D5B7F382DD0AB3E7D694E7C713FA42A19BE6D7364E4C",
+  "candidate_sha256": "BF3F5CF8A7AD7707635229E42F2D301E7CB83964D5FA8D1A8B8A4FA3774BB97E",
+  "visual_inspection": {
+    "candidate_sha256": "BF3F5CF8A7AD7707635229E42F2D301E7CB83964D5FA8D1A8B8A4FA3774BB97E",
+    "evidence": "Imagem aberta e inspecionada integralmente. Cinco molduras narrativas legíveis; cabeçalho/folio preservados; estados visíveis coerentes: círculo de Riley aparece no P01 e está apagado no P02, onde a mão está abaixo do rosto; elenco/roupas avaliados com VIV histórico; diálogos e ordem observáveis. Geometria difere dos percentuais, sem corte ou consequência material observada."
+  },
+  "visual_review_overrides": [],
+  "page_review": {
+    "candidate_id": "T2-C12-P029-CAND-04",
+    "panel_count_expected": 5,
+    "panel_count_observed": 5,
+    "checks": [
+      {
+        "category": "READING_ORDER",
+        "expected": "Cinco painéis na ordem do storyboard",
+        "observed": "Cinco molduras discerníveis: faixas superiores em sequência e os dois quadros inferiores da esquerda para a direita",
+        "evidence": "Inspeção integral da candidata P029 CAND-04",
+        "severity": "INFO",
+        "result": "PASS"
+      },
+      {
+        "category": "NARRATIVE",
+        "expected": "Reencontro, Riley encerra o círculo, reação à conversa no quarto, Fernanda responde e Lufa reage",
+        "observed": "Eventos e falas retratados na sequência indicada; círculo apaga do P01 para o P02 e não há omissão evidente de beat",
+        "evidence": "Comparação visual com storyboard-P029-P032-v1.4 e inspeção da candidata",
+        "severity": "INFO",
+        "result": "PASS"
+      },
+      {
+        "category": "DIALOGUE_LEGIBILITY",
+        "expected": "Falas essenciais legíveis e atribuídas corretamente",
+        "observed": "Cartelas e balões legíveis na visualização integral, sem corte de texto observado",
+        "evidence": "Inspeção visual da candidata; balões identificáveis por posição e personagem",
+        "severity": "INFO",
+        "result": "PASS"
+      },
+      {
+        "category": "CONTINUITY",
+        "expected": "Elenco, perfis e estados coerentes com o manifesto e a ordem de cena",
+        "observed": "Elenco/figurinos marcados PASS no VIV histórico; Riley passa de magia ativa a círculo apagado e mão abaixada; Syrax permanece ausente",
+        "evidence": "VIV histórico por personagem/painel mais inspeção visual direta da candidata",
+        "severity": "INFO",
+        "result": "PASS"
+      },
+      {
+        "category": "GEOMETRY",
+        "expected": "Distribuição planejada de cinco painéis como guia compositivo",
+        "observed": "Alturas e proporções de algumas molduras diferem do mapa; todos os cinco painéis e conteúdos permanecem discerníveis",
+        "evidence": "Comparação da candidata com medidas do storyboard e inspeção de conteúdo, leitura e margens",
+        "severity": "MAJOR",
+        "result": "FAIL",
+        "impact_material": false
+      }
+    ]
+  }
+}

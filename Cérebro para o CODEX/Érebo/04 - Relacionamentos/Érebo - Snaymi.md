@@ -30,3 +30,8 @@ No capítulo 4 da segunda temporada, Snaymi cede o controle voluntariamente e É
 - Snaymi mantém sua personalidade e decisões próprias.
 - A energia dourada habitual é produzida pelo corpo do protagonista.
 - A regeneração da metade esquerda não é um favor deliberado de Érebo.
+
+<!-- t2-cap11-erebo-snaymi -->
+## Capítulo 11 — pacto e controle temporário
+
+Snaymi decide aceitar o pacto antes de ceder o corpo. Pela primeira vez, Érebo controla o receptáculo durante os 60 segundos combinados; a contenção passa do nível 4 ao nível 3 e Érebo devolve o controle no limite do minuto. Snaymi afirma que caçará o Caos junto dele e pede que Jamie sofra. O desejo de vingança não elimina a diferença de objetivos nem confirma confiança ou amizade entre os dois. Érebo permanece contido, e o primeiro período foi consumido integralmente. [[Temporada 2/Capítulo 11 - Uma Vingança Fraternal]]

@@ -1,0 +1,20 @@
+{
+  "page": 45,
+  "manifest": "manifestos-execucao/045.manifest.json",
+  "candidate_id": "T2-C12-P045-CAND-01",
+  "final_path": "045.png",
+  "sha256": "75B81710CBBD76AEAA8FB98F0AC5BDB297BB1448431A9C3B809EA2752E4ABBB3",
+  "panel_count_expected": 8,
+  "panel_count_observed": 8,
+  "generation_calls": 1,
+  "images_generated": 1,
+  "approved_on_first_attempt": true,
+  "additional_attempts": 0,
+  "geometry_only_regenerations": 0,
+  "review": "PRONTO",
+  "minor_variations": [
+    "Brilho quente abstrato no painel de lembrança, aceito como tratamento interno sem evento específico ou poder ativo."
+  ],
+  "saved_at": "2026-12-17T00:41:13.2502469-03:00",
+  "next_page": 46
+}

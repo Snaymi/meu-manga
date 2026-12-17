@@ -1,0 +1,1114 @@
+{
+  "protocol_version": "1.5",
+  "chapter": {
+    "id": "T2-C12",
+    "season": 2,
+    "number": 12,
+    "title": "Paz Pós-Tempestade"
+  },
+  "page_number": 37,
+  "storyboard": {
+    "id": "T2-C12-P033-P040-v1.5",
+    "path": "storyboard-P033-P040-v1.5.md",
+    "status": "APPROVED"
+  },
+  "panel_count": 5,
+  "roster": [
+    "FERNANDA",
+    "SNAYMI",
+    "MIKU",
+    "LUFA"
+  ],
+  "characters": [
+    {
+      "id": "FERNANDA",
+      "name": "Fernanda",
+      "aliases": []
+    },
+    {
+      "id": "SNAYMI",
+      "name": "Snaymi",
+      "aliases": []
+    },
+    {
+      "id": "MIKU",
+      "name": "Miku",
+      "aliases": []
+    },
+    {
+      "id": "LUFA",
+      "name": "Lufa",
+      "aliases": []
+    }
+  ],
+  "profiles": [
+    {
+      "id": "FERNANDA-12-COMBATE",
+      "character_id": "FERNANDA",
+      "status": "ACTIVE",
+      "valid_from_page": 1,
+      "valid_to_page": null,
+      "form": "humana",
+      "outfit_id": "FERNANDA-12-COMBATE",
+      "hairstyle_id": "FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS",
+      "temporary_state": {
+        "scars": "memória: cicatrizes permanentes discretas ao iniciar a lembrança; luminosidade aparece somente no insert E30, sem causa ou instante exatos"
+      },
+      "sources": [
+        {
+          "id": "S1",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Fernanda\\01 - Identidade\\Fernanda - Ficha Mestre.md",
+          "kind": "CANONICAL",
+          "field": "identidade, anatomia e cabelo",
+          "sha256": "D80DA16A45FA2BAC8E4C60064FA09B73A61F70DB1DF99F3871DDBF86048F24ED"
+        },
+        {
+          "id": "S2",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Fernanda\\06 - Referências Visuais\\Fernanda - Guia Visual.md",
+          "kind": "CANONICAL",
+          "field": "aparência e figurino",
+          "sha256": "47A17A3720BA2033BC74DAB0F5E4B4189F5E18D701F59437F46479EAC269FDA8"
+        },
+        {
+          "id": "S3",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Fernanda\\05 - Continuidade e Segredos\\Fernanda - Estado Atual.md",
+          "kind": "CANONICAL",
+          "field": "estado atual",
+          "sha256": "C3E8B7BCA812D9BD7AAEA9AE84B4DDD951E1B248E5F8AA7C849A0E147E8D00E4"
+        },
+        {
+          "id": "S4",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Fernanda\\03 - Poderes e Combate\\Fernanda - Cicatrizes e Chamas Azuis.md",
+          "kind": "CANONICAL",
+          "field": "cicatrizes e estados de luminosidade",
+          "sha256": "11D621B5BE31F672E190F82F5D7176F0A51C1E12077719373790C23983DE37C3"
+        },
+        {
+          "id": "S5",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Capítulo 11 - Uma Vingança Fraternal.md",
+          "kind": "CANONICAL",
+          "field": "continuidade de roupa e efeitos no Capítulo 11",
+          "sha256": "2700E1B9A18BC98B753654A7F78C6188E9B2E3B47D24ADEC0AB98724D5FD6648"
+        },
+        {
+          "id": "S6",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Capítulo 12 - Preparação.md",
+          "kind": "CANONICAL",
+          "field": "perfil visual ativo do Capítulo 12",
+          "sha256": "BF3E3B0CC841DBB681863D8376B472282380C68B71C31110B5FF51E61BE53850"
+        }
+      ],
+      "anchors": [
+        {
+          "id": "FERNANDA-A1",
+          "text": "cabelos ruivos longos em rabo de cavalo alto com tranças laterais, olhos âmbar",
+          "source_id": "S2"
+        },
+        {
+          "id": "FERNANDA-A2",
+          "text": "uniforme imperial de combate escuro com detalhes dourados, luvas, proteções e botas altas",
+          "source_id": "S6"
+        },
+        {
+          "id": "FERNANDA-A3",
+          "text": "cicatrizes de queimadura permanentes, sem feridas abertas; discretas em repouso e luminosas somente no estado de memória indicado",
+          "source_id": "S4"
+        }
+      ]
+    },
+    {
+      "id": "SNAYMI-12-BASE",
+      "character_id": "SNAYMI",
+      "status": "ACTIVE",
+      "valid_from_page": 1,
+      "valid_to_page": null,
+      "form": "humano",
+      "outfit_id": "SNAYMI-12-AVENTURA",
+      "hairstyle_id": "SNAYMI-CASTANHO-DESALINHADO",
+      "temporary_state": {
+        "condition": "memória do Capítulo 11; estado corporal não detalhado no pedido de segurança",
+        "modes": "BIOCOLOR e Assassin Mode inativos no presente; sem uso de magia confirmado",
+        "dagger": "localização da adaga física desconhecida; não desenhar"
+      },
+      "sources": [
+        {
+          "id": "S1",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Snaymi\\01 - Identidade\\Snaymi - Ficha Mestre.md",
+          "kind": "CANONICAL",
+          "field": "identidade e anatomia",
+          "sha256": "1B113F8D4864C0D5BED6D5DCBD7E9B9F489BB96CA64AC0AC416D2AA89BC3B87E"
+        },
+        {
+          "id": "S2",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Snaymi\\06 - Referências Visuais\\Snaymi - Guia Visual.md",
+          "kind": "CANONICAL",
+          "field": "aparência e figurino",
+          "sha256": "176C4E82DE7A5BCEED50392C1C41AE9867DD375A3431C009DF711CA2F8DC461E"
+        },
+        {
+          "id": "S3",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Snaymi\\05 - Continuidade e Segredos\\Snaymi - Estado Atual.md",
+          "kind": "CANONICAL",
+          "field": "estado atual",
+          "sha256": "8EABE8EB294DC24F263E9BFCBF1DB89BD0BD5107AA0A704DE4C21FC139747456"
+        },
+        {
+          "id": "S4",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Snaymi\\03 - Poderes e Combate\\Snaymi - Condição Física e Regeneração.md",
+          "kind": "CANONICAL",
+          "field": "ferimento e condição física",
+          "sha256": "EB70F280B8EEF8A15D65282B0586E5EC94864375FEB379C70FB97D13FE8EBA88"
+        },
+        {
+          "id": "S5",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Capítulo 11 - Uma Vingança Fraternal.md",
+          "kind": "CANONICAL",
+          "field": "estados e figurino ao fim do Capítulo 11",
+          "sha256": "2700E1B9A18BC98B753654A7F78C6188E9B2E3B47D24ADEC0AB98724D5FD6648"
+        },
+        {
+          "id": "S6",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Capítulo 12 - Preparação.md",
+          "kind": "CANONICAL",
+          "field": "continuidade visual do Capítulo 12",
+          "sha256": "BF3E3B0CC841DBB681863D8376B472282380C68B71C31110B5FF51E61BE53850"
+        }
+      ],
+      "anchors": [
+        {
+          "id": "SNAYMI-A1",
+          "text": "cabelos castanhos volumosos e desalinhados, olhos âmbar",
+          "source_id": "S2"
+        },
+        {
+          "id": "SNAYMI-A2",
+          "text": "casaco de aventura escuro com gola de pelo e detalhes dourados, túnica escura, cinto marrom, calças e botas",
+          "source_id": "S6"
+        }
+      ]
+    },
+    {
+      "id": "MIKU-12-HUMANOIDE",
+      "character_id": "MIKU",
+      "status": "ACTIVE",
+      "valid_from_page": 1,
+      "valid_to_page": null,
+      "form": "humanoide felina",
+      "outfit_id": "MIKU-12-HUMANOIDE-COMBATE",
+      "hairstyle_id": "MIKU-CABELO-VIOLETA-ESCURO",
+      "temporary_state": {
+        "form": "pequena forma felina adormecida ao receber o pedido; forma humanoide ao carregar Snaymi no túnel; transições diretamente registradas conforme Capítulo 11"
+      },
+      "sources": [
+        {
+          "id": "S1",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Miku\\01 - Identidade\\Miku - Ficha Mestre.md",
+          "kind": "CANONICAL",
+          "field": "identidade e espécie",
+          "sha256": "08F864FC7E2FA2C06F80130B4038CF3E8BF301D205FA8311B1AA49BFDBDABDC9"
+        },
+        {
+          "id": "S2",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Miku\\06 - Referências Visuais\\Miku - Guia Visual.md",
+          "kind": "CANONICAL",
+          "field": "aparência, forma pequena e figurino",
+          "sha256": "1C49FEDF86D675EAD5A127036D3F36037525D493BA14AC55C270D2B16E73FFD5"
+        },
+        {
+          "id": "S3",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Miku\\05 - Continuidade e Segredos\\Miku - Estado Atual.md",
+          "kind": "CANONICAL",
+          "field": "formas e estados ao fim do Capítulo 11",
+          "sha256": "BCD315DEA2F3173C1A50DDD5467C01A77647BA0A91A3702DC4B2F6A7AE8D3AB0"
+        },
+        {
+          "id": "S4",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Capítulo 11 - Uma Vingança Fraternal.md",
+          "kind": "CANONICAL",
+          "field": "transformação e retorno à forma humanoide no Capítulo 11",
+          "sha256": "2700E1B9A18BC98B753654A7F78C6188E9B2E3B47D24ADEC0AB98724D5FD6648"
+        },
+        {
+          "id": "S5",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Capítulo 12 - Preparação.md",
+          "kind": "CANONICAL",
+          "field": "perfil visual ativo do Capítulo 12",
+          "sha256": "BF3E3B0CC841DBB681863D8376B472282380C68B71C31110B5FF51E61BE53850"
+        }
+      ],
+      "anchors": [
+        {
+          "id": "MIKU-A1",
+          "text": "identidade felina reconhecível por traços escuros e detalhes violetas",
+          "source_id": "S2"
+        },
+        {
+          "id": "MIKU-A2",
+          "text": "na forma humanoide: cabelos longos escuros com reflexos violetas, olhos dourados, orelhas e cauda felinas",
+          "source_id": "S2"
+        },
+        {
+          "id": "MIKU-A3",
+          "text": "na forma humanoide, traje de combate preto e violeta com detalhes dourados, pelagem nas extremidades e guizo na cauda",
+          "source_id": "S5"
+        }
+      ]
+    },
+    {
+      "id": "LUFA-12-ARQUEIRA",
+      "character_id": "LUFA",
+      "status": "ACTIVE",
+      "valid_from_page": 1,
+      "valid_to_page": null,
+      "form": "humanoide",
+      "outfit_id": "LUFA-12-ARQUEIRA",
+      "hairstyle_id": "LUFA-CABELO-NEGRO-LONGO-FLORAL",
+      "temporary_state": {
+        "memory_status": "presente na lembrança; sem mudança de estado neste trecho",
+        "bow": "localização/recuperação do arco não confirmada"
+      },
+      "sources": [
+        {
+          "id": "S1",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Lufa\\01 - Identidade\\Lufa - Ficha Mestre.md",
+          "kind": "CANONICAL",
+          "field": "identidade e espécie",
+          "sha256": "D008F8E7336696E477DB663A5CDAC44275F9D3ACD1AFD13FDF8E93870C634D7C"
+        },
+        {
+          "id": "S2",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Lufa\\06 - Referências Visuais\\Lufa - Guia Visual.md",
+          "kind": "CANONICAL",
+          "field": "aparência e roupa",
+          "sha256": "600E634001342A7FFCE01D8F41F137EBD1AD6685E6499A74723E025A404CEABD"
+        },
+        {
+          "id": "S3",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Lufa\\05 - Continuidade e Segredos\\Lufa - Estado Atual.md",
+          "kind": "CANONICAL",
+          "field": "memória e estado atual",
+          "sha256": "AC0E98E6E610183B83DC77265CA4E82C7BB5D5AFB14FB613807E46AF12E5A3ED"
+        },
+        {
+          "id": "S4",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Capítulo 11 - Uma Vingança Fraternal.md",
+          "kind": "CANONICAL",
+          "field": "estado ao fim do Capítulo 11",
+          "sha256": "2700E1B9A18BC98B753654A7F78C6188E9B2E3B47D24ADEC0AB98724D5FD6648"
+        },
+        {
+          "id": "S5",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Capítulo 12 - Preparação.md",
+          "kind": "CANONICAL",
+          "field": "perfil visual ativo do Capítulo 12",
+          "sha256": "BF3E3B0CC841DBB681863D8376B472282380C68B71C31110B5FF51E61BE53850"
+        }
+      ],
+      "anchors": [
+        {
+          "id": "LUFA-A1",
+          "text": "cabelos negros longos e olhos âmbar",
+          "source_id": "S2"
+        },
+        {
+          "id": "LUFA-A2",
+          "text": "roupa de arqueira verde e creme, couro marrom e manto verde",
+          "source_id": "S5"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "R-SNAYMI",
+      "path": "referencias/R-SNAYMI.png",
+      "character_id": "SNAYMI",
+      "profile_id": "SNAYMI-12-BASE",
+      "purpose": "IDENTITY",
+      "active": true,
+      "selected": true,
+      "essential": true,
+      "deliverability": "AVAILABLE",
+      "sha256": "2D1A3BEDFDE5E8544B9CE854A1A29D72B616DF8FAF96AD7C8B9E30735D36A4D0",
+      "origin_path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Referências Visuais\\Capítulo 11\\Snaymi - figurino de aventura.png",
+      "source_sha256": "2D1A3BEDFDE5E8544B9CE854A1A29D72B616DF8FAF96AD7C8B9E30735D36A4D0",
+      "status": "PREPARADA PARA ENVIO",
+      "history": [
+        "LOCALIZADA",
+        "LIDA",
+        "INSPECIONADA",
+        "SELECIONADA",
+        "PREPARADA PARA ENVIO"
+      ],
+      "inspection": {
+        "status": "PASS",
+        "visual_subject_id": "SNAYMI",
+        "evidence": "Quadro principal identifica Snaymi por cabelos castanhos volumosos, olhos âmbar e casaco escuro comprido com gola de pelo e detalhes dourados; os demais textos da arte são ignorados."
+      }
+    },
+    {
+      "id": "R-FERNANDA",
+      "path": "referencias/R-FERNANDA.png",
+      "character_id": "FERNANDA",
+      "profile_id": "FERNANDA-12-COMBATE",
+      "purpose": "IDENTITY",
+      "active": true,
+      "selected": true,
+      "essential": true,
+      "deliverability": "AVAILABLE",
+      "sha256": "9485C44C10D361724847EBB897CABDE6ED6FCC26DE0FA0BA11D5B38E07EE27B9",
+      "origin_path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Referências Visuais\\Capítulo 11\\Fernanda - uniforme imperial de combate.png",
+      "source_sha256": "9485C44C10D361724847EBB897CABDE6ED6FCC26DE0FA0BA11D5B38E07EE27B9",
+      "status": "PREPARADA PARA ENVIO",
+      "history": [
+        "LOCALIZADA",
+        "LIDA",
+        "INSPECIONADA",
+        "SELECIONADA",
+        "PREPARADA PARA ENVIO"
+      ],
+      "inspection": {
+        "status": "PASS",
+        "visual_subject_id": "FERNANDA",
+        "evidence": "Imagem corrigida do perfil mostra Fernanda de cabelos ruivos presos com tranças laterais, olhos âmbar e uniforme imperial escuro/dourado com luvas e proteções. Textos da arte não são conteúdo do mangá."
+      }
+    },
+    {
+      "id": "R-MIKU-SMALL",
+      "path": "referencias/R-MIKU-FORMA-PEQUENA.png",
+      "character_id": "MIKU",
+      "profile_id": "MIKU-12-HUMANOIDE",
+      "purpose": "FORM",
+      "active": true,
+      "selected": true,
+      "essential": false,
+      "deliverability": "AVAILABLE",
+      "sha256": "EE15632C2863477FCE00BB72E467D8F500C5D4C6D6B80EF29076565D0A3EBB8F",
+      "origin_path": "K:\\meu-manga\\Cérebro para o CODEX\\Miku\\06 - Referências Visuais\\Imagens\\Miku sem capuz.png",
+      "source_sha256": "EE15632C2863477FCE00BB72E467D8F500C5D4C6D6B80EF29076565D0A3EBB8F",
+      "status": "PREPARADA PARA ENVIO",
+      "history": [
+        "LOCALIZADA",
+        "LIDA",
+        "INSPECIONADA",
+        "SELECIONADA",
+        "PREPARADA PARA ENVIO"
+      ],
+      "inspection": {
+        "status": "PASS",
+        "visual_subject_id": "MIKU",
+        "evidence": "A pequena gata preta com adorno violeta e guizo aparece separada no canto inferior da referência. Usar somente essa forma pequena em P037-P01; não importar o traje humanoide da figura principal."
+      }
+    },
+    {
+      "id": "R-LUFA",
+      "path": "referencias/R-LUFA.png",
+      "character_id": "LUFA",
+      "profile_id": "LUFA-12-ARQUEIRA",
+      "purpose": "IDENTITY",
+      "active": true,
+      "selected": true,
+      "essential": true,
+      "deliverability": "AVAILABLE",
+      "sha256": "F9448878DB39F6EDD53FC9CEC70AC28B01015DC7BDE2192A2060631E39D77DF6",
+      "origin_path": "K:\\meu-manga\\Cérebro para o CODEX\\Lufa\\06 - Referências Visuais\\Imagens\\LUFA.png",
+      "source_sha256": "F9448878DB39F6EDD53FC9CEC70AC28B01015DC7BDE2192A2060631E39D77DF6",
+      "status": "PREPARADA PARA ENVIO",
+      "history": [
+        "LOCALIZADA",
+        "LIDA",
+        "INSPECIONADA",
+        "SELECIONADA",
+        "PREPARADA PARA ENVIO"
+      ],
+      "inspection": {
+        "status": "PASS",
+        "visual_subject_id": "LUFA",
+        "evidence": "Imagem mostra Lufa, cabelo negro comprido, olhos âmbar, roupa verde e creme, couro marrom e manto verde. Arco e flechas visíveis na referência não implicam que estejam com ela nesta cena."
+      }
+    },
+    {
+      "id": "R-FERNANDA-SCARS",
+      "path": "referencias/R-FERNANDA-CICATRIZES.png",
+      "character_id": "FERNANDA",
+      "profile_id": "FERNANDA-12-COMBATE",
+      "purpose": "TEMPORARY_STATE",
+      "active": true,
+      "selected": true,
+      "essential": false,
+      "deliverability": "AVAILABLE",
+      "sha256": "5442B7215BC25F7D610FAA90EDD1F30B44467C52EA302BF9CBDE3487626DCA0E",
+      "origin_path": "K:\\meu-manga\\Cérebro para o CODEX\\Fernanda\\06 - Referências Visuais\\Imagens\\Fernanda - cicatrizes acesas.png",
+      "source_sha256": "5442B7215BC25F7D610FAA90EDD1F30B44467C52EA302BF9CBDE3487626DCA0E",
+      "status": "PREPARADA PARA ENVIO",
+      "history": [
+        "LOCALIZADA",
+        "LIDA",
+        "INSPECIONADA",
+        "SELECIONADA",
+        "PREPARADA PARA ENVIO"
+      ],
+      "inspection": {
+        "status": "PASS",
+        "visual_subject_id": "FERNANDA",
+        "evidence": "Imagem mostra cicatrizes luminosas azul-claras no pescoço e braços. Usar somente localização/paleta da luz sobre marcas; ignorar roupa, espada, fogo laranja e pose, mantendo o uniforme de Capítulo 11."
+      }
+    },
+    {
+      "id": "R-MIKU",
+      "path": "referencias/R-MIKU.png",
+      "character_id": "MIKU",
+      "profile_id": "MIKU-12-HUMANOIDE",
+      "purpose": "IDENTITY",
+      "active": true,
+      "selected": true,
+      "essential": true,
+      "deliverability": "AVAILABLE",
+      "sha256": "7CAA400BC62985D1EE5F56EE6DA5083D4B467F9A4352D59B8C51BF3C9227F63C",
+      "origin_path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Referências Visuais\\Capítulo 11\\Miku - traje de combate felina.png",
+      "source_sha256": "7CAA400BC62985D1EE5F56EE6DA5083D4B467F9A4352D59B8C51BF3C9227F63C",
+      "status": "PREPARADA PARA ENVIO",
+      "history": [
+        "LOCALIZADA",
+        "LIDA",
+        "INSPECIONADA",
+        "SELECIONADA",
+        "PREPARADA PARA ENVIO"
+      ],
+      "inspection": {
+        "status": "PASS",
+        "visual_subject_id": "MIKU",
+        "evidence": "Imagem inspecionada mostra Miku humanoide-felina, cabelos escuros com reflexos violetas, olhos dourados, orelhas/cauda, traje preto/violeta/dourado e guizo. Não importar frases de poder embutidas na arte."
+      }
+    }
+  ],
+  "panels": [
+    {
+      "id": "P01",
+      "timeline_id": "MEMORY_C11",
+      "composition": {
+        "type": "memory_request",
+        "geometry": {
+          "x": 0,
+          "y": 0,
+          "width": 1000,
+          "height": 280,
+          "coordinate_space": "1000x1500"
+        },
+        "camera": "Plano médio íntimo em perspectiva oblíqua, Fernanda recebe o pedido; Snaymi ajoelhado/caído ao nível dela; Miku pequena adormecida nos braços de Fernanda e Lufa próxima, conforme estado do resgate.",
+        "visual_description": "Snaymi implora a Fernanda que leve Miku e Lufa para um lugar seguro. Preservar gesto e urgência sem criar falas que o trecho não fornece. Miku aparece como pequena gata preta adormecida, laço violeta e guizo dourado; Lufa está visível e silenciosa. Ambiente: Lembrança do Mundo Invertido, Capítulo 11: painéis com borda levemente suavizada e paleta um pouco atenuada, preservando cabelo, pele, roupa e cores canônicas; nenhum título/cartela visível. A montagem salta entre momentos confirmados, sem afirmar duração ou causalidade."
+      },
+      "cast": [
+        {
+          "character_id": "SNAYMI",
+          "profile_id": "SNAYMI-12-BASE",
+          "reference_ids": [
+            "R-SNAYMI"
+          ],
+          "position": "à frente de Fernanda, baixo no quadro",
+          "action": "implora e aponta a urgência de levar as duas para segurança",
+          "expression": "desesperado, ferido",
+          "form": "humano",
+          "outfit_id": "SNAYMI-12-AVENTURA",
+          "hairstyle_id": "SNAYMI-CASTANHO-DESALINHADO",
+          "temporary_state": {
+            "condition": "memória do Capítulo 11; estado corporal não detalhado no pedido de segurança",
+            "modes": "BIOCOLOR e Assassin Mode inativos no presente; sem uso de magia confirmado",
+            "dagger": "localização da adaga física desconhecida; não desenhar"
+          },
+          "prompt_anchor_ids": [
+            "SNAYMI-A1",
+            "SNAYMI-A2"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        },
+        {
+          "character_id": "FERNANDA",
+          "profile_id": "FERNANDA-12-COMBATE",
+          "reference_ids": [
+            "R-FERNANDA"
+          ],
+          "position": "ajoelhada ou curvada diante dele",
+          "action": "segura Miku pequena e volta o rosto para Snaymi",
+          "expression": "alarmada, focada",
+          "form": "humana",
+          "outfit_id": "FERNANDA-12-COMBATE",
+          "hairstyle_id": "FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS",
+          "temporary_state": {
+            "scars": "memória: cicatrizes permanentes discretas ao iniciar a lembrança; luminosidade aparece somente no insert E30, sem causa ou instante exatos"
+          },
+          "prompt_anchor_ids": [
+            "FERNANDA-A1",
+            "FERNANDA-A2",
+            "FERNANDA-A3"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        },
+        {
+          "character_id": "MIKU",
+          "profile_id": "MIKU-12-HUMANOIDE",
+          "reference_ids": [
+            "R-MIKU-SMALL"
+          ],
+          "position": "pequena nos braços de Fernanda",
+          "action": "dorme, sem ação consciente",
+          "expression": "adormecida",
+          "form": "pequena forma felina",
+          "outfit_id": "N/A-FORMA-FELINA-PEQUENA",
+          "hairstyle_id": "N/A-FORMA-FELINA-PEQUENA",
+          "temporary_state": {
+            "form": "pequena forma felina adormecida ao receber o pedido; forma humanoide ao carregar Snaymi no túnel; transições diretamente registradas conforme Capítulo 11"
+          },
+          "prompt_anchor_ids": [
+            "MIKU-A1"
+          ],
+          "occluded_anchor_ids": [
+            "MIKU-A2",
+            "MIKU-A3"
+          ],
+          "occlusion_reason": "forma felina pequena; âncoras humanoides de cabelo, orelhas, cauda e traje não se aplicam; identidade escura/violeta permanece reconhecível",
+          "visibility": "VISÍVEL"
+        },
+        {
+          "character_id": "LUFA",
+          "profile_id": "LUFA-12-ARQUEIRA",
+          "reference_ids": [
+            "R-LUFA"
+          ],
+          "position": "próxima a Fernanda",
+          "action": "escuta em silêncio",
+          "expression": "assustada, alerta",
+          "form": "humanoide",
+          "outfit_id": "LUFA-12-ARQUEIRA",
+          "hairstyle_id": "LUFA-CABELO-NEGRO-LONGO-FLORAL",
+          "temporary_state": {
+            "memory_status": "presente na lembrança; sem mudança de estado neste trecho",
+            "bow": "localização/recuperação do arco não confirmada"
+          },
+          "prompt_anchor_ids": [
+            "LUFA-A1",
+            "LUFA-A2"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        }
+      ],
+      "objects": [],
+      "transitions": [
+        {
+          "character_id": "MIKU",
+          "field": "form",
+          "from": "humanoide felina",
+          "to": "pequena forma felina",
+          "event_id": "E27",
+          "authorized_by": "Capítulo 11: Miku encolhe até a forma de pequena gatinha e adormece",
+          "source_path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Capítulo 11 - Uma Vingança Fraternal.md"
+        },
+        {
+          "character_id": "MIKU",
+          "field": "outfit_id",
+          "from": "MIKU-12-HUMANOIDE-COMBATE",
+          "to": "N/A-FORMA-FELINA-PEQUENA",
+          "event_id": "E27",
+          "authorized_by": "Capítulo 11: forma pequena felina",
+          "source_path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Capítulo 11 - Uma Vingança Fraternal.md"
+        },
+        {
+          "character_id": "MIKU",
+          "field": "hairstyle_id",
+          "from": "MIKU-CABELO-VIOLETA-ESCURO",
+          "to": "N/A-FORMA-FELINA-PEQUENA",
+          "event_id": "E27",
+          "authorized_by": "Capítulo 11: forma pequena felina",
+          "source_path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Capítulo 11 - Uma Vingança Fraternal.md"
+        }
+      ],
+      "dialogue": [],
+      "narration": [],
+      "sound_effects": [],
+      "source_ids": [
+        "E27"
+      ],
+      "mentioned_not_visible": [
+        "pedido visual; sem diálogo literal fornecido"
+      ],
+      "offscreen_presence": [],
+      "text_area": "balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade",
+      "geometry_note": "quadros de memória e ordem temporal fixos; poses secundárias adaptáveis"
+    },
+    {
+      "id": "P02",
+      "timeline_id": "MEMORY_C11",
+      "composition": {
+        "type": "fall_through_clouds",
+        "geometry": {
+          "x": 0,
+          "y": 290,
+          "width": 480,
+          "height": 380,
+          "coordinate_space": "1000x1500"
+        },
+        "camera": "Enquadramento vertical extremo plongée/contra-plongée de escala; nuvens profundas ocupam o espaço.",
+        "visual_description": "Snaymi cai através das nuvens, isolado e pequeno na profundidade. Não adicionar asas, poderes, armas ou personagens. Ambiente: Lembrança do Mundo Invertido, Capítulo 11: painéis com borda levemente suavizada e paleta um pouco atenuada, preservando cabelo, pele, roupa e cores canônicas; nenhum título/cartela visível. A montagem salta entre momentos confirmados, sem afirmar duração ou causalidade."
+      },
+      "cast": [
+        {
+          "character_id": "SNAYMI",
+          "profile_id": "SNAYMI-12-BASE",
+          "reference_ids": [
+            "R-SNAYMI"
+          ],
+          "position": "pequeno no centro da profundidade, entre nuvens",
+          "action": "cai, membros e casaco reagindo ao fluxo do ar",
+          "expression": "vulnerável",
+          "form": "humano",
+          "outfit_id": "SNAYMI-12-AVENTURA",
+          "hairstyle_id": "SNAYMI-CASTANHO-DESALINHADO",
+          "temporary_state": {
+            "condition": "memória do Capítulo 11; estado corporal não detalhado no pedido de segurança",
+            "modes": "BIOCOLOR e Assassin Mode inativos no presente; sem uso de magia confirmado",
+            "dagger": "localização da adaga física desconhecida; não desenhar"
+          },
+          "prompt_anchor_ids": [
+            "SNAYMI-A1",
+            "SNAYMI-A2"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        }
+      ],
+      "objects": [],
+      "transitions": [],
+      "dialogue": [],
+      "narration": [],
+      "sound_effects": [],
+      "source_ids": [
+        "E28"
+      ],
+      "mentioned_not_visible": [],
+      "offscreen_presence": [],
+      "text_area": "balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade",
+      "geometry_note": "referência compositiva flexível; contagem e ordem são fixas"
+    },
+    {
+      "id": "P03",
+      "timeline_id": "MEMORY_C11",
+      "composition": {
+        "type": "fortress_fall",
+        "geometry": {
+          "x": 490,
+          "y": 290,
+          "width": 510,
+          "height": 380,
+          "coordinate_space": "1000x1500"
+        },
+        "camera": "Plano geral dramático, horizonte inclinado moderado, fortaleza ocupando grande massa acima de Snaymi.",
+        "visual_description": "A fortaleza desaba sobre Snaymi. Representar a escala e o perigo sem gore, explosão inventada ou ligação visual com as cicatrizes de Fernanda. Ambiente: Lembrança do Mundo Invertido, Capítulo 11: painéis com borda levemente suavizada e paleta um pouco atenuada, preservando cabelo, pele, roupa e cores canônicas; nenhum título/cartela visível. A montagem salta entre momentos confirmados, sem afirmar duração ou causalidade."
+      },
+      "cast": [
+        {
+          "character_id": "SNAYMI",
+          "profile_id": "SNAYMI-12-BASE",
+          "reference_ids": [
+            "R-SNAYMI"
+          ],
+          "position": "pequeno no eixo inferior da ameaça",
+          "action": "fica sob a fortaleza que desaba",
+          "expression": "em perigo extremo",
+          "form": "humano",
+          "outfit_id": "SNAYMI-12-AVENTURA",
+          "hairstyle_id": "SNAYMI-CASTANHO-DESALINHADO",
+          "temporary_state": {
+            "condition": "memória do Capítulo 11; estado corporal não detalhado no pedido de segurança",
+            "modes": "BIOCOLOR e Assassin Mode inativos no presente; sem uso de magia confirmado",
+            "dagger": "localização da adaga física desconhecida; não desenhar"
+          },
+          "prompt_anchor_ids": [
+            "SNAYMI-A1",
+            "SNAYMI-A2"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        }
+      ],
+      "objects": [],
+      "transitions": [],
+      "dialogue": [],
+      "narration": [],
+      "sound_effects": [],
+      "source_ids": [
+        "E29"
+      ],
+      "mentioned_not_visible": [],
+      "offscreen_presence": [],
+      "text_area": "balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade",
+      "geometry_note": "a fortaleza sobre Snaymi é informação narrativa fixa; ângulo e massa relativa flexíveis"
+    },
+    {
+      "id": "P04",
+      "timeline_id": "MEMORY_C11",
+      "composition": {
+        "type": "scar_memory_insert",
+        "geometry": {
+          "x": 0,
+          "y": 680,
+          "width": 1000,
+          "height": 300,
+          "coordinate_space": "1000x1500"
+        },
+        "camera": "Close extremo das cicatrizes de Fernanda no pescoço e braço, faixa de luz azul enfraquecendo sobre a pele; rosto não precisa aparecer.",
+        "visual_description": "A lembrança salta para o momento em que a luminosidade das cicatrizes de Fernanda desaparece. Não sugerir que a fortaleza causou ou determinou o apagamento; o intervalo exato é desconhecido. A marca física continua discreta. Ambiente: Lembrança do Mundo Invertido, Capítulo 11: painéis com borda levemente suavizada e paleta um pouco atenuada, preservando cabelo, pele, roupa e cores canônicas; nenhum título/cartela visível. A montagem salta entre momentos confirmados, sem afirmar duração ou causalidade."
+      },
+      "cast": [
+        {
+          "character_id": "FERNANDA",
+          "profile_id": "FERNANDA-12-COMBATE",
+          "reference_ids": [
+            "R-FERNANDA",
+            "R-FERNANDA-SCARS"
+          ],
+          "position": "fragmento de pescoço/ombro e braço em primeiro plano",
+          "action": "cicatrizes azul-claras perdem brilho até o estado discreto; sem ferida aberta",
+          "expression": "sem rosto visível",
+          "form": "humana",
+          "outfit_id": "FERNANDA-12-COMBATE",
+          "hairstyle_id": "FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS",
+          "temporary_state": {
+            "scars": "memória: cicatrizes permanentes discretas ao iniciar a lembrança; luminosidade aparece somente no insert E30, sem causa ou instante exatos"
+          },
+          "prompt_anchor_ids": [
+            "FERNANDA-A3"
+          ],
+          "occluded_anchor_ids": [
+            "FERNANDA-A1",
+            "FERNANDA-A2"
+          ],
+          "occlusion_reason": "close restrito às marcas; rosto, cabelo e uniforme fora do enquadramento",
+          "visibility": "VISÍVEL"
+        }
+      ],
+      "objects": [],
+      "transitions": [
+        {
+          "character_id": "FERNANDA",
+          "field": "temporary.scars",
+          "from": "luminosidade azul-clara visível em momento não delimitado da lembrança",
+          "to": "memória: cicatrizes permanentes discretas ao iniciar a lembrança; luminosidade aparece somente no insert E30, sem causa ou instante exatos",
+          "event_id": "E30",
+          "authorized_by": "Capítulo 11 e trecho narrativo do Capítulo 12",
+          "source_path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Capítulo 11 - Uma Vingança Fraternal.md"
+        }
+      ],
+      "dialogue": [],
+      "narration": [],
+      "sound_effects": [],
+      "source_ids": [
+        "E30"
+      ],
+      "mentioned_not_visible": [],
+      "offscreen_presence": [],
+      "text_area": "balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade",
+      "geometry_note": "a montagem registra um insert separado; não representa causalidade com E29"
+    },
+    {
+      "id": "P05",
+      "timeline_id": "MEMORY_C11",
+      "composition": {
+        "type": "tunnel_return",
+        "geometry": {
+          "x": 0,
+          "y": 990,
+          "width": 1000,
+          "height": 510,
+          "coordinate_space": "1000x1500"
+        },
+        "camera": "Plano geral horizontal no túnel, câmera baixa ao nível do chão; profundidade separa Fernanda/Lufa do primeiro plano.",
+        "visual_description": "No momento posterior do retorno, Miku já está em forma humanoide e carrega Snaymi muito ferido, incapaz de se mover. Fernanda e Lufa estão no fundo, visíveis. Roupa e cabelo de Snaymi mantêm estado canônico ferido; não incluir Syrax. Ambiente: Lembrança do Mundo Invertido, Capítulo 11: painéis com borda levemente suavizada e paleta um pouco atenuada, preservando cabelo, pele, roupa e cores canônicas; nenhum título/cartela visível. A montagem salta entre momentos confirmados, sem afirmar duração ou causalidade."
+      },
+      "cast": [
+        {
+          "character_id": "MIKU",
+          "profile_id": "MIKU-12-HUMANOIDE",
+          "reference_ids": [
+            "R-MIKU"
+          ],
+          "position": "primeiro plano, sustentando Snaymi",
+          "action": "carrega-o com esforço; forma humanoide felina, traje de combate preto/violeta/dourado, cauda com guizo",
+          "expression": "concentrada, determinada",
+          "form": "humanoide felina",
+          "outfit_id": "MIKU-12-HUMANOIDE-COMBATE",
+          "hairstyle_id": "MIKU-CABELO-VIOLETA-ESCURO",
+          "temporary_state": {
+            "form": "pequena forma felina adormecida ao receber o pedido; forma humanoide ao carregar Snaymi no túnel; transições diretamente registradas conforme Capítulo 11"
+          },
+          "prompt_anchor_ids": [
+            "MIKU-A1",
+            "MIKU-A2",
+            "MIKU-A3"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        },
+        {
+          "character_id": "SNAYMI",
+          "profile_id": "SNAYMI-12-BASE",
+          "reference_ids": [
+            "R-SNAYMI"
+          ],
+          "position": "nos braços de Miku",
+          "action": "muito ferido e incapaz de se mover",
+          "expression": "inconsciente ou sem resposta definida; não acrescentar expressão",
+          "form": "humano",
+          "outfit_id": "SNAYMI-12-AVENTURA",
+          "hairstyle_id": "SNAYMI-CASTANHO-DESALINHADO",
+          "temporary_state": {
+            "condition": "memória do retorno no túnel: muito ferido e incapaz de se mover",
+            "modes": "BIOCOLOR e Assassin Mode inativos no presente; sem uso de magia confirmado",
+            "dagger": "localização da adaga física desconhecida; não desenhar"
+          },
+          "prompt_anchor_ids": [
+            "SNAYMI-A1",
+            "SNAYMI-A2"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        },
+        {
+          "character_id": "FERNANDA",
+          "profile_id": "FERNANDA-12-COMBATE",
+          "reference_ids": [
+            "R-FERNANDA"
+          ],
+          "position": "ao fundo, no eixo do túnel",
+          "action": "acompanha o retorno, parada",
+          "expression": "em alerta",
+          "form": "humana",
+          "outfit_id": "FERNANDA-12-COMBATE",
+          "hairstyle_id": "FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS",
+          "temporary_state": {
+            "scars": "memória: cicatrizes permanentes discretas ao iniciar a lembrança; luminosidade aparece somente no insert E30, sem causa ou instante exatos"
+          },
+          "prompt_anchor_ids": [
+            "FERNANDA-A1",
+            "FERNANDA-A2",
+            "FERNANDA-A3"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        },
+        {
+          "character_id": "LUFA",
+          "profile_id": "LUFA-12-ARQUEIRA",
+          "reference_ids": [
+            "R-LUFA"
+          ],
+          "position": "ao fundo ao lado de Fernanda",
+          "action": "presente sem ação adicional especificada",
+          "expression": "em alerta",
+          "form": "humanoide",
+          "outfit_id": "LUFA-12-ARQUEIRA",
+          "hairstyle_id": "LUFA-CABELO-NEGRO-LONGO-FLORAL",
+          "temporary_state": {
+            "memory_status": "presente na lembrança; sem mudança de estado neste trecho",
+            "bow": "localização/recuperação do arco não confirmada"
+          },
+          "prompt_anchor_ids": [
+            "LUFA-A1",
+            "LUFA-A2"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        }
+      ],
+      "objects": [],
+      "transitions": [
+        {
+          "character_id": "MIKU",
+          "field": "form",
+          "from": "pequena forma felina",
+          "to": "humanoide felina",
+          "event_id": "E31",
+          "authorized_by": "Capítulo 11, transformação e retorno antes do transporte no túnel",
+          "source_path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Capítulo 11 - Uma Vingança Fraternal.md"
+        },
+        {
+          "character_id": "MIKU",
+          "field": "outfit_id",
+          "from": "N/A-FORMA-FELINA-PEQUENA",
+          "to": "MIKU-12-HUMANOIDE-COMBATE",
+          "event_id": "E31",
+          "authorized_by": "Capítulo 11, retorno à forma humanoide",
+          "source_path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Capítulo 11 - Uma Vingança Fraternal.md"
+        },
+        {
+          "character_id": "MIKU",
+          "field": "hairstyle_id",
+          "from": "N/A-FORMA-FELINA-PEQUENA",
+          "to": "MIKU-CABELO-VIOLETA-ESCURO",
+          "event_id": "E31",
+          "authorized_by": "Capítulo 11, retorno à forma humanoide",
+          "source_path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Capítulo 11 - Uma Vingança Fraternal.md"
+        },
+        {
+          "character_id": "SNAYMI",
+          "field": "temporary.condition",
+          "from": "memória do Capítulo 11; estado corporal não detalhado no pedido de segurança",
+          "to": "memória do retorno no túnel: muito ferido e incapaz de se mover",
+          "event_id": "E31",
+          "authorized_by": "Capítulo 11 e trecho narrativo do Capítulo 12",
+          "source_path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Capítulo 11 - Uma Vingança Fraternal.md"
+        }
+      ],
+      "dialogue": [],
+      "narration": [],
+      "sound_effects": [],
+      "source_ids": [
+        "E31"
+      ],
+      "mentioned_not_visible": [],
+      "offscreen_presence": [],
+      "text_area": "balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade",
+      "geometry_note": "posição geral e transporte de Snaymi são fixos; túnel mantém o retorno do Capítulo 11"
+    }
+  ],
+  "request": {
+    "prepared_text": "Capítulo 12, página 037. Mangá 2:3, página vertical 1000x1500 de referência; manter cabeçalho e fólio. Leitura da direita para a esquerda. Preservar exatamente quantidade e ordem dos painéis, acontecimentos e texto literal. Geometria aproximada orienta ritmo; tolerar variações não materiais. Não acrescentar texto, poderes, personagens, armas ou estados não autorizados.\nCONTINUIDADE: o quadro P029-P03 já contém o grito de Brick \"A LUFA O QUÊ?!?!?!\"; este lote não repete esse balão. Identidade visual vem apenas dos perfis e referências associadas no bloco de cada personagem. Não misturar referências nem copiar texto impresso nas imagens.\nINTENÇÃO DA PÁGINA: A lembrança de Fernanda recompõe os instantes confirmados do Mundo Invertido, com saltos de montagem sem inventar causalidade entre a fortaleza e as cicatrizes.\n\nP01 — quadro 1 de 5; área x=0, y=0, largura=1000, altura=280 (referência flexível). Câmera: Plano médio íntimo em perspectiva oblíqua, Fernanda recebe o pedido; Snaymi ajoelhado/caído ao nível dela; Miku pequena adormecida nos braços de Fernanda e Lufa próxima, conforme estado do resgate. Ação e composição: Snaymi implora a Fernanda que leve Miku e Lufa para um lugar seguro. Preservar gesto e urgência sem criar falas que o trecho não fornece. Miku aparece como pequena gata preta adormecida, laço violeta e guizo dourado; Lufa está visível e silenciosa. Ambiente: Lembrança do Mundo Invertido, Capítulo 11: painéis com borda levemente suavizada e paleta um pouco atenuada, preservando cabelo, pele, roupa e cores canônicas; nenhum título/cartela visível. A montagem salta entre momentos confirmados, sem afirmar duração ou causalidade.\nCharacter transition: {\"character_id\": \"MIKU\", \"field\": \"form\", \"from\": \"humanoide felina\", \"to\": \"pequena forma felina\", \"event_id\": \"E27\", \"authorized_by\": \"Capítulo 11: Miku encolhe até a forma de pequena gatinha e adormece\", \"source_path\": \"K:\\\\meu-manga\\\\Cérebro para o CODEX\\\\Temporada 2\\\\Capítulo 11 - Uma Vingança Fraternal.md\"}\nCharacter transition: {\"character_id\": \"MIKU\", \"field\": \"outfit_id\", \"from\": \"MIKU-12-HUMANOIDE-COMBATE\", \"to\": \"N/A-FORMA-FELINA-PEQUENA\", \"event_id\": \"E27\", \"authorized_by\": \"Capítulo 11: forma pequena felina\", \"source_path\": \"K:\\\\meu-manga\\\\Cérebro para o CODEX\\\\Temporada 2\\\\Capítulo 11 - Uma Vingança Fraternal.md\"}\nCharacter transition: {\"character_id\": \"MIKU\", \"field\": \"hairstyle_id\", \"from\": \"MIKU-CABELO-VIOLETA-ESCURO\", \"to\": \"N/A-FORMA-FELINA-PEQUENA\", \"event_id\": \"E27\", \"authorized_by\": \"Capítulo 11: forma pequena felina\", \"source_path\": \"K:\\\\meu-manga\\\\Cérebro para o CODEX\\\\Temporada 2\\\\Capítulo 11 - Uma Vingança Fraternal.md\"}\n[Snaymi | SNAYMI-12-BASE] Âncoras visuais: cabelos castanhos volumosos e desalinhados, olhos âmbar; casaco de aventura escuro com gola de pelo e detalhes dourados, túnica escura, cinto marrom, calças e botas. Referência(s) associada(s): R-SNAYMI (IDENTITY). Posição: à frente de Fernanda, baixo no quadro; ação: implora e aponta a urgência de levar as duas para segurança; expressão: desesperado, ferido; forma: humano; figurino: SNAYMI-12-AVENTURA; penteado: SNAYMI-CASTANHO-DESALINHADO; estado temporário: {\"condition\": \"memória do Capítulo 11; estado corporal não detalhado no pedido de segurança\", \"modes\": \"BIOCOLOR e Assassin Mode inativos no presente; sem uso de magia confirmado\", \"dagger\": \"localização da adaga física desconhecida; não desenhar\"}.\n[Fernanda | FERNANDA-12-COMBATE] Âncoras visuais: cabelos ruivos longos em rabo de cavalo alto com tranças laterais, olhos âmbar; uniforme imperial de combate escuro com detalhes dourados, luvas, proteções e botas altas; cicatrizes de queimadura permanentes, sem feridas abertas; discretas em repouso e luminosas somente no estado de memória indicado. Referência(s) associada(s): R-FERNANDA (IDENTITY). Posição: ajoelhada ou curvada diante dele; ação: segura Miku pequena e volta o rosto para Snaymi; expressão: alarmada, focada; forma: humana; figurino: FERNANDA-12-COMBATE; penteado: FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS; estado temporário: {\"scars\": \"memória: cicatrizes permanentes discretas ao iniciar a lembrança; luminosidade aparece somente no insert E30, sem causa ou instante exatos\"}.\n[Miku | MIKU-12-HUMANOIDE] Âncoras visuais: identidade felina reconhecível por traços escuros e detalhes violetas. Referência(s) associada(s): R-MIKU-SMALL (FORM). Posição: pequena nos braços de Fernanda; ação: dorme, sem ação consciente; expressão: adormecida; forma: pequena forma felina; figurino: N/A-FORMA-FELINA-PEQUENA; penteado: N/A-FORMA-FELINA-PEQUENA; estado temporário: {\"form\": \"pequena forma felina adormecida ao receber o pedido; forma humanoide ao carregar Snaymi no túnel; transições diretamente registradas conforme Capítulo 11\"}. Âncoras fora do enquadramento: na forma humanoide: cabelos longos escuros com reflexos violetas, olhos dourados, orelhas e cauda felinas; na forma humanoide, traje de combate preto e violeta com detalhes dourados, pelagem nas extremidades e guizo na cauda. Motivo: forma felina pequena; âncoras humanoides de cabelo, orelhas, cauda e traje não se aplicam; identidade escura/violeta permanece reconhecível\n[Lufa | LUFA-12-ARQUEIRA] Âncoras visuais: cabelos negros longos e olhos âmbar; roupa de arqueira verde e creme, couro marrom e manto verde. Referência(s) associada(s): R-LUFA (IDENTITY). Posição: próxima a Fernanda; ação: escuta em silêncio; expressão: assustada, alerta; forma: humanoide; figurino: LUFA-12-ARQUEIRA; penteado: LUFA-CABELO-NEGRO-LONGO-FLORAL; estado temporário: {\"memory_status\": \"presente na lembrança; sem mudança de estado neste trecho\", \"bow\": \"localização/recuperação do arco não confirmada\"}.\nApenas mencionados, não desenhar: pedido visual; sem diálogo literal fornecido.\nÁrea para texto: balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade.\n\nP02 — quadro 2 de 5; área x=0, y=290, largura=480, altura=380 (referência flexível). Câmera: Enquadramento vertical extremo plongée/contra-plongée de escala; nuvens profundas ocupam o espaço. Ação e composição: Snaymi cai através das nuvens, isolado e pequeno na profundidade. Não adicionar asas, poderes, armas ou personagens. Ambiente: Lembrança do Mundo Invertido, Capítulo 11: painéis com borda levemente suavizada e paleta um pouco atenuada, preservando cabelo, pele, roupa e cores canônicas; nenhum título/cartela visível. A montagem salta entre momentos confirmados, sem afirmar duração ou causalidade.\n[Snaymi | SNAYMI-12-BASE] Âncoras visuais: cabelos castanhos volumosos e desalinhados, olhos âmbar; casaco de aventura escuro com gola de pelo e detalhes dourados, túnica escura, cinto marrom, calças e botas. Referência(s) associada(s): R-SNAYMI (IDENTITY). Posição: pequeno no centro da profundidade, entre nuvens; ação: cai, membros e casaco reagindo ao fluxo do ar; expressão: vulnerável; forma: humano; figurino: SNAYMI-12-AVENTURA; penteado: SNAYMI-CASTANHO-DESALINHADO; estado temporário: {\"condition\": \"memória do Capítulo 11; estado corporal não detalhado no pedido de segurança\", \"modes\": \"BIOCOLOR e Assassin Mode inativos no presente; sem uso de magia confirmado\", \"dagger\": \"localização da adaga física desconhecida; não desenhar\"}.\nÁrea para texto: balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade.\n\nP03 — quadro 3 de 5; área x=490, y=290, largura=510, altura=380 (referência flexível). Câmera: Plano geral dramático, horizonte inclinado moderado, fortaleza ocupando grande massa acima de Snaymi. Ação e composição: A fortaleza desaba sobre Snaymi. Representar a escala e o perigo sem gore, explosão inventada ou ligação visual com as cicatrizes de Fernanda. Ambiente: Lembrança do Mundo Invertido, Capítulo 11: painéis com borda levemente suavizada e paleta um pouco atenuada, preservando cabelo, pele, roupa e cores canônicas; nenhum título/cartela visível. A montagem salta entre momentos confirmados, sem afirmar duração ou causalidade.\n[Snaymi | SNAYMI-12-BASE] Âncoras visuais: cabelos castanhos volumosos e desalinhados, olhos âmbar; casaco de aventura escuro com gola de pelo e detalhes dourados, túnica escura, cinto marrom, calças e botas. Referência(s) associada(s): R-SNAYMI (IDENTITY). Posição: pequeno no eixo inferior da ameaça; ação: fica sob a fortaleza que desaba; expressão: em perigo extremo; forma: humano; figurino: SNAYMI-12-AVENTURA; penteado: SNAYMI-CASTANHO-DESALINHADO; estado temporário: {\"condition\": \"memória do Capítulo 11; estado corporal não detalhado no pedido de segurança\", \"modes\": \"BIOCOLOR e Assassin Mode inativos no presente; sem uso de magia confirmado\", \"dagger\": \"localização da adaga física desconhecida; não desenhar\"}.\nÁrea para texto: balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade.\n\nP04 — quadro 4 de 5; área x=0, y=680, largura=1000, altura=300 (referência flexível). Câmera: Close extremo das cicatrizes de Fernanda no pescoço e braço, faixa de luz azul enfraquecendo sobre a pele; rosto não precisa aparecer. Ação e composição: A lembrança salta para o momento em que a luminosidade das cicatrizes de Fernanda desaparece. Não sugerir que a fortaleza causou ou determinou o apagamento; o intervalo exato é desconhecido. A marca física continua discreta. Ambiente: Lembrança do Mundo Invertido, Capítulo 11: painéis com borda levemente suavizada e paleta um pouco atenuada, preservando cabelo, pele, roupa e cores canônicas; nenhum título/cartela visível. A montagem salta entre momentos confirmados, sem afirmar duração ou causalidade.\nCharacter transition: {\"character_id\": \"FERNANDA\", \"field\": \"temporary.scars\", \"from\": \"luminosidade azul-clara visível em momento não delimitado da lembrança\", \"to\": \"memória: cicatrizes permanentes discretas ao iniciar a lembrança; luminosidade aparece somente no insert E30, sem causa ou instante exatos\", \"event_id\": \"E30\", \"authorized_by\": \"Capítulo 11 e trecho narrativo do Capítulo 12\", \"source_path\": \"K:\\\\meu-manga\\\\Cérebro para o CODEX\\\\Temporada 2\\\\Capítulo 11 - Uma Vingança Fraternal.md\"}\n[Fernanda | FERNANDA-12-COMBATE] Âncoras visuais: cicatrizes de queimadura permanentes, sem feridas abertas; discretas em repouso e luminosas somente no estado de memória indicado. Referência(s) associada(s): R-FERNANDA (IDENTITY); R-FERNANDA-SCARS (TEMPORARY_STATE). Posição: fragmento de pescoço/ombro e braço em primeiro plano; ação: cicatrizes azul-claras perdem brilho até o estado discreto; sem ferida aberta; expressão: sem rosto visível; forma: humana; figurino: FERNANDA-12-COMBATE; penteado: FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS; estado temporário: {\"scars\": \"memória: cicatrizes permanentes discretas ao iniciar a lembrança; luminosidade aparece somente no insert E30, sem causa ou instante exatos\"}. Âncoras fora do enquadramento: cabelos ruivos longos em rabo de cavalo alto com tranças laterais, olhos âmbar; uniforme imperial de combate escuro com detalhes dourados, luvas, proteções e botas altas. Motivo: close restrito às marcas; rosto, cabelo e uniforme fora do enquadramento\nÁrea para texto: balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade.\n\nP05 — quadro 5 de 5; área x=0, y=990, largura=1000, altura=510 (referência flexível). Câmera: Plano geral horizontal no túnel, câmera baixa ao nível do chão; profundidade separa Fernanda/Lufa do primeiro plano. Ação e composição: No momento posterior do retorno, Miku já está em forma humanoide e carrega Snaymi muito ferido, incapaz de se mover. Fernanda e Lufa estão no fundo, visíveis. Roupa e cabelo de Snaymi mantêm estado canônico ferido; não incluir Syrax. Ambiente: Lembrança do Mundo Invertido, Capítulo 11: painéis com borda levemente suavizada e paleta um pouco atenuada, preservando cabelo, pele, roupa e cores canônicas; nenhum título/cartela visível. A montagem salta entre momentos confirmados, sem afirmar duração ou causalidade.\nCharacter transition: {\"character_id\": \"MIKU\", \"field\": \"form\", \"from\": \"pequena forma felina\", \"to\": \"humanoide felina\", \"event_id\": \"E31\", \"authorized_by\": \"Capítulo 11, transformação e retorno antes do transporte no túnel\", \"source_path\": \"K:\\\\meu-manga\\\\Cérebro para o CODEX\\\\Temporada 2\\\\Capítulo 11 - Uma Vingança Fraternal.md\"}\nCharacter transition: {\"character_id\": \"MIKU\", \"field\": \"outfit_id\", \"from\": \"N/A-FORMA-FELINA-PEQUENA\", \"to\": \"MIKU-12-HUMANOIDE-COMBATE\", \"event_id\": \"E31\", \"authorized_by\": \"Capítulo 11, retorno à forma humanoide\", \"source_path\": \"K:\\\\meu-manga\\\\Cérebro para o CODEX\\\\Temporada 2\\\\Capítulo 11 - Uma Vingança Fraternal.md\"}\nCharacter transition: {\"character_id\": \"MIKU\", \"field\": \"hairstyle_id\", \"from\": \"N/A-FORMA-FELINA-PEQUENA\", \"to\": \"MIKU-CABELO-VIOLETA-ESCURO\", \"event_id\": \"E31\", \"authorized_by\": \"Capítulo 11, retorno à forma humanoide\", \"source_path\": \"K:\\\\meu-manga\\\\Cérebro para o CODEX\\\\Temporada 2\\\\Capítulo 11 - Uma Vingança Fraternal.md\"}\nCharacter transition: {\"character_id\": \"SNAYMI\", \"field\": \"temporary.condition\", \"from\": \"memória do Capítulo 11; estado corporal não detalhado no pedido de segurança\", \"to\": \"memória do retorno no túnel: muito ferido e incapaz de se mover\", \"event_id\": \"E31\", \"authorized_by\": \"Capítulo 11 e trecho narrativo do Capítulo 12\", \"source_path\": \"K:\\\\meu-manga\\\\Cérebro para o CODEX\\\\Temporada 2\\\\Capítulo 11 - Uma Vingança Fraternal.md\"}\n[Miku | MIKU-12-HUMANOIDE] Âncoras visuais: identidade felina reconhecível por traços escuros e detalhes violetas; na forma humanoide: cabelos longos escuros com reflexos violetas, olhos dourados, orelhas e cauda felinas; na forma humanoide, traje de combate preto e violeta com detalhes dourados, pelagem nas extremidades e guizo na cauda. Referência(s) associada(s): R-MIKU (IDENTITY). Posição: primeiro plano, sustentando Snaymi; ação: carrega-o com esforço; forma humanoide felina, traje de combate preto/violeta/dourado, cauda com guizo; expressão: concentrada, determinada; forma: humanoide felina; figurino: MIKU-12-HUMANOIDE-COMBATE; penteado: MIKU-CABELO-VIOLETA-ESCURO; estado temporário: {\"form\": \"pequena forma felina adormecida ao receber o pedido; forma humanoide ao carregar Snaymi no túnel; transições diretamente registradas conforme Capítulo 11\"}.\n[Snaymi | SNAYMI-12-BASE] Âncoras visuais: cabelos castanhos volumosos e desalinhados, olhos âmbar; casaco de aventura escuro com gola de pelo e detalhes dourados, túnica escura, cinto marrom, calças e botas. Referência(s) associada(s): R-SNAYMI (IDENTITY). Posição: nos braços de Miku; ação: muito ferido e incapaz de se mover; expressão: inconsciente ou sem resposta definida; não acrescentar expressão; forma: humano; figurino: SNAYMI-12-AVENTURA; penteado: SNAYMI-CASTANHO-DESALINHADO; estado temporário: {\"condition\": \"memória do retorno no túnel: muito ferido e incapaz de se mover\", \"modes\": \"BIOCOLOR e Assassin Mode inativos no presente; sem uso de magia confirmado\", \"dagger\": \"localização da adaga física desconhecida; não desenhar\"}.\n[Fernanda | FERNANDA-12-COMBATE] Âncoras visuais: cabelos ruivos longos em rabo de cavalo alto com tranças laterais, olhos âmbar; uniforme imperial de combate escuro com detalhes dourados, luvas, proteções e botas altas; cicatrizes de queimadura permanentes, sem feridas abertas; discretas em repouso e luminosas somente no estado de memória indicado. Referência(s) associada(s): R-FERNANDA (IDENTITY). Posição: ao fundo, no eixo do túnel; ação: acompanha o retorno, parada; expressão: em alerta; forma: humana; figurino: FERNANDA-12-COMBATE; penteado: FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS; estado temporário: {\"scars\": \"memória: cicatrizes permanentes discretas ao iniciar a lembrança; luminosidade aparece somente no insert E30, sem causa ou instante exatos\"}.\n[Lufa | LUFA-12-ARQUEIRA] Âncoras visuais: cabelos negros longos e olhos âmbar; roupa de arqueira verde e creme, couro marrom e manto verde. Referência(s) associada(s): R-LUFA (IDENTITY). Posição: ao fundo ao lado de Fernanda; ação: presente sem ação adicional especificada; expressão: em alerta; forma: humanoide; figurino: LUFA-12-ARQUEIRA; penteado: LUFA-CABELO-NEGRO-LONGO-FLORAL; estado temporário: {\"memory_status\": \"presente na lembrança; sem mudança de estado neste trecho\", \"bow\": \"localização/recuperação do arco não confirmada\"}.\nÁrea para texto: balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade.",
+    "prepared_sha256": "5975DE20995F95906A97BD49454266B52464D4FCC536ED7CB035730F3A3B0171",
+    "character_blocks": [
+      {
+        "panel_id": "P01",
+        "character_id": "SNAYMI",
+        "text": "[Snaymi | SNAYMI-12-BASE] Âncoras visuais: cabelos castanhos volumosos e desalinhados, olhos âmbar; casaco de aventura escuro com gola de pelo e detalhes dourados, túnica escura, cinto marrom, calças e botas. Referência(s) associada(s): R-SNAYMI (IDENTITY). Posição: à frente de Fernanda, baixo no quadro; ação: implora e aponta a urgência de levar as duas para segurança; expressão: desesperado, ferido; forma: humano; figurino: SNAYMI-12-AVENTURA; penteado: SNAYMI-CASTANHO-DESALINHADO; estado temporário: {\"condition\": \"memória do Capítulo 11; estado corporal não detalhado no pedido de segurança\", \"modes\": \"BIOCOLOR e Assassin Mode inativos no presente; sem uso de magia confirmado\", \"dagger\": \"localização da adaga física desconhecida; não desenhar\"}.",
+        "anchor_ids": [
+          "SNAYMI-A1",
+          "SNAYMI-A2"
+        ]
+      },
+      {
+        "panel_id": "P01",
+        "character_id": "FERNANDA",
+        "text": "[Fernanda | FERNANDA-12-COMBATE] Âncoras visuais: cabelos ruivos longos em rabo de cavalo alto com tranças laterais, olhos âmbar; uniforme imperial de combate escuro com detalhes dourados, luvas, proteções e botas altas; cicatrizes de queimadura permanentes, sem feridas abertas; discretas em repouso e luminosas somente no estado de memória indicado. Referência(s) associada(s): R-FERNANDA (IDENTITY). Posição: ajoelhada ou curvada diante dele; ação: segura Miku pequena e volta o rosto para Snaymi; expressão: alarmada, focada; forma: humana; figurino: FERNANDA-12-COMBATE; penteado: FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS; estado temporário: {\"scars\": \"memória: cicatrizes permanentes discretas ao iniciar a lembrança; luminosidade aparece somente no insert E30, sem causa ou instante exatos\"}.",
+        "anchor_ids": [
+          "FERNANDA-A1",
+          "FERNANDA-A2",
+          "FERNANDA-A3"
+        ]
+      },
+      {
+        "panel_id": "P01",
+        "character_id": "MIKU",
+        "text": "[Miku | MIKU-12-HUMANOIDE] Âncoras visuais: identidade felina reconhecível por traços escuros e detalhes violetas. Referência(s) associada(s): R-MIKU-SMALL (FORM). Posição: pequena nos braços de Fernanda; ação: dorme, sem ação consciente; expressão: adormecida; forma: pequena forma felina; figurino: N/A-FORMA-FELINA-PEQUENA; penteado: N/A-FORMA-FELINA-PEQUENA; estado temporário: {\"form\": \"pequena forma felina adormecida ao receber o pedido; forma humanoide ao carregar Snaymi no túnel; transições diretamente registradas conforme Capítulo 11\"}. Âncoras fora do enquadramento: na forma humanoide: cabelos longos escuros com reflexos violetas, olhos dourados, orelhas e cauda felinas; na forma humanoide, traje de combate preto e violeta com detalhes dourados, pelagem nas extremidades e guizo na cauda. Motivo: forma felina pequena; âncoras humanoides de cabelo, orelhas, cauda e traje não se aplicam; identidade escura/violeta permanece reconhecível",
+        "anchor_ids": [
+          "MIKU-A1"
+        ]
+      },
+      {
+        "panel_id": "P01",
+        "character_id": "LUFA",
+        "text": "[Lufa | LUFA-12-ARQUEIRA] Âncoras visuais: cabelos negros longos e olhos âmbar; roupa de arqueira verde e creme, couro marrom e manto verde. Referência(s) associada(s): R-LUFA (IDENTITY). Posição: próxima a Fernanda; ação: escuta em silêncio; expressão: assustada, alerta; forma: humanoide; figurino: LUFA-12-ARQUEIRA; penteado: LUFA-CABELO-NEGRO-LONGO-FLORAL; estado temporário: {\"memory_status\": \"presente na lembrança; sem mudança de estado neste trecho\", \"bow\": \"localização/recuperação do arco não confirmada\"}.",
+        "anchor_ids": [
+          "LUFA-A1",
+          "LUFA-A2"
+        ]
+      },
+      {
+        "panel_id": "P02",
+        "character_id": "SNAYMI",
+        "text": "[Snaymi | SNAYMI-12-BASE] Âncoras visuais: cabelos castanhos volumosos e desalinhados, olhos âmbar; casaco de aventura escuro com gola de pelo e detalhes dourados, túnica escura, cinto marrom, calças e botas. Referência(s) associada(s): R-SNAYMI (IDENTITY). Posição: pequeno no centro da profundidade, entre nuvens; ação: cai, membros e casaco reagindo ao fluxo do ar; expressão: vulnerável; forma: humano; figurino: SNAYMI-12-AVENTURA; penteado: SNAYMI-CASTANHO-DESALINHADO; estado temporário: {\"condition\": \"memória do Capítulo 11; estado corporal não detalhado no pedido de segurança\", \"modes\": \"BIOCOLOR e Assassin Mode inativos no presente; sem uso de magia confirmado\", \"dagger\": \"localização da adaga física desconhecida; não desenhar\"}.",
+        "anchor_ids": [
+          "SNAYMI-A1",
+          "SNAYMI-A2"
+        ]
+      },
+      {
+        "panel_id": "P03",
+        "character_id": "SNAYMI",
+        "text": "[Snaymi | SNAYMI-12-BASE] Âncoras visuais: cabelos castanhos volumosos e desalinhados, olhos âmbar; casaco de aventura escuro com gola de pelo e detalhes dourados, túnica escura, cinto marrom, calças e botas. Referência(s) associada(s): R-SNAYMI (IDENTITY). Posição: pequeno no eixo inferior da ameaça; ação: fica sob a fortaleza que desaba; expressão: em perigo extremo; forma: humano; figurino: SNAYMI-12-AVENTURA; penteado: SNAYMI-CASTANHO-DESALINHADO; estado temporário: {\"condition\": \"memória do Capítulo 11; estado corporal não detalhado no pedido de segurança\", \"modes\": \"BIOCOLOR e Assassin Mode inativos no presente; sem uso de magia confirmado\", \"dagger\": \"localização da adaga física desconhecida; não desenhar\"}.",
+        "anchor_ids": [
+          "SNAYMI-A1",
+          "SNAYMI-A2"
+        ]
+      },
+      {
+        "panel_id": "P04",
+        "character_id": "FERNANDA",
+        "text": "[Fernanda | FERNANDA-12-COMBATE] Âncoras visuais: cicatrizes de queimadura permanentes, sem feridas abertas; discretas em repouso e luminosas somente no estado de memória indicado. Referência(s) associada(s): R-FERNANDA (IDENTITY); R-FERNANDA-SCARS (TEMPORARY_STATE). Posição: fragmento de pescoço/ombro e braço em primeiro plano; ação: cicatrizes azul-claras perdem brilho até o estado discreto; sem ferida aberta; expressão: sem rosto visível; forma: humana; figurino: FERNANDA-12-COMBATE; penteado: FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS; estado temporário: {\"scars\": \"memória: cicatrizes permanentes discretas ao iniciar a lembrança; luminosidade aparece somente no insert E30, sem causa ou instante exatos\"}. Âncoras fora do enquadramento: cabelos ruivos longos em rabo de cavalo alto com tranças laterais, olhos âmbar; uniforme imperial de combate escuro com detalhes dourados, luvas, proteções e botas altas. Motivo: close restrito às marcas; rosto, cabelo e uniforme fora do enquadramento",
+        "anchor_ids": [
+          "FERNANDA-A3"
+        ]
+      },
+      {
+        "panel_id": "P05",
+        "character_id": "MIKU",
+        "text": "[Miku | MIKU-12-HUMANOIDE] Âncoras visuais: identidade felina reconhecível por traços escuros e detalhes violetas; na forma humanoide: cabelos longos escuros com reflexos violetas, olhos dourados, orelhas e cauda felinas; na forma humanoide, traje de combate preto e violeta com detalhes dourados, pelagem nas extremidades e guizo na cauda. Referência(s) associada(s): R-MIKU (IDENTITY). Posição: primeiro plano, sustentando Snaymi; ação: carrega-o com esforço; forma humanoide felina, traje de combate preto/violeta/dourado, cauda com guizo; expressão: concentrada, determinada; forma: humanoide felina; figurino: MIKU-12-HUMANOIDE-COMBATE; penteado: MIKU-CABELO-VIOLETA-ESCURO; estado temporário: {\"form\": \"pequena forma felina adormecida ao receber o pedido; forma humanoide ao carregar Snaymi no túnel; transições diretamente registradas conforme Capítulo 11\"}.",
+        "anchor_ids": [
+          "MIKU-A1",
+          "MIKU-A2",
+          "MIKU-A3"
+        ]
+      },
+      {
+        "panel_id": "P05",
+        "character_id": "SNAYMI",
+        "text": "[Snaymi | SNAYMI-12-BASE] Âncoras visuais: cabelos castanhos volumosos e desalinhados, olhos âmbar; casaco de aventura escuro com gola de pelo e detalhes dourados, túnica escura, cinto marrom, calças e botas. Referência(s) associada(s): R-SNAYMI (IDENTITY). Posição: nos braços de Miku; ação: muito ferido e incapaz de se mover; expressão: inconsciente ou sem resposta definida; não acrescentar expressão; forma: humano; figurino: SNAYMI-12-AVENTURA; penteado: SNAYMI-CASTANHO-DESALINHADO; estado temporário: {\"condition\": \"memória do retorno no túnel: muito ferido e incapaz de se mover\", \"modes\": \"BIOCOLOR e Assassin Mode inativos no presente; sem uso de magia confirmado\", \"dagger\": \"localização da adaga física desconhecida; não desenhar\"}.",
+        "anchor_ids": [
+          "SNAYMI-A1",
+          "SNAYMI-A2"
+        ]
+      },
+      {
+        "panel_id": "P05",
+        "character_id": "FERNANDA",
+        "text": "[Fernanda | FERNANDA-12-COMBATE] Âncoras visuais: cabelos ruivos longos em rabo de cavalo alto com tranças laterais, olhos âmbar; uniforme imperial de combate escuro com detalhes dourados, luvas, proteções e botas altas; cicatrizes de queimadura permanentes, sem feridas abertas; discretas em repouso e luminosas somente no estado de memória indicado. Referência(s) associada(s): R-FERNANDA (IDENTITY). Posição: ao fundo, no eixo do túnel; ação: acompanha o retorno, parada; expressão: em alerta; forma: humana; figurino: FERNANDA-12-COMBATE; penteado: FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS; estado temporário: {\"scars\": \"memória: cicatrizes permanentes discretas ao iniciar a lembrança; luminosidade aparece somente no insert E30, sem causa ou instante exatos\"}.",
+        "anchor_ids": [
+          "FERNANDA-A1",
+          "FERNANDA-A2",
+          "FERNANDA-A3"
+        ]
+      },
+      {
+        "panel_id": "P05",
+        "character_id": "LUFA",
+        "text": "[Lufa | LUFA-12-ARQUEIRA] Âncoras visuais: cabelos negros longos e olhos âmbar; roupa de arqueira verde e creme, couro marrom e manto verde. Referência(s) associada(s): R-LUFA (IDENTITY). Posição: ao fundo ao lado de Fernanda; ação: presente sem ação adicional especificada; expressão: em alerta; forma: humanoide; figurino: LUFA-12-ARQUEIRA; penteado: LUFA-CABELO-NEGRO-LONGO-FLORAL; estado temporário: {\"memory_status\": \"presente na lembrança; sem mudança de estado neste trecho\", \"bow\": \"localização/recuperação do arco não confirmada\"}.",
+        "anchor_ids": [
+          "LUFA-A1",
+          "LUFA-A2"
+        ]
+      }
+    ],
+    "transmitted_text": null,
+    "transmitted_sha256": null
+  },
+  "tool": {
+    "name": "image_gen.imagegen",
+    "reference_limit": null,
+    "api_gate_supported": false
+  },
+  "candidates": [],
+  "final_candidate_id": null,
+  "trace": [],
+  "visual_review": [],
+  "correction_plan": null,
+  "preflight": {
+    "recorded_fingerprint": "59FC0F9D04917E47F938F1E22E80B9D27FCB5A0FD3E9C1E1CC68446D2135BEBF",
+    "status": "PRONTO"
+  },
+  "generation_policy": {
+    "max_generation_images_per_page": 3,
+    "max_additional_attempts": 2,
+    "retry_requires_material_critical_or_major_failure": true,
+    "stop_after_three_without_approval": true
+  },
+  "page_review": null
+}

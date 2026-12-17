@@ -1,0 +1,15 @@
+Create one finished vertical full-color manga page for Meu Mangá 2.0, Season 2, Chapter 12, portrait 2:3. Match the established warm wooden bedroom at night with restrained black-and-gold page trim, thin gutters, polished anime manga drawing. Header exactly “Capítulo 12 – Paz pós-tempestade”; bottom folio “035”; no extra title text. Exactly SIX distinct narrative panels, read right-to-left across each row and then downward, in the fixed sequence P01→P02→P03→P04→P05→P06. Use varied widths and quiet pauses; end with a broad intimate two-shot. The closed bedroom door stays closed. Keep continuity with the same bed and single table, and the moonlit window only as an established background detail from P034. No lamps, lanterns, candles, torches, extra furniture or invented props. Do not show Lufa, a shadow/silhouette of Lufa, or any other person outside the door. Her presence is only indistinct, unintelligible voices from beyond the closed door, never written in balloons or captions. No Erebo.
+
+Use attached canonical references only:
+Brick is the very muscular adult human with voluminous brown hair, brown eyes, red-orange/gold traditional outfit, light trousers, dark bead necklace and canonical arm wraps.
+Snaymi is human, young, messy voluminous brown hair, amber eyes, dark long adventure coat with fur collar/gold trim, dark tunic, brown belt, trousers and boots; seated and severely exhausted with the established right-shoulder wound/bruising/blood maintained. No dagger, no magic, no transformation. Do not alter either costume or anatomy.
+
+Panel contents and exact text:
+P01: wide quiet opening. Room still for a moment; Brick stands near the single table, calmer. Snaymi sits near the bed at right, turns his attention toward the closed door as he hears the indistinct voices; he recognizes Lufa’s voice. No written words or sound effects.
+P02: close reaction of Snaymi turning toward the door; genuine smile begins. Brick follows him with his eyes in the background. No dialogue balloons, no readable external words.
+P03: medium two-shot. Snaymi turns from the door toward Brick and sincerely says, directed to Brick: “Vocês estão vivos, Brick.”
+P04: close-up of Snaymi smiling with eyes closed in genuine relief, Brick attentive in the background. Snaymi says exactly, including the emoji: “Pra mim, isso é o suficiente. 😁”
+P05: Brick in the foreground widens his eyes slightly, pauses, lowers his head and places both hands at his waist; shoulders move with a small quiet laugh. Snaymi remains smiling, seated and soft-focused behind. Brick says exactly: “Hehehe...”
+P06: wide intimate ending two-shot. Brick raises his face and smiles at Snaymi with affectionate brotherly warmth; Snaymi keeps a calm, touched smile. Brick says exactly: “Você não existe, seu desgraçado... 😁”
+
+Only the chapter header, folio and the four exact speech balloons may contain text. Do not invent any speech for the indistinct voices. Keep speakers correctly attributed and all six panels separate.

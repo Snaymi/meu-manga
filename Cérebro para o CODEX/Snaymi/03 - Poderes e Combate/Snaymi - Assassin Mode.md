@@ -6,8 +6,9 @@ status_canon: CANÔNICO; MECANISMO INCOMPLETO
 fontes:
   - "[[99 - Fontes Originais/Quem é Snaymi.txt]]"
   - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
+  - "[[Temporada 2/Capítulo 11 - Uma Vingança Fraternal]]"
 tags: [snaymi, meu-manga, assassin-mode, continuidade]
-revisado_em: 2026-12-01
+revisado_em: 2026-12-15
 ---
 
 # Assassin Mode
@@ -30,7 +31,7 @@ Snaymi não conseguiu interromper o modo voluntariamente. Após Merlin intensifi
 
 ## Limites e questões em aberto
 
-- Snaymi ainda não demonstrou ativação ou desativação consciente.
+- No capítulo 11, Snaymi demonstrou ativação consciente e voluntária. A desativação voluntária ainda não foi demonstrada.
 - Outros gatilhos, duração, efeitos mentais completos e método seguro de encerramento não estão definidos.
 - A relação exata entre Assassin Mode e BIOCOLOR só foi observada nesta manifestação; não os tratar como a mesma habilidade.
 - A influência possível de Érebo durante o desequilíbrio não confirmou possessão completa.
@@ -38,3 +39,8 @@ Snaymi não conseguiu interromper o modo voluntariamente. Após Merlin intensifi
 ## Referências
 
 [[Temporada 2/Capítulo 5 - Explorando opções]] · [[03 - Poderes e Combate/Snaymi - Energia Bicolor]] · [[03 - Poderes e Combate/Snaymi - Zenkai]] · [[05 - Continuidade e Segredos/Snaymi - Estado Atual]] · [[00 - Central/Política de Cânone]]
+
+<!-- t2-cap11-assassin-mode -->
+## Atualização — capítulo 11
+
+Snaymi ativa o Assassin Mode de forma consciente e voluntária durante a luta contra Jamie. A adaga física é usada e reveste-se de energia dourada; Jamie regenera o ferimento no olho. O modo termina quando Snaymi perde brevemente a consciência ao cair da fortaleza. O BIOCOLOR continua ativo depois desse término e se apaga mais tarde, sem causa ou instante exatos definidos. Portanto, Assassin Mode e BIOCOLOR permanecem habilidades distintas. A desativação voluntária do Assassin Mode ainda não foi demonstrada. [[Temporada 2/Capítulo 11 - Uma Vingança Fraternal]]

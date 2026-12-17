@@ -1,0 +1,879 @@
+{
+  "protocol_version": "1.5",
+  "chapter_id": "T2-C12",
+  "source_copy": "fonte/Texto colado.txt",
+  "source_sha256": "9AE7F9A630D292C02DE2E0AC658BE436DFDCFA671B08BC7A68F19297B01A5752",
+  "existing_coverage": [
+    {
+      "id": "D01",
+      "text": "A LUFA O QUÊ?!?!?!",
+      "speaker": "Brick",
+      "page": "P029",
+      "panel": "P03",
+      "source": "storyboard anterior; não repetir"
+    }
+  ],
+  "new_lot_pages": [
+    {
+      "page": 33,
+      "panels": [
+        {
+          "panel": "P01",
+          "source_ids": [
+            "E01"
+          ],
+          "dialogue": [],
+          "narration": [],
+          "sound_effects": []
+        },
+        {
+          "panel": "P02",
+          "source_ids": [
+            "E02",
+            "D02"
+          ],
+          "dialogue": [
+            {
+              "id": "D02",
+              "speaker": "Snaymi",
+              "text": "Não grita, Brick!",
+              "kind": "FALA"
+            }
+          ],
+          "narration": [],
+          "sound_effects": []
+        },
+        {
+          "panel": "P03",
+          "source_ids": [
+            "E03",
+            "D03"
+          ],
+          "dialogue": [
+            {
+              "id": "D03",
+              "speaker": "Brick",
+              "text": "Cara... Como assim ela esqueceu quem é você?!",
+              "kind": "FALA"
+            }
+          ],
+          "narration": [],
+          "sound_effects": []
+        },
+        {
+          "panel": "P04",
+          "source_ids": [
+            "E04",
+            "D04"
+          ],
+          "dialogue": [
+            {
+              "id": "D04",
+              "speaker": "Snaymi",
+              "text": "Pelo que consegui entender, eles tiraram todas as informações que a Lufa tinha sobre Érebo... E, consequentemente, sobre mim também.",
+              "kind": "FALA"
+            }
+          ],
+          "narration": [],
+          "sound_effects": []
+        },
+        {
+          "panel": "P05",
+          "source_ids": [
+            "E05"
+          ],
+          "dialogue": [],
+          "narration": [],
+          "sound_effects": []
+        },
+        {
+          "panel": "P06",
+          "source_ids": [
+            "E06",
+            "SFX01"
+          ],
+          "dialogue": [],
+          "narration": [],
+          "sound_effects": [
+            {
+              "id": "SFX01",
+              "text": "BAM!!!",
+              "source": "literal do trecho"
+            }
+          ]
+        },
+        {
+          "panel": "P07",
+          "source_ids": [
+            "E07",
+            "D05"
+          ],
+          "dialogue": [
+            {
+              "id": "D05",
+              "speaker": "Brick",
+              "text": "Tsc! Merda!",
+              "kind": "FALA"
+            }
+          ],
+          "narration": [],
+          "sound_effects": []
+        }
+      ]
+    },
+    {
+      "page": 34,
+      "panels": [
+        {
+          "panel": "P01",
+          "source_ids": [
+            "E08",
+            "D06"
+          ],
+          "dialogue": [
+            {
+              "id": "D06",
+              "speaker": "Snaymi",
+              "text": "Brick...",
+              "kind": "FALA"
+            }
+          ],
+          "narration": [],
+          "sound_effects": []
+        },
+        {
+          "panel": "P02",
+          "source_ids": [
+            "E09",
+            "D07"
+          ],
+          "dialogue": [
+            {
+              "id": "D07",
+              "speaker": "Snaymi",
+              "text": "Não quero fazer ela se lembrar à força.",
+              "kind": "FALA"
+            }
+          ],
+          "narration": [],
+          "sound_effects": []
+        },
+        {
+          "panel": "P03",
+          "source_ids": [
+            "E10",
+            "D08"
+          ],
+          "dialogue": [
+            {
+              "id": "D08",
+              "speaker": "Snaymi",
+              "text": "As dores de cabeça dela foram ficando mais intensas sempre que tentava lembrar de alguma coisa relacionada a mim.",
+              "kind": "FALA"
+            }
+          ],
+          "narration": [],
+          "sound_effects": []
+        },
+        {
+          "panel": "P04",
+          "source_ids": [
+            "E11",
+            "D09"
+          ],
+          "dialogue": [
+            {
+              "id": "D09",
+              "speaker": "Snaymi",
+              "text": "Então vamos evitar isso, tá?",
+              "kind": "FALA"
+            }
+          ],
+          "narration": [],
+          "sound_effects": []
+        },
+        {
+          "panel": "P05",
+          "source_ids": [
+            "E12",
+            "D10"
+          ],
+          "dialogue": [
+            {
+              "id": "D10",
+              "speaker": "Snaymi",
+              "text": "Principalmente eu.",
+              "kind": "FALA"
+            }
+          ],
+          "narration": [],
+          "sound_effects": []
+        },
+        {
+          "panel": "P06",
+          "source_ids": [
+            "E13",
+            "D11"
+          ],
+          "dialogue": [
+            {
+              "id": "D11",
+              "speaker": "Brick",
+              "text": "Ahhhhh...",
+              "kind": "FALA"
+            }
+          ],
+          "narration": [],
+          "sound_effects": []
+        },
+        {
+          "panel": "P07",
+          "source_ids": [
+            "E14",
+            "D12",
+            "N01",
+            "N02"
+          ],
+          "dialogue": [
+            {
+              "id": "D12",
+              "speaker": "Brick",
+              "text": "Tudo bem...",
+              "kind": "FALA"
+            }
+          ],
+          "narration": [
+            {
+              "id": "N01",
+              "text": "Após tudo que havia acontecido, ainda era difícil aceitar que Lufa simplesmente não se lembrava daquele que havia arriscado tanto para resgatá-la."
+            },
+            {
+              "id": "N02",
+              "text": "Entretanto, Snaymi parecia mais preocupado com o bem-estar da arqueira do que com suas próprias lembranças esquecidas."
+            }
+          ],
+          "sound_effects": []
+        }
+      ]
+    },
+    {
+      "page": 35,
+      "panels": [
+        {
+          "panel": "P01",
+          "source_ids": [
+            "E15"
+          ],
+          "dialogue": [],
+          "narration": [],
+          "sound_effects": []
+        },
+        {
+          "panel": "P02",
+          "source_ids": [
+            "E16"
+          ],
+          "dialogue": [],
+          "narration": [],
+          "sound_effects": []
+        },
+        {
+          "panel": "P03",
+          "source_ids": [
+            "E17",
+            "D13"
+          ],
+          "dialogue": [
+            {
+              "id": "D13",
+              "speaker": "Snaymi",
+              "text": "Vocês estão vivos, Brick.",
+              "kind": "FALA"
+            }
+          ],
+          "narration": [],
+          "sound_effects": []
+        },
+        {
+          "panel": "P04",
+          "source_ids": [
+            "E18",
+            "D14"
+          ],
+          "dialogue": [
+            {
+              "id": "D14",
+              "speaker": "Snaymi",
+              "text": "Pra mim, isso é o suficiente. 😁",
+              "kind": "FALA"
+            }
+          ],
+          "narration": [],
+          "sound_effects": []
+        },
+        {
+          "panel": "P05",
+          "source_ids": [
+            "E19",
+            "D15"
+          ],
+          "dialogue": [
+            {
+              "id": "D15",
+              "speaker": "Brick",
+              "text": "Hehehe...",
+              "kind": "FALA"
+            }
+          ],
+          "narration": [],
+          "sound_effects": []
+        },
+        {
+          "panel": "P06",
+          "source_ids": [
+            "E20",
+            "D16"
+          ],
+          "dialogue": [
+            {
+              "id": "D16",
+              "speaker": "Brick",
+              "text": "Você não existe, seu desgraçado... 😁",
+              "kind": "FALA"
+            }
+          ],
+          "narration": [],
+          "sound_effects": []
+        }
+      ]
+    },
+    {
+      "page": 36,
+      "panels": [
+        {
+          "panel": "P01",
+          "source_ids": [
+            "E21"
+          ],
+          "dialogue": [],
+          "narration": [],
+          "sound_effects": []
+        },
+        {
+          "panel": "P02",
+          "source_ids": [
+            "E22"
+          ],
+          "dialogue": [],
+          "narration": [],
+          "sound_effects": []
+        },
+        {
+          "panel": "P03",
+          "source_ids": [
+            "E23",
+            "D17",
+            "D18"
+          ],
+          "dialogue": [
+            {
+              "id": "D17",
+              "speaker": "Fernanda",
+              "text": "Riley, eu...",
+              "kind": "FALA"
+            },
+            {
+              "id": "D18",
+              "speaker": "Riley",
+              "text": "Hm?",
+              "kind": "FALA"
+            }
+          ],
+          "narration": [],
+          "sound_effects": []
+        },
+        {
+          "panel": "P04",
+          "source_ids": [
+            "E24",
+            "D19"
+          ],
+          "dialogue": [
+            {
+              "id": "D19",
+              "speaker": "Fernanda",
+              "text": "Aconteceu tanta coisa lá dentro...",
+              "kind": "FALA"
+            }
+          ],
+          "narration": [],
+          "sound_effects": []
+        },
+        {
+          "panel": "P05",
+          "source_ids": [
+            "E25",
+            "D20"
+          ],
+          "dialogue": [
+            {
+              "id": "D20",
+              "speaker": "Fernanda",
+              "text": "Nós treinamos com a Merlin, com o Meliodas... Ficamos mais fortes.",
+              "kind": "FALA"
+            }
+          ],
+          "narration": [],
+          "sound_effects": []
+        },
+        {
+          "panel": "P06",
+          "source_ids": [
+            "E26",
+            "D21"
+          ],
+          "dialogue": [
+            {
+              "id": "D21",
+              "speaker": "Fernanda",
+              "text": "Eu consegui fazer coisas que nunca imaginei que conseguiria...",
+              "kind": "FALA"
+            }
+          ],
+          "narration": [],
+          "sound_effects": []
+        }
+      ]
+    },
+    {
+      "page": 37,
+      "panels": [
+        {
+          "panel": "P01",
+          "source_ids": [
+            "E27"
+          ],
+          "dialogue": [],
+          "narration": [],
+          "sound_effects": []
+        },
+        {
+          "panel": "P02",
+          "source_ids": [
+            "E28"
+          ],
+          "dialogue": [],
+          "narration": [],
+          "sound_effects": []
+        },
+        {
+          "panel": "P03",
+          "source_ids": [
+            "E29"
+          ],
+          "dialogue": [],
+          "narration": [],
+          "sound_effects": []
+        },
+        {
+          "panel": "P04",
+          "source_ids": [
+            "E30"
+          ],
+          "dialogue": [],
+          "narration": [],
+          "sound_effects": []
+        },
+        {
+          "panel": "P05",
+          "source_ids": [
+            "E31"
+          ],
+          "dialogue": [],
+          "narration": [],
+          "sound_effects": []
+        }
+      ]
+    },
+    {
+      "page": 38,
+      "panels": [
+        {
+          "panel": "P01",
+          "source_ids": [
+            "E32"
+          ],
+          "dialogue": [],
+          "narration": [],
+          "sound_effects": []
+        },
+        {
+          "panel": "P02",
+          "source_ids": [
+            "D22"
+          ],
+          "dialogue": [
+            {
+              "id": "D22",
+              "speaker": "Fernanda",
+              "text": "Então por quê...?",
+              "kind": "FALA"
+            }
+          ],
+          "narration": [],
+          "sound_effects": []
+        },
+        {
+          "panel": "P03",
+          "source_ids": [
+            "D23"
+          ],
+          "dialogue": [
+            {
+              "id": "D23",
+              "speaker": "Fernanda",
+              "text": "Por que eu ainda me sinto tão impotente...?",
+              "kind": "FALA"
+            }
+          ],
+          "narration": [],
+          "sound_effects": []
+        },
+        {
+          "panel": "P04",
+          "source_ids": [
+            "D24"
+          ],
+          "dialogue": [
+            {
+              "id": "D24",
+              "speaker": "Fernanda",
+              "text": "Tão... fraca...",
+              "kind": "FALA"
+            }
+          ],
+          "narration": [],
+          "sound_effects": []
+        },
+        {
+          "panel": "P05",
+          "source_ids": [
+            "D25",
+            "D26"
+          ],
+          "dialogue": [
+            {
+              "id": "D25",
+              "speaker": "Fernanda",
+              "text": "Vendo o homem que eu amo sofrer daquele jeito... Sem poder fazer nada...",
+              "kind": "FALA"
+            },
+            {
+              "id": "D26",
+              "speaker": "Fernanda",
+              "text": "Eu fiquei mais forte, Riley... Eu sei que fiquei. Mas, naquele momento, nada disso parecia suficiente.",
+              "kind": "FALA"
+            }
+          ],
+          "narration": [],
+          "sound_effects": []
+        }
+      ]
+    },
+    {
+      "page": 39,
+      "panels": [
+        {
+          "panel": "P01",
+          "source_ids": [
+            "D27"
+          ],
+          "dialogue": [
+            {
+              "id": "D27",
+              "speaker": "Fernanda",
+              "text": "E a Lufa...",
+              "kind": "FALA"
+            }
+          ],
+          "narration": [],
+          "sound_effects": []
+        },
+        {
+          "panel": "P02",
+          "source_ids": [
+            "D28"
+          ],
+          "dialogue": [
+            {
+              "id": "D28",
+              "speaker": "Fernanda",
+              "text": "As memórias que ela tinha do Snaymi... Ela esqueceu tudo.",
+              "kind": "FALA"
+            }
+          ],
+          "narration": [],
+          "sound_effects": []
+        },
+        {
+          "panel": "P03",
+          "source_ids": [
+            "D29"
+          ],
+          "dialogue": [
+            {
+              "id": "D29",
+              "speaker": "Fernanda",
+              "text": "Toda a infância que eles viveram juntos... Tudo que passaram...",
+              "kind": "FALA"
+            }
+          ],
+          "narration": [],
+          "sound_effects": []
+        },
+        {
+          "panel": "P04",
+          "source_ids": [
+            "D30"
+          ],
+          "dialogue": [
+            {
+              "id": "D30",
+              "speaker": "Fernanda",
+              "text": "Pra ela, ele é só um desconhecido que ajudou a resgatá-la.",
+              "kind": "FALA"
+            }
+          ],
+          "narration": [],
+          "sound_effects": []
+        },
+        {
+          "panel": "P05",
+          "source_ids": [
+            "D31"
+          ],
+          "dialogue": [
+            {
+              "id": "D31",
+              "speaker": "Riley",
+              "text": "Mas como?!",
+              "kind": "FALA"
+            }
+          ],
+          "narration": [],
+          "sound_effects": []
+        },
+        {
+          "panel": "P06",
+          "source_ids": [
+            "D32"
+          ],
+          "dialogue": [
+            {
+              "id": "D32",
+              "speaker": "Fernanda",
+              "text": "Não sabemos exatamente... Mas toda vez que ela tenta se lembrar, a cabeça dela começa a doer.",
+              "kind": "FALA"
+            }
+          ],
+          "narration": [],
+          "sound_effects": []
+        },
+        {
+          "panel": "P07",
+          "source_ids": [
+            "D33"
+          ],
+          "dialogue": [
+            {
+              "id": "D33",
+              "speaker": "Fernanda",
+              "text": "E o Snaymi não quer isso. Ele prefere que ela continue sem se lembrar do que ver ela sentindo dor.",
+              "kind": "FALA"
+            }
+          ],
+          "narration": [],
+          "sound_effects": []
+        },
+        {
+          "panel": "P08",
+          "source_ids": [
+            "D34",
+            "N03",
+            "N04"
+          ],
+          "dialogue": [
+            {
+              "id": "D34",
+              "speaker": "Riley",
+              "text": "Entendi...",
+              "kind": "FALA"
+            }
+          ],
+          "narration": [
+            {
+              "id": "N03",
+              "text": "Agora compreendia o motivo do grito de Brick e das expressões entristecidas de Miku e Fernanda."
+            },
+            {
+              "id": "N04",
+              "text": "Também compreendia por que Snaymi havia decidido não insistir nas lembranças de Lufa."
+            }
+          ],
+          "sound_effects": []
+        },
+        {
+          "panel": "P09",
+          "source_ids": [
+            "D35",
+            "D36"
+          ],
+          "dialogue": [
+            {
+              "id": "D35",
+              "speaker": "Fernanda",
+              "text": "Riley...",
+              "kind": "FALA"
+            },
+            {
+              "id": "D36",
+              "speaker": "Fernanda",
+              "text": "O que eu faço...?",
+              "kind": "FALA"
+            }
+          ],
+          "narration": [],
+          "sound_effects": []
+        }
+      ]
+    },
+    {
+      "page": 40,
+      "panels": [
+        {
+          "panel": "P01",
+          "source_ids": [
+            "E33"
+          ],
+          "dialogue": [],
+          "narration": [],
+          "sound_effects": []
+        },
+        {
+          "panel": "P02",
+          "source_ids": [
+            "D37"
+          ],
+          "dialogue": [
+            {
+              "id": "D37",
+              "speaker": "Riley",
+              "text": "Apoie ele.",
+              "kind": "FALA"
+            }
+          ],
+          "narration": [],
+          "sound_effects": []
+        },
+        {
+          "panel": "P03",
+          "source_ids": [
+            "D38"
+          ],
+          "dialogue": [
+            {
+              "id": "D38",
+              "speaker": "Fernanda",
+              "text": "...?",
+              "kind": "FALA"
+            }
+          ],
+          "narration": [],
+          "sound_effects": []
+        },
+        {
+          "panel": "P04",
+          "source_ids": [
+            "D39"
+          ],
+          "dialogue": [
+            {
+              "id": "D39",
+              "speaker": "Riley",
+              "text": "Você não precisa vencer todas as batalhas ao lado dele pra conseguir ajudá-lo, Fernanda.",
+              "kind": "FALA"
+            }
+          ],
+          "narration": [],
+          "sound_effects": []
+        },
+        {
+          "panel": "P05",
+          "source_ids": [
+            "D40"
+          ],
+          "dialogue": [
+            {
+              "id": "D40",
+              "speaker": "Riley",
+              "text": "Às vezes, estar ao lado de alguém é mais importante do que conseguir lutar por essa pessoa.",
+              "kind": "FALA"
+            }
+          ],
+          "narration": [],
+          "sound_effects": []
+        },
+        {
+          "panel": "P06",
+          "source_ids": [
+            "D41",
+            "E34"
+          ],
+          "dialogue": [
+            {
+              "id": "D41",
+              "speaker": "Riley",
+              "text": "Apoie o Snaymi... Ele precisa de você mais do que nunca agora.",
+              "kind": "FALA"
+            }
+          ],
+          "narration": [],
+          "sound_effects": []
+        },
+        {
+          "panel": "P07",
+          "source_ids": [
+            "D42"
+          ],
+          "dialogue": [
+            {
+              "id": "D42",
+              "speaker": "Snaymi",
+              "text": "Fernanda... Eu te amo... Por favor... Eu não posso perder você também...",
+              "kind": "LEMBRANÇA"
+            }
+          ],
+          "narration": [],
+          "sound_effects": []
+        },
+        {
+          "panel": "P08",
+          "source_ids": [
+            "D43",
+            "E35"
+          ],
+          "dialogue": [
+            {
+              "id": "D43",
+              "speaker": "Fernanda",
+              "text": "Obrigada...",
+              "kind": "FALA"
+            }
+          ],
+          "narration": [],
+          "sound_effects": []
+        }
+      ]
+    }
+  ]
+}

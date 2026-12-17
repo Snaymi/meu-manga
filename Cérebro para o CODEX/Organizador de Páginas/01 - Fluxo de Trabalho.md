@@ -3,8 +3,9 @@ id: protocolo-01-fluxo-de-trabalho
 tipo: protocolo-producao
 agente: organizador-de-paginas
 status: ATIVO
-versao: 1.2
-revisado_em: 2026-12-11
+versao: 1.5
+compatibilidade_operacional: 1.5
+revisado_em: 2026-12-16
 tags: [producao-manga, protocolo, organizador]
 ---
 
@@ -34,3 +35,9 @@ Escolha primeiro a intenção, emoção, duração e ritmo da página; depois de
 
 ## Checkpoints da versão 1.2
 Além do checkpoint a cada quatro páginas, reconcilie o manifesto no início de capítulo/lote e em retorno após ausência, mudança de ambiente, roupa, penteado ou forma, passagem de tempo, fim de combate e transições de flashback. Compare o estado acumulado, não só a página anterior. Registre quem está ausente e mantenha o perfil; checkpoints são internos ao lote, não exigem nova confirmação do autor.
+
+## Direção e checkpoint de sequência — v1.3
+Antes de fixar páginas, interprete intenção/emoção/foco e planeje a sequência. Escolha 1–9 sem cota; defina hierarquia, câmera, geometria e virada. Compare as últimas cinco páginas disponíveis, registrando repetição e sua função ou alternativa. No checkpoint a cada quatro páginas e em transições, reconcilie ritmo, densidade, continuidade visual, estados e referências, sem converter página anterior em molde. Consulte [[Protocolo de Produção/13 - Direção Artística, Ritmo e Composição Narrativa]].
+
+## Gate e handoff v1.4
+Antes de entregar ao Gerador, confira que storyboard e manifesto externo identificam cada personagem/perfil e suas referências e estados. Rode o PGG em modo somente leitura e entregue status, fingerprint e pendências; não marque referência como enviada/aceita. Fonte: [[Protocolo de Produção/15 - Identidade Visual e Confiabilidade Operacional]].

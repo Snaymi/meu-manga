@@ -1,0 +1,166 @@
+{
+  "candidate_id": "T2-C12-P042-CAND-03",
+  "candidate_path": "candidatas/042-tentativa-03.png",
+  "candidate_sha256": "8383D0E09892F88514D3ECE3B445BA3D3D1EC0227A710544A77844F1FED9AA39",
+  "visual_review": [
+    {
+      "panel_id": "P042-P01",
+      "character_id": "ZACK",
+      "expected": "Humano; cabelo e olhos castanhos curtos; armadura azul/prata/dourada; sem escudo/marreta.",
+      "observed": "Identidade, expressão de surpresa e armadura correspondem; sem equipamento não confirmado.",
+      "evidence": "revisoes/042-tentativa-03/042-tentativa-03-01.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P042-P02",
+      "character_id": "MIKU",
+      "expected": "Humanoide felina; cabelos escuros com violetas, olhos dourados, roupa preta/violeta/dourada; orelhas em movimento curioso.",
+      "observed": "Identidade e cores corretas; orelhas erguidas com marcas de movimento; cauda e guizo visíveis.",
+      "evidence": "revisoes/042-tentativa-03/042-tentativa-03-02.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P042-P03",
+      "character_id": "RILEY",
+      "expected": "Elfa, cabelos/olhos verdes, capuz cobrindo orelhas, roupa verde/branco/dourado; sem cajado.",
+      "observed": "Rosto, cabelo, capuz e roupa correspondem; orelhas cobertas; sem cajado.",
+      "evidence": "revisoes/042-tentativa-03/042-tentativa-03-03.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P042-P04",
+      "character_id": "SNAYMI",
+      "expected": "Cabelo castanho, olhos âmbar, gola de pelo castanha; rosto sem ferimento facial; ferimento direito no ombro; mão esquerda com chama pequena.",
+      "observed": "Gola castanha e ombro ferido; face parcialmente enquadrada sem riscos vermelhos; chama azul localizada na palma.",
+      "evidence": "revisoes/042-tentativa-03/042-tentativa-03-04.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "CANONICAL_STATE",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P042-P05",
+      "character_id": "MIKU",
+      "expected": "Identidade felina; olhos dourados, traje preto/violeta/dourado; orelhas erguidas, cauda em movimento.",
+      "observed": "Forma, cores e estado de orelhas/cauda correspondem; guizo visível.",
+      "evidence": "revisoes/042-tentativa-03/042-tentativa-03-05.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "TEMPORARY_STATE",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P042-P05",
+      "character_id": "SNAYMI",
+      "expected": "Somente mão/antebraço esquerdo; chama pequena azul-negativa contida na palma.",
+      "observed": "Mão esquerda e chama localizada, sem expansão corporal, adaga ou outros objetos.",
+      "evidence": "revisoes/042-tentativa-03/042-tentativa-03-05.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "STATE",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P042-P06",
+      "character_id": "SNAYMI",
+      "expected": "Cabelo castanho/olhos âmbar, gola castanha, rosto sem ferimento novo, ferimento direito no ombro, mana sob controle.",
+      "observed": "Rosto sem marcas vermelhas; gola escura castanha; sangue no ombro direito; chama pequena na palma; sem modo ativo.",
+      "evidence": "revisoes/042-tentativa-03/042-tentativa-03-06.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "CANONICAL_STATE",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P042-P06",
+      "character_id": "MIKU",
+      "expected": "Orelhas erguidas; cabelo escuro/violeta e cauda balançando.",
+      "observed": "Parte posterior da cabeça, orelhas e cauda mostram o estado planejado.",
+      "evidence": "revisoes/042-tentativa-03/042-tentativa-03-06.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "TEMPORARY_STATE",
+      "impact_material": false
+    }
+  ],
+  "page_review": {
+    "candidate_id": "T2-C12-P042-CAND-03",
+    "panel_count_expected": 6,
+    "panel_count_observed": 6,
+    "checks": [
+      {
+        "category": "PANEL_COUNT",
+        "expected": "6 painéis planejados",
+        "observed": "6 painéis claramente separados",
+        "result": "PASS",
+        "severity": "INFO",
+        "impact_material": false,
+        "evidence": "Imagem completa e inspeção individual dos seis quadros."
+      },
+      {
+        "category": "READING_ORDER",
+        "expected": "P01–P06 da direita para a esquerda.",
+        "observed": "P02 à direita de P03 e P05 à direita de P06; ordem 1–6 respeitada.",
+        "result": "PASS",
+        "severity": "INFO",
+        "impact_material": false,
+        "evidence": "Imagem completa."
+      },
+      {
+        "category": "NARRATIVE",
+        "expected": "Perguntas, reação de Miku e demonstração de controle da mana na ordem planejada.",
+        "observed": "Todos os acontecimentos presentes; chama permanece concentrada na palma; fala de controle aparece no quadro 6.",
+        "result": "PASS",
+        "severity": "INFO",
+        "impact_material": false,
+        "evidence": "Recortes P01–P06."
+      },
+      {
+        "category": "DIALOGUE_LEGIBILITY",
+        "expected": "D45, D46, D47 e D48 exatamente como no manifesto.",
+        "observed": "Texto legível e pontuação exata nos quatro balões; D48 conserva emoji sem pontuação extra.",
+        "result": "PASS",
+        "severity": "INFO",
+        "impact_material": false,
+        "evidence": "Recortes P01/P02/P03/P06."
+      },
+      {
+        "category": "CONTINUITY",
+        "expected": "Gola castanha e ferimento no ombro; sem corte facial novo; estados de Miku contínuos.",
+        "observed": "Gola castanha, ombro direito ferido, face limpa; Miku passa de curiosa para orelhas erguidas e cauda em movimento.",
+        "result": "PASS",
+        "severity": "INFO",
+        "impact_material": false,
+        "evidence": "P041 final e recortes P02/P04/P05/P06."
+      },
+      {
+        "category": "GEOMETRY",
+        "expected": "Composição flexível deve permitir ordem de leitura e seis painéis.",
+        "observed": "Pares reposicionados sem perda de conteúdo ou legibilidade.",
+        "result": "PASS",
+        "severity": "INFO",
+        "impact_material": false,
+        "evidence": "Imagem completa."
+      }
+    ]
+  },
+  "status": "APPROVED",
+  "reviewed_at": "2026-12-17T00:08:28.3870960-03:00"
+}

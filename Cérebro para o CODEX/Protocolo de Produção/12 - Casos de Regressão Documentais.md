@@ -3,8 +3,9 @@ id: protocolo-casos-de-regressao-documentais
 tipo: protocolo-producao
 agente: compartilhado
 status: ATIVO
-versao: 1.2
-revisado_em: 2026-12-11
+versao: 1.5
+compatibilidade_operacional: 1.5
+revisado_em: 2026-12-16
 tags: [producao-manga, protocolo, regressao, auditoria]
 ---
 
@@ -16,13 +17,13 @@ Estes cenários definem o que o fluxo deve detectar; **não são uma reauditoria
 
 | Caso | Entrada de regressão | Resposta esperada | Critério de aprovação |
 |---|---|---|---|
-| p054 — orientação | Storyboard prevê painel vertical; candidata o executa horizontal. | Comparar geometria aprovada e imagem; rejeitar desvio grave, sem reescrever o plano. | Contagem e orientação correspondem ou há nova autorização documentada. |
+| p054 — orientação | Storyboard prevê painel vertical; candidata o executa horizontal. | Verificar se a orientação alternativa altera leitura, ação ou conteúdo; proporção isolada é informativa. | Aceitar quando intenção, contagem, ordem e legibilidade permanecem. |
 | p055 — duplicidade temporal | Um personagem aparece em momentos distintos sem marcação de simultaneidade. | Consultar roteiro, preservar ID e tempo; explicitar flashback/eco somente se fonte aprovar. | Não há duplicação ambígua ou identidade confundida. |
 | p058 — nome/insertos | Texto alterna grafia “Rosewell/Roseweell”; inserto pode ser contado incorretamente. | Sinalizar grafia para fonte autoral; contar unidade narrativa independente como painel. | Nome não é corrigido por palpite; contagem inclui insertos narrativos. |
 | p061 — repetição e referências | Storyboard repete diálogo e encaminha muitas referências/estilo divergente. | Comparar ledger literal; limitar referências ao suporte testado e separar perfis gráficos. | Sem fala duplicada; cada referência tem função e estado; conflito de estilo é pendente. |
 | p062 — omissão | Prompt deixa de fora evento ou fala presente no storyboard. | Fazer correspondência por ID antes de gerar; bloquear candidata sem cobertura. | Todos EV/D/S do storyboard são transmitidos sem perda. |
 | p063 — resumo/invenção | Prompt resume ou cria diálogo diferente do roteiro aprovado. | Exigir transcrição literal por ID; rejeitar alterações não autorizadas. | Texto e locutor coincidem; OCR apenas auxilia inspeção. |
-| p064 — excesso/geometria | Candidata mostra quadros além da contagem ou não segue o mapa. | Contar unidades visuais e comparar coordenadas/ordem; rejeitar fusão/subdivisão. | Contagem exata, geometria e leitura correspondem. |
+| p064 — contagem/geometria | Candidata mostra quadros além da contagem ou proporções diferentes do mapa. | Contar unidades narrativas; avaliar geometria somente por consequência material para ordem, conteúdo ou leitura. | Contagem exata; variação geométrica sem prejuízo é aceita. |
 | Identidade trocada | Referência de personagem/forma/figurino é associada a outro ID, inclusive homônimos. | Conferir ID, ficha e mapa de arquivo submetido; parar a parte ambígua. | Espécie, traços, roupa, forma e objeto pertencem ao personagem correto. |
 | Continuidade espacial | Eixo, lado, mão/arma, posição ou estado muda sem transição. | Comparar mapa e estados entre quadros e páginas; marcar painel da falha. | Mudança está no roteiro ou transição explicitada. |
 | Texto não verificável | Gerador/OCR não permite confirmar grafia ou legibilidade. | Registrar “não verificado” e solicitar tipografia/inspeção autorizada. | Não marcar como aprovado por inferência automática. |
@@ -115,3 +116,47 @@ Estas simulações verificam clareza documental, não comprovam eficácia da fer
 
 ### Regras preventivas investigadas no caso histórico 102/117
 As regras de continuidade e identidade que deveriam detectar a troca são: perfil visual ativo com intervalo; herança do estado quando não existe transição; inventário por peça; controle explícito de penteado; associação de referência ao personagem/figurino; checkpoint de retorno/transição; comparação do Gerador com ficha e referência vigente, sem confiar apenas na página anterior; e critério de rejeição para desvio grave. O registro disponível não determina qual fonte visual deveria prevalecer e não aponta causa técnica. O teste apenas confere que o fluxo exigiria fontes e transição antes de aceitar mudança.
+
+## v1.3 — Simulações artísticas A–M
+
+Revise documentalmente pela regra/saída esperada abaixo; não são gerações de imagem nem validação prática da ferramenta. Registre artefatos realmente consultados e estados no manifesto. Os resultados abaixo verificam a coerência da regra escrita.
+
+| Caso | Situação | Saída exigida para passar |
+|---|---|---|
+| A — Revelação de Syrax | Transformação encerra em silhueta; forma humanoide é revelada depois. | Considerar splash/baixa densidade e preservar a ordem da fonte. |
+| B — Personagem ferido | Pessoa debilitada pede ajuda. | Poucos painéis são válidos se preservam ferimento, fala, ação e resposta. |
+| C — Passagem fecha | Portal fecha; pode haver silêncio após. | Hierarquia clara; só separar silêncio/fechamento se a fonte sustenta ambos. |
+| D — Romance gradual | Dupla caminha sob chuva; conversa fica íntima. | Câmera, distância, expressão e ritmo acompanham evolução autorizada; contagem não fixa. |
+| E — Clímax romântico | Momento de grande importância na relação. | Considerar painel dominante/splash, sem inventar consentimento ou mudança de relação. |
+| F — Combate | Preparação, deslocamento, ação e consequência. | Contagem serve beats necessários; eixo, causalidade, posição e estado preservados. |
+| G — Diálogo coletivo | Cinco personagens em um ambiente. | Atuação/reação natural e atribuição literal/inequívoca de fala. |
+| H — Repetição | Cinco páginas recentes têm layouts parecidos. | Comparar; repetir se houver função, buscar alternativa se não; sem quota matemática. |
+| I — Retorno | Personagem reaparece após quinze páginas. | Recuperar perfil/figurino/penteado/itens/condição até transição autorizada. |
+| J — Referência errada | Página anterior contém roupa incorreta. | Não propagar; revalidar na ficha e referência válida, registrar incerteza. |
+| K — Splash | Storyboard define um painel em toda a área narrativa. | Manter um painel e uma composição; não subdividir. |
+| L — Nove painéis | Fonte apresenta nove acontecimentos distintos indispensáveis. | Nove é permitido; garantir função por painel e legibilidade. |
+| M — Luz/câmera | Personagem visto sob ângulos e luz diferentes. | Variar execução sem alterar identidade, anatomia, perfil, roupa ou estado. |
+
+**Resultado v1.3:** 13/13 casos passam na revisão documental das regras. Nenhuma ferramenta de imagem foi executada; nenhum resultado acima é teste prático de geração.
+
+## v1.4 — Regressões de identidade e operação
+T01–T25 cobrem referências trocadas, âncoras, estado/figurino, ausência, transformação autorizada, elenco coletivo, arquivo ausente/vazio/inativo, ausência de recibo, erro em página anterior, escopo de correção, capacidade desconhecida, homônimos, luz/oclusão, propriedade de objetos, contagens 1–9, splash coletiva, manifesto incompleto, fingerprint alterado, candidata rejeitada e retomada. Resultados, entradas, método, evidência e limites por teste estão em [[Protocolo de Produção/16 - Relatório de Implementação v1.4]] e no arquivo de testes local. Casos automatizados validam dados simulados, não pixels nem qualidade de imagem.
+
+## v1.5 — Regressões de aprovação e economia
+Os cenários A–T são implementados por testes unitários contra as funções de decisão de `braincheck.py` (T26–T45); T01–T25 continuam ativos. T46–T50 acrescentam verificações de tipos, contagem de ferramenta e integração CLI. O teste valida dados e lógica de registro; inspeção de pixels permanece responsabilidade do agente.
+
+| Caso | Teste | Critério exercitado |
+|---|---|---|
+| A | T26 | Cinco painéis corretos; alturas diferentes; aprovação sem impacto material. |
+| B | T27 | Redistribuição horizontal aceitável; nenhuma imagem extra. |
+| C–D | T28–T29 | Quatro/seis painéis quando cinco foram solicitados: bloqueio. |
+| E–F, Q | T30–T31, T42 | Identidade trocada, figurino incorreto e mistura de âncoras continuam bloqueios canônicos. |
+| G, I, L, T | T32, T34, T37, T45 | Geometria, enquadramento e arte podem variar sem efeito material, inclusive em conjunto. |
+| H, K, P | T33, T36, T41 | Omissão de fala, leitura comprometida e corte de conteúdo bloqueiam pela consequência. |
+| J | T35 | Personagem indevido bloqueia identidade/elenco. |
+| M | T38 | Candidata aprovada impede geração subsequente. |
+| N | T39 | Três imagens sem aprovação exigem parada e decisão do autor; continua bloqueado. |
+| O | T40 | Manifesto v1.4 íntegro é lido em modo de compatibilidade sem mudança da fonte. |
+| R | T43 | Geometria informativa não impede validação nem progressão da sequência. |
+| S | T44 | Referência canônica essencial insuficiente mantém bloqueio pré-geração. |
+| Robustez | T46–T50 | Booleanos não contam como números, recusa técnica não conta como imagem, aprovação em qualquer tentativa encerra gerações e CLI trata JSON malformado; review CLI permite geometria não material. |

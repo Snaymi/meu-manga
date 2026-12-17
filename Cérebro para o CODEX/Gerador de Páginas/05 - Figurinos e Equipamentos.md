@@ -3,8 +3,9 @@ id: protocolo-05-figurinos-e-equipamentos
 tipo: protocolo-producao
 agente: gerador-de-paginas
 status: ATIVO
-versao: 1.2
-revisado_em: 2026-12-11
+versao: 1.5
+compatibilidade_operacional: 1.5
+revisado_em: 2026-12-16
 tags: [producao-manga, protocolo, gerador]
 ---
 
@@ -23,3 +24,6 @@ Uma peça não some, reaparece, muda de cor/desenho ou passa a outro personagem 
 Compare cada peça com o inventário e referência do perfil vigente: proprietário, tipo/camada, cor, localização, fechamento, acessórios, estado, condição e validade. Registre visível, parcial ou oculto separadamente de presente/removido/danificado. Peça escondida pela câmera continua presente; roupa danificada não se restaura sem evento. Mudança intencional só é válida no painel de transição e deve preservar todas as peças não afetadas.
 
 Valide penteado como componente do visual, não como detalhe descartável. Não adicionar ou remover tranças, rabo, coque, presilha, laço ou cabelo preso/solto sem autorização narrativa. Permita apenas variação natural coerente sem mudar a estrutura. Troca significativa sem transição autorizada compromete continuidade e impede aprovação técnica.
+
+## Estado visual v1.4
+Carregue roupa, estrutura do penteado, forma, acessórios, armas, danos e proprietário/localização dos objetos do perfil válido. Alteração requer transição autorizada; ausência não restaura o padrão. Compare peça a peça e registre evidência por painel conforme [[Protocolo de Produção/15 - Identidade Visual e Confiabilidade Operacional]].

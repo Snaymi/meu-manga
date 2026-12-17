@@ -2,14 +2,14 @@
 id: snaymi-estado-atual
 personagem: Snaymi
 tipo: continuidade
-status_canon: "CANÔNICO; ESTADO ATUALIZADO NO CAPÍTULO 10"
+status_canon: "CANÔNICO; ESTADO ATUALIZADO NO CAPÍTULO 11"
 fontes:
   - "[[Temporada 2/Capítulo 4 - Dimensão Paralela]]"
   - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
   - "E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt"
   - "[[99 - Fontes Originais/Quem é Snaymi.txt]]"
 tags: [snaymi, meu-manga]
-revisado_em: 2026-12-11
+revisado_em: 2026-12-15
 ---
 
 # Estado Atual de Snaymi
@@ -146,3 +146,10 @@ Não registrar coroação, reino fundado, romance oficial ou resgate de Lufa com
 ## 2ª temporada, capítulo 10 — estado ao corte final
 
 Fonte: [[Temporada 2/Capítulo 10 - Quem é você]]. Snaymi está no salão da fortaleza no Mundo Invertido, sem clones ativos. O retorno dos clones devolveu ao original as experiências e informações que eles reuniram; a primeira dissolução e o retorno são mostrados em sequência, sem compartilhamento simultâneo de sentidos. O segundo clone foi criado depois do primeiro se desfazer, atacou o manipulador de Lufa e também se desfez. Snaymi redirecionou para si o choque que ameaçava Lufa usando energia dourada; termina com dor intensa, tremores e pressão na cabeça, fisicamente debilitado. Lufa sobrevive e desperta, mas não o reconhece. Miku permanece consciente na Forma Selvagem e oferece apoio. Não há resposta de Snaymi antes do corte.
+
+<!-- t2-cap11-snaymi-state -->
+## 2ª temporada, capítulo 11 — estado ao fim
+
+Fonte: [[Temporada 2/Capítulo 11 - Uma Vingança Fraternal]]. Snaymi sai do Mundo Invertido e está consciente no túnel subterrâneo de Sparrow, com exaustão extrema, espasmos e ferimento no ombro direito. Não consegue usar magia na cena final nem se mover normalmente. O fechamento da fenda ocorreu com ajuda física de Fernanda e não prova recuperação de magia ou força. O Slime reparou roupas, não feridas. A adaga física não tem localização confirmada.
+
+Ativou o Assassin Mode voluntariamente; o modo terminou durante breve inconsciência na queda, enquanto o BIOCOLOR permaneceu ativo por algum tempo. O limite de cinco minutos do BIOCOLOR foi confirmado, mas a duração consumida não foi medida. Após a primeira execução do pacto, Érebo ficou com o controle por 60 segundos e o devolveu no prazo; o quarto selo passou ao nível 3. Érebo permanece contido, sem controle corporal atual. Não há clones ativos. Miku, Fernanda, Lufa e Syrax também estão no túnel. Lufa segue sem reconhecê-lo; Jamie foi derrotado e seu destino é desconhecido.

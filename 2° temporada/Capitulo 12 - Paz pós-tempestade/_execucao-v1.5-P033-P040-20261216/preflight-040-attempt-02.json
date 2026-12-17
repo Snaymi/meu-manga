@@ -1,0 +1,17 @@
+{
+  "status": "PRONTO",
+  "source_fingerprint": "0B6DC57E471ED6B5D058CF15324F744CDEE9B1B3AF2D9394F3EEB1D56966D0FB",
+  "execution_manifest_fingerprint": "008360A0E22B7D04B3E46AB6B8FAFB23DE68D7732A096ECCEE6D60BFE6780293",
+  "sequence_next_page": 40,
+  "candidate_absent_at_gate": true,
+  "references_sent": [
+    "CAND-01 (alvo de edição)",
+    "R-FERNANDA",
+    "R-RILEY",
+    "R-SNAYMI"
+  ],
+  "reference_acceptance": "NÃO VERIFICÁVEL",
+  "prompt_sha256": "47588030E367857092C7449B8541B7ACFD6F124BA32AC06C69147622CA8B773C",
+  "candidate_sha256": "ED05E85B8AE1F633F5B12F3EE02E14644828A53B6B8F85A93976052E1AC6CC92",
+  "timestamp": "2026-12-17T02:01:35.383Z"
+}

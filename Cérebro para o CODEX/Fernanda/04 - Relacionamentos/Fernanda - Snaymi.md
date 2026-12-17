@@ -6,7 +6,7 @@ status_canon: CANÔNICO; PENDENTE
 fontes:
   - "[[99 - Fontes Originais/Fernanda - Ficha Canônica Consolidada.txt]]"
 tags: [fernanda, meu-manga]
-revisado_em: 2026-12-02
+revisado_em: 2026-12-15
 ---
 
 # Fernanda e Snaymi
@@ -56,3 +56,8 @@ Fernanda escolhe ficar com Snaymi durante a noite no acampamento; os dois dormem
 ## Atualização — capítulo 6
 
 Durante o treino, Snaymi incentiva Fernanda a encontrar as próprias chamas. Quando a coluna de fogo natural permanece ativa, ele atravessa as chamas em forma base, sem BIOCOLOR ou Assassin Mode e sem sofrer ferimentos. Fernanda se tranquiliza ao vê-lo seguro e consegue desativar o fogo com a orientação de Merlin. A experiência aprofunda confiança e carinho, mas não traz beijo, declaração formal ou oficialização do relacionamento. [[Temporada 2/Capítulo 6 - Outra Perspectiva]]
+
+<!-- t2-cap11-fernanda-snaymi -->
+## Atualização — capítulo 11
+
+Snaymi declara diretamente “Eu te amo” e pede que Fernanda volte para o grupo. Ela fica emocionada e responde que ele também precisa voltar. A resposta demonstra que deseja sua volta, mas não é uma declaração verbal equivalente. Não há beijo nem namoro oficial neste capítulo. Após o reencontro, Fernanda sustenta o braço esquerdo de Snaymi para que ele feche a fenda e permanece ao lado dele no túnel, enquanto ele está ferido e exausto. [[Temporada 2/Capítulo 11 - Uma Vingança Fraternal]]

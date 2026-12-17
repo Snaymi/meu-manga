@@ -1,0 +1,1089 @@
+{
+  "protocol_version": "1.5",
+  "chapter": {
+    "id": "T2-C12",
+    "season": 2,
+    "number": 12,
+    "title": "Paz Pós-Tempestade"
+  },
+  "page_number": 44,
+  "storyboard": {
+    "id": "T2-C12-P041-P049-v1.5",
+    "path": "storyboard-P041-P049-v1.5.md",
+    "status": "APPROVED"
+  },
+  "panel_count": 7,
+  "roster": [
+    "MIKU",
+    "SNAYMI",
+    "BRICK",
+    "LUFA"
+  ],
+  "characters": [
+    {
+      "id": "MIKU",
+      "name": "Miku",
+      "aliases": []
+    },
+    {
+      "id": "SNAYMI",
+      "name": "Snaymi",
+      "aliases": []
+    },
+    {
+      "id": "BRICK",
+      "name": "Brick",
+      "aliases": []
+    },
+    {
+      "id": "LUFA",
+      "name": "Lufa",
+      "aliases": []
+    }
+  ],
+  "profiles": [
+    {
+      "id": "MIKU-12-HUMANOIDE",
+      "character_id": "MIKU",
+      "status": "ACTIVE",
+      "valid_from_page": 1,
+      "valid_to_page": null,
+      "form": "humanoide felina",
+      "outfit_id": "MIKU-12-HUMANOIDE-COMBATE",
+      "hairstyle_id": "MIKU-CABELO-VIOLETA-ESCURO",
+      "temporary_state": {
+        "tail_motion": "swishing",
+        "ear_position": "raised"
+      },
+      "sources": [
+        {
+          "id": "S1",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Miku\\01 - Identidade\\Miku - Ficha Mestre.md",
+          "kind": "CANONICAL",
+          "field": "identidade e espécie",
+          "sha256": "08F864FC7E2FA2C06F80130B4038CF3E8BF301D205FA8311B1AA49BFDBDABDC9"
+        },
+        {
+          "id": "S2",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Miku\\06 - Referências Visuais\\Miku - Guia Visual.md",
+          "kind": "CANONICAL",
+          "field": "aparência, forma pequena e figurino",
+          "sha256": "1C49FEDF86D675EAD5A127036D3F36037525D493BA14AC55C270D2B16E73FFD5"
+        },
+        {
+          "id": "S3",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Miku\\05 - Continuidade e Segredos\\Miku - Estado Atual.md",
+          "kind": "CANONICAL",
+          "field": "formas e estados ao fim do Capítulo 11",
+          "sha256": "BCD315DEA2F3173C1A50DDD5467C01A77647BA0A91A3702DC4B2F6A7AE8D3AB0"
+        },
+        {
+          "id": "S4",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Capítulo 11 - Uma Vingança Fraternal.md",
+          "kind": "CANONICAL",
+          "field": "transformação e retorno à forma humanoide no Capítulo 11",
+          "sha256": "2700E1B9A18BC98B753654A7F78C6188E9B2E3B47D24ADEC0AB98724D5FD6648"
+        },
+        {
+          "id": "S5",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Capítulo 12 - Preparação.md",
+          "kind": "CANONICAL",
+          "field": "perfil visual ativo do Capítulo 12",
+          "sha256": "BF3E3B0CC841DBB681863D8376B472282380C68B71C31110B5FF51E61BE53850"
+        },
+        {
+          "id": "S_STATE",
+          "path": "K:\\meu-manga\\2° temporada\\Capitulo 12 - Paz pós-tempestade\\_execucao-v1.5-P030-P032-20261216\\032.manifest.json",
+          "kind": "PREVIOUS_PAGE",
+          "field": "último estado presente aprovado tecnicamente em P032",
+          "sha256": "79E60B0C69C56172D5A767BBC2906772E1DA205AC786F979F44361E1F2D28D5A"
+        }
+      ],
+      "anchors": [
+        {
+          "id": "MIKU-A1",
+          "text": "identidade felina reconhecível por traços escuros e detalhes violetas",
+          "source_id": "S2"
+        },
+        {
+          "id": "MIKU-A2",
+          "text": "na forma humanoide: cabelos longos escuros com reflexos violetas, olhos dourados, orelhas e cauda felinas",
+          "source_id": "S2"
+        },
+        {
+          "id": "MIKU-A3",
+          "text": "na forma humanoide, traje de combate preto e violeta com detalhes dourados, pelagem nas extremidades e guizo na cauda",
+          "source_id": "S5"
+        }
+      ]
+    },
+    {
+      "id": "SNAYMI-12-BASE",
+      "character_id": "SNAYMI",
+      "status": "ACTIVE",
+      "valid_from_page": 1,
+      "valid_to_page": null,
+      "form": "humano",
+      "outfit_id": "SNAYMI-12-AVENTURA",
+      "hairstyle_id": "SNAYMI-CASTANHO-DESALINHADO",
+      "temporary_state": {
+        "condition": "extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; capaz de caminhar e falar conforme a cena",
+        "mana_control": "sob controle, como declarado por Snaymi nesta cena",
+        "mana_manifestation": "ausente",
+        "modes": "BIOCOLOR e Assassin Mode inativos no presente",
+        "dagger": "localização da adaga física desconhecida; não desenhar"
+      },
+      "sources": [
+        {
+          "id": "S1",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Snaymi\\01 - Identidade\\Snaymi - Ficha Mestre.md",
+          "kind": "CANONICAL",
+          "field": "identidade e anatomia",
+          "sha256": "1B113F8D4864C0D5BED6D5DCBD7E9B9F489BB96CA64AC0AC416D2AA89BC3B87E"
+        },
+        {
+          "id": "S2",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Snaymi\\06 - Referências Visuais\\Snaymi - Guia Visual.md",
+          "kind": "CANONICAL",
+          "field": "aparência e figurino",
+          "sha256": "176C4E82DE7A5BCEED50392C1C41AE9867DD375A3431C009DF711CA2F8DC461E"
+        },
+        {
+          "id": "S3",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Snaymi\\05 - Continuidade e Segredos\\Snaymi - Estado Atual.md",
+          "kind": "CANONICAL",
+          "field": "estado atual",
+          "sha256": "8EABE8EB294DC24F263E9BFCBF1DB89BD0BD5107AA0A704DE4C21FC139747456"
+        },
+        {
+          "id": "S4",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Snaymi\\03 - Poderes e Combate\\Snaymi - Condição Física e Regeneração.md",
+          "kind": "CANONICAL",
+          "field": "ferimento e condição física",
+          "sha256": "EB70F280B8EEF8A15D65282B0586E5EC94864375FEB379C70FB97D13FE8EBA88"
+        },
+        {
+          "id": "S5",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Capítulo 11 - Uma Vingança Fraternal.md",
+          "kind": "CANONICAL",
+          "field": "estados e figurino ao fim do Capítulo 11",
+          "sha256": "2700E1B9A18BC98B753654A7F78C6188E9B2E3B47D24ADEC0AB98724D5FD6648"
+        },
+        {
+          "id": "S6",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Capítulo 12 - Preparação.md",
+          "kind": "CANONICAL",
+          "field": "continuidade visual do Capítulo 12",
+          "sha256": "BF3E3B0CC841DBB681863D8376B472282380C68B71C31110B5FF51E61BE53850"
+        },
+        {
+          "id": "S_STATE",
+          "path": "K:\\meu-manga\\2° temporada\\Capitulo 12 - Paz pós-tempestade\\_storyboard-P033-P040-v1.5\\035.manifest.json",
+          "kind": "PREVIOUS_PAGE",
+          "field": "último estado presente planejado em P035; memória de P040 é linha temporal separada",
+          "sha256": "A942D8140AEC3E3C9F873082F18C94435125F60F5C4A2618422E7D8F6982BF6F"
+        }
+      ],
+      "anchors": [
+        {
+          "id": "SNAYMI-A1",
+          "text": "cabelos castanhos volumosos e desalinhados, olhos âmbar",
+          "source_id": "S2"
+        },
+        {
+          "id": "SNAYMI-A2",
+          "text": "casaco de aventura escuro com gola de pelo e detalhes dourados, túnica escura, cinto marrom, calças e botas",
+          "source_id": "S6"
+        }
+      ]
+    },
+    {
+      "id": "BRICK-12-BASE",
+      "character_id": "BRICK",
+      "status": "ACTIVE",
+      "valid_from_page": 1,
+      "valid_to_page": null,
+      "form": "humano",
+      "outfit_id": "BRICK-BASE",
+      "hairstyle_id": "BRICK-CASTANHO-CURTO",
+      "temporary_state": {
+        "scene_condition": "não há nova condição corporal estabelecida; fonte mostra que fica de pé e golpeia a mesa"
+      },
+      "sources": [
+        {
+          "id": "S1",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Brick\\01 - Identidade\\Brick - Ficha Mestre.md",
+          "kind": "CANONICAL",
+          "field": "identidade e anatomia",
+          "sha256": "8FA57070EB766DD4816BAF85BD36557BF3029656081AF799297071C870E75EAC"
+        },
+        {
+          "id": "S2",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Brick\\06 - Referências Visuais\\Brick - Guia Visual.md",
+          "kind": "CANONICAL",
+          "field": "aparência, roupa e cabelo",
+          "sha256": "E206CBCA49BB49490ADE4A03DD0613EB8944CFADE042B569BB245D136F514C1C"
+        },
+        {
+          "id": "S3",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Brick\\05 - Continuidade e Segredos\\Brick - Estado Atual.md",
+          "kind": "CANONICAL",
+          "field": "último estado narrativo válido",
+          "sha256": "9C11736CC65AAEE06F8A35F7EDBF6EEDF5F52AD68DAB917170E3B67C8AA3D510"
+        },
+        {
+          "id": "S4",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Capítulo 12 - Preparação.md",
+          "kind": "CANONICAL",
+          "field": "perfil ativo no Capítulo 12",
+          "sha256": "BF3E3B0CC841DBB681863D8376B472282380C68B71C31110B5FF51E61BE53850"
+        },
+        {
+          "id": "S_STATE",
+          "path": "K:\\meu-manga\\2° temporada\\Capitulo 12 - Paz pós-tempestade\\_storyboard-P033-P040-v1.5\\035.manifest.json",
+          "kind": "PREVIOUS_PAGE",
+          "field": "estado narrativo planejado em P035; sem imagem final",
+          "sha256": "A942D8140AEC3E3C9F873082F18C94435125F60F5C4A2618422E7D8F6982BF6F"
+        }
+      ],
+      "anchors": [
+        {
+          "id": "BRICK-A1",
+          "text": "cabelos castanhos volumosos, olhos castanhos e corpo muito musculoso",
+          "source_id": "S2"
+        },
+        {
+          "id": "BRICK-A2",
+          "text": "roupa tradicional vermelho-alaranjada com detalhes dourados e contas escuras no pescoço",
+          "source_id": "S2"
+        }
+      ]
+    },
+    {
+      "id": "LUFA-12-ARQUEIRA",
+      "character_id": "LUFA",
+      "status": "ACTIVE",
+      "valid_from_page": 1,
+      "valid_to_page": null,
+      "form": "humanoide",
+      "outfit_id": "LUFA-12-ARQUEIRA",
+      "hairstyle_id": "LUFA-CABELO-NEGRO-LONGO-FLORAL",
+      "temporary_state": {
+        "memory_status": "não reconhece Snaymi nem Érebo; causa, extensão, reversibilidade e estado final da dor de cabeça permanecem desconhecidos",
+        "bow": "localização/recuperação do arco não confirmada"
+      },
+      "sources": [
+        {
+          "id": "S1",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Lufa\\01 - Identidade\\Lufa - Ficha Mestre.md",
+          "kind": "CANONICAL",
+          "field": "identidade e espécie",
+          "sha256": "D008F8E7336696E477DB663A5CDAC44275F9D3ACD1AFD13FDF8E93870C634D7C"
+        },
+        {
+          "id": "S2",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Lufa\\06 - Referências Visuais\\Lufa - Guia Visual.md",
+          "kind": "CANONICAL",
+          "field": "aparência e roupa",
+          "sha256": "600E634001342A7FFCE01D8F41F137EBD1AD6685E6499A74723E025A404CEABD"
+        },
+        {
+          "id": "S3",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Lufa\\05 - Continuidade e Segredos\\Lufa - Estado Atual.md",
+          "kind": "CANONICAL",
+          "field": "memória e estado atual",
+          "sha256": "AC0E98E6E610183B83DC77265CA4E82C7BB5D5AFB14FB613807E46AF12E5A3ED"
+        },
+        {
+          "id": "S4",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Capítulo 11 - Uma Vingança Fraternal.md",
+          "kind": "CANONICAL",
+          "field": "estado ao fim do Capítulo 11",
+          "sha256": "2700E1B9A18BC98B753654A7F78C6188E9B2E3B47D24ADEC0AB98724D5FD6648"
+        },
+        {
+          "id": "S5",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Capítulo 12 - Preparação.md",
+          "kind": "CANONICAL",
+          "field": "perfil visual ativo do Capítulo 12",
+          "sha256": "BF3E3B0CC841DBB681863D8376B472282380C68B71C31110B5FF51E61BE53850"
+        },
+        {
+          "id": "S_STATE",
+          "path": "K:\\meu-manga\\2° temporada\\Capitulo 12 - Paz pós-tempestade\\_storyboard-P033-P040-v1.5\\035.manifest.json",
+          "kind": "PREVIOUS_PAGE",
+          "field": "estado de memória e figurino vigentes; fora de quadro no lote anterior",
+          "sha256": "A942D8140AEC3E3C9F873082F18C94435125F60F5C4A2618422E7D8F6982BF6F"
+        }
+      ],
+      "anchors": [
+        {
+          "id": "LUFA-A1",
+          "text": "cabelos negros longos e olhos âmbar",
+          "source_id": "S2"
+        },
+        {
+          "id": "LUFA-A2",
+          "text": "roupa de arqueira verde e creme, couro marrom e manto verde",
+          "source_id": "S5"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "R-MIKU",
+      "path": "referencias/R-MIKU.png",
+      "character_id": "MIKU",
+      "profile_id": "MIKU-12-HUMANOIDE",
+      "purpose": "IDENTITY",
+      "active": true,
+      "selected": true,
+      "essential": true,
+      "deliverability": "AVAILABLE",
+      "sha256": "7CAA400BC62985D1EE5F56EE6DA5083D4B467F9A4352D59B8C51BF3C9227F63C",
+      "origin_path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Referências Visuais\\Capítulo 11\\Miku - traje de combate felina.png",
+      "source_sha256": "7CAA400BC62985D1EE5F56EE6DA5083D4B467F9A4352D59B8C51BF3C9227F63C",
+      "status": "PREPARADA PARA ENVIO",
+      "history": [
+        "LOCALIZADA",
+        "LIDA",
+        "INSPECIONADA",
+        "SELECIONADA",
+        "PREPARADA PARA ENVIO"
+      ],
+      "inspection": {
+        "status": "PASS",
+        "visual_subject_id": "MIKU",
+        "evidence": "Imagem inspecionada mostra Miku humanoide-felina, cabelos escuros com reflexos violetas, olhos dourados, orelhas/cauda, traje preto/violeta/dourado e guizo. Não importar frases de poder embutidas na arte."
+      }
+    },
+    {
+      "id": "R-SNAYMI",
+      "path": "referencias/R-SNAYMI.png",
+      "character_id": "SNAYMI",
+      "profile_id": "SNAYMI-12-BASE",
+      "purpose": "IDENTITY",
+      "active": true,
+      "selected": true,
+      "essential": true,
+      "deliverability": "AVAILABLE",
+      "sha256": "2D1A3BEDFDE5E8544B9CE854A1A29D72B616DF8FAF96AD7C8B9E30735D36A4D0",
+      "origin_path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Referências Visuais\\Capítulo 11\\Snaymi - figurino de aventura.png",
+      "source_sha256": "2D1A3BEDFDE5E8544B9CE854A1A29D72B616DF8FAF96AD7C8B9E30735D36A4D0",
+      "status": "PREPARADA PARA ENVIO",
+      "history": [
+        "LOCALIZADA",
+        "LIDA",
+        "INSPECIONADA",
+        "SELECIONADA",
+        "PREPARADA PARA ENVIO"
+      ],
+      "inspection": {
+        "status": "PASS",
+        "visual_subject_id": "SNAYMI",
+        "evidence": "Quadro principal identifica Snaymi por cabelos castanhos volumosos, olhos âmbar e casaco escuro comprido com gola de pelo e detalhes dourados; os demais textos da arte são ignorados."
+      }
+    },
+    {
+      "id": "R-BRICK",
+      "path": "referencias/R-BRICK.png",
+      "character_id": "BRICK",
+      "profile_id": "BRICK-12-BASE",
+      "purpose": "IDENTITY",
+      "active": true,
+      "selected": true,
+      "essential": true,
+      "deliverability": "AVAILABLE",
+      "sha256": "83BCFA585A7DD236B784294AD3501B49C8CF8A1826F01C943D882CFBDB826740",
+      "origin_path": "K:\\meu-manga\\Cérebro para o CODEX\\Brick\\06 - Referências Visuais\\Imagens\\BRICK.png",
+      "source_sha256": "83BCFA585A7DD236B784294AD3501B49C8CF8A1826F01C943D882CFBDB826740",
+      "status": "PREPARADA PARA ENVIO",
+      "history": [
+        "LOCALIZADA",
+        "LIDA",
+        "INSPECIONADA",
+        "SELECIONADA",
+        "PREPARADA PARA ENVIO"
+      ],
+      "inspection": {
+        "status": "PASS",
+        "visual_subject_id": "BRICK",
+        "evidence": "Imagem mostra Brick com cabelo castanho volumoso, olhos castanhos, corpo muito musculoso, roupa tradicional vermelho-alaranjada/dourada, calças claras e contas escuras. O bastão visível na referência não é autorizado neste trecho e não aparece nos painéis."
+      }
+    },
+    {
+      "id": "R-LUFA",
+      "path": "referencias/R-LUFA.png",
+      "character_id": "LUFA",
+      "profile_id": "LUFA-12-ARQUEIRA",
+      "purpose": "IDENTITY",
+      "active": true,
+      "selected": true,
+      "essential": true,
+      "deliverability": "AVAILABLE",
+      "sha256": "F9448878DB39F6EDD53FC9CEC70AC28B01015DC7BDE2192A2060631E39D77DF6",
+      "origin_path": "K:\\meu-manga\\Cérebro para o CODEX\\Lufa\\06 - Referências Visuais\\Imagens\\LUFA.png",
+      "source_sha256": "F9448878DB39F6EDD53FC9CEC70AC28B01015DC7BDE2192A2060631E39D77DF6",
+      "status": "PREPARADA PARA ENVIO",
+      "history": [
+        "LOCALIZADA",
+        "LIDA",
+        "INSPECIONADA",
+        "SELECIONADA",
+        "PREPARADA PARA ENVIO"
+      ],
+      "inspection": {
+        "status": "PASS",
+        "visual_subject_id": "LUFA",
+        "evidence": "Imagem mostra Lufa, cabelo negro comprido, olhos âmbar, roupa verde e creme, couro marrom e manto verde. Arco e flechas visíveis na referência não implicam que estejam com ela nesta cena."
+      }
+    }
+  ],
+  "panels": [
+    {
+      "id": "P044-P01",
+      "reading_order": 1,
+      "timeline_id": "CABIN",
+      "composition": {
+        "type": "mischief_close",
+        "geometry": {
+          "x": 0,
+          "y": 0,
+          "width": 520,
+          "height": 260,
+          "coordinate_space": "1000x1500"
+        },
+        "camera": "Close baixo no sorriso travesso de Miku",
+        "visual_description": "Miku passa a língua pelos lábios e anuncia que ainda pretende devorar a mana sempre que puder. Ambiente: Britannia, Vila Sparrow, interior da cabana principal; após o retorno de Snaymi e Brick do quarto e, em seguida, de Fernanda e Riley. Luz interior já estabelecida, sem fonte de luz nova."
+      },
+      "cast": [
+        {
+          "character_id": "MIKU",
+          "profile_id": "MIKU-12-HUMANOIDE",
+          "reference_ids": [
+            "R-MIKU"
+          ],
+          "position": "primeiro plano",
+          "action": "passa a língua pelos lábios e fala",
+          "expression": "travessa",
+          "form": "humanoide felina",
+          "outfit_id": "MIKU-12-HUMANOIDE-COMBATE",
+          "hairstyle_id": "MIKU-CABELO-VIOLETA-ESCURO",
+          "temporary_state": {
+            "tail_motion": "swishing",
+            "ear_position": "raised"
+          },
+          "prompt_anchor_ids": [
+            "MIKU-A1",
+            "MIKU-A2",
+            "MIKU-A3"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        }
+      ],
+      "objects": [],
+      "transitions": [],
+      "dialogue": [
+        {
+          "id": "D52",
+          "speaker": "Miku",
+          "text": "Mas eu ainda vou devorar essa mana sempre que puder! 😋😋",
+          "delivery": "",
+          "kind": "FALA"
+        }
+      ],
+      "narration": [],
+      "sound_effects": [],
+      "source_ids": [
+        "E52"
+      ],
+      "mentioned_not_visible": [
+        "Érebo/mana de Érebo: referida, não é uma entidade visível nesta cena."
+      ],
+      "offscreen_presence": [],
+      "text_area": "balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade",
+      "geometry_note": "referência compositiva flexível; preservar contagem, ordem e legibilidade"
+    },
+    {
+      "id": "P044-P02",
+      "reading_order": 2,
+      "timeline_id": "CABIN",
+      "composition": {
+        "type": "snaymi_reply",
+        "geometry": {
+          "x": 530,
+          "y": 0,
+          "width": 470,
+          "height": 260,
+          "coordinate_space": "1000x1500"
+        },
+        "camera": "Close em Snaymi, Miku no limite do quadro",
+        "visual_description": "Snaymi responde que nunca duvidou dela. Ambiente: Britannia, Vila Sparrow, interior da cabana principal; após o retorno de Snaymi e Brick do quarto e, em seguida, de Fernanda e Riley. Luz interior já estabelecida, sem fonte de luz nova."
+      },
+      "cast": [
+        {
+          "character_id": "SNAYMI",
+          "profile_id": "SNAYMI-12-BASE",
+          "reference_ids": [
+            "R-SNAYMI"
+          ],
+          "position": "à direita",
+          "action": "responde a Miku",
+          "expression": "afetuoso e divertido",
+          "form": "humano",
+          "outfit_id": "SNAYMI-12-AVENTURA",
+          "hairstyle_id": "SNAYMI-CASTANHO-DESALINHADO",
+          "temporary_state": {
+            "condition": "extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; capaz de caminhar e falar conforme a cena",
+            "mana_control": "sob controle, como declarado por Snaymi nesta cena",
+            "mana_manifestation": "ausente",
+            "modes": "BIOCOLOR e Assassin Mode inativos no presente",
+            "dagger": "localização da adaga física desconhecida; não desenhar"
+          },
+          "prompt_anchor_ids": [
+            "SNAYMI-A1",
+            "SNAYMI-A2"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        },
+        {
+          "character_id": "MIKU",
+          "profile_id": "MIKU-12-HUMANOIDE",
+          "reference_ids": [
+            "R-MIKU"
+          ],
+          "position": "no limite do quadro",
+          "action": "escuta",
+          "expression": "sorriso travesso",
+          "form": "humanoide felina",
+          "outfit_id": "MIKU-12-HUMANOIDE-COMBATE",
+          "hairstyle_id": "MIKU-CABELO-VIOLETA-ESCURO",
+          "temporary_state": {
+            "tail_motion": "swishing",
+            "ear_position": "raised"
+          },
+          "prompt_anchor_ids": [
+            "MIKU-A1",
+            "MIKU-A2",
+            "MIKU-A3"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        }
+      ],
+      "objects": [],
+      "transitions": [],
+      "dialogue": [
+        {
+          "id": "D53",
+          "speaker": "Snaymi",
+          "text": "Disso eu nunca duvidei.",
+          "delivery": "",
+          "kind": "FALA"
+        }
+      ],
+      "narration": [],
+      "sound_effects": [],
+      "source_ids": [
+        "E52"
+      ],
+      "mentioned_not_visible": [],
+      "offscreen_presence": [],
+      "text_area": "balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade",
+      "geometry_note": "referência compositiva flexível; preservar contagem, ordem e legibilidade"
+    },
+    {
+      "id": "P044-P03",
+      "reading_order": 3,
+      "timeline_id": "CABIN",
+      "composition": {
+        "type": "laugh_and_bell",
+        "geometry": {
+          "x": 0,
+          "y": 270,
+          "width": 1000,
+          "height": 240,
+          "coordinate_space": "1000x1500"
+        },
+        "camera": "Plano próximo de Miku com o acessório junto à orelha bem legível",
+        "visual_description": "Miku ri; o pequeno sino dourado preso próximo à orelha balança com o movimento. Ambiente: Britannia, Vila Sparrow, interior da cabana principal; após o retorno de Snaymi e Brick do quarto e, em seguida, de Fernanda e Riley. Luz interior já estabelecida, sem fonte de luz nova."
+      },
+      "cast": [
+        {
+          "character_id": "MIKU",
+          "profile_id": "MIKU-12-HUMANOIDE",
+          "reference_ids": [
+            "R-MIKU"
+          ],
+          "position": "centro, movimento leve de cabeça",
+          "action": "ri enquanto o sino balança",
+          "expression": "alegre",
+          "form": "humanoide felina",
+          "outfit_id": "MIKU-12-HUMANOIDE-COMBATE",
+          "hairstyle_id": "MIKU-CABELO-VIOLETA-ESCURO",
+          "temporary_state": {
+            "tail_motion": "swishing",
+            "ear_position": "raised"
+          },
+          "prompt_anchor_ids": [
+            "MIKU-A1",
+            "MIKU-A2",
+            "MIKU-A3"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        }
+      ],
+      "objects": [
+        {
+          "id": "MIKU_EAR_BELL",
+          "state": "pequeno sino dourado balançando",
+          "location": "preso próximo à orelha de Miku",
+          "owner_id": "MIKU"
+        }
+      ],
+      "transitions": [],
+      "dialogue": [
+        {
+          "id": "D54",
+          "speaker": "Miku",
+          "text": "Hehehehehe!",
+          "delivery": "risada",
+          "kind": "FALA"
+        }
+      ],
+      "narration": [],
+      "sound_effects": [
+        {
+          "id": "SFX05",
+          "text": "Tlim! Tlim!"
+        }
+      ],
+      "source_ids": [
+        "E53"
+      ],
+      "mentioned_not_visible": [],
+      "offscreen_presence": [],
+      "text_area": "balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade",
+      "geometry_note": "referência compositiva flexível; preservar contagem, ordem e legibilidade"
+    },
+    {
+      "id": "P044-P04",
+      "reading_order": 4,
+      "timeline_id": "CABIN",
+      "composition": {
+        "type": "brick_reaction",
+        "geometry": {
+          "x": 0,
+          "y": 520,
+          "width": 480,
+          "height": 430,
+          "coordinate_space": "1000x1500"
+        },
+        "camera": "Plano médio de Brick, interação dos dois desfocada ao fundo",
+        "visual_description": "Brick cruza os braços e sorri enquanto observa Snaymi e Miku. Ambiente: Britannia, Vila Sparrow, interior da cabana principal; após o retorno de Snaymi e Brick do quarto e, em seguida, de Fernanda e Riley. Luz interior já estabelecida, sem fonte de luz nova."
+      },
+      "cast": [
+        {
+          "character_id": "BRICK",
+          "profile_id": "BRICK-12-BASE",
+          "reference_ids": [
+            "R-BRICK"
+          ],
+          "position": "à frente, braços cruzados",
+          "action": "observa os dois",
+          "expression": "sorriso fraternal",
+          "form": "humano",
+          "outfit_id": "BRICK-BASE",
+          "hairstyle_id": "BRICK-CASTANHO-CURTO",
+          "temporary_state": {
+            "scene_condition": "não há nova condição corporal estabelecida; fonte mostra que fica de pé e golpeia a mesa"
+          },
+          "prompt_anchor_ids": [
+            "BRICK-A1",
+            "BRICK-A2"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        }
+      ],
+      "objects": [],
+      "transitions": [],
+      "dialogue": [],
+      "narration": [],
+      "sound_effects": [],
+      "source_ids": [
+        "E53"
+      ],
+      "mentioned_not_visible": [],
+      "offscreen_presence": [],
+      "text_area": "balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade",
+      "geometry_note": "referência compositiva flexível; preservar contagem, ordem e legibilidade"
+    },
+    {
+      "id": "P044-P05",
+      "reading_order": 5,
+      "timeline_id": "CABIN",
+      "composition": {
+        "type": "lufa_stands",
+        "geometry": {
+          "x": 490,
+          "y": 520,
+          "width": 510,
+          "height": 430,
+          "coordinate_space": "1000x1500"
+        },
+        "camera": "Plano médio de Lufa junto à cadeira",
+        "visual_description": "Lufa se levanta e ajeita discretamente a vestimenta verde. Ambiente: Britannia, Vila Sparrow, interior da cabana principal; após o retorno de Snaymi e Brick do quarto e, em seguida, de Fernanda e Riley. Luz interior já estabelecida, sem fonte de luz nova."
+      },
+      "cast": [
+        {
+          "character_id": "LUFA",
+          "profile_id": "LUFA-12-ARQUEIRA",
+          "reference_ids": [
+            "R-LUFA"
+          ],
+          "position": "junto à cadeira",
+          "action": "levanta-se e ajeita a roupa",
+          "expression": "composta, respeitosa",
+          "form": "humanoide",
+          "outfit_id": "LUFA-12-ARQUEIRA",
+          "hairstyle_id": "LUFA-CABELO-NEGRO-LONGO-FLORAL",
+          "temporary_state": {
+            "memory_status": "não reconhece Snaymi nem Érebo; causa, extensão, reversibilidade e estado final da dor de cabeça permanecem desconhecidos",
+            "bow": "localização/recuperação do arco não confirmada"
+          },
+          "prompt_anchor_ids": [
+            "LUFA-A1",
+            "LUFA-A2"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        }
+      ],
+      "objects": [],
+      "transitions": [],
+      "dialogue": [],
+      "narration": [],
+      "sound_effects": [],
+      "source_ids": [
+        "E54"
+      ],
+      "mentioned_not_visible": [],
+      "offscreen_presence": [],
+      "text_area": "balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade",
+      "geometry_note": "referência compositiva flexível; preservar contagem, ordem e legibilidade"
+    },
+    {
+      "id": "P044-P06",
+      "reading_order": 6,
+      "timeline_id": "CABIN",
+      "composition": {
+        "type": "approach",
+        "geometry": {
+          "x": 0,
+          "y": 960,
+          "width": 430,
+          "height": 540,
+          "coordinate_space": "1000x1500"
+        },
+        "camera": "Plano americano em profundidade, Lufa caminhando até Snaymi",
+        "visual_description": "Lufa caminha até Snaymi e pede licença. Ambiente: Britannia, Vila Sparrow, interior da cabana principal; após o retorno de Snaymi e Brick do quarto e, em seguida, de Fernanda e Riley. Luz interior já estabelecida, sem fonte de luz nova."
+      },
+      "cast": [
+        {
+          "character_id": "LUFA",
+          "profile_id": "LUFA-12-ARQUEIRA",
+          "reference_ids": [
+            "R-LUFA"
+          ],
+          "position": "aproximando-se pelo lado esquerdo",
+          "action": "caminha até Snaymi e fala",
+          "expression": "polida",
+          "form": "humanoide",
+          "outfit_id": "LUFA-12-ARQUEIRA",
+          "hairstyle_id": "LUFA-CABELO-NEGRO-LONGO-FLORAL",
+          "temporary_state": {
+            "memory_status": "não reconhece Snaymi nem Érebo; causa, extensão, reversibilidade e estado final da dor de cabeça permanecem desconhecidos",
+            "bow": "localização/recuperação do arco não confirmada"
+          },
+          "prompt_anchor_ids": [
+            "LUFA-A1",
+            "LUFA-A2"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        },
+        {
+          "character_id": "SNAYMI",
+          "profile_id": "SNAYMI-12-BASE",
+          "reference_ids": [
+            "R-SNAYMI"
+          ],
+          "position": "centro, percebendo a aproximação",
+          "action": "volta a atenção para ela",
+          "expression": "atento, gentil",
+          "form": "humano",
+          "outfit_id": "SNAYMI-12-AVENTURA",
+          "hairstyle_id": "SNAYMI-CASTANHO-DESALINHADO",
+          "temporary_state": {
+            "condition": "extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; capaz de caminhar e falar conforme a cena",
+            "mana_control": "sob controle, como declarado por Snaymi nesta cena",
+            "mana_manifestation": "ausente",
+            "modes": "BIOCOLOR e Assassin Mode inativos no presente",
+            "dagger": "localização da adaga física desconhecida; não desenhar"
+          },
+          "prompt_anchor_ids": [
+            "SNAYMI-A1",
+            "SNAYMI-A2"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        }
+      ],
+      "objects": [],
+      "transitions": [],
+      "dialogue": [
+        {
+          "id": "D55",
+          "speaker": "Lufa",
+          "text": "Com licença...",
+          "delivery": "",
+          "kind": "FALA"
+        }
+      ],
+      "narration": [],
+      "sound_effects": [],
+      "source_ids": [
+        "E55"
+      ],
+      "mentioned_not_visible": [],
+      "offscreen_presence": [],
+      "text_area": "balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade",
+      "geometry_note": "referência compositiva flexível; preservar contagem, ordem e legibilidade"
+    },
+    {
+      "id": "P044-P07",
+      "reading_order": 7,
+      "timeline_id": "CABIN",
+      "composition": {
+        "type": "turn_response",
+        "geometry": {
+          "x": 440,
+          "y": 960,
+          "width": 560,
+          "height": 540,
+          "coordinate_space": "1000x1500"
+        },
+        "camera": "Close de Snaymi virando-se para Lufa",
+        "visual_description": "Snaymi vira-se em direção a Lufa e responde com uma interjeição breve. Ambiente: Britannia, Vila Sparrow, interior da cabana principal; após o retorno de Snaymi e Brick do quarto e, em seguida, de Fernanda e Riley. Luz interior já estabelecida, sem fonte de luz nova."
+      },
+      "cast": [
+        {
+          "character_id": "SNAYMI",
+          "profile_id": "SNAYMI-12-BASE",
+          "reference_ids": [
+            "R-SNAYMI"
+          ],
+          "position": "em primeiro plano, virando o rosto",
+          "action": "volta-se para Lufa",
+          "expression": "curioso, receptivo",
+          "form": "humano",
+          "outfit_id": "SNAYMI-12-AVENTURA",
+          "hairstyle_id": "SNAYMI-CASTANHO-DESALINHADO",
+          "temporary_state": {
+            "condition": "extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; capaz de caminhar e falar conforme a cena",
+            "mana_control": "sob controle, como declarado por Snaymi nesta cena",
+            "mana_manifestation": "ausente",
+            "modes": "BIOCOLOR e Assassin Mode inativos no presente",
+            "dagger": "localização da adaga física desconhecida; não desenhar"
+          },
+          "prompt_anchor_ids": [
+            "SNAYMI-A1",
+            "SNAYMI-A2"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        },
+        {
+          "character_id": "LUFA",
+          "profile_id": "LUFA-12-ARQUEIRA",
+          "reference_ids": [
+            "R-LUFA"
+          ],
+          "position": "próxima a ele",
+          "action": "aguarda para falar",
+          "expression": "respeitosa",
+          "form": "humanoide",
+          "outfit_id": "LUFA-12-ARQUEIRA",
+          "hairstyle_id": "LUFA-CABELO-NEGRO-LONGO-FLORAL",
+          "temporary_state": {
+            "memory_status": "não reconhece Snaymi nem Érebo; causa, extensão, reversibilidade e estado final da dor de cabeça permanecem desconhecidos",
+            "bow": "localização/recuperação do arco não confirmada"
+          },
+          "prompt_anchor_ids": [
+            "LUFA-A1",
+            "LUFA-A2"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        }
+      ],
+      "objects": [],
+      "transitions": [],
+      "dialogue": [
+        {
+          "id": "D56",
+          "speaker": "Snaymi",
+          "text": "Hm?",
+          "delivery": "",
+          "kind": "FALA"
+        }
+      ],
+      "narration": [],
+      "sound_effects": [],
+      "source_ids": [
+        "E55"
+      ],
+      "mentioned_not_visible": [],
+      "offscreen_presence": [],
+      "text_area": "balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade",
+      "geometry_note": "referência compositiva flexível; preservar contagem, ordem e legibilidade"
+    }
+  ],
+  "request": {
+    "prepared_text": "Capítulo 12, página 044. Mangá 2:3, página vertical 1000x1500 de referência; manter cabeçalho e fólio. Leitura da direita para a esquerda. Preservar exatamente quantidade e ordem dos painéis, acontecimentos e texto literal. Geometria aproximada orienta ritmo; tolerar variações não materiais. Não acrescentar texto, poderes, personagens, armas ou estados não autorizados.\nCONTINUIDADE: P033–P040 está reservado e concluído como storyboard, sem imagens finais; esta faixa nova começa em P041. Identidade visual vem apenas dos perfis e referências associadas no bloco de cada personagem. Não misturar referências nem copiar texto impresso nas imagens.\nINTENÇÃO DA PÁGINA: Deixar Miku celebrar a mana e o guizo acompanhar sua risada; trazer Lufa até Snaymi para iniciar o agradecimento.\n\nP044-P01 — quadro 1 de 7; área x=0, y=0, largura=520, altura=260 (referência flexível). Câmera: Close baixo no sorriso travesso de Miku Ação e composição: Miku passa a língua pelos lábios e anuncia que ainda pretende devorar a mana sempre que puder. Ambiente: Britannia, Vila Sparrow, interior da cabana principal; após o retorno de Snaymi e Brick do quarto e, em seguida, de Fernanda e Riley. Luz interior já estabelecida, sem fonte de luz nova.\n[Miku | MIKU-12-HUMANOIDE] Âncoras visuais: identidade felina reconhecível por traços escuros e detalhes violetas; na forma humanoide: cabelos longos escuros com reflexos violetas, olhos dourados, orelhas e cauda felinas; na forma humanoide, traje de combate preto e violeta com detalhes dourados, pelagem nas extremidades e guizo na cauda. Referência(s) associada(s): R-MIKU (IDENTITY). Posição: primeiro plano; ação: passa a língua pelos lábios e fala; expressão: travessa; forma: humanoide felina; figurino: MIKU-12-HUMANOIDE-COMBATE; penteado: MIKU-CABELO-VIOLETA-ESCURO; estado temporário: {\"tail_motion\": \"swishing\", \"ear_position\": \"raised\"}.\nFala literal [D52] — Miku: Mas eu ainda vou devorar essa mana sempre que puder! 😋😋 ().\nApenas mencionados, não desenhar: Érebo/mana de Érebo: referida, não é uma entidade visível nesta cena..\nÁrea para texto: balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade.\n\nP044-P02 — quadro 2 de 7; área x=530, y=0, largura=470, altura=260 (referência flexível). Câmera: Close em Snaymi, Miku no limite do quadro Ação e composição: Snaymi responde que nunca duvidou dela. Ambiente: Britannia, Vila Sparrow, interior da cabana principal; após o retorno de Snaymi e Brick do quarto e, em seguida, de Fernanda e Riley. Luz interior já estabelecida, sem fonte de luz nova.\n[Snaymi | SNAYMI-12-BASE] Âncoras visuais: cabelos castanhos volumosos e desalinhados, olhos âmbar; casaco de aventura escuro com gola de pelo e detalhes dourados, túnica escura, cinto marrom, calças e botas. Referência(s) associada(s): R-SNAYMI (IDENTITY). Posição: à direita; ação: responde a Miku; expressão: afetuoso e divertido; forma: humano; figurino: SNAYMI-12-AVENTURA; penteado: SNAYMI-CASTANHO-DESALINHADO; estado temporário: {\"condition\": \"extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; capaz de caminhar e falar conforme a cena\", \"mana_control\": \"sob controle, como declarado por Snaymi nesta cena\", \"mana_manifestation\": \"ausente\", \"modes\": \"BIOCOLOR e Assassin Mode inativos no presente\", \"dagger\": \"localização da adaga física desconhecida; não desenhar\"}.\n[Miku | MIKU-12-HUMANOIDE] Âncoras visuais: identidade felina reconhecível por traços escuros e detalhes violetas; na forma humanoide: cabelos longos escuros com reflexos violetas, olhos dourados, orelhas e cauda felinas; na forma humanoide, traje de combate preto e violeta com detalhes dourados, pelagem nas extremidades e guizo na cauda. Referência(s) associada(s): R-MIKU (IDENTITY). Posição: no limite do quadro; ação: escuta; expressão: sorriso travesso; forma: humanoide felina; figurino: MIKU-12-HUMANOIDE-COMBATE; penteado: MIKU-CABELO-VIOLETA-ESCURO; estado temporário: {\"tail_motion\": \"swishing\", \"ear_position\": \"raised\"}.\nFala literal [D53] — Snaymi: Disso eu nunca duvidei. ().\nÁrea para texto: balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade.\n\nP044-P03 — quadro 3 de 7; área x=0, y=270, largura=1000, altura=240 (referência flexível). Câmera: Plano próximo de Miku com o acessório junto à orelha bem legível Ação e composição: Miku ri; o pequeno sino dourado preso próximo à orelha balança com o movimento. Ambiente: Britannia, Vila Sparrow, interior da cabana principal; após o retorno de Snaymi e Brick do quarto e, em seguida, de Fernanda e Riley. Luz interior já estabelecida, sem fonte de luz nova.\nObjeto MIKU_EAR_BELL: pequeno sino dourado balançando; preso próximo à orelha de Miku.\n[Miku | MIKU-12-HUMANOIDE] Âncoras visuais: identidade felina reconhecível por traços escuros e detalhes violetas; na forma humanoide: cabelos longos escuros com reflexos violetas, olhos dourados, orelhas e cauda felinas; na forma humanoide, traje de combate preto e violeta com detalhes dourados, pelagem nas extremidades e guizo na cauda. Referência(s) associada(s): R-MIKU (IDENTITY). Posição: centro, movimento leve de cabeça; ação: ri enquanto o sino balança; expressão: alegre; forma: humanoide felina; figurino: MIKU-12-HUMANOIDE-COMBATE; penteado: MIKU-CABELO-VIOLETA-ESCURO; estado temporário: {\"tail_motion\": \"swishing\", \"ear_position\": \"raised\"}.\nFala literal [D54] — Miku: Hehehehehe! (risada).\nEfeito sonoro literal [SFX05]: Tlim! Tlim!\nÁrea para texto: balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade.\n\nP044-P04 — quadro 4 de 7; área x=0, y=520, largura=480, altura=430 (referência flexível). Câmera: Plano médio de Brick, interação dos dois desfocada ao fundo Ação e composição: Brick cruza os braços e sorri enquanto observa Snaymi e Miku. Ambiente: Britannia, Vila Sparrow, interior da cabana principal; após o retorno de Snaymi e Brick do quarto e, em seguida, de Fernanda e Riley. Luz interior já estabelecida, sem fonte de luz nova.\n[Brick | BRICK-12-BASE] Âncoras visuais: cabelos castanhos volumosos, olhos castanhos e corpo muito musculoso; roupa tradicional vermelho-alaranjada com detalhes dourados e contas escuras no pescoço. Referência(s) associada(s): R-BRICK (IDENTITY). Posição: à frente, braços cruzados; ação: observa os dois; expressão: sorriso fraternal; forma: humano; figurino: BRICK-BASE; penteado: BRICK-CASTANHO-CURTO; estado temporário: {\"scene_condition\": \"não há nova condição corporal estabelecida; fonte mostra que fica de pé e golpeia a mesa\"}.\nÁrea para texto: balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade.\n\nP044-P05 — quadro 5 de 7; área x=490, y=520, largura=510, altura=430 (referência flexível). Câmera: Plano médio de Lufa junto à cadeira Ação e composição: Lufa se levanta e ajeita discretamente a vestimenta verde. Ambiente: Britannia, Vila Sparrow, interior da cabana principal; após o retorno de Snaymi e Brick do quarto e, em seguida, de Fernanda e Riley. Luz interior já estabelecida, sem fonte de luz nova.\n[Lufa | LUFA-12-ARQUEIRA] Âncoras visuais: cabelos negros longos e olhos âmbar; roupa de arqueira verde e creme, couro marrom e manto verde. Referência(s) associada(s): R-LUFA (IDENTITY). Posição: junto à cadeira; ação: levanta-se e ajeita a roupa; expressão: composta, respeitosa; forma: humanoide; figurino: LUFA-12-ARQUEIRA; penteado: LUFA-CABELO-NEGRO-LONGO-FLORAL; estado temporário: {\"memory_status\": \"não reconhece Snaymi nem Érebo; causa, extensão, reversibilidade e estado final da dor de cabeça permanecem desconhecidos\", \"bow\": \"localização/recuperação do arco não confirmada\"}.\nÁrea para texto: balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade.\n\nP044-P06 — quadro 6 de 7; área x=0, y=960, largura=430, altura=540 (referência flexível). Câmera: Plano americano em profundidade, Lufa caminhando até Snaymi Ação e composição: Lufa caminha até Snaymi e pede licença. Ambiente: Britannia, Vila Sparrow, interior da cabana principal; após o retorno de Snaymi e Brick do quarto e, em seguida, de Fernanda e Riley. Luz interior já estabelecida, sem fonte de luz nova.\n[Lufa | LUFA-12-ARQUEIRA] Âncoras visuais: cabelos negros longos e olhos âmbar; roupa de arqueira verde e creme, couro marrom e manto verde. Referência(s) associada(s): R-LUFA (IDENTITY). Posição: aproximando-se pelo lado esquerdo; ação: caminha até Snaymi e fala; expressão: polida; forma: humanoide; figurino: LUFA-12-ARQUEIRA; penteado: LUFA-CABELO-NEGRO-LONGO-FLORAL; estado temporário: {\"memory_status\": \"não reconhece Snaymi nem Érebo; causa, extensão, reversibilidade e estado final da dor de cabeça permanecem desconhecidos\", \"bow\": \"localização/recuperação do arco não confirmada\"}.\n[Snaymi | SNAYMI-12-BASE] Âncoras visuais: cabelos castanhos volumosos e desalinhados, olhos âmbar; casaco de aventura escuro com gola de pelo e detalhes dourados, túnica escura, cinto marrom, calças e botas. Referência(s) associada(s): R-SNAYMI (IDENTITY). Posição: centro, percebendo a aproximação; ação: volta a atenção para ela; expressão: atento, gentil; forma: humano; figurino: SNAYMI-12-AVENTURA; penteado: SNAYMI-CASTANHO-DESALINHADO; estado temporário: {\"condition\": \"extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; capaz de caminhar e falar conforme a cena\", \"mana_control\": \"sob controle, como declarado por Snaymi nesta cena\", \"mana_manifestation\": \"ausente\", \"modes\": \"BIOCOLOR e Assassin Mode inativos no presente\", \"dagger\": \"localização da adaga física desconhecida; não desenhar\"}.\nFala literal [D55] — Lufa: Com licença... ().\nÁrea para texto: balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade.\n\nP044-P07 — quadro 7 de 7; área x=440, y=960, largura=560, altura=540 (referência flexível). Câmera: Close de Snaymi virando-se para Lufa Ação e composição: Snaymi vira-se em direção a Lufa e responde com uma interjeição breve. Ambiente: Britannia, Vila Sparrow, interior da cabana principal; após o retorno de Snaymi e Brick do quarto e, em seguida, de Fernanda e Riley. Luz interior já estabelecida, sem fonte de luz nova.\n[Snaymi | SNAYMI-12-BASE] Âncoras visuais: cabelos castanhos volumosos e desalinhados, olhos âmbar; casaco de aventura escuro com gola de pelo e detalhes dourados, túnica escura, cinto marrom, calças e botas. Referência(s) associada(s): R-SNAYMI (IDENTITY). Posição: em primeiro plano, virando o rosto; ação: volta-se para Lufa; expressão: curioso, receptivo; forma: humano; figurino: SNAYMI-12-AVENTURA; penteado: SNAYMI-CASTANHO-DESALINHADO; estado temporário: {\"condition\": \"extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; capaz de caminhar e falar conforme a cena\", \"mana_control\": \"sob controle, como declarado por Snaymi nesta cena\", \"mana_manifestation\": \"ausente\", \"modes\": \"BIOCOLOR e Assassin Mode inativos no presente\", \"dagger\": \"localização da adaga física desconhecida; não desenhar\"}.\n[Lufa | LUFA-12-ARQUEIRA] Âncoras visuais: cabelos negros longos e olhos âmbar; roupa de arqueira verde e creme, couro marrom e manto verde. Referência(s) associada(s): R-LUFA (IDENTITY). Posição: próxima a ele; ação: aguarda para falar; expressão: respeitosa; forma: humanoide; figurino: LUFA-12-ARQUEIRA; penteado: LUFA-CABELO-NEGRO-LONGO-FLORAL; estado temporário: {\"memory_status\": \"não reconhece Snaymi nem Érebo; causa, extensão, reversibilidade e estado final da dor de cabeça permanecem desconhecidos\", \"bow\": \"localização/recuperação do arco não confirmada\"}.\nFala literal [D56] — Snaymi: Hm? ().\nÁrea para texto: balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade.",
+    "prepared_sha256": "8CE6DA7CD818CF7E4035553192D49F762A18D2815B9D96C6AE45FE7C04AB46B8",
+    "character_blocks": [
+      {
+        "panel_id": "P044-P01",
+        "character_id": "MIKU",
+        "text": "[Miku | MIKU-12-HUMANOIDE] Âncoras visuais: identidade felina reconhecível por traços escuros e detalhes violetas; na forma humanoide: cabelos longos escuros com reflexos violetas, olhos dourados, orelhas e cauda felinas; na forma humanoide, traje de combate preto e violeta com detalhes dourados, pelagem nas extremidades e guizo na cauda. Referência(s) associada(s): R-MIKU (IDENTITY). Posição: primeiro plano; ação: passa a língua pelos lábios e fala; expressão: travessa; forma: humanoide felina; figurino: MIKU-12-HUMANOIDE-COMBATE; penteado: MIKU-CABELO-VIOLETA-ESCURO; estado temporário: {\"tail_motion\": \"swishing\", \"ear_position\": \"raised\"}.",
+        "anchor_ids": [
+          "MIKU-A1",
+          "MIKU-A2",
+          "MIKU-A3"
+        ]
+      },
+      {
+        "panel_id": "P044-P02",
+        "character_id": "SNAYMI",
+        "text": "[Snaymi | SNAYMI-12-BASE] Âncoras visuais: cabelos castanhos volumosos e desalinhados, olhos âmbar; casaco de aventura escuro com gola de pelo e detalhes dourados, túnica escura, cinto marrom, calças e botas. Referência(s) associada(s): R-SNAYMI (IDENTITY). Posição: à direita; ação: responde a Miku; expressão: afetuoso e divertido; forma: humano; figurino: SNAYMI-12-AVENTURA; penteado: SNAYMI-CASTANHO-DESALINHADO; estado temporário: {\"condition\": \"extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; capaz de caminhar e falar conforme a cena\", \"mana_control\": \"sob controle, como declarado por Snaymi nesta cena\", \"mana_manifestation\": \"ausente\", \"modes\": \"BIOCOLOR e Assassin Mode inativos no presente\", \"dagger\": \"localização da adaga física desconhecida; não desenhar\"}.",
+        "anchor_ids": [
+          "SNAYMI-A1",
+          "SNAYMI-A2"
+        ]
+      },
+      {
+        "panel_id": "P044-P02",
+        "character_id": "MIKU",
+        "text": "[Miku | MIKU-12-HUMANOIDE] Âncoras visuais: identidade felina reconhecível por traços escuros e detalhes violetas; na forma humanoide: cabelos longos escuros com reflexos violetas, olhos dourados, orelhas e cauda felinas; na forma humanoide, traje de combate preto e violeta com detalhes dourados, pelagem nas extremidades e guizo na cauda. Referência(s) associada(s): R-MIKU (IDENTITY). Posição: no limite do quadro; ação: escuta; expressão: sorriso travesso; forma: humanoide felina; figurino: MIKU-12-HUMANOIDE-COMBATE; penteado: MIKU-CABELO-VIOLETA-ESCURO; estado temporário: {\"tail_motion\": \"swishing\", \"ear_position\": \"raised\"}.",
+        "anchor_ids": [
+          "MIKU-A1",
+          "MIKU-A2",
+          "MIKU-A3"
+        ]
+      },
+      {
+        "panel_id": "P044-P03",
+        "character_id": "MIKU",
+        "text": "[Miku | MIKU-12-HUMANOIDE] Âncoras visuais: identidade felina reconhecível por traços escuros e detalhes violetas; na forma humanoide: cabelos longos escuros com reflexos violetas, olhos dourados, orelhas e cauda felinas; na forma humanoide, traje de combate preto e violeta com detalhes dourados, pelagem nas extremidades e guizo na cauda. Referência(s) associada(s): R-MIKU (IDENTITY). Posição: centro, movimento leve de cabeça; ação: ri enquanto o sino balança; expressão: alegre; forma: humanoide felina; figurino: MIKU-12-HUMANOIDE-COMBATE; penteado: MIKU-CABELO-VIOLETA-ESCURO; estado temporário: {\"tail_motion\": \"swishing\", \"ear_position\": \"raised\"}.",
+        "anchor_ids": [
+          "MIKU-A1",
+          "MIKU-A2",
+          "MIKU-A3"
+        ]
+      },
+      {
+        "panel_id": "P044-P04",
+        "character_id": "BRICK",
+        "text": "[Brick | BRICK-12-BASE] Âncoras visuais: cabelos castanhos volumosos, olhos castanhos e corpo muito musculoso; roupa tradicional vermelho-alaranjada com detalhes dourados e contas escuras no pescoço. Referência(s) associada(s): R-BRICK (IDENTITY). Posição: à frente, braços cruzados; ação: observa os dois; expressão: sorriso fraternal; forma: humano; figurino: BRICK-BASE; penteado: BRICK-CASTANHO-CURTO; estado temporário: {\"scene_condition\": \"não há nova condição corporal estabelecida; fonte mostra que fica de pé e golpeia a mesa\"}.",
+        "anchor_ids": [
+          "BRICK-A1",
+          "BRICK-A2"
+        ]
+      },
+      {
+        "panel_id": "P044-P05",
+        "character_id": "LUFA",
+        "text": "[Lufa | LUFA-12-ARQUEIRA] Âncoras visuais: cabelos negros longos e olhos âmbar; roupa de arqueira verde e creme, couro marrom e manto verde. Referência(s) associada(s): R-LUFA (IDENTITY). Posição: junto à cadeira; ação: levanta-se e ajeita a roupa; expressão: composta, respeitosa; forma: humanoide; figurino: LUFA-12-ARQUEIRA; penteado: LUFA-CABELO-NEGRO-LONGO-FLORAL; estado temporário: {\"memory_status\": \"não reconhece Snaymi nem Érebo; causa, extensão, reversibilidade e estado final da dor de cabeça permanecem desconhecidos\", \"bow\": \"localização/recuperação do arco não confirmada\"}.",
+        "anchor_ids": [
+          "LUFA-A1",
+          "LUFA-A2"
+        ]
+      },
+      {
+        "panel_id": "P044-P06",
+        "character_id": "LUFA",
+        "text": "[Lufa | LUFA-12-ARQUEIRA] Âncoras visuais: cabelos negros longos e olhos âmbar; roupa de arqueira verde e creme, couro marrom e manto verde. Referência(s) associada(s): R-LUFA (IDENTITY). Posição: aproximando-se pelo lado esquerdo; ação: caminha até Snaymi e fala; expressão: polida; forma: humanoide; figurino: LUFA-12-ARQUEIRA; penteado: LUFA-CABELO-NEGRO-LONGO-FLORAL; estado temporário: {\"memory_status\": \"não reconhece Snaymi nem Érebo; causa, extensão, reversibilidade e estado final da dor de cabeça permanecem desconhecidos\", \"bow\": \"localização/recuperação do arco não confirmada\"}.",
+        "anchor_ids": [
+          "LUFA-A1",
+          "LUFA-A2"
+        ]
+      },
+      {
+        "panel_id": "P044-P06",
+        "character_id": "SNAYMI",
+        "text": "[Snaymi | SNAYMI-12-BASE] Âncoras visuais: cabelos castanhos volumosos e desalinhados, olhos âmbar; casaco de aventura escuro com gola de pelo e detalhes dourados, túnica escura, cinto marrom, calças e botas. Referência(s) associada(s): R-SNAYMI (IDENTITY). Posição: centro, percebendo a aproximação; ação: volta a atenção para ela; expressão: atento, gentil; forma: humano; figurino: SNAYMI-12-AVENTURA; penteado: SNAYMI-CASTANHO-DESALINHADO; estado temporário: {\"condition\": \"extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; capaz de caminhar e falar conforme a cena\", \"mana_control\": \"sob controle, como declarado por Snaymi nesta cena\", \"mana_manifestation\": \"ausente\", \"modes\": \"BIOCOLOR e Assassin Mode inativos no presente\", \"dagger\": \"localização da adaga física desconhecida; não desenhar\"}.",
+        "anchor_ids": [
+          "SNAYMI-A1",
+          "SNAYMI-A2"
+        ]
+      },
+      {
+        "panel_id": "P044-P07",
+        "character_id": "SNAYMI",
+        "text": "[Snaymi | SNAYMI-12-BASE] Âncoras visuais: cabelos castanhos volumosos e desalinhados, olhos âmbar; casaco de aventura escuro com gola de pelo e detalhes dourados, túnica escura, cinto marrom, calças e botas. Referência(s) associada(s): R-SNAYMI (IDENTITY). Posição: em primeiro plano, virando o rosto; ação: volta-se para Lufa; expressão: curioso, receptivo; forma: humano; figurino: SNAYMI-12-AVENTURA; penteado: SNAYMI-CASTANHO-DESALINHADO; estado temporário: {\"condition\": \"extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; capaz de caminhar e falar conforme a cena\", \"mana_control\": \"sob controle, como declarado por Snaymi nesta cena\", \"mana_manifestation\": \"ausente\", \"modes\": \"BIOCOLOR e Assassin Mode inativos no presente\", \"dagger\": \"localização da adaga física desconhecida; não desenhar\"}.",
+        "anchor_ids": [
+          "SNAYMI-A1",
+          "SNAYMI-A2"
+        ]
+      },
+      {
+        "panel_id": "P044-P07",
+        "character_id": "LUFA",
+        "text": "[Lufa | LUFA-12-ARQUEIRA] Âncoras visuais: cabelos negros longos e olhos âmbar; roupa de arqueira verde e creme, couro marrom e manto verde. Referência(s) associada(s): R-LUFA (IDENTITY). Posição: próxima a ele; ação: aguarda para falar; expressão: respeitosa; forma: humanoide; figurino: LUFA-12-ARQUEIRA; penteado: LUFA-CABELO-NEGRO-LONGO-FLORAL; estado temporário: {\"memory_status\": \"não reconhece Snaymi nem Érebo; causa, extensão, reversibilidade e estado final da dor de cabeça permanecem desconhecidos\", \"bow\": \"localização/recuperação do arco não confirmada\"}.",
+        "anchor_ids": [
+          "LUFA-A1",
+          "LUFA-A2"
+        ]
+      }
+    ],
+    "transmitted_text": null,
+    "transmitted_sha256": null
+  },
+  "tool": {
+    "name": "image_gen.imagegen",
+    "reference_limit": null,
+    "api_gate_supported": false
+  },
+  "candidates": [],
+  "final_candidate_id": null,
+  "trace": [],
+  "visual_review": [],
+  "correction_plan": null,
+  "preflight": {
+    "recorded_fingerprint": "6951A1D8B65B6099FB8EB7277519527632F4C11F87EB080D496D898A9E6B21F3",
+    "status": "PRONTO"
+  },
+  "generation_policy": {
+    "max_generation_images_per_page": 3,
+    "max_additional_attempts": 2,
+    "retry_requires_material_critical_or_major_failure": true,
+    "stop_after_three_without_approval": true
+  },
+  "page_review": null
+}

@@ -53,3 +53,8 @@ Fonte: [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]. Lufa protege Riley
 ## Capítulo 10 — memória, controle e despertar
 
 Fonte: [[Temporada 2/Capítulo 10 - Quem é você]]. Depois de ser encontrada sob controle mágico na fortaleza, Lufa é libertada quando Snaymi redireciona para si o choque do encantamento. Ela sobrevive e desperta com dor de cabeça. Reconhece Fernanda, mas não Snaymi; a pergunta dela encerra o capítulo. A causa e o escopo não são conhecidos por Lufa e ainda não foram explicados aos demais personagens. Não inferir que outras memórias, capacidades ou traços de personalidade foram alterados.
+
+<!-- t2-cap11-lufa-diary -->
+## 2026-12-15 — Capítulo 11 encerrado
+
+Mesmo sem reconhecer Snaymi, Lufa continua capaz de identificar perigos e agir para proteger Fernanda e Miku durante o colapso da fortaleza. Consegue fugir do Mundo Invertido com as companheiras. Nenhuma lembrança de Snaymi é recuperada e a dor de cabeça não é resolvida em cena; preserva-se a distinção entre a Lufa atual e a memória que lhe foi removida. [[Temporada 2/Capítulo 11 - Uma Vingança Fraternal]]

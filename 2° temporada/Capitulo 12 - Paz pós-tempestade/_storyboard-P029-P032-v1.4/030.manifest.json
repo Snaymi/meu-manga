@@ -1,0 +1,1187 @@
+{
+  "protocol_version": "1.4",
+  "chapter": {
+    "id": "T2-C12",
+    "season": 2,
+    "number": 12,
+    "title": "Paz Pós-Tempestade"
+  },
+  "page_number": 30,
+  "storyboard": {
+    "id": "T2-C12-P029-P032-v1.4",
+    "path": "storyboard-P029-P032-v1.4.md",
+    "status": "APPROVED"
+  },
+  "panel_count": 5,
+  "roster": [
+    "BRICK",
+    "SNAYMI",
+    "LUFA",
+    "RILEY",
+    "ZACK",
+    "FERNANDA",
+    "MIKU",
+    "SYRAX"
+  ],
+  "characters": [
+    {
+      "id": "BRICK",
+      "name": "Brick",
+      "aliases": []
+    },
+    {
+      "id": "SNAYMI",
+      "name": "Snaymi",
+      "aliases": []
+    },
+    {
+      "id": "LUFA",
+      "name": "Lufa",
+      "aliases": []
+    },
+    {
+      "id": "RILEY",
+      "name": "Riley",
+      "aliases": []
+    },
+    {
+      "id": "ZACK",
+      "name": "Zack",
+      "aliases": []
+    },
+    {
+      "id": "FERNANDA",
+      "name": "Fernanda",
+      "aliases": []
+    },
+    {
+      "id": "MIKU",
+      "name": "Miku",
+      "aliases": []
+    },
+    {
+      "id": "SYRAX",
+      "name": "Syrax",
+      "aliases": []
+    }
+  ],
+  "profiles": [
+    {
+      "id": "BRICK-12-BASE",
+      "character_id": "BRICK",
+      "status": "ACTIVE",
+      "valid_from_page": 1,
+      "valid_to_page": null,
+      "form": "humano",
+      "outfit_id": "BRICK-BASE",
+      "hairstyle_id": "BRICK-CASTANHO-CURTO",
+      "temporary_state": {},
+      "sources": [
+        {
+          "id": "S1",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Brick\\01 - Identidade\\Brick - Ficha Mestre.md",
+          "kind": "CANONICAL",
+          "field": "identidade e traços discriminativos"
+        },
+        {
+          "id": "S2",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Brick\\06 - Referências Visuais\\Imagens\\BRICK.png",
+          "kind": "VISUAL_REFERENCE",
+          "field": "aparência ativa e figurino"
+        }
+      ],
+      "anchors": [
+        {
+          "id": "BR-A1",
+          "text": "homem humano adulto de porte musculoso",
+          "source_id": "S1"
+        },
+        {
+          "id": "BR-A2",
+          "text": "cabelo castanho e olhos castanhos",
+          "source_id": "S1"
+        }
+      ]
+    },
+    {
+      "id": "SNAYMI-12-BASE",
+      "character_id": "SNAYMI",
+      "status": "ACTIVE",
+      "valid_from_page": 1,
+      "valid_to_page": null,
+      "form": "humano",
+      "outfit_id": "SNAYMI-12-AVENTURA",
+      "hairstyle_id": "SNAYMI-CASTANHO-DESALINHADO",
+      "temporary_state": {},
+      "sources": [
+        {
+          "id": "S1",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Snaymi\\01 - Identidade\\Snaymi - Ficha Mestre.md",
+          "kind": "CANONICAL",
+          "field": "identidade e traços discriminativos"
+        },
+        {
+          "id": "S2",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Referências Visuais\\Capítulo 11\\Snaymi - figurino de aventura.png",
+          "kind": "VISUAL_REFERENCE",
+          "field": "aparência ativa e figurino"
+        }
+      ],
+      "anchors": [
+        {
+          "id": "SN-A1",
+          "text": "cabelo castanho desalinhado e olhos âmbar",
+          "source_id": "S1"
+        },
+        {
+          "id": "SN-A2",
+          "text": "casaco escuro comprido com gola de pele e detalhes dourados",
+          "source_id": "S2"
+        }
+      ]
+    },
+    {
+      "id": "LUFA-12-ARQUEIRA",
+      "character_id": "LUFA",
+      "status": "ACTIVE",
+      "valid_from_page": 1,
+      "valid_to_page": null,
+      "form": "humanoide",
+      "outfit_id": "LUFA-12-ARQUEIRA",
+      "hairstyle_id": "LUFA-CABELO-NEGRO-LONGO-FLORAL",
+      "temporary_state": {
+        "memory_status": "não reconhece Snaymi; reconhece os demais; causa, extensão e reversibilidade indeterminadas"
+      },
+      "sources": [
+        {
+          "id": "S1",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Lufa\\01 - Identidade\\Lufa - Ficha Mestre.md",
+          "kind": "CANONICAL",
+          "field": "identidade e traços discriminativos"
+        },
+        {
+          "id": "S2",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Lufa\\06 - Referências Visuais\\Imagens\\LUFA.png",
+          "kind": "VISUAL_REFERENCE",
+          "field": "aparência ativa e figurino"
+        }
+      ],
+      "anchors": [
+        {
+          "id": "LU-A1",
+          "text": "cabelo negro longo e volumoso com ornamentos florais",
+          "source_id": "S1"
+        },
+        {
+          "id": "LU-A2",
+          "text": "olhos dourado-acastanhados",
+          "source_id": "S1"
+        },
+        {
+          "id": "LU-A3",
+          "text": "roupa verde e creme com couro marrom e manto verde",
+          "source_id": "S2"
+        }
+      ]
+    },
+    {
+      "id": "RILEY-12-VIAJANTE",
+      "character_id": "RILEY",
+      "status": "ACTIVE",
+      "valid_from_page": 1,
+      "valid_to_page": null,
+      "form": "elfa",
+      "outfit_id": "RILEY-12-VIAJANTE",
+      "hairstyle_id": "RILEY-CABELO-VERDE",
+      "temporary_state": {},
+      "sources": [
+        {
+          "id": "S1",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Riley\\01 - Identidade\\Riley - Ficha Mestre.md",
+          "kind": "CANONICAL",
+          "field": "identidade e traços discriminativos"
+        },
+        {
+          "id": "S2",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Referências Visuais\\Capítulo 9\\Riley com capuz.png",
+          "kind": "VISUAL_REFERENCE",
+          "field": "aparência ativa e figurino"
+        }
+      ],
+      "anchors": [
+        {
+          "id": "RI-A1",
+          "text": "elfa de cabelo verde e olhos verdes",
+          "source_id": "S1"
+        },
+        {
+          "id": "RI-A2",
+          "text": "manto verde e roupa de viagem verde e branca",
+          "source_id": "S2"
+        }
+      ]
+    },
+    {
+      "id": "ZACK-12-ARMADURA",
+      "character_id": "ZACK",
+      "status": "ACTIVE",
+      "valid_from_page": 1,
+      "valid_to_page": null,
+      "form": "humano",
+      "outfit_id": "ZACK-12-ARMADURA",
+      "hairstyle_id": "ZACK-CASTANHO-CURTO",
+      "temporary_state": {},
+      "sources": [
+        {
+          "id": "S1",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Zack\\01 - Identidade\\Zack - Ficha Mestre.md",
+          "kind": "CANONICAL",
+          "field": "identidade e traços discriminativos"
+        },
+        {
+          "id": "S2",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Referências Visuais\\Capítulo 9\\Zack set completo.png",
+          "kind": "VISUAL_REFERENCE",
+          "field": "aparência ativa e figurino"
+        }
+      ],
+      "anchors": [
+        {
+          "id": "ZA-A1",
+          "text": "cabelo curto castanho",
+          "source_id": "S1"
+        },
+        {
+          "id": "ZA-A2",
+          "text": "armadura azul, prata e dourado",
+          "source_id": "S2"
+        }
+      ]
+    },
+    {
+      "id": "FERNANDA-12-COMBATE",
+      "character_id": "FERNANDA",
+      "status": "ACTIVE",
+      "valid_from_page": 1,
+      "valid_to_page": null,
+      "form": "humana",
+      "outfit_id": "FERNANDA-12-COMBATE",
+      "hairstyle_id": "FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS",
+      "temporary_state": {},
+      "sources": [
+        {
+          "id": "S1",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Fernanda\\99 - Fontes Originais\\Fernanda - Ficha Canônica Consolidada.txt",
+          "kind": "CANONICAL",
+          "field": "identidade e traços discriminativos"
+        },
+        {
+          "id": "S2",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Referências Visuais\\Capítulo 11\\Fernanda - uniforme imperial de combate.png",
+          "kind": "VISUAL_REFERENCE",
+          "field": "aparência ativa e figurino"
+        }
+      ],
+      "anchors": [
+        {
+          "id": "FE-A1",
+          "text": "cabelos ruivos em rabo de cavalo comprido com tranças laterais",
+          "source_id": "S1"
+        },
+        {
+          "id": "FE-A2",
+          "text": "olhos âmbar",
+          "source_id": "S1"
+        },
+        {
+          "id": "FE-A3",
+          "text": "uniforme azul-escuro com detalhes dourados",
+          "source_id": "S2"
+        }
+      ]
+    },
+    {
+      "id": "MIKU-12-HUMANOIDE",
+      "character_id": "MIKU",
+      "status": "ACTIVE",
+      "valid_from_page": 1,
+      "valid_to_page": null,
+      "form": "humanoide felina",
+      "outfit_id": "MIKU-12-HUMANOIDE-COMBATE",
+      "hairstyle_id": "MIKU-CABELO-VIOLETA-ESCURO",
+      "temporary_state": {
+        "tail_motion": "still",
+        "ear_position": "lowered"
+      },
+      "sources": [
+        {
+          "id": "S1",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Miku\\01 - Identidade\\Miku - Ficha Mestre.md",
+          "kind": "CANONICAL",
+          "field": "identidade e traços discriminativos"
+        },
+        {
+          "id": "S2",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Referências Visuais\\Capítulo 11\\Miku - traje de combate felina.png",
+          "kind": "VISUAL_REFERENCE",
+          "field": "aparência ativa e figurino"
+        }
+      ],
+      "anchors": [
+        {
+          "id": "MI-A1",
+          "text": "humanoide felina de cabelo violeta escuro e olhos dourados",
+          "source_id": "S1"
+        },
+        {
+          "id": "MI-A2",
+          "text": "orelhas felinas negras de interior claro",
+          "source_id": "S1"
+        },
+        {
+          "id": "MI-A3",
+          "text": "cauda escura com adorno violeta e guizo dourado",
+          "source_id": "S1"
+        },
+        {
+          "id": "MI-A4",
+          "text": "traje preto e violeta com detalhes dourados",
+          "source_id": "S2"
+        }
+      ]
+    },
+    {
+      "id": "SYRAX-12-HUMANOIDE",
+      "character_id": "SYRAX",
+      "status": "ACTIVE",
+      "valid_from_page": 1,
+      "valid_to_page": null,
+      "form": "humanoide dracônica",
+      "outfit_id": "SYRAX-12-HUMANOIDE",
+      "hairstyle_id": "SYRAX-NEGRO-LONGO-MECHAS-CINZA",
+      "temporary_state": {
+        "scene_status": "ausente; paradeiro não especificado"
+      },
+      "sources": [
+        {
+          "id": "S1",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Syrax\\01 - Identidade\\Syrax - Ficha Mestre.md",
+          "kind": "CANONICAL",
+          "field": "identidade e traços discriminativos"
+        },
+        {
+          "id": "S2",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Referências Visuais\\Capítulo 11\\Syrax - forma humanoide.png",
+          "kind": "VISUAL_REFERENCE",
+          "field": "aparência ativa e figurino"
+        }
+      ],
+      "anchors": [
+        {
+          "id": "SY-A1",
+          "text": "forma humanoide de dragoa com cabelos negros longos e mechas cinza",
+          "source_id": "S1"
+        },
+        {
+          "id": "SY-A2",
+          "text": "chifres negros, escamas no rosto e pescoço, olhos brancos de pupila vertical e cauda",
+          "source_id": "S1"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "R-BRICK",
+      "path": "K:\\meu-manga\\Cérebro para o CODEX\\Brick\\06 - Referências Visuais\\Imagens\\BRICK.png",
+      "character_id": "BRICK",
+      "profile_id": "BRICK-12-BASE",
+      "purpose": "IDENTITY",
+      "active": true,
+      "selected": true,
+      "essential": true,
+      "deliverability": "AVAILABLE",
+      "sha256": "83BCFA585A7DD236B784294AD3501B49C8CF8A1826F01C943D882CFBDB826740",
+      "status": "PREPARADA PARA ENVIO",
+      "history": [
+        "LOCALIZADA",
+        "LIDA",
+        "INSPECIONADA",
+        "SELECIONADA",
+        "PREPARADA PARA ENVIO"
+      ],
+      "inspection": {
+        "status": "PASS",
+        "visual_subject_id": "BRICK",
+        "evidence": "Inspecionada visualmente: referência reconhecida como Brick; finalidade IDENTITY; associada ao perfil BRICK-12-BASE."
+      }
+    },
+    {
+      "id": "R-SNAYMI",
+      "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Referências Visuais\\Capítulo 11\\Snaymi - figurino de aventura.png",
+      "character_id": "SNAYMI",
+      "profile_id": "SNAYMI-12-BASE",
+      "purpose": "OUTFIT",
+      "active": true,
+      "selected": true,
+      "essential": true,
+      "deliverability": "AVAILABLE",
+      "sha256": "2D1A3BEDFDE5E8544B9CE854A1A29D72B616DF8FAF96AD7C8B9E30735D36A4D0",
+      "status": "PREPARADA PARA ENVIO",
+      "history": [
+        "LOCALIZADA",
+        "LIDA",
+        "INSPECIONADA",
+        "SELECIONADA",
+        "PREPARADA PARA ENVIO"
+      ],
+      "inspection": {
+        "status": "PASS",
+        "visual_subject_id": "SNAYMI",
+        "evidence": "Inspecionada visualmente: referência reconhecida como Snaymi; finalidade OUTFIT; associada ao perfil SNAYMI-12-BASE."
+      }
+    },
+    {
+      "id": "R-LUFA",
+      "path": "K:\\meu-manga\\Cérebro para o CODEX\\Lufa\\06 - Referências Visuais\\Imagens\\LUFA.png",
+      "character_id": "LUFA",
+      "profile_id": "LUFA-12-ARQUEIRA",
+      "purpose": "OUTFIT",
+      "active": true,
+      "selected": true,
+      "essential": true,
+      "deliverability": "AVAILABLE",
+      "sha256": "F9448878DB39F6EDD53FC9CEC70AC28B01015DC7BDE2192A2060631E39D77DF6",
+      "status": "PREPARADA PARA ENVIO",
+      "history": [
+        "LOCALIZADA",
+        "LIDA",
+        "INSPECIONADA",
+        "SELECIONADA",
+        "PREPARADA PARA ENVIO"
+      ],
+      "inspection": {
+        "status": "PASS",
+        "visual_subject_id": "LUFA",
+        "evidence": "Inspecionada visualmente: referência reconhecida como Lufa; finalidade OUTFIT; associada ao perfil LUFA-12-ARQUEIRA."
+      }
+    },
+    {
+      "id": "R-RILEY",
+      "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Referências Visuais\\Capítulo 9\\Riley com capuz.png",
+      "character_id": "RILEY",
+      "profile_id": "RILEY-12-VIAJANTE",
+      "purpose": "OUTFIT",
+      "active": true,
+      "selected": true,
+      "essential": true,
+      "deliverability": "AVAILABLE",
+      "sha256": "3B44C582722A831244C46641D25FAFA4D46D252C8757F4046D4889F0F84784F9",
+      "status": "PREPARADA PARA ENVIO",
+      "history": [
+        "LOCALIZADA",
+        "LIDA",
+        "INSPECIONADA",
+        "SELECIONADA",
+        "PREPARADA PARA ENVIO"
+      ],
+      "inspection": {
+        "status": "PASS",
+        "visual_subject_id": "RILEY",
+        "evidence": "Inspecionada visualmente: referência reconhecida como Riley; finalidade OUTFIT; associada ao perfil RILEY-12-VIAJANTE."
+      }
+    },
+    {
+      "id": "R-ZACK",
+      "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Referências Visuais\\Capítulo 9\\Zack set completo.png",
+      "character_id": "ZACK",
+      "profile_id": "ZACK-12-ARMADURA",
+      "purpose": "OUTFIT",
+      "active": true,
+      "selected": true,
+      "essential": true,
+      "deliverability": "AVAILABLE",
+      "sha256": "C8706DF32CFE465CDD1FCCA77C1368BFF0E3B94AE5C0F577FF0C9F899D0D52F1",
+      "status": "PREPARADA PARA ENVIO",
+      "history": [
+        "LOCALIZADA",
+        "LIDA",
+        "INSPECIONADA",
+        "SELECIONADA",
+        "PREPARADA PARA ENVIO"
+      ],
+      "inspection": {
+        "status": "PASS",
+        "visual_subject_id": "ZACK",
+        "evidence": "Inspecionada visualmente: referência reconhecida como Zack; finalidade OUTFIT; associada ao perfil ZACK-12-ARMADURA."
+      }
+    },
+    {
+      "id": "R-FERNANDA",
+      "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Referências Visuais\\Capítulo 11\\Fernanda - uniforme imperial de combate.png",
+      "character_id": "FERNANDA",
+      "profile_id": "FERNANDA-12-COMBATE",
+      "purpose": "OUTFIT",
+      "active": true,
+      "selected": true,
+      "essential": true,
+      "deliverability": "AVAILABLE",
+      "sha256": "9485C44C10D361724847EBB897CABDE6ED6FCC26DE0FA0BA11D5B38E07EE27B9",
+      "status": "PREPARADA PARA ENVIO",
+      "history": [
+        "LOCALIZADA",
+        "LIDA",
+        "INSPECIONADA",
+        "SELECIONADA",
+        "PREPARADA PARA ENVIO"
+      ],
+      "inspection": {
+        "status": "PASS",
+        "visual_subject_id": "FERNANDA",
+        "evidence": "Inspecionada visualmente: referência reconhecida como Fernanda; finalidade OUTFIT; associada ao perfil FERNANDA-12-COMBATE."
+      }
+    },
+    {
+      "id": "R-MIKU",
+      "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Referências Visuais\\Capítulo 11\\Miku - traje de combate felina.png",
+      "character_id": "MIKU",
+      "profile_id": "MIKU-12-HUMANOIDE",
+      "purpose": "OUTFIT",
+      "active": true,
+      "selected": true,
+      "essential": true,
+      "deliverability": "AVAILABLE",
+      "sha256": "7CAA400BC62985D1EE5F56EE6DA5083D4B467F9A4352D59B8C51BF3C9227F63C",
+      "status": "PREPARADA PARA ENVIO",
+      "history": [
+        "LOCALIZADA",
+        "LIDA",
+        "INSPECIONADA",
+        "SELECIONADA",
+        "PREPARADA PARA ENVIO"
+      ],
+      "inspection": {
+        "status": "PASS",
+        "visual_subject_id": "MIKU",
+        "evidence": "Inspecionada visualmente: referência reconhecida como Miku; finalidade OUTFIT; associada ao perfil MIKU-12-HUMANOIDE."
+      }
+    },
+    {
+      "id": "R-SYRAX",
+      "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Referências Visuais\\Capítulo 11\\Syrax - forma humanoide.png",
+      "character_id": "SYRAX",
+      "profile_id": "SYRAX-12-HUMANOIDE",
+      "purpose": "FORM",
+      "active": true,
+      "selected": true,
+      "essential": true,
+      "deliverability": "AVAILABLE",
+      "sha256": "13617838CFE0DF2047450952FADDFC1666A562C846BB6B23D12D3E5C9A50878E",
+      "status": "PREPARADA PARA ENVIO",
+      "history": [
+        "LOCALIZADA",
+        "LIDA",
+        "INSPECIONADA",
+        "SELECIONADA",
+        "PREPARADA PARA ENVIO"
+      ],
+      "inspection": {
+        "status": "PASS",
+        "visual_subject_id": "SYRAX",
+        "evidence": "Inspecionada visualmente: referência reconhecida como Syrax; finalidade FORM; associada ao perfil SYRAX-12-HUMANOIDE."
+      }
+    },
+    {
+      "id": "R-P027-STYLE",
+      "path": "K:\\meu-manga\\2° temporada\\Capitulo 12 - Paz pós-tempestade\\027.png",
+      "character_id": null,
+      "profile_id": null,
+      "purpose": "STYLE",
+      "active": true,
+      "selected": true,
+      "essential": false,
+      "deliverability": "AVAILABLE",
+      "sha256": "0F6E20E5ED80F9BBFB39CB97D737648C4A0AA739D8E29D36D8F98C3F7E6F407D",
+      "status": "PREPARADA PARA ENVIO",
+      "history": [
+        "LOCALIZADA",
+        "LIDA",
+        "INSPECIONADA",
+        "SELECIONADA",
+        "PREPARADA PARA ENVIO"
+      ],
+      "inspection": {
+        "status": "PASS",
+        "evidence": "Inspecionada apenas para continuidade de moldura, título e folio; não copiar composição."
+      }
+    },
+    {
+      "id": "R-P028-STYLE",
+      "path": "K:\\meu-manga\\2° temporada\\Capitulo 12 - Paz pós-tempestade\\028.png",
+      "character_id": null,
+      "profile_id": null,
+      "purpose": "STYLE",
+      "active": true,
+      "selected": true,
+      "essential": false,
+      "deliverability": "AVAILABLE",
+      "sha256": "6170BF0DEB1BDDA4DD4B940B8924EFB3ED0619770C5DEAE8618DEAF8CF854CE8",
+      "status": "PREPARADA PARA ENVIO",
+      "history": [
+        "LOCALIZADA",
+        "LIDA",
+        "INSPECIONADA",
+        "SELECIONADA",
+        "PREPARADA PARA ENVIO"
+      ],
+      "inspection": {
+        "status": "PASS",
+        "evidence": "Infográfico consultado apenas para cabeçalho/folio; não reutilizar o layout."
+      }
+    }
+  ],
+  "panels": [
+    {
+      "id": "P01",
+      "timeline_id": "main",
+      "composition": {
+        "type": "wide_emotional",
+        "geometry": {
+          "x": 0,
+          "y": 0,
+          "width": 1000,
+          "height": 330,
+          "coordinate_space": "1000x1300"
+        },
+        "camera": "Plano médio amplo da cadeira de Lufa e das interlocutoras.",
+        "visual_description": "Lufa alterna o olhar entre Fernanda, Miku e Riley, sem entender a preocupação. Abre um pequeno sorriso para tranquilizá-las; as companheiras permanecem abatidas."
+      },
+      "cast": [
+        {
+          "character_id": "LUFA",
+          "profile_id": "LUFA-12-ARQUEIRA",
+          "reference_ids": [
+            "R-LUFA"
+          ],
+          "position": "sentada, centro-esquerda",
+          "action": "olha para as três e sorri",
+          "expression": "sincera, confusa, gentil",
+          "form": "humanoide",
+          "outfit_id": "LUFA-12-ARQUEIRA",
+          "hairstyle_id": "LUFA-CABELO-NEGRO-LONGO-FLORAL",
+          "temporary_state": {
+            "memory_status": "não reconhece Snaymi; reconhece os demais; causa, extensão e reversibilidade indeterminadas"
+          },
+          "prompt_anchor_ids": [
+            "LU-A1",
+            "LU-A2",
+            "LU-A3"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null
+        },
+        {
+          "character_id": "RILEY",
+          "profile_id": "RILEY-12-VIAJANTE",
+          "reference_ids": [
+            "R-RILEY"
+          ],
+          "position": "perto de Lufa",
+          "action": "observa",
+          "expression": "triste, atenta",
+          "form": "elfa",
+          "outfit_id": "RILEY-12-VIAJANTE",
+          "hairstyle_id": "RILEY-CABELO-VERDE",
+          "temporary_state": {},
+          "prompt_anchor_ids": [
+            "RI-A1",
+            "RI-A2"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null
+        },
+        {
+          "character_id": "FERNANDA",
+          "profile_id": "FERNANDA-12-COMBATE",
+          "reference_ids": [
+            "R-FERNANDA"
+          ],
+          "position": "perto da entrada",
+          "action": "mantém a preocupação",
+          "expression": "abatida",
+          "form": "humana",
+          "outfit_id": "FERNANDA-12-COMBATE",
+          "hairstyle_id": "FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS",
+          "temporary_state": {},
+          "prompt_anchor_ids": [
+            "FE-A1",
+            "FE-A2",
+            "FE-A3"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null
+        },
+        {
+          "character_id": "MIKU",
+          "profile_id": "MIKU-12-HUMANOIDE",
+          "reference_ids": [
+            "R-MIKU"
+          ],
+          "position": "junto à entrada",
+          "action": "orelhas baixas, cauda imóvel",
+          "expression": "triste",
+          "form": "humanoide felina",
+          "outfit_id": "MIKU-12-HUMANOIDE-COMBATE",
+          "hairstyle_id": "MIKU-CABELO-VIOLETA-ESCURO",
+          "temporary_state": {
+            "tail_motion": "still",
+            "ear_position": "lowered"
+          },
+          "prompt_anchor_ids": [
+            "MI-A1",
+            "MI-A2",
+            "MI-A3",
+            "MI-A4"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null
+        }
+      ],
+      "objects": [
+        {
+          "id": "ENTRANCE_DOOR",
+          "state": "fechada",
+          "location": "parede esquerda da sala"
+        }
+      ],
+      "transitions": [],
+      "dialogue": [
+        {
+          "speaker": "Lufa",
+          "text": "Por que tá todo mundo triste? Eu tô bem."
+        }
+      ],
+      "narration": [],
+      "sound_effects": []
+    },
+    {
+      "id": "P02",
+      "timeline_id": "main",
+      "composition": {
+        "type": "medium_closeup",
+        "geometry": {
+          "x": 0,
+          "y": 340,
+          "width": 550,
+          "height": 280,
+          "coordinate_space": "1000x1300"
+        },
+        "camera": "Plano médio de Riley, Lufa em primeiro plano.",
+        "visual_description": "Riley volta a atenção a Lufa. Olhos verdes cuidadosos; sem sugerir recuperação de memória."
+      },
+      "cast": [
+        {
+          "character_id": "RILEY",
+          "profile_id": "RILEY-12-VIAJANTE",
+          "reference_ids": [
+            "R-RILEY"
+          ],
+          "position": "ao lado da cadeira",
+          "action": "responde com cautela",
+          "expression": "acolhedora, triste",
+          "form": "elfa",
+          "outfit_id": "RILEY-12-VIAJANTE",
+          "hairstyle_id": "RILEY-CABELO-VERDE",
+          "temporary_state": {},
+          "prompt_anchor_ids": [
+            "RI-A1",
+            "RI-A2"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null
+        },
+        {
+          "character_id": "LUFA",
+          "profile_id": "LUFA-12-ARQUEIRA",
+          "reference_ids": [
+            "R-LUFA"
+          ],
+          "position": "sentada, primeiro plano",
+          "action": "escuta Riley",
+          "expression": "atenta",
+          "form": "humanoide",
+          "outfit_id": "LUFA-12-ARQUEIRA",
+          "hairstyle_id": "LUFA-CABELO-NEGRO-LONGO-FLORAL",
+          "temporary_state": {
+            "memory_status": "não reconhece Snaymi; reconhece os demais; causa, extensão e reversibilidade indeterminadas"
+          },
+          "prompt_anchor_ids": [
+            "LU-A1",
+            "LU-A2",
+            "LU-A3"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null
+        }
+      ],
+      "objects": [],
+      "transitions": [],
+      "dialogue": [
+        {
+          "speaker": "Riley",
+          "text": "Sim... Suas dores de cabeça devem parar de aparecer."
+        }
+      ],
+      "narration": [],
+      "sound_effects": []
+    },
+    {
+      "id": "P03",
+      "timeline_id": "main",
+      "composition": {
+        "type": "closeup",
+        "geometry": {
+          "x": 560,
+          "y": 340,
+          "width": 440,
+          "height": 280,
+          "coordinate_space": "1000x1300"
+        },
+        "camera": "Close das mãos e do rosto de Lufa.",
+        "visual_description": "Lufa leva uma das mãos à testa."
+      },
+      "cast": [
+        {
+          "character_id": "LUFA",
+          "profile_id": "LUFA-12-ARQUEIRA",
+          "reference_ids": [
+            "R-LUFA"
+          ],
+          "position": "sentada",
+          "action": "leva a mão à testa e responde",
+          "expression": "aliviada, espontânea",
+          "form": "humanoide",
+          "outfit_id": "LUFA-12-ARQUEIRA",
+          "hairstyle_id": "LUFA-CABELO-NEGRO-LONGO-FLORAL",
+          "temporary_state": {
+            "memory_status": "não reconhece Snaymi; reconhece os demais; causa, extensão e reversibilidade indeterminadas"
+          },
+          "prompt_anchor_ids": [
+            "LU-A1",
+            "LU-A2",
+            "LU-A3"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null
+        }
+      ],
+      "objects": [],
+      "transitions": [],
+      "dialogue": [
+        {
+          "speaker": "Lufa",
+          "text": "Ainda bem! Aquilo tava começando a ficar irritante."
+        }
+      ],
+      "narration": [],
+      "sound_effects": []
+    },
+    {
+      "id": "P04",
+      "timeline_id": "main",
+      "composition": {
+        "type": "two_shot",
+        "geometry": {
+          "x": 0,
+          "y": 630,
+          "width": 1000,
+          "height": 290,
+          "coordinate_space": "1000x1300"
+        },
+        "camera": "Plano médio de Fernanda e Lufa, espaço entre ambas.",
+        "visual_description": "Fernanda abre um sorriso discreto; os olhos não acompanham. Lufa não percebe o peso da fala."
+      },
+      "cast": [
+        {
+          "character_id": "FERNANDA",
+          "profile_id": "FERNANDA-12-COMBATE",
+          "reference_ids": [
+            "R-FERNANDA"
+          ],
+          "position": "perto da entrada, voltada a Lufa",
+          "action": "sorri discretamente sem sorrir com os olhos",
+          "expression": "tranquilizadora, triste",
+          "form": "humana",
+          "outfit_id": "FERNANDA-12-COMBATE",
+          "hairstyle_id": "FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS",
+          "temporary_state": {},
+          "prompt_anchor_ids": [
+            "FE-A1",
+            "FE-A2",
+            "FE-A3"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null
+        },
+        {
+          "character_id": "LUFA",
+          "profile_id": "LUFA-12-ARQUEIRA",
+          "reference_ids": [
+            "R-LUFA"
+          ],
+          "position": "na cadeira ao centro-esquerda",
+          "action": "ouve Fernanda",
+          "expression": "serena, confiante",
+          "form": "humanoide",
+          "outfit_id": "LUFA-12-ARQUEIRA",
+          "hairstyle_id": "LUFA-CABELO-NEGRO-LONGO-FLORAL",
+          "temporary_state": {
+            "memory_status": "não reconhece Snaymi; reconhece os demais; causa, extensão e reversibilidade indeterminadas"
+          },
+          "prompt_anchor_ids": [
+            "LU-A1",
+            "LU-A2",
+            "LU-A3"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null
+        }
+      ],
+      "objects": [
+        {
+          "id": "ENTRANCE_DOOR",
+          "state": "fechada",
+          "location": "parede esquerda da sala"
+        }
+      ],
+      "transitions": [],
+      "dialogue": [
+        {
+          "speaker": "Fernanda",
+          "text": "Sim, sim... Você tá segura agora."
+        }
+      ],
+      "narration": [],
+      "sound_effects": []
+    },
+    {
+      "id": "P05",
+      "timeline_id": "main",
+      "composition": {
+        "type": "portrait_close",
+        "geometry": {
+          "x": 0,
+          "y": 930,
+          "width": 1000,
+          "height": 370,
+          "coordinate_space": "1000x1300"
+        },
+        "camera": "Close vertical de Lufa com espaço de respiro.",
+        "visual_description": "Lufa assente animadamente e agradece, genuinamente feliz."
+      },
+      "cast": [
+        {
+          "character_id": "LUFA",
+          "profile_id": "LUFA-12-ARQUEIRA",
+          "reference_ids": [
+            "R-LUFA"
+          ],
+          "position": "sentada",
+          "action": "assente e agradece",
+          "expression": "alegre, aliviada",
+          "form": "humanoide",
+          "outfit_id": "LUFA-12-ARQUEIRA",
+          "hairstyle_id": "LUFA-CABELO-NEGRO-LONGO-FLORAL",
+          "temporary_state": {
+            "memory_status": "não reconhece Snaymi; reconhece os demais; causa, extensão e reversibilidade indeterminadas"
+          },
+          "prompt_anchor_ids": [
+            "LU-A1",
+            "LU-A2",
+            "LU-A3"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null
+        }
+      ],
+      "objects": [
+        {
+          "id": "ENTRANCE_DOOR",
+          "state": "fechada",
+          "location": "parede esquerda da sala"
+        }
+      ],
+      "transitions": [],
+      "dialogue": [
+        {
+          "speaker": "Lufa",
+          "text": "Obrigada! 😊"
+        }
+      ],
+      "narration": [],
+      "sound_effects": []
+    }
+  ],
+  "request": {
+    "prepared_text": "Página 030, Capítulo 12. Mangá 2:3, 1024×1536; manter cabeçalho e folio. Sala da cabana de Sparrow à noite, eixo fixo. Preservar ações, falas, caixas e SFX literalmente. Não inventar texto, memória recuperada, estado físico, arma ou paradeiro. Brick e Snaymi não aparecem; Syrax está ausente.\n\nReferências 027/028 servem só à apresentação gráfica. Não copiar composições. O ambiente vem do roteiro.\n\nP01: área x=0, y=0, largura=1000, altura=330; Plano médio amplo da cadeira de Lufa e das interlocutoras. Lufa alterna o olhar entre Fernanda, Miku e Riley, sem entender a preocupação. Abre um pequeno sorriso para tranquilizá-las; as companheiras permanecem abatidas.\n\nFala literal Lufa: Por que tá todo mundo triste? Eu tô bem.\n\n[LUFA | LUFA-12-ARQUEIRA] Âncoras: cabelo negro longo e volumoso com ornamentos florais; olhos dourado-acastanhados; roupa verde e creme com couro marrom e manto verde. Referência R-LUFA, finalidade OUTFIT. Posição: sentada, centro-esquerda; ação: olha para as três e sorri; expressão: sincera, confusa, gentil; forma: humanoide; figurino: LUFA-12-ARQUEIRA; penteado: LUFA-CABELO-NEGRO-LONGO-FLORAL; estado: {\"memory_status\": \"não reconhece Snaymi; reconhece os demais; causa, extensão e reversibilidade indeterminadas\"}.\n\n[RILEY | RILEY-12-VIAJANTE] Âncoras: elfa de cabelo verde e olhos verdes; manto verde e roupa de viagem verde e branca. Referência R-RILEY, finalidade OUTFIT. Posição: perto de Lufa; ação: observa; expressão: triste, atenta; forma: elfa; figurino: RILEY-12-VIAJANTE; penteado: RILEY-CABELO-VERDE; estado: {}.\n\n[FERNANDA | FERNANDA-12-COMBATE] Âncoras: cabelos ruivos em rabo de cavalo comprido com tranças laterais; olhos âmbar; uniforme azul-escuro com detalhes dourados. Referência R-FERNANDA, finalidade OUTFIT. Posição: perto da entrada; ação: mantém a preocupação; expressão: abatida; forma: humana; figurino: FERNANDA-12-COMBATE; penteado: FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS; estado: {}.\n\n[MIKU | MIKU-12-HUMANOIDE] Âncoras: humanoide felina de cabelo violeta escuro e olhos dourados; orelhas felinas negras de interior claro; cauda escura com adorno violeta e guizo dourado; traje preto e violeta com detalhes dourados. Referência R-MIKU, finalidade OUTFIT. Posição: junto à entrada; ação: orelhas baixas, cauda imóvel; expressão: triste; forma: humanoide felina; figurino: MIKU-12-HUMANOIDE-COMBATE; penteado: MIKU-CABELO-VIOLETA-ESCURO; estado: {\"ear_position\": \"lowered\", \"tail_motion\": \"still\"}.\n\nP02: área x=0, y=340, largura=550, altura=280; Plano médio de Riley, Lufa em primeiro plano. Riley volta a atenção a Lufa. Olhos verdes cuidadosos; sem sugerir recuperação de memória.\n\nFala literal Riley: Sim... Suas dores de cabeça devem parar de aparecer.\n\n[RILEY | RILEY-12-VIAJANTE] Âncoras: elfa de cabelo verde e olhos verdes; manto verde e roupa de viagem verde e branca. Referência R-RILEY, finalidade OUTFIT. Posição: ao lado da cadeira; ação: responde com cautela; expressão: acolhedora, triste; forma: elfa; figurino: RILEY-12-VIAJANTE; penteado: RILEY-CABELO-VERDE; estado: {}.\n\n[LUFA | LUFA-12-ARQUEIRA] Âncoras: cabelo negro longo e volumoso com ornamentos florais; olhos dourado-acastanhados; roupa verde e creme com couro marrom e manto verde. Referência R-LUFA, finalidade OUTFIT. Posição: sentada, primeiro plano; ação: escuta Riley; expressão: atenta; forma: humanoide; figurino: LUFA-12-ARQUEIRA; penteado: LUFA-CABELO-NEGRO-LONGO-FLORAL; estado: {\"memory_status\": \"não reconhece Snaymi; reconhece os demais; causa, extensão e reversibilidade indeterminadas\"}.\n\nP03: área x=560, y=340, largura=440, altura=280; Close das mãos e do rosto de Lufa. Lufa leva uma das mãos à testa.\n\nFala literal Lufa: Ainda bem! Aquilo tava começando a ficar irritante.\n\n[LUFA | LUFA-12-ARQUEIRA] Âncoras: cabelo negro longo e volumoso com ornamentos florais; olhos dourado-acastanhados; roupa verde e creme com couro marrom e manto verde. Referência R-LUFA, finalidade OUTFIT. Posição: sentada; ação: leva a mão à testa e responde; expressão: aliviada, espontânea; forma: humanoide; figurino: LUFA-12-ARQUEIRA; penteado: LUFA-CABELO-NEGRO-LONGO-FLORAL; estado: {\"memory_status\": \"não reconhece Snaymi; reconhece os demais; causa, extensão e reversibilidade indeterminadas\"}.\n\nP04: área x=0, y=630, largura=1000, altura=290; Plano médio de Fernanda e Lufa, espaço entre ambas. Fernanda abre um sorriso discreto; os olhos não acompanham. Lufa não percebe o peso da fala.\n\nFala literal Fernanda: Sim, sim... Você tá segura agora.\n\n[FERNANDA | FERNANDA-12-COMBATE] Âncoras: cabelos ruivos em rabo de cavalo comprido com tranças laterais; olhos âmbar; uniforme azul-escuro com detalhes dourados. Referência R-FERNANDA, finalidade OUTFIT. Posição: perto da entrada, voltada a Lufa; ação: sorri discretamente sem sorrir com os olhos; expressão: tranquilizadora, triste; forma: humana; figurino: FERNANDA-12-COMBATE; penteado: FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS; estado: {}.\n\n[LUFA | LUFA-12-ARQUEIRA] Âncoras: cabelo negro longo e volumoso com ornamentos florais; olhos dourado-acastanhados; roupa verde e creme com couro marrom e manto verde. Referência R-LUFA, finalidade OUTFIT. Posição: na cadeira ao centro-esquerda; ação: ouve Fernanda; expressão: serena, confiante; forma: humanoide; figurino: LUFA-12-ARQUEIRA; penteado: LUFA-CABELO-NEGRO-LONGO-FLORAL; estado: {\"memory_status\": \"não reconhece Snaymi; reconhece os demais; causa, extensão e reversibilidade indeterminadas\"}.\n\nP05: área x=0, y=930, largura=1000, altura=370; Close vertical de Lufa com espaço de respiro. Lufa assente animadamente e agradece, genuinamente feliz.\n\nFala literal Lufa: Obrigada! 😊\n\n[LUFA | LUFA-12-ARQUEIRA] Âncoras: cabelo negro longo e volumoso com ornamentos florais; olhos dourado-acastanhados; roupa verde e creme com couro marrom e manto verde. Referência R-LUFA, finalidade OUTFIT. Posição: sentada; ação: assente e agradece; expressão: alegre, aliviada; forma: humanoide; figurino: LUFA-12-ARQUEIRA; penteado: LUFA-CABELO-NEGRO-LONGO-FLORAL; estado: {\"memory_status\": \"não reconhece Snaymi; reconhece os demais; causa, extensão e reversibilidade indeterminadas\"}.",
+    "prepared_sha256": "E02CA36FF7426328FEEEB983C8645120D940713D16C10A877B929F090C349AA7",
+    "character_blocks": [
+      {
+        "panel_id": "P01",
+        "character_id": "LUFA",
+        "text": "[LUFA | LUFA-12-ARQUEIRA] Âncoras: cabelo negro longo e volumoso com ornamentos florais; olhos dourado-acastanhados; roupa verde e creme com couro marrom e manto verde. Referência R-LUFA, finalidade OUTFIT. Posição: sentada, centro-esquerda; ação: olha para as três e sorri; expressão: sincera, confusa, gentil; forma: humanoide; figurino: LUFA-12-ARQUEIRA; penteado: LUFA-CABELO-NEGRO-LONGO-FLORAL; estado: {\"memory_status\": \"não reconhece Snaymi; reconhece os demais; causa, extensão e reversibilidade indeterminadas\"}.",
+        "anchor_ids": [
+          "LU-A1",
+          "LU-A2",
+          "LU-A3"
+        ]
+      },
+      {
+        "panel_id": "P01",
+        "character_id": "RILEY",
+        "text": "[RILEY | RILEY-12-VIAJANTE] Âncoras: elfa de cabelo verde e olhos verdes; manto verde e roupa de viagem verde e branca. Referência R-RILEY, finalidade OUTFIT. Posição: perto de Lufa; ação: observa; expressão: triste, atenta; forma: elfa; figurino: RILEY-12-VIAJANTE; penteado: RILEY-CABELO-VERDE; estado: {}.",
+        "anchor_ids": [
+          "RI-A1",
+          "RI-A2"
+        ]
+      },
+      {
+        "panel_id": "P01",
+        "character_id": "FERNANDA",
+        "text": "[FERNANDA | FERNANDA-12-COMBATE] Âncoras: cabelos ruivos em rabo de cavalo comprido com tranças laterais; olhos âmbar; uniforme azul-escuro com detalhes dourados. Referência R-FERNANDA, finalidade OUTFIT. Posição: perto da entrada; ação: mantém a preocupação; expressão: abatida; forma: humana; figurino: FERNANDA-12-COMBATE; penteado: FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS; estado: {}.",
+        "anchor_ids": [
+          "FE-A1",
+          "FE-A2",
+          "FE-A3"
+        ]
+      },
+      {
+        "panel_id": "P01",
+        "character_id": "MIKU",
+        "text": "[MIKU | MIKU-12-HUMANOIDE] Âncoras: humanoide felina de cabelo violeta escuro e olhos dourados; orelhas felinas negras de interior claro; cauda escura com adorno violeta e guizo dourado; traje preto e violeta com detalhes dourados. Referência R-MIKU, finalidade OUTFIT. Posição: junto à entrada; ação: orelhas baixas, cauda imóvel; expressão: triste; forma: humanoide felina; figurino: MIKU-12-HUMANOIDE-COMBATE; penteado: MIKU-CABELO-VIOLETA-ESCURO; estado: {\"ear_position\": \"lowered\", \"tail_motion\": \"still\"}.",
+        "anchor_ids": [
+          "MI-A1",
+          "MI-A2",
+          "MI-A3",
+          "MI-A4"
+        ]
+      },
+      {
+        "panel_id": "P02",
+        "character_id": "RILEY",
+        "text": "[RILEY | RILEY-12-VIAJANTE] Âncoras: elfa de cabelo verde e olhos verdes; manto verde e roupa de viagem verde e branca. Referência R-RILEY, finalidade OUTFIT. Posição: ao lado da cadeira; ação: responde com cautela; expressão: acolhedora, triste; forma: elfa; figurino: RILEY-12-VIAJANTE; penteado: RILEY-CABELO-VERDE; estado: {}.",
+        "anchor_ids": [
+          "RI-A1",
+          "RI-A2"
+        ]
+      },
+      {
+        "panel_id": "P02",
+        "character_id": "LUFA",
+        "text": "[LUFA | LUFA-12-ARQUEIRA] Âncoras: cabelo negro longo e volumoso com ornamentos florais; olhos dourado-acastanhados; roupa verde e creme com couro marrom e manto verde. Referência R-LUFA, finalidade OUTFIT. Posição: sentada, primeiro plano; ação: escuta Riley; expressão: atenta; forma: humanoide; figurino: LUFA-12-ARQUEIRA; penteado: LUFA-CABELO-NEGRO-LONGO-FLORAL; estado: {\"memory_status\": \"não reconhece Snaymi; reconhece os demais; causa, extensão e reversibilidade indeterminadas\"}.",
+        "anchor_ids": [
+          "LU-A1",
+          "LU-A2",
+          "LU-A3"
+        ]
+      },
+      {
+        "panel_id": "P03",
+        "character_id": "LUFA",
+        "text": "[LUFA | LUFA-12-ARQUEIRA] Âncoras: cabelo negro longo e volumoso com ornamentos florais; olhos dourado-acastanhados; roupa verde e creme com couro marrom e manto verde. Referência R-LUFA, finalidade OUTFIT. Posição: sentada; ação: leva a mão à testa e responde; expressão: aliviada, espontânea; forma: humanoide; figurino: LUFA-12-ARQUEIRA; penteado: LUFA-CABELO-NEGRO-LONGO-FLORAL; estado: {\"memory_status\": \"não reconhece Snaymi; reconhece os demais; causa, extensão e reversibilidade indeterminadas\"}.",
+        "anchor_ids": [
+          "LU-A1",
+          "LU-A2",
+          "LU-A3"
+        ]
+      },
+      {
+        "panel_id": "P04",
+        "character_id": "FERNANDA",
+        "text": "[FERNANDA | FERNANDA-12-COMBATE] Âncoras: cabelos ruivos em rabo de cavalo comprido com tranças laterais; olhos âmbar; uniforme azul-escuro com detalhes dourados. Referência R-FERNANDA, finalidade OUTFIT. Posição: perto da entrada, voltada a Lufa; ação: sorri discretamente sem sorrir com os olhos; expressão: tranquilizadora, triste; forma: humana; figurino: FERNANDA-12-COMBATE; penteado: FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS; estado: {}.",
+        "anchor_ids": [
+          "FE-A1",
+          "FE-A2",
+          "FE-A3"
+        ]
+      },
+      {
+        "panel_id": "P04",
+        "character_id": "LUFA",
+        "text": "[LUFA | LUFA-12-ARQUEIRA] Âncoras: cabelo negro longo e volumoso com ornamentos florais; olhos dourado-acastanhados; roupa verde e creme com couro marrom e manto verde. Referência R-LUFA, finalidade OUTFIT. Posição: na cadeira ao centro-esquerda; ação: ouve Fernanda; expressão: serena, confiante; forma: humanoide; figurino: LUFA-12-ARQUEIRA; penteado: LUFA-CABELO-NEGRO-LONGO-FLORAL; estado: {\"memory_status\": \"não reconhece Snaymi; reconhece os demais; causa, extensão e reversibilidade indeterminadas\"}.",
+        "anchor_ids": [
+          "LU-A1",
+          "LU-A2",
+          "LU-A3"
+        ]
+      },
+      {
+        "panel_id": "P05",
+        "character_id": "LUFA",
+        "text": "[LUFA | LUFA-12-ARQUEIRA] Âncoras: cabelo negro longo e volumoso com ornamentos florais; olhos dourado-acastanhados; roupa verde e creme com couro marrom e manto verde. Referência R-LUFA, finalidade OUTFIT. Posição: sentada; ação: assente e agradece; expressão: alegre, aliviada; forma: humanoide; figurino: LUFA-12-ARQUEIRA; penteado: LUFA-CABELO-NEGRO-LONGO-FLORAL; estado: {\"memory_status\": \"não reconhece Snaymi; reconhece os demais; causa, extensão e reversibilidade indeterminadas\"}.",
+        "anchor_ids": [
+          "LU-A1",
+          "LU-A2",
+          "LU-A3"
+        ]
+      }
+    ],
+    "transmitted_text": null,
+    "transmitted_sha256": null
+  },
+  "tool": {
+    "name": "image_gen.imagegen",
+    "reference_limit": null,
+    "api_gate_supported": false
+  },
+  "candidates": [],
+  "final_candidate_id": null,
+  "trace": [
+    {
+      "attempt_id": "T2-C12-P030-PREPARATION",
+      "page_id": "T2-C12-P030",
+      "attempt_number": 1,
+      "page_started": false,
+      "generation_called": false,
+      "tool_rejected": false,
+      "rejected_candidates": 0,
+      "corrections": 0,
+      "author_intervention": false,
+      "visual_review_done": false,
+      "failure_categories": [],
+      "recurrence": false,
+      "credits_consumed": 0,
+      "timestamp": "2026-12-16T16:10:20-03:00",
+      "manifest_id": "T2-C12-P030-v1.4",
+      "preflight_status": "PRONTO",
+      "preflight_fingerprint": "0155082C8A9B6DC170CE29C9B809B9486C9A3BF8AF8C39E44434F2FB5E87A27F",
+      "prepared_prompt_sha256": "E02CA36FF7426328FEEEB983C8645120D940713D16C10A877B929F090C349AA7",
+      "transmitted_prompt_sha256": null,
+      "prepared_reference_ids": [
+        "R-FERNANDA",
+        "R-LUFA",
+        "R-MIKU",
+        "R-P027-STYLE",
+        "R-P028-STYLE",
+        "R-RILEY"
+      ],
+      "sent_reference_ids": [],
+      "attachment_order": [],
+      "tool_name": "image_gen.imagegen",
+      "tool_version": null,
+      "tool_response": "Nenhuma chamada de imagem; somente storyboard e pré-validação preparados.",
+      "acceptance_receipt": null,
+      "candidate_path": null,
+      "visual_review_id": null,
+      "rejection_reason": null,
+      "correction_method": null,
+      "outcome": "PREPARED_NO_GENERATION"
+    }
+  ],
+  "visual_review": [],
+  "correction_plan": null,
+  "preflight": {
+    "recorded_fingerprint": "0155082C8A9B6DC170CE29C9B809B9486C9A3BF8AF8C39E44434F2FB5E87A27F",
+    "status": "PRONTO"
+  }
+}

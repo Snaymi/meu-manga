@@ -1,0 +1,43 @@
+{
+  "protocol_version": "1.5",
+  "batch_id": "T2-C12-P041-P049-v1.5",
+  "source_package": "_storyboard-P041-P049-v1.5",
+  "execution_folder": "_execucao-v1.5-P041-P049-20261216",
+  "source_status": "PRONTO",
+  "organizer_fingerprints": {
+    "041": "AE918739AEE09E2925204AF40055272501D8A5706E91AA7EBB55A03984D2D307",
+    "042": "8DE479D56F43F48CBF2152DEB64D67FD5F5E997632AEE3101B485F4E27F26B6A",
+    "043": "78721841D354FF2D5E21FAA6A29C7B5E3C2683231273259304E25411F1AA99B0",
+    "044": "6951A1D8B65B6099FB8EB7277519527632F4C11F87EB080D496D898A9E6B21F3",
+    "045": "78FCE7BDEDBFA65433EC201A0C7EDAA89462EAD8CD2A26533D53EBD19FD70797",
+    "046": "C02A9A8FAD07AE220804CD48DDDE385EDBCFB5B262AF59002AA20D5F233CEE1E",
+    "047": "7FD54C6E20B63C3FFC2D3850E22941F8119DD72D94B4EEA9289FE33119D84BAF",
+    "048": "42205DBA97AAC41CBFC3EA17E15CB067C0662296324DAB6AFA5C658BCBFD7A97",
+    "049": "D4672F61D146335F3BD772C168E4D8EFDDE58A5584591A0328C6AD6FCB4C0062"
+  },
+  "execution_adaptations": [
+    "Atualizado contexto do prompt em cópias externas: páginas P001–P040 existem; P040 termina com Fernanda e Riley fora da cabana, e P041 retoma o retorno.",
+    "Em P048–P049, corrigido mana_control para sob controle, conforme D48/E45 e estado contínuo de P043–P047; manifestação continua ausente.",
+    "O texto preparado foi ampliado com especificação de página colorida e legibilidade; todos os blocos originais de personagem foram preservados.",
+    "Storyboards, manifestos, imagens finais, referências canônicas e arquivos do Cérebro não foram alterados."
+  ],
+  "reference_delivery": "Imagens canônicas inspecionadas visualmente no pacote, hashes validados pelo braincheck; tool generation mode is fresh-image and does not accept local reference paths; no image reference was sent; acceptance receipt is not verifiable.",
+  "page_counts": {
+    "041": 7,
+    "042": 6,
+    "043": 7,
+    "044": 7,
+    "045": 8,
+    "046": 6,
+    "047": 9,
+    "048": 7,
+    "049": 5
+  },
+  "reads": [
+    "Storyboard integral lido.",
+    "Texto-fonte integral lido.",
+    "Manifestos P041–P049 estruturados, painéis, elenco, texto, objetos, estados e geometrias conferidos.",
+    "braincheck validate nos nove manifestos originais retornou PRONTO com fingerprint do Organizador.",
+    "Sequence confirmou P001–P040 contínuas; próxima página 041."
+  ]
+}

@@ -3,8 +3,9 @@ id: protocolo-18-salvamento-de-paginas
 tipo: protocolo-producao
 agente: gerador-de-paginas
 status: ATIVO
-versao: 1.2
-revisado_em: 2026-12-11
+versao: 1.5
+compatibilidade_operacional: 1.5
+revisado_em: 2026-12-16
 tags: [producao-manga, protocolo, gerador]
 ---
 
@@ -18,3 +19,6 @@ Candidatas, versões rejeitadas e derivados ficam fora da sequência final e for
 CANDIDATA, EM VALIDAÇÃO ou REJEITADA não pertencem à sequência final. Só VALIDADA TECNICAMENTE ou VALIDADA COM RESSALVAS LEVES pode ser proposta para o destino oficial autorizado; ressalvas não podem alterar identidade, história, fala, continuidade ou contagem. APROVADA PELO AUTOR só se houver aprovação explícita e fica distinta de validação técnica.
 
 No checkpoint/lote, não exigir nova aprovação autoral de cada página já coberta pela autorização; siga a validação e o limite de correções. Verifique sequência e não sobrescreva. Após gravação autorizada, confira integridade, dimensões, formato e correspondência; reporte estado e evidências. O protocolo não afirma bloquear tecnicamente o sistema de arquivos.
+
+## Candidatas e sequência v1.4
+Separe candidatas/rejeitadas das páginas finais e da sequência numerada. Inspecione o diretório imediatamente antes de nomear arquivo e nunca sobrescreva. O verificador sequence é somente leitura e informa lacunas/próximo número: [[Protocolo de Produção/15 - Identidade Visual e Confiabilidade Operacional]].

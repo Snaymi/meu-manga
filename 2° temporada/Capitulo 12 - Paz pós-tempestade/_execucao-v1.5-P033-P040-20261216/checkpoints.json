@@ -1,0 +1,191 @@
+[
+  {
+    "checkpoint_id": "T2-C12-CP-P033",
+    "timestamp": "2026-12-16T21:18:05-03:00",
+    "reason": [
+      "início do lote",
+      "P033 aprovada após revisão",
+      "início de cena no quarto privado"
+    ],
+    "sequence_status": "PRONTO",
+    "last_contiguous_page": 33,
+    "next_page": 34,
+    "approved_page": "033.png",
+    "approved_sha256": "8C31AE94CE38A7D10FAA0B82632F680DB99647C4A449559527DD01ED4880CF31",
+    "dimensions": "1024x1536",
+    "braincheck_review": "PRONTO",
+    "panels_planned": 7,
+    "panels_observed": 7,
+    "visual_divergences": [
+      "P02 close-up sem Brick ao fundo; P05 close-up sem Snaymi ao fundo; ambas não materiais e registradas no manifesto"
+    ],
+    "identity_or_outfit_divergences": [],
+    "continuity_reconciled": [
+      "Brick e Snaymi mantêm perfis/figurinos canônicos",
+      "Snaymi permanece ferido no ombro direito e exausto",
+      "quarto mantém cama, uma mesa e porta fechada; sem luminária nova",
+      "próxima página 034 continua no mesmo quarto, sem transição de estado"
+    ],
+    "review_status": "Página tecnicamente aprovada e salva; aprovação autoral não inferida"
+  },
+  {
+    "checkpoint_id": "T2-C12-CP-P036",
+    "timestamp": "2026-12-16T21:42:00-03:00",
+    "reason": [
+      "quatro páginas P033–P036",
+      "mudança de local: quarto para exterior",
+      "checkpoint de transição antes do flashback"
+    ],
+    "sequence_status": "PRONTO",
+    "last_contiguous_page": 36,
+    "next_page": 37,
+    "approved_page": "036.png",
+    "approved_sha256": "A0AA633A2F475D11884F5B30CC8AD018F05692986D655C97E85E121ACDF340BC",
+    "dimensions": null,
+    "braincheck_review": "PRONTO",
+    "panels_planned": 6,
+    "panels_observed": 6,
+    "identity_reconciled": [
+      "Fernanda: ruiva, rabo alto/tranças, olhos âmbar, uniforme escuro/dourado, cansada, cicatrizes discretas sem brilho, sem espada",
+      "Riley: cabelo/olhos verdes, capuz cobrindo orelhas, roupa verde/branca/dourada, sem cajado"
+    ],
+    "continuity_reconciled": [
+      "Exterior de Sparrow, caminho/plantação e reparos distantes",
+      "Merlin e Meliodas somente mencionados",
+      "Próxima P037 inicia lembrança e requer separação de forma/estado por painel"
+    ],
+    "approved_status": "VALIDADA TECNICAMENTE"
+  },
+  {
+    "checkpoint_id": "T2-C12-CP-P037",
+    "timestamp": "2026-12-16T22:02:00-03:00",
+    "reason": [
+      "início de flashback",
+      "mudança temporária de forma de Miku",
+      "insert de cicatrizes"
+    ],
+    "sequence_status": "PRONTO",
+    "last_contiguous_page": 37,
+    "next_page": 38,
+    "approved_page": "037.png",
+    "approved_sha256": "2608FC085F3AEB51EFC1A9344B071E50B4926CB5AF1BE48AF375A9A668568B1F",
+    "dimensions": "1024x1536",
+    "braincheck_review": "PRONTO",
+    "panels_planned": 5,
+    "panels_observed": 5,
+    "identity_reconciled": [
+      "Miku pequena: gata preta adormecida com laço violeta e guizo em P01",
+      "Miku humanoide felina com traje preto/violeta/dourado em P05",
+      "Snaymi: pedido sem ferimentos detalhados, queda/fortaleza, muito ferido no túnel",
+      "Lufa sem arco; Fernanda sem espada"
+    ],
+    "continuity_reconciled": [
+      "P04 é insert separado, brilho das cicatrizes não é atribuído à fortaleza",
+      "Miku forma pequena e humanoide aparecem em momentos distintos",
+      "A próxima P038 retorna ao presente exterior; cicatrizes discretas sem brilho"
+    ],
+    "art_variations": [
+      "luzes quentes não especificadas ao fundo do túnel, sem efeito narrativo"
+    ],
+    "approved_status": "VALIDADA TECNICAMENTE"
+  },
+  {
+    "checkpoint_id": "T2-C12-CP-P038",
+    "timestamp": "2026-12-16T22:23:58.2484621-03:00",
+    "reason": [
+      "retorno do flashback ao presente",
+      "P038 aprovada tecnicamente após inspeção visual e revisão v1.5"
+    ],
+    "sequence_status": "PRONTO",
+    "last_contiguous_page": 38,
+    "next_page": 39,
+    "approved_page": "038.png",
+    "approved_sha256": "1195FB3845E2EF3E40D3CEE0A8FE85591CA9ACEB1AF0C3CD4C3B95F6F97E211E",
+    "dimensions": "1024x1536",
+    "braincheck_review": "PRONTO",
+    "panels_planned": 5,
+    "panels_observed": 5,
+    "identity_reconciled": [
+      "Fernanda: cabelo ruivo/trançado, olhos âmbar, uniforme escuro/dourado e luva completa; cicatriz curada, sem brilho ou ferida.",
+      "Riley: cabelos e olhos verdes, capuz cobre orelhas, roupas verde/branca/dourada; sem cajado."
+    ],
+    "continuity_reconciled": [
+      "Presente retomado no mesmo caminho de terra e no entardecer da P036.",
+      "Nenhuma fonte de luz, arma ou objeto novo.",
+      "Lágrima discreta e marca cicatrizada; sem toque/beijo."
+    ],
+    "art_variations": [
+      "P02 à direita e P03 à esquerda para respeitar a leitura RTL; P04/P05 em faixas largas, sem perda narrativa."
+    ],
+    "approved_status": "VALIDADA TECNICAMENTE; aprovação autoral não inferida"
+  },
+  {
+    "checkpoint_id": "T2-C12-CP-P039",
+    "timestamp": "2026-12-16T22:42:03.8547026-03:00",
+    "reason": [
+      "P039 aprovada após três tentativas registradas",
+      "conversa continua no mesmo caminho ao entardecer",
+      "fecho com pergunta de Fernanda"
+    ],
+    "sequence_status": "PRONTO",
+    "last_contiguous_page": 39,
+    "next_page": 40,
+    "approved_page": "039.png",
+    "approved_sha256": "2A2928853D98B7C337964756804A172B1E6FF7129A0118F25D1F95CD0BBDCC50",
+    "dimensions": "1024x1536",
+    "braincheck_review": "PRONTO",
+    "panels_planned": 9,
+    "panels_observed": 9,
+    "identity_reconciled": [
+      "Fernanda: ruiva, olhos âmbar, uniforme/luvas escuros e dourados; cicatrizes sem brilho.",
+      "Riley: cabelo e olhos verdes, capuz cobrindo orelhas, roupa verde/branca/dourada, sem cajado."
+    ],
+    "continuity_reconciled": [
+      "Mesmo caminho e luz rosa/laranja/violeta da P038.",
+      "Lufa, Snaymi, Brick e Miku mencionados, não representados.",
+      "P039 termina com Fernanda perguntando; Riley ainda não responde."
+    ],
+    "art_variations": [
+      "Faixas bilaterais posicionadas para leitura RTL; quadros 8 e 9 ampliados para texto legível."
+    ],
+    "approved_status": "VALIDADA TECNICAMENTE; aprovação autoral não inferida"
+  },
+  {
+    "checkpoint_id": "T2-C12-CP-P040",
+    "timestamp": "2026-12-16T23:08:58.7621693-03:00",
+    "reason": [
+      "P040 validada e salva após três chamadas registradas",
+      "sequência contínua até a página 040",
+      "continuidade da conversa no mesmo caminho ao entardecer"
+    ],
+    "sequence_status": "PRONTO",
+    "last_contiguous_page": 40,
+    "next_page": 41,
+    "approved_page": "040.png",
+    "approved_sha256": "D92CCB864E80387DCA8889FBDC6993BB067FD1C6B6C5872316E0EE1C5487A834",
+    "dimensions": "1024x1536",
+    "braincheck_review": "PRONTO",
+    "panels_planned": 8,
+    "panels_observed": 8,
+    "identity_reconciled": [
+      "Fernanda ruiva/trançada, olhos âmbar, uniforme escuro/dourado e luvas completas; emoção sem feridas/chamas",
+      "Riley com cabelo/olhos verdes, capuz cobrindo orelhas, roupas de viagem; sem cajado",
+      "Snaymi em P07 apenas pelo rosto, cabelo castanho e olhos âmbar; sem inferir pose ou condição física"
+    ],
+    "continuity_reconciled": [
+      "Mesmo caminho da Vila Sparrow e entardecer da página 039",
+      "Mãos de Riley e Fernanda continuam juntas entre P01 e P08",
+      "P07 é lembrança subjetiva e P08 retorna ao presente",
+      "Inconsistência textual de posição/condição de Snaymi em P07 documentada; composição final segue câmera/estado explícitos e não mostra corpo ou ferimentos"
+    ],
+    "art_variations": [
+      "P05 à direita e P06 à esquerda para preservar leitura RTL; sem perda narrativa"
+    ],
+    "attempt_history": [
+      "Tentativa 01 rejeitada: Fernanda omitida em P02",
+      "Tentativa 02 não promovida: validação bloqueou a divergência entre texto preparado e transmitido",
+      "Tentativa 03 aprovada: gate e pedido preparado/transmitido alinhados"
+    ],
+    "approved_status": "VALIDADA TECNICAMENTE; aprovação autoral não inferida"
+  }
+]

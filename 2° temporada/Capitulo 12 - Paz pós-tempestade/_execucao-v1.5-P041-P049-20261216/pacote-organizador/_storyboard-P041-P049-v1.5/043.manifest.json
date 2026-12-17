@@ -1,0 +1,1148 @@
+{
+  "protocol_version": "1.5",
+  "chapter": {
+    "id": "T2-C12",
+    "season": 2,
+    "number": 12,
+    "title": "Paz Pós-Tempestade"
+  },
+  "page_number": 43,
+  "storyboard": {
+    "id": "T2-C12-P041-P049-v1.5",
+    "path": "storyboard-P041-P049-v1.5.md",
+    "status": "APPROVED"
+  },
+  "panel_count": 7,
+  "roster": [
+    "RILEY",
+    "SNAYMI",
+    "MIKU",
+    "FERNANDA"
+  ],
+  "characters": [
+    {
+      "id": "RILEY",
+      "name": "Riley",
+      "aliases": []
+    },
+    {
+      "id": "SNAYMI",
+      "name": "Snaymi",
+      "aliases": []
+    },
+    {
+      "id": "MIKU",
+      "name": "Miku",
+      "aliases": []
+    },
+    {
+      "id": "FERNANDA",
+      "name": "Fernanda",
+      "aliases": []
+    }
+  ],
+  "profiles": [
+    {
+      "id": "RILEY-12-VIAJANTE",
+      "character_id": "RILEY",
+      "status": "ACTIVE",
+      "valid_from_page": 1,
+      "valid_to_page": null,
+      "form": "elfa",
+      "outfit_id": "RILEY-12-VIAJANTE",
+      "hairstyle_id": "RILEY-CABELO-VERDE",
+      "temporary_state": {
+        "identity_cover": "capuz verde permanece cobrindo as orelhas élficas; cajado não está confirmado em sua posse nesta cena"
+      },
+      "sources": [
+        {
+          "id": "S1",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Riley\\01 - Identidade\\Riley - Ficha Mestre.md",
+          "kind": "CANONICAL",
+          "field": "identidade, raça e anatomia",
+          "sha256": "3D0016D34293B04F8DFB0632D172AD1B2CA427C0D4744CC9AA842B2DB3597FF8"
+        },
+        {
+          "id": "S2",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Riley\\06 - Referências Visuais\\Riley - Guia Visual.md",
+          "kind": "CANONICAL",
+          "field": "cabelo, capuz e figurino",
+          "sha256": "6BF3F39DE7F541336FC80A9E7DAE9FB55EEB734DB48CB0F47AB9860B9EAE347C"
+        },
+        {
+          "id": "S3",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Riley\\05 - Continuidade e Segredos\\Riley - Estado Atual.md",
+          "kind": "CANONICAL",
+          "field": "último estado narrativo válido",
+          "sha256": "88017D067A502709D1D904EC7CEFC545B1397D70F3E3737D6A4FA0B70D7D7431"
+        },
+        {
+          "id": "S4",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Capítulo 12 - Preparação.md",
+          "kind": "CANONICAL",
+          "field": "perfil visual ativo do Capítulo 12",
+          "sha256": "BF3E3B0CC841DBB681863D8376B472282380C68B71C31110B5FF51E61BE53850"
+        },
+        {
+          "id": "S_STATE",
+          "path": "K:\\meu-manga\\2° temporada\\Capitulo 12 - Paz pós-tempestade\\_storyboard-P033-P040-v1.5\\040.manifest.json",
+          "kind": "PREVIOUS_PAGE",
+          "field": "perfil e estado presente planejados em P040; sem imagem final",
+          "sha256": "E5C20D498A4E3E8F6863AB8DC2D09218CDF9940CD6D650D532A9982FCB74A976"
+        }
+      ],
+      "anchors": [
+        {
+          "id": "RILEY-A1",
+          "text": "cabelos verdes longos e olhos verdes",
+          "source_id": "S2"
+        },
+        {
+          "id": "RILEY-A2",
+          "text": "capuz verde cobre as orelhas élficas; vestes de viagem verdes e brancas com detalhes dourados",
+          "source_id": "S2"
+        }
+      ]
+    },
+    {
+      "id": "SNAYMI-12-BASE",
+      "character_id": "SNAYMI",
+      "status": "ACTIVE",
+      "valid_from_page": 1,
+      "valid_to_page": null,
+      "form": "humano",
+      "outfit_id": "SNAYMI-12-AVENTURA",
+      "hairstyle_id": "SNAYMI-CASTANHO-DESALINHADO",
+      "temporary_state": {
+        "condition": "extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; capaz de caminhar e falar conforme a cena",
+        "mana_control": "sob controle, como declarado por Snaymi nesta cena",
+        "mana_manifestation": "pequena chama azul-negativa concentrada sobre a palma esquerda",
+        "modes": "BIOCOLOR e Assassin Mode inativos no presente",
+        "dagger": "localização da adaga física desconhecida; não desenhar"
+      },
+      "sources": [
+        {
+          "id": "S1",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Snaymi\\01 - Identidade\\Snaymi - Ficha Mestre.md",
+          "kind": "CANONICAL",
+          "field": "identidade e anatomia",
+          "sha256": "1B113F8D4864C0D5BED6D5DCBD7E9B9F489BB96CA64AC0AC416D2AA89BC3B87E"
+        },
+        {
+          "id": "S2",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Snaymi\\06 - Referências Visuais\\Snaymi - Guia Visual.md",
+          "kind": "CANONICAL",
+          "field": "aparência e figurino",
+          "sha256": "176C4E82DE7A5BCEED50392C1C41AE9867DD375A3431C009DF711CA2F8DC461E"
+        },
+        {
+          "id": "S3",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Snaymi\\05 - Continuidade e Segredos\\Snaymi - Estado Atual.md",
+          "kind": "CANONICAL",
+          "field": "estado atual",
+          "sha256": "8EABE8EB294DC24F263E9BFCBF1DB89BD0BD5107AA0A704DE4C21FC139747456"
+        },
+        {
+          "id": "S4",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Snaymi\\03 - Poderes e Combate\\Snaymi - Condição Física e Regeneração.md",
+          "kind": "CANONICAL",
+          "field": "ferimento e condição física",
+          "sha256": "EB70F280B8EEF8A15D65282B0586E5EC94864375FEB379C70FB97D13FE8EBA88"
+        },
+        {
+          "id": "S5",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Capítulo 11 - Uma Vingança Fraternal.md",
+          "kind": "CANONICAL",
+          "field": "estados e figurino ao fim do Capítulo 11",
+          "sha256": "2700E1B9A18BC98B753654A7F78C6188E9B2E3B47D24ADEC0AB98724D5FD6648"
+        },
+        {
+          "id": "S6",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Capítulo 12 - Preparação.md",
+          "kind": "CANONICAL",
+          "field": "continuidade visual do Capítulo 12",
+          "sha256": "BF3E3B0CC841DBB681863D8376B472282380C68B71C31110B5FF51E61BE53850"
+        },
+        {
+          "id": "S_STATE",
+          "path": "K:\\meu-manga\\2° temporada\\Capitulo 12 - Paz pós-tempestade\\_storyboard-P033-P040-v1.5\\035.manifest.json",
+          "kind": "PREVIOUS_PAGE",
+          "field": "último estado presente planejado em P035; memória de P040 é linha temporal separada",
+          "sha256": "A942D8140AEC3E3C9F873082F18C94435125F60F5C4A2618422E7D8F6982BF6F"
+        }
+      ],
+      "anchors": [
+        {
+          "id": "SNAYMI-A1",
+          "text": "cabelos castanhos volumosos e desalinhados, olhos âmbar",
+          "source_id": "S2"
+        },
+        {
+          "id": "SNAYMI-A2",
+          "text": "casaco de aventura escuro com gola de pelo e detalhes dourados, túnica escura, cinto marrom, calças e botas",
+          "source_id": "S6"
+        }
+      ]
+    },
+    {
+      "id": "MIKU-12-HUMANOIDE",
+      "character_id": "MIKU",
+      "status": "ACTIVE",
+      "valid_from_page": 1,
+      "valid_to_page": null,
+      "form": "humanoide felina",
+      "outfit_id": "MIKU-12-HUMANOIDE-COMBATE",
+      "hairstyle_id": "MIKU-CABELO-VIOLETA-ESCURO",
+      "temporary_state": {
+        "tail_motion": "swishing",
+        "ear_position": "raised"
+      },
+      "sources": [
+        {
+          "id": "S1",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Miku\\01 - Identidade\\Miku - Ficha Mestre.md",
+          "kind": "CANONICAL",
+          "field": "identidade e espécie",
+          "sha256": "08F864FC7E2FA2C06F80130B4038CF3E8BF301D205FA8311B1AA49BFDBDABDC9"
+        },
+        {
+          "id": "S2",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Miku\\06 - Referências Visuais\\Miku - Guia Visual.md",
+          "kind": "CANONICAL",
+          "field": "aparência, forma pequena e figurino",
+          "sha256": "1C49FEDF86D675EAD5A127036D3F36037525D493BA14AC55C270D2B16E73FFD5"
+        },
+        {
+          "id": "S3",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Miku\\05 - Continuidade e Segredos\\Miku - Estado Atual.md",
+          "kind": "CANONICAL",
+          "field": "formas e estados ao fim do Capítulo 11",
+          "sha256": "BCD315DEA2F3173C1A50DDD5467C01A77647BA0A91A3702DC4B2F6A7AE8D3AB0"
+        },
+        {
+          "id": "S4",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Capítulo 11 - Uma Vingança Fraternal.md",
+          "kind": "CANONICAL",
+          "field": "transformação e retorno à forma humanoide no Capítulo 11",
+          "sha256": "2700E1B9A18BC98B753654A7F78C6188E9B2E3B47D24ADEC0AB98724D5FD6648"
+        },
+        {
+          "id": "S5",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Capítulo 12 - Preparação.md",
+          "kind": "CANONICAL",
+          "field": "perfil visual ativo do Capítulo 12",
+          "sha256": "BF3E3B0CC841DBB681863D8376B472282380C68B71C31110B5FF51E61BE53850"
+        },
+        {
+          "id": "S_STATE",
+          "path": "K:\\meu-manga\\2° temporada\\Capitulo 12 - Paz pós-tempestade\\_execucao-v1.5-P030-P032-20261216\\032.manifest.json",
+          "kind": "PREVIOUS_PAGE",
+          "field": "último estado presente aprovado tecnicamente em P032",
+          "sha256": "79E60B0C69C56172D5A767BBC2906772E1DA205AC786F979F44361E1F2D28D5A"
+        }
+      ],
+      "anchors": [
+        {
+          "id": "MIKU-A1",
+          "text": "identidade felina reconhecível por traços escuros e detalhes violetas",
+          "source_id": "S2"
+        },
+        {
+          "id": "MIKU-A2",
+          "text": "na forma humanoide: cabelos longos escuros com reflexos violetas, olhos dourados, orelhas e cauda felinas",
+          "source_id": "S2"
+        },
+        {
+          "id": "MIKU-A3",
+          "text": "na forma humanoide, traje de combate preto e violeta com detalhes dourados, pelagem nas extremidades e guizo na cauda",
+          "source_id": "S5"
+        }
+      ]
+    },
+    {
+      "id": "FERNANDA-12-COMBATE",
+      "character_id": "FERNANDA",
+      "status": "ACTIVE",
+      "valid_from_page": 1,
+      "valid_to_page": null,
+      "form": "humana",
+      "outfit_id": "FERNANDA-12-COMBATE",
+      "hairstyle_id": "FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS",
+      "temporary_state": {
+        "scars": "cicatrizes de queimadura permanentes; discretas quando não reagem; no presente não há luminosidade ativa nem fogo azul"
+      },
+      "sources": [
+        {
+          "id": "S1",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Fernanda\\01 - Identidade\\Fernanda - Ficha Mestre.md",
+          "kind": "CANONICAL",
+          "field": "identidade, anatomia e cabelo",
+          "sha256": "D80DA16A45FA2BAC8E4C60064FA09B73A61F70DB1DF99F3871DDBF86048F24ED"
+        },
+        {
+          "id": "S2",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Fernanda\\06 - Referências Visuais\\Fernanda - Guia Visual.md",
+          "kind": "CANONICAL",
+          "field": "aparência e figurino",
+          "sha256": "47A17A3720BA2033BC74DAB0F5E4B4189F5E18D701F59437F46479EAC269FDA8"
+        },
+        {
+          "id": "S3",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Fernanda\\05 - Continuidade e Segredos\\Fernanda - Estado Atual.md",
+          "kind": "CANONICAL",
+          "field": "estado atual",
+          "sha256": "C3E8B7BCA812D9BD7AAEA9AE84B4DDD951E1B248E5F8AA7C849A0E147E8D00E4"
+        },
+        {
+          "id": "S4",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Fernanda\\03 - Poderes e Combate\\Fernanda - Cicatrizes e Chamas Azuis.md",
+          "kind": "CANONICAL",
+          "field": "cicatrizes e estados de luminosidade",
+          "sha256": "11D621B5BE31F672E190F82F5D7176F0A51C1E12077719373790C23983DE37C3"
+        },
+        {
+          "id": "S5",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Capítulo 11 - Uma Vingança Fraternal.md",
+          "kind": "CANONICAL",
+          "field": "continuidade de roupa e efeitos no Capítulo 11",
+          "sha256": "2700E1B9A18BC98B753654A7F78C6188E9B2E3B47D24ADEC0AB98724D5FD6648"
+        },
+        {
+          "id": "S6",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Capítulo 12 - Preparação.md",
+          "kind": "CANONICAL",
+          "field": "perfil visual ativo do Capítulo 12",
+          "sha256": "BF3E3B0CC841DBB681863D8376B472282380C68B71C31110B5FF51E61BE53850"
+        },
+        {
+          "id": "S_STATE",
+          "path": "K:\\meu-manga\\2° temporada\\Capitulo 12 - Paz pós-tempestade\\_storyboard-P033-P040-v1.5\\040.manifest.json",
+          "kind": "PREVIOUS_PAGE",
+          "field": "estado presente planejado em P040; sem imagem final",
+          "sha256": "E5C20D498A4E3E8F6863AB8DC2D09218CDF9940CD6D650D532A9982FCB74A976"
+        }
+      ],
+      "anchors": [
+        {
+          "id": "FERNANDA-A1",
+          "text": "cabelos ruivos longos em rabo de cavalo alto com tranças laterais, olhos âmbar",
+          "source_id": "S2"
+        },
+        {
+          "id": "FERNANDA-A2",
+          "text": "uniforme imperial de combate escuro com detalhes dourados, luvas, proteções e botas altas",
+          "source_id": "S6"
+        },
+        {
+          "id": "FERNANDA-A3",
+          "text": "cicatrizes de queimadura permanentes, sem feridas abertas; discretas em repouso e luminosas somente no estado de memória indicado",
+          "source_id": "S4"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "R-RILEY",
+      "path": "referencias/R-RILEY.png",
+      "character_id": "RILEY",
+      "profile_id": "RILEY-12-VIAJANTE",
+      "purpose": "IDENTITY",
+      "active": true,
+      "selected": true,
+      "essential": true,
+      "deliverability": "AVAILABLE",
+      "sha256": "3B44C582722A831244C46641D25FAFA4D46D252C8757F4046D4889F0F84784F9",
+      "origin_path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Referências Visuais\\Capítulo 9\\Riley com capuz.png",
+      "source_sha256": "3B44C582722A831244C46641D25FAFA4D46D252C8757F4046D4889F0F84784F9",
+      "status": "PREPARADA PARA ENVIO",
+      "history": [
+        "LOCALIZADA",
+        "LIDA",
+        "INSPECIONADA",
+        "SELECIONADA",
+        "PREPARADA PARA ENVIO"
+      ],
+      "inspection": {
+        "status": "PASS",
+        "visual_subject_id": "RILEY",
+        "evidence": "Imagem mostra Riley de cabelos verdes, com capuz verde cobrindo as orelhas élficas e vestes verde/brancas com dourado. O cajado visível na imagem não é autorizado nem mostrado neste trecho; texto embutido ignorado."
+      }
+    },
+    {
+      "id": "R-SNAYMI",
+      "path": "referencias/R-SNAYMI.png",
+      "character_id": "SNAYMI",
+      "profile_id": "SNAYMI-12-BASE",
+      "purpose": "IDENTITY",
+      "active": true,
+      "selected": true,
+      "essential": true,
+      "deliverability": "AVAILABLE",
+      "sha256": "2D1A3BEDFDE5E8544B9CE854A1A29D72B616DF8FAF96AD7C8B9E30735D36A4D0",
+      "origin_path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Referências Visuais\\Capítulo 11\\Snaymi - figurino de aventura.png",
+      "source_sha256": "2D1A3BEDFDE5E8544B9CE854A1A29D72B616DF8FAF96AD7C8B9E30735D36A4D0",
+      "status": "PREPARADA PARA ENVIO",
+      "history": [
+        "LOCALIZADA",
+        "LIDA",
+        "INSPECIONADA",
+        "SELECIONADA",
+        "PREPARADA PARA ENVIO"
+      ],
+      "inspection": {
+        "status": "PASS",
+        "visual_subject_id": "SNAYMI",
+        "evidence": "Quadro principal identifica Snaymi por cabelos castanhos volumosos, olhos âmbar e casaco escuro comprido com gola de pelo e detalhes dourados; os demais textos da arte são ignorados."
+      }
+    },
+    {
+      "id": "R-MIKU",
+      "path": "referencias/R-MIKU.png",
+      "character_id": "MIKU",
+      "profile_id": "MIKU-12-HUMANOIDE",
+      "purpose": "IDENTITY",
+      "active": true,
+      "selected": true,
+      "essential": true,
+      "deliverability": "AVAILABLE",
+      "sha256": "7CAA400BC62985D1EE5F56EE6DA5083D4B467F9A4352D59B8C51BF3C9227F63C",
+      "origin_path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Referências Visuais\\Capítulo 11\\Miku - traje de combate felina.png",
+      "source_sha256": "7CAA400BC62985D1EE5F56EE6DA5083D4B467F9A4352D59B8C51BF3C9227F63C",
+      "status": "PREPARADA PARA ENVIO",
+      "history": [
+        "LOCALIZADA",
+        "LIDA",
+        "INSPECIONADA",
+        "SELECIONADA",
+        "PREPARADA PARA ENVIO"
+      ],
+      "inspection": {
+        "status": "PASS",
+        "visual_subject_id": "MIKU",
+        "evidence": "Imagem inspecionada mostra Miku humanoide-felina, cabelos escuros com reflexos violetas, olhos dourados, orelhas/cauda, traje preto/violeta/dourado e guizo. Não importar frases de poder embutidas na arte."
+      }
+    },
+    {
+      "id": "R-FERNANDA",
+      "path": "referencias/R-FERNANDA.png",
+      "character_id": "FERNANDA",
+      "profile_id": "FERNANDA-12-COMBATE",
+      "purpose": "IDENTITY",
+      "active": true,
+      "selected": true,
+      "essential": true,
+      "deliverability": "AVAILABLE",
+      "sha256": "9485C44C10D361724847EBB897CABDE6ED6FCC26DE0FA0BA11D5B38E07EE27B9",
+      "origin_path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Referências Visuais\\Capítulo 11\\Fernanda - uniforme imperial de combate.png",
+      "source_sha256": "9485C44C10D361724847EBB897CABDE6ED6FCC26DE0FA0BA11D5B38E07EE27B9",
+      "status": "PREPARADA PARA ENVIO",
+      "history": [
+        "LOCALIZADA",
+        "LIDA",
+        "INSPECIONADA",
+        "SELECIONADA",
+        "PREPARADA PARA ENVIO"
+      ],
+      "inspection": {
+        "status": "PASS",
+        "visual_subject_id": "FERNANDA",
+        "evidence": "Imagem corrigida do perfil mostra Fernanda de cabelos ruivos presos com tranças laterais, olhos âmbar e uniforme imperial escuro/dourado com luvas e proteções. Textos da arte não são conteúdo do mangá."
+      }
+    }
+  ],
+  "panels": [
+    {
+      "id": "P043-P01",
+      "reading_order": 1,
+      "timeline_id": "CABIN",
+      "composition": {
+        "type": "observation_close",
+        "geometry": {
+          "x": 0,
+          "y": 0,
+          "width": 460,
+          "height": 220,
+          "coordinate_space": "1000x1500"
+        },
+        "camera": "Plano detalhe da chama e do olhar atento de Riley ao fundo",
+        "visual_description": "Riley observa atentamente a pequena manifestação concentrada na palma de Snaymi. Ambiente: Britannia, Vila Sparrow, interior da cabana principal; após o retorno de Snaymi e Brick do quarto e, em seguida, de Fernanda e Riley. Luz interior já estabelecida, sem fonte de luz nova."
+      },
+      "cast": [
+        {
+          "character_id": "RILEY",
+          "profile_id": "RILEY-12-VIAJANTE",
+          "reference_ids": [
+            "R-RILEY"
+          ],
+          "position": "ao fundo, perfil atento",
+          "action": "acompanha a chama com os olhos",
+          "expression": "concentrada",
+          "form": "elfa",
+          "outfit_id": "RILEY-12-VIAJANTE",
+          "hairstyle_id": "RILEY-CABELO-VERDE",
+          "temporary_state": {
+            "identity_cover": "capuz verde permanece cobrindo as orelhas élficas; cajado não está confirmado em sua posse nesta cena"
+          },
+          "prompt_anchor_ids": [
+            "RILEY-A1",
+            "RILEY-A2"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        },
+        {
+          "character_id": "SNAYMI",
+          "profile_id": "SNAYMI-12-BASE",
+          "reference_ids": [
+            "R-SNAYMI"
+          ],
+          "position": "mão esquerda em primeiro plano",
+          "action": "mantém a pequena chama contida",
+          "expression": "estável",
+          "form": "humano",
+          "outfit_id": "SNAYMI-12-AVENTURA",
+          "hairstyle_id": "SNAYMI-CASTANHO-DESALINHADO",
+          "temporary_state": {
+            "condition": "extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; capaz de caminhar e falar conforme a cena",
+            "mana_control": "sob controle, como declarado por Snaymi nesta cena",
+            "mana_manifestation": "pequena chama azul-negativa concentrada sobre a palma esquerda",
+            "modes": "BIOCOLOR e Assassin Mode inativos no presente",
+            "dagger": "localização da adaga física desconhecida; não desenhar"
+          },
+          "prompt_anchor_ids": [],
+          "occluded_anchor_ids": [
+            "SNAYMI-A1",
+            "SNAYMI-A2"
+          ],
+          "occlusion_reason": "detalhe da mão e da chama; cabeça fora do enquadramento",
+          "visibility": "VISÍVEL"
+        }
+      ],
+      "objects": [],
+      "transitions": [],
+      "dialogue": [],
+      "narration": [],
+      "sound_effects": [],
+      "source_ids": [
+        "E46"
+      ],
+      "mentioned_not_visible": [],
+      "offscreen_presence": [],
+      "text_area": "balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade",
+      "geometry_note": "referência compositiva flexível; preservar contagem, ordem e legibilidade"
+    },
+    {
+      "id": "P043-P02",
+      "reading_order": 2,
+      "timeline_id": "CABIN",
+      "composition": {
+        "type": "wonder_reaction",
+        "geometry": {
+          "x": 470,
+          "y": 0,
+          "width": 530,
+          "height": 220,
+          "coordinate_space": "1000x1500"
+        },
+        "camera": "Close de Miku à altura dos olhos",
+        "visual_description": "Miku reage à manifestação com espanto admirado. Ambiente: Britannia, Vila Sparrow, interior da cabana principal; após o retorno de Snaymi e Brick do quarto e, em seguida, de Fernanda e Riley. Luz interior já estabelecida, sem fonte de luz nova."
+      },
+      "cast": [
+        {
+          "character_id": "MIKU",
+          "profile_id": "MIKU-12-HUMANOIDE",
+          "reference_ids": [
+            "R-MIKU"
+          ],
+          "position": "rosto em close",
+          "action": "olha para a chama",
+          "expression": "admirada",
+          "form": "humanoide felina",
+          "outfit_id": "MIKU-12-HUMANOIDE-COMBATE",
+          "hairstyle_id": "MIKU-CABELO-VIOLETA-ESCURO",
+          "temporary_state": {
+            "tail_motion": "swishing",
+            "ear_position": "raised"
+          },
+          "prompt_anchor_ids": [
+            "MIKU-A1",
+            "MIKU-A2",
+            "MIKU-A3"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        }
+      ],
+      "objects": [],
+      "transitions": [],
+      "dialogue": [
+        {
+          "id": "D49",
+          "speaker": "Miku",
+          "text": "Caramba...",
+          "delivery": "",
+          "kind": "FALA"
+        }
+      ],
+      "narration": [],
+      "sound_effects": [],
+      "source_ids": [
+        "E46"
+      ],
+      "mentioned_not_visible": [],
+      "offscreen_presence": [],
+      "text_area": "balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade",
+      "geometry_note": "referência compositiva flexível; preservar contagem, ordem e legibilidade"
+    },
+    {
+      "id": "P043-P03",
+      "reading_order": 3,
+      "timeline_id": "CABIN",
+      "composition": {
+        "type": "lean_in",
+        "geometry": {
+          "x": 0,
+          "y": 230,
+          "width": 1000,
+          "height": 340,
+          "coordinate_space": "1000x1500"
+        },
+        "camera": "Plano próximo diagonal que aproxima os olhos de Miku da palma",
+        "visual_description": "Miku inclina ligeiramente o rosto em direção à chama e acompanha seus movimentos com os olhos dourados; Snaymi mantém a palma estável. Ambiente: Britannia, Vila Sparrow, interior da cabana principal; após o retorno de Snaymi e Brick do quarto e, em seguida, de Fernanda e Riley. Luz interior já estabelecida, sem fonte de luz nova."
+      },
+      "cast": [
+        {
+          "character_id": "MIKU",
+          "profile_id": "MIKU-12-HUMANOIDE",
+          "reference_ids": [
+            "R-MIKU"
+          ],
+          "position": "à esquerda, inclinando-se",
+          "action": "aproxima o rosto e acompanha a oscilação",
+          "expression": "fascinada",
+          "form": "humanoide felina",
+          "outfit_id": "MIKU-12-HUMANOIDE-COMBATE",
+          "hairstyle_id": "MIKU-CABELO-VIOLETA-ESCURO",
+          "temporary_state": {
+            "tail_motion": "swishing",
+            "ear_position": "raised"
+          },
+          "prompt_anchor_ids": [
+            "MIKU-A1",
+            "MIKU-A2",
+            "MIKU-A3"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        },
+        {
+          "character_id": "SNAYMI",
+          "profile_id": "SNAYMI-12-BASE",
+          "reference_ids": [
+            "R-SNAYMI"
+          ],
+          "position": "mão aberta ao lado dela",
+          "action": "sustenta a chama pequena",
+          "expression": "calmo",
+          "form": "humano",
+          "outfit_id": "SNAYMI-12-AVENTURA",
+          "hairstyle_id": "SNAYMI-CASTANHO-DESALINHADO",
+          "temporary_state": {
+            "condition": "extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; capaz de caminhar e falar conforme a cena",
+            "mana_control": "sob controle, como declarado por Snaymi nesta cena",
+            "mana_manifestation": "pequena chama azul-negativa concentrada sobre a palma esquerda",
+            "modes": "BIOCOLOR e Assassin Mode inativos no presente",
+            "dagger": "localização da adaga física desconhecida; não desenhar"
+          },
+          "prompt_anchor_ids": [],
+          "occluded_anchor_ids": [
+            "SNAYMI-A1",
+            "SNAYMI-A2"
+          ],
+          "occlusion_reason": "composição de mão e chama; cabeça fora do recorte",
+          "visibility": "VISÍVEL"
+        }
+      ],
+      "objects": [],
+      "transitions": [],
+      "dialogue": [],
+      "narration": [],
+      "sound_effects": [],
+      "source_ids": [
+        "E47"
+      ],
+      "mentioned_not_visible": [],
+      "offscreen_presence": [],
+      "text_area": "balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade",
+      "geometry_note": "referência compositiva flexível; preservar contagem, ordem e legibilidade"
+    },
+    {
+      "id": "P043-P04",
+      "reading_order": 4,
+      "timeline_id": "CABIN",
+      "composition": {
+        "type": "extinguish_detail",
+        "geometry": {
+          "x": 0,
+          "y": 580,
+          "width": 500,
+          "height": 300,
+          "coordinate_space": "1000x1500"
+        },
+        "camera": "Close frontal na mão de Snaymi",
+        "visual_description": "Snaymi fecha a mão esquerda; a manifestação desaparece completamente. Ambiente: Britannia, Vila Sparrow, interior da cabana principal; após o retorno de Snaymi e Brick do quarto e, em seguida, de Fernanda e Riley. Luz interior já estabelecida, sem fonte de luz nova."
+      },
+      "cast": [
+        {
+          "character_id": "SNAYMI",
+          "profile_id": "SNAYMI-12-BASE",
+          "reference_ids": [
+            "R-SNAYMI"
+          ],
+          "position": "mão esquerda fechando no primeiro plano",
+          "action": "fecha a mão e apaga a chama",
+          "expression": "movimento preciso",
+          "form": "humano",
+          "outfit_id": "SNAYMI-12-AVENTURA",
+          "hairstyle_id": "SNAYMI-CASTANHO-DESALINHADO",
+          "temporary_state": {
+            "condition": "extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; capaz de caminhar e falar conforme a cena",
+            "mana_control": "sob controle, como declarado por Snaymi nesta cena",
+            "mana_manifestation": "ausente",
+            "modes": "BIOCOLOR e Assassin Mode inativos no presente",
+            "dagger": "localização da adaga física desconhecida; não desenhar"
+          },
+          "prompt_anchor_ids": [],
+          "occluded_anchor_ids": [
+            "SNAYMI-A1",
+            "SNAYMI-A2"
+          ],
+          "occlusion_reason": "detalhe deliberado da mão fechando; rosto e cabelo fora do recorte",
+          "visibility": "VISÍVEL"
+        }
+      ],
+      "objects": [],
+      "transitions": [
+        {
+          "character_id": "SNAYMI",
+          "field": "temporary.mana_manifestation",
+          "from": "pequena chama azul-negativa concentrada sobre a palma esquerda",
+          "to": "ausente",
+          "event_id": "E48",
+          "authorized_by": "a fonte diz que Snaymi fecha a mão e a manifestação desaparece",
+          "source_path": "K:\\meu-manga\\2° temporada\\Capitulo 12 - Paz pós-tempestade\\_storyboard-P041-P049-v1.5\\fonte\\Texto colado.txt"
+        }
+      ],
+      "dialogue": [],
+      "narration": [],
+      "sound_effects": [],
+      "source_ids": [
+        "E48"
+      ],
+      "mentioned_not_visible": [],
+      "offscreen_presence": [],
+      "text_area": "balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade",
+      "geometry_note": "referência compositiva flexível; preservar contagem, ordem e legibilidade"
+    },
+    {
+      "id": "P043-P05",
+      "reading_order": 5,
+      "timeline_id": "CABIN",
+      "composition": {
+        "type": "teasing_two_shot",
+        "geometry": {
+          "x": 510,
+          "y": 580,
+          "width": 490,
+          "height": 300,
+          "coordinate_space": "1000x1500"
+        },
+        "camera": "Plano médio de Snaymi e Miku depois do close",
+        "visual_description": "Snaymi pergunta em tom brincalhão se Miku não precisará mais ficar grudada nele. Ambiente: Britannia, Vila Sparrow, interior da cabana principal; após o retorno de Snaymi e Brick do quarto e, em seguida, de Fernanda e Riley. Luz interior já estabelecida, sem fonte de luz nova."
+      },
+      "cast": [
+        {
+          "character_id": "SNAYMI",
+          "profile_id": "SNAYMI-12-BASE",
+          "reference_ids": [
+            "R-SNAYMI"
+          ],
+          "position": "à direita, voltado para Miku",
+          "action": "provoca-a com um pequeno sorriso",
+          "expression": "brincalhão, tranquilo",
+          "form": "humano",
+          "outfit_id": "SNAYMI-12-AVENTURA",
+          "hairstyle_id": "SNAYMI-CASTANHO-DESALINHADO",
+          "temporary_state": {
+            "condition": "extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; capaz de caminhar e falar conforme a cena",
+            "mana_control": "sob controle, como declarado por Snaymi nesta cena",
+            "mana_manifestation": "ausente",
+            "modes": "BIOCOLOR e Assassin Mode inativos no presente",
+            "dagger": "localização da adaga física desconhecida; não desenhar"
+          },
+          "prompt_anchor_ids": [
+            "SNAYMI-A1",
+            "SNAYMI-A2"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        },
+        {
+          "character_id": "MIKU",
+          "profile_id": "MIKU-12-HUMANOIDE",
+          "reference_ids": [
+            "R-MIKU"
+          ],
+          "position": "à esquerda, ouvindo",
+          "action": "prepara a resposta",
+          "expression": "surpresa divertida",
+          "form": "humanoide felina",
+          "outfit_id": "MIKU-12-HUMANOIDE-COMBATE",
+          "hairstyle_id": "MIKU-CABELO-VIOLETA-ESCURO",
+          "temporary_state": {
+            "tail_motion": "swishing",
+            "ear_position": "raised"
+          },
+          "prompt_anchor_ids": [
+            "MIKU-A1",
+            "MIKU-A2",
+            "MIKU-A3"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        }
+      ],
+      "objects": [],
+      "transitions": [],
+      "dialogue": [
+        {
+          "id": "D50",
+          "speaker": "Snaymi",
+          "text": "Que foi? Não vai mais precisar ficar grudada em mim, viu? 😂",
+          "delivery": "",
+          "kind": "FALA"
+        }
+      ],
+      "narration": [],
+      "sound_effects": [],
+      "source_ids": [
+        "E49"
+      ],
+      "mentioned_not_visible": [],
+      "offscreen_presence": [],
+      "text_area": "balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade",
+      "geometry_note": "referência compositiva flexível; preservar contagem, ordem e legibilidade"
+    },
+    {
+      "id": "P043-P06",
+      "reading_order": 6,
+      "timeline_id": "CABIN",
+      "composition": {
+        "type": "comic_reply",
+        "geometry": {
+          "x": 0,
+          "y": 890,
+          "width": 1000,
+          "height": 220,
+          "coordinate_space": "1000x1500"
+        },
+        "camera": "Plano médio frontal de Miku",
+        "visual_description": "Miku infla as bochechas e coloca ambas as mãos na cintura. Ambiente: Britannia, Vila Sparrow, interior da cabana principal; após o retorno de Snaymi e Brick do quarto e, em seguida, de Fernanda e Riley. Luz interior já estabelecida, sem fonte de luz nova."
+      },
+      "cast": [
+        {
+          "character_id": "MIKU",
+          "profile_id": "MIKU-12-HUMANOIDE",
+          "reference_ids": [
+            "R-MIKU"
+          ],
+          "position": "centro, mãos na cintura",
+          "action": "infla as bochechas e responde",
+          "expression": "irritada de brincadeira",
+          "form": "humanoide felina",
+          "outfit_id": "MIKU-12-HUMANOIDE-COMBATE",
+          "hairstyle_id": "MIKU-CABELO-VIOLETA-ESCURO",
+          "temporary_state": {
+            "tail_motion": "swishing",
+            "ear_position": "raised"
+          },
+          "prompt_anchor_ids": [
+            "MIKU-A1",
+            "MIKU-A2",
+            "MIKU-A3"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        }
+      ],
+      "objects": [],
+      "transitions": [],
+      "dialogue": [
+        {
+          "id": "D51",
+          "speaker": "Miku",
+          "text": "Palhaço!",
+          "delivery": "",
+          "kind": "FALA"
+        }
+      ],
+      "narration": [],
+      "sound_effects": [],
+      "source_ids": [
+        "E50"
+      ],
+      "mentioned_not_visible": [],
+      "offscreen_presence": [],
+      "text_area": "balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade",
+      "geometry_note": "referência compositiva flexível; preservar contagem, ordem e legibilidade"
+    },
+    {
+      "id": "P043-P07",
+      "reading_order": 7,
+      "timeline_id": "CABIN",
+      "composition": {
+        "type": "soft_laugh",
+        "geometry": {
+          "x": 0,
+          "y": 1120,
+          "width": 1000,
+          "height": 380,
+          "coordinate_space": "1000x1500"
+        },
+        "camera": "Plano conjunto suave com Fernanda em destaque e Miku/Snaymi próximos",
+        "visual_description": "Fernanda solta uma pequena risada; Miku continua próxima de Snaymi depois da provocação. Ambiente: Britannia, Vila Sparrow, interior da cabana principal; após o retorno de Snaymi e Brick do quarto e, em seguida, de Fernanda e Riley. Luz interior já estabelecida, sem fonte de luz nova."
+      },
+      "cast": [
+        {
+          "character_id": "FERNANDA",
+          "profile_id": "FERNANDA-12-COMBATE",
+          "reference_ids": [
+            "R-FERNANDA"
+          ],
+          "position": "ao lado do grupo",
+          "action": "solta uma pequena risada",
+          "expression": "afetuosa",
+          "form": "humana",
+          "outfit_id": "FERNANDA-12-COMBATE",
+          "hairstyle_id": "FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS",
+          "temporary_state": {
+            "scars": "cicatrizes de queimadura permanentes; discretas quando não reagem; no presente não há luminosidade ativa nem fogo azul"
+          },
+          "prompt_anchor_ids": [
+            "FERNANDA-A1",
+            "FERNANDA-A2",
+            "FERNANDA-A3"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        },
+        {
+          "character_id": "MIKU",
+          "profile_id": "MIKU-12-HUMANOIDE",
+          "reference_ids": [
+            "R-MIKU"
+          ],
+          "position": "próxima de Snaymi",
+          "action": "permanece na interação",
+          "expression": "divertida",
+          "form": "humanoide felina",
+          "outfit_id": "MIKU-12-HUMANOIDE-COMBATE",
+          "hairstyle_id": "MIKU-CABELO-VIOLETA-ESCURO",
+          "temporary_state": {
+            "tail_motion": "swishing",
+            "ear_position": "raised"
+          },
+          "prompt_anchor_ids": [
+            "MIKU-A1",
+            "MIKU-A2",
+            "MIKU-A3"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        },
+        {
+          "character_id": "SNAYMI",
+          "profile_id": "SNAYMI-12-BASE",
+          "reference_ids": [
+            "R-SNAYMI"
+          ],
+          "position": "voltado para Miku",
+          "action": "sustenta o sorriso",
+          "expression": "descontraído",
+          "form": "humano",
+          "outfit_id": "SNAYMI-12-AVENTURA",
+          "hairstyle_id": "SNAYMI-CASTANHO-DESALINHADO",
+          "temporary_state": {
+            "condition": "extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; capaz de caminhar e falar conforme a cena",
+            "mana_control": "sob controle, como declarado por Snaymi nesta cena",
+            "mana_manifestation": "ausente",
+            "modes": "BIOCOLOR e Assassin Mode inativos no presente",
+            "dagger": "localização da adaga física desconhecida; não desenhar"
+          },
+          "prompt_anchor_ids": [
+            "SNAYMI-A1",
+            "SNAYMI-A2"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        }
+      ],
+      "objects": [],
+      "transitions": [],
+      "dialogue": [],
+      "narration": [],
+      "sound_effects": [],
+      "source_ids": [
+        "E51"
+      ],
+      "mentioned_not_visible": [],
+      "offscreen_presence": [],
+      "text_area": "balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade",
+      "geometry_note": "referência compositiva flexível; preservar contagem, ordem e legibilidade"
+    }
+  ],
+  "request": {
+    "prepared_text": "Capítulo 12, página 043. Mangá 2:3, página vertical 1000x1500 de referência; manter cabeçalho e fólio. Leitura da direita para a esquerda. Preservar exatamente quantidade e ordem dos painéis, acontecimentos e texto literal. Geometria aproximada orienta ritmo; tolerar variações não materiais. Não acrescentar texto, poderes, personagens, armas ou estados não autorizados.\nCONTINUIDADE: P033–P040 está reservado e concluído como storyboard, sem imagens finais; esta faixa nova começa em P041. Identidade visual vem apenas dos perfis e referências associadas no bloco de cada personagem. Não misturar referências nem copiar texto impresso nas imagens.\nINTENÇÃO DA PÁGINA: Observar a chama de perto, extingui-la ao fechar a mão e aliviar a tensão com a provocação entre Miku e Snaymi.\n\nP043-P01 — quadro 1 de 7; área x=0, y=0, largura=460, altura=220 (referência flexível). Câmera: Plano detalhe da chama e do olhar atento de Riley ao fundo Ação e composição: Riley observa atentamente a pequena manifestação concentrada na palma de Snaymi. Ambiente: Britannia, Vila Sparrow, interior da cabana principal; após o retorno de Snaymi e Brick do quarto e, em seguida, de Fernanda e Riley. Luz interior já estabelecida, sem fonte de luz nova.\n[Riley | RILEY-12-VIAJANTE] Âncoras visuais: cabelos verdes longos e olhos verdes; capuz verde cobre as orelhas élficas; vestes de viagem verdes e brancas com detalhes dourados. Referência(s) associada(s): R-RILEY (IDENTITY). Posição: ao fundo, perfil atento; ação: acompanha a chama com os olhos; expressão: concentrada; forma: elfa; figurino: RILEY-12-VIAJANTE; penteado: RILEY-CABELO-VERDE; estado temporário: {\"identity_cover\": \"capuz verde permanece cobrindo as orelhas élficas; cajado não está confirmado em sua posse nesta cena\"}.\n[Snaymi | SNAYMI-12-BASE] Âncoras visuais: nenhuma âncora facial aplicável ao enquadramento. Referência(s) associada(s): R-SNAYMI (IDENTITY). Posição: mão esquerda em primeiro plano; ação: mantém a pequena chama contida; expressão: estável; forma: humano; figurino: SNAYMI-12-AVENTURA; penteado: SNAYMI-CASTANHO-DESALINHADO; estado temporário: {\"condition\": \"extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; capaz de caminhar e falar conforme a cena\", \"mana_control\": \"sob controle, como declarado por Snaymi nesta cena\", \"mana_manifestation\": \"pequena chama azul-negativa concentrada sobre a palma esquerda\", \"modes\": \"BIOCOLOR e Assassin Mode inativos no presente\", \"dagger\": \"localização da adaga física desconhecida; não desenhar\"}. Âncoras fora do enquadramento: cabelos castanhos volumosos e desalinhados, olhos âmbar; casaco de aventura escuro com gola de pelo e detalhes dourados, túnica escura, cinto marrom, calças e botas. Motivo: detalhe da mão e da chama; cabeça fora do enquadramento\nÁrea para texto: balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade.\n\nP043-P02 — quadro 2 de 7; área x=470, y=0, largura=530, altura=220 (referência flexível). Câmera: Close de Miku à altura dos olhos Ação e composição: Miku reage à manifestação com espanto admirado. Ambiente: Britannia, Vila Sparrow, interior da cabana principal; após o retorno de Snaymi e Brick do quarto e, em seguida, de Fernanda e Riley. Luz interior já estabelecida, sem fonte de luz nova.\n[Miku | MIKU-12-HUMANOIDE] Âncoras visuais: identidade felina reconhecível por traços escuros e detalhes violetas; na forma humanoide: cabelos longos escuros com reflexos violetas, olhos dourados, orelhas e cauda felinas; na forma humanoide, traje de combate preto e violeta com detalhes dourados, pelagem nas extremidades e guizo na cauda. Referência(s) associada(s): R-MIKU (IDENTITY). Posição: rosto em close; ação: olha para a chama; expressão: admirada; forma: humanoide felina; figurino: MIKU-12-HUMANOIDE-COMBATE; penteado: MIKU-CABELO-VIOLETA-ESCURO; estado temporário: {\"tail_motion\": \"swishing\", \"ear_position\": \"raised\"}.\nFala literal [D49] — Miku: Caramba... ().\nÁrea para texto: balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade.\n\nP043-P03 — quadro 3 de 7; área x=0, y=230, largura=1000, altura=340 (referência flexível). Câmera: Plano próximo diagonal que aproxima os olhos de Miku da palma Ação e composição: Miku inclina ligeiramente o rosto em direção à chama e acompanha seus movimentos com os olhos dourados; Snaymi mantém a palma estável. Ambiente: Britannia, Vila Sparrow, interior da cabana principal; após o retorno de Snaymi e Brick do quarto e, em seguida, de Fernanda e Riley. Luz interior já estabelecida, sem fonte de luz nova.\n[Miku | MIKU-12-HUMANOIDE] Âncoras visuais: identidade felina reconhecível por traços escuros e detalhes violetas; na forma humanoide: cabelos longos escuros com reflexos violetas, olhos dourados, orelhas e cauda felinas; na forma humanoide, traje de combate preto e violeta com detalhes dourados, pelagem nas extremidades e guizo na cauda. Referência(s) associada(s): R-MIKU (IDENTITY). Posição: à esquerda, inclinando-se; ação: aproxima o rosto e acompanha a oscilação; expressão: fascinada; forma: humanoide felina; figurino: MIKU-12-HUMANOIDE-COMBATE; penteado: MIKU-CABELO-VIOLETA-ESCURO; estado temporário: {\"tail_motion\": \"swishing\", \"ear_position\": \"raised\"}.\n[Snaymi | SNAYMI-12-BASE] Âncoras visuais: nenhuma âncora facial aplicável ao enquadramento. Referência(s) associada(s): R-SNAYMI (IDENTITY). Posição: mão aberta ao lado dela; ação: sustenta a chama pequena; expressão: calmo; forma: humano; figurino: SNAYMI-12-AVENTURA; penteado: SNAYMI-CASTANHO-DESALINHADO; estado temporário: {\"condition\": \"extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; capaz de caminhar e falar conforme a cena\", \"mana_control\": \"sob controle, como declarado por Snaymi nesta cena\", \"mana_manifestation\": \"pequena chama azul-negativa concentrada sobre a palma esquerda\", \"modes\": \"BIOCOLOR e Assassin Mode inativos no presente\", \"dagger\": \"localização da adaga física desconhecida; não desenhar\"}. Âncoras fora do enquadramento: cabelos castanhos volumosos e desalinhados, olhos âmbar; casaco de aventura escuro com gola de pelo e detalhes dourados, túnica escura, cinto marrom, calças e botas. Motivo: composição de mão e chama; cabeça fora do recorte\nÁrea para texto: balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade.\n\nP043-P04 — quadro 4 de 7; área x=0, y=580, largura=500, altura=300 (referência flexível). Câmera: Close frontal na mão de Snaymi Ação e composição: Snaymi fecha a mão esquerda; a manifestação desaparece completamente. Ambiente: Britannia, Vila Sparrow, interior da cabana principal; após o retorno de Snaymi e Brick do quarto e, em seguida, de Fernanda e Riley. Luz interior já estabelecida, sem fonte de luz nova.\nCharacter transition: {\"character_id\": \"SNAYMI\", \"field\": \"temporary.mana_manifestation\", \"from\": \"pequena chama azul-negativa concentrada sobre a palma esquerda\", \"to\": \"ausente\", \"event_id\": \"E48\", \"authorized_by\": \"a fonte diz que Snaymi fecha a mão e a manifestação desaparece\", \"source_path\": \"K:\\\\meu-manga\\\\2° temporada\\\\Capitulo 12 - Paz pós-tempestade\\\\_storyboard-P041-P049-v1.5\\\\fonte\\\\Texto colado.txt\"}\n[Snaymi | SNAYMI-12-BASE] Âncoras visuais: nenhuma âncora facial aplicável ao enquadramento. Referência(s) associada(s): R-SNAYMI (IDENTITY). Posição: mão esquerda fechando no primeiro plano; ação: fecha a mão e apaga a chama; expressão: movimento preciso; forma: humano; figurino: SNAYMI-12-AVENTURA; penteado: SNAYMI-CASTANHO-DESALINHADO; estado temporário: {\"condition\": \"extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; capaz de caminhar e falar conforme a cena\", \"mana_control\": \"sob controle, como declarado por Snaymi nesta cena\", \"mana_manifestation\": \"ausente\", \"modes\": \"BIOCOLOR e Assassin Mode inativos no presente\", \"dagger\": \"localização da adaga física desconhecida; não desenhar\"}. Âncoras fora do enquadramento: cabelos castanhos volumosos e desalinhados, olhos âmbar; casaco de aventura escuro com gola de pelo e detalhes dourados, túnica escura, cinto marrom, calças e botas. Motivo: detalhe deliberado da mão fechando; rosto e cabelo fora do recorte\nÁrea para texto: balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade.\n\nP043-P05 — quadro 5 de 7; área x=510, y=580, largura=490, altura=300 (referência flexível). Câmera: Plano médio de Snaymi e Miku depois do close Ação e composição: Snaymi pergunta em tom brincalhão se Miku não precisará mais ficar grudada nele. Ambiente: Britannia, Vila Sparrow, interior da cabana principal; após o retorno de Snaymi e Brick do quarto e, em seguida, de Fernanda e Riley. Luz interior já estabelecida, sem fonte de luz nova.\n[Snaymi | SNAYMI-12-BASE] Âncoras visuais: cabelos castanhos volumosos e desalinhados, olhos âmbar; casaco de aventura escuro com gola de pelo e detalhes dourados, túnica escura, cinto marrom, calças e botas. Referência(s) associada(s): R-SNAYMI (IDENTITY). Posição: à direita, voltado para Miku; ação: provoca-a com um pequeno sorriso; expressão: brincalhão, tranquilo; forma: humano; figurino: SNAYMI-12-AVENTURA; penteado: SNAYMI-CASTANHO-DESALINHADO; estado temporário: {\"condition\": \"extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; capaz de caminhar e falar conforme a cena\", \"mana_control\": \"sob controle, como declarado por Snaymi nesta cena\", \"mana_manifestation\": \"ausente\", \"modes\": \"BIOCOLOR e Assassin Mode inativos no presente\", \"dagger\": \"localização da adaga física desconhecida; não desenhar\"}.\n[Miku | MIKU-12-HUMANOIDE] Âncoras visuais: identidade felina reconhecível por traços escuros e detalhes violetas; na forma humanoide: cabelos longos escuros com reflexos violetas, olhos dourados, orelhas e cauda felinas; na forma humanoide, traje de combate preto e violeta com detalhes dourados, pelagem nas extremidades e guizo na cauda. Referência(s) associada(s): R-MIKU (IDENTITY). Posição: à esquerda, ouvindo; ação: prepara a resposta; expressão: surpresa divertida; forma: humanoide felina; figurino: MIKU-12-HUMANOIDE-COMBATE; penteado: MIKU-CABELO-VIOLETA-ESCURO; estado temporário: {\"tail_motion\": \"swishing\", \"ear_position\": \"raised\"}.\nFala literal [D50] — Snaymi: Que foi? Não vai mais precisar ficar grudada em mim, viu? 😂 ().\nÁrea para texto: balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade.\n\nP043-P06 — quadro 6 de 7; área x=0, y=890, largura=1000, altura=220 (referência flexível). Câmera: Plano médio frontal de Miku Ação e composição: Miku infla as bochechas e coloca ambas as mãos na cintura. Ambiente: Britannia, Vila Sparrow, interior da cabana principal; após o retorno de Snaymi e Brick do quarto e, em seguida, de Fernanda e Riley. Luz interior já estabelecida, sem fonte de luz nova.\n[Miku | MIKU-12-HUMANOIDE] Âncoras visuais: identidade felina reconhecível por traços escuros e detalhes violetas; na forma humanoide: cabelos longos escuros com reflexos violetas, olhos dourados, orelhas e cauda felinas; na forma humanoide, traje de combate preto e violeta com detalhes dourados, pelagem nas extremidades e guizo na cauda. Referência(s) associada(s): R-MIKU (IDENTITY). Posição: centro, mãos na cintura; ação: infla as bochechas e responde; expressão: irritada de brincadeira; forma: humanoide felina; figurino: MIKU-12-HUMANOIDE-COMBATE; penteado: MIKU-CABELO-VIOLETA-ESCURO; estado temporário: {\"tail_motion\": \"swishing\", \"ear_position\": \"raised\"}.\nFala literal [D51] — Miku: Palhaço! ().\nÁrea para texto: balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade.\n\nP043-P07 — quadro 7 de 7; área x=0, y=1120, largura=1000, altura=380 (referência flexível). Câmera: Plano conjunto suave com Fernanda em destaque e Miku/Snaymi próximos Ação e composição: Fernanda solta uma pequena risada; Miku continua próxima de Snaymi depois da provocação. Ambiente: Britannia, Vila Sparrow, interior da cabana principal; após o retorno de Snaymi e Brick do quarto e, em seguida, de Fernanda e Riley. Luz interior já estabelecida, sem fonte de luz nova.\n[Fernanda | FERNANDA-12-COMBATE] Âncoras visuais: cabelos ruivos longos em rabo de cavalo alto com tranças laterais, olhos âmbar; uniforme imperial de combate escuro com detalhes dourados, luvas, proteções e botas altas; cicatrizes de queimadura permanentes, sem feridas abertas; discretas em repouso e luminosas somente no estado de memória indicado. Referência(s) associada(s): R-FERNANDA (IDENTITY). Posição: ao lado do grupo; ação: solta uma pequena risada; expressão: afetuosa; forma: humana; figurino: FERNANDA-12-COMBATE; penteado: FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS; estado temporário: {\"scars\": \"cicatrizes de queimadura permanentes; discretas quando não reagem; no presente não há luminosidade ativa nem fogo azul\"}.\n[Miku | MIKU-12-HUMANOIDE] Âncoras visuais: identidade felina reconhecível por traços escuros e detalhes violetas; na forma humanoide: cabelos longos escuros com reflexos violetas, olhos dourados, orelhas e cauda felinas; na forma humanoide, traje de combate preto e violeta com detalhes dourados, pelagem nas extremidades e guizo na cauda. Referência(s) associada(s): R-MIKU (IDENTITY). Posição: próxima de Snaymi; ação: permanece na interação; expressão: divertida; forma: humanoide felina; figurino: MIKU-12-HUMANOIDE-COMBATE; penteado: MIKU-CABELO-VIOLETA-ESCURO; estado temporário: {\"tail_motion\": \"swishing\", \"ear_position\": \"raised\"}.\n[Snaymi | SNAYMI-12-BASE] Âncoras visuais: cabelos castanhos volumosos e desalinhados, olhos âmbar; casaco de aventura escuro com gola de pelo e detalhes dourados, túnica escura, cinto marrom, calças e botas. Referência(s) associada(s): R-SNAYMI (IDENTITY). Posição: voltado para Miku; ação: sustenta o sorriso; expressão: descontraído; forma: humano; figurino: SNAYMI-12-AVENTURA; penteado: SNAYMI-CASTANHO-DESALINHADO; estado temporário: {\"condition\": \"extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; capaz de caminhar e falar conforme a cena\", \"mana_control\": \"sob controle, como declarado por Snaymi nesta cena\", \"mana_manifestation\": \"ausente\", \"modes\": \"BIOCOLOR e Assassin Mode inativos no presente\", \"dagger\": \"localização da adaga física desconhecida; não desenhar\"}.\nÁrea para texto: balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade.",
+    "prepared_sha256": "A2F5885729296F35E6DDE79667B72D9CA36B26532E0E3D6992B3A84CEE8B8655",
+    "character_blocks": [
+      {
+        "panel_id": "P043-P01",
+        "character_id": "RILEY",
+        "text": "[Riley | RILEY-12-VIAJANTE] Âncoras visuais: cabelos verdes longos e olhos verdes; capuz verde cobre as orelhas élficas; vestes de viagem verdes e brancas com detalhes dourados. Referência(s) associada(s): R-RILEY (IDENTITY). Posição: ao fundo, perfil atento; ação: acompanha a chama com os olhos; expressão: concentrada; forma: elfa; figurino: RILEY-12-VIAJANTE; penteado: RILEY-CABELO-VERDE; estado temporário: {\"identity_cover\": \"capuz verde permanece cobrindo as orelhas élficas; cajado não está confirmado em sua posse nesta cena\"}.",
+        "anchor_ids": [
+          "RILEY-A1",
+          "RILEY-A2"
+        ]
+      },
+      {
+        "panel_id": "P043-P01",
+        "character_id": "SNAYMI",
+        "text": "[Snaymi | SNAYMI-12-BASE] Âncoras visuais: nenhuma âncora facial aplicável ao enquadramento. Referência(s) associada(s): R-SNAYMI (IDENTITY). Posição: mão esquerda em primeiro plano; ação: mantém a pequena chama contida; expressão: estável; forma: humano; figurino: SNAYMI-12-AVENTURA; penteado: SNAYMI-CASTANHO-DESALINHADO; estado temporário: {\"condition\": \"extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; capaz de caminhar e falar conforme a cena\", \"mana_control\": \"sob controle, como declarado por Snaymi nesta cena\", \"mana_manifestation\": \"pequena chama azul-negativa concentrada sobre a palma esquerda\", \"modes\": \"BIOCOLOR e Assassin Mode inativos no presente\", \"dagger\": \"localização da adaga física desconhecida; não desenhar\"}. Âncoras fora do enquadramento: cabelos castanhos volumosos e desalinhados, olhos âmbar; casaco de aventura escuro com gola de pelo e detalhes dourados, túnica escura, cinto marrom, calças e botas. Motivo: detalhe da mão e da chama; cabeça fora do enquadramento",
+        "anchor_ids": []
+      },
+      {
+        "panel_id": "P043-P02",
+        "character_id": "MIKU",
+        "text": "[Miku | MIKU-12-HUMANOIDE] Âncoras visuais: identidade felina reconhecível por traços escuros e detalhes violetas; na forma humanoide: cabelos longos escuros com reflexos violetas, olhos dourados, orelhas e cauda felinas; na forma humanoide, traje de combate preto e violeta com detalhes dourados, pelagem nas extremidades e guizo na cauda. Referência(s) associada(s): R-MIKU (IDENTITY). Posição: rosto em close; ação: olha para a chama; expressão: admirada; forma: humanoide felina; figurino: MIKU-12-HUMANOIDE-COMBATE; penteado: MIKU-CABELO-VIOLETA-ESCURO; estado temporário: {\"tail_motion\": \"swishing\", \"ear_position\": \"raised\"}.",
+        "anchor_ids": [
+          "MIKU-A1",
+          "MIKU-A2",
+          "MIKU-A3"
+        ]
+      },
+      {
+        "panel_id": "P043-P03",
+        "character_id": "MIKU",
+        "text": "[Miku | MIKU-12-HUMANOIDE] Âncoras visuais: identidade felina reconhecível por traços escuros e detalhes violetas; na forma humanoide: cabelos longos escuros com reflexos violetas, olhos dourados, orelhas e cauda felinas; na forma humanoide, traje de combate preto e violeta com detalhes dourados, pelagem nas extremidades e guizo na cauda. Referência(s) associada(s): R-MIKU (IDENTITY). Posição: à esquerda, inclinando-se; ação: aproxima o rosto e acompanha a oscilação; expressão: fascinada; forma: humanoide felina; figurino: MIKU-12-HUMANOIDE-COMBATE; penteado: MIKU-CABELO-VIOLETA-ESCURO; estado temporário: {\"tail_motion\": \"swishing\", \"ear_position\": \"raised\"}.",
+        "anchor_ids": [
+          "MIKU-A1",
+          "MIKU-A2",
+          "MIKU-A3"
+        ]
+      },
+      {
+        "panel_id": "P043-P03",
+        "character_id": "SNAYMI",
+        "text": "[Snaymi | SNAYMI-12-BASE] Âncoras visuais: nenhuma âncora facial aplicável ao enquadramento. Referência(s) associada(s): R-SNAYMI (IDENTITY). Posição: mão aberta ao lado dela; ação: sustenta a chama pequena; expressão: calmo; forma: humano; figurino: SNAYMI-12-AVENTURA; penteado: SNAYMI-CASTANHO-DESALINHADO; estado temporário: {\"condition\": \"extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; capaz de caminhar e falar conforme a cena\", \"mana_control\": \"sob controle, como declarado por Snaymi nesta cena\", \"mana_manifestation\": \"pequena chama azul-negativa concentrada sobre a palma esquerda\", \"modes\": \"BIOCOLOR e Assassin Mode inativos no presente\", \"dagger\": \"localização da adaga física desconhecida; não desenhar\"}. Âncoras fora do enquadramento: cabelos castanhos volumosos e desalinhados, olhos âmbar; casaco de aventura escuro com gola de pelo e detalhes dourados, túnica escura, cinto marrom, calças e botas. Motivo: composição de mão e chama; cabeça fora do recorte",
+        "anchor_ids": []
+      },
+      {
+        "panel_id": "P043-P04",
+        "character_id": "SNAYMI",
+        "text": "[Snaymi | SNAYMI-12-BASE] Âncoras visuais: nenhuma âncora facial aplicável ao enquadramento. Referência(s) associada(s): R-SNAYMI (IDENTITY). Posição: mão esquerda fechando no primeiro plano; ação: fecha a mão e apaga a chama; expressão: movimento preciso; forma: humano; figurino: SNAYMI-12-AVENTURA; penteado: SNAYMI-CASTANHO-DESALINHADO; estado temporário: {\"condition\": \"extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; capaz de caminhar e falar conforme a cena\", \"mana_control\": \"sob controle, como declarado por Snaymi nesta cena\", \"mana_manifestation\": \"ausente\", \"modes\": \"BIOCOLOR e Assassin Mode inativos no presente\", \"dagger\": \"localização da adaga física desconhecida; não desenhar\"}. Âncoras fora do enquadramento: cabelos castanhos volumosos e desalinhados, olhos âmbar; casaco de aventura escuro com gola de pelo e detalhes dourados, túnica escura, cinto marrom, calças e botas. Motivo: detalhe deliberado da mão fechando; rosto e cabelo fora do recorte",
+        "anchor_ids": []
+      },
+      {
+        "panel_id": "P043-P05",
+        "character_id": "SNAYMI",
+        "text": "[Snaymi | SNAYMI-12-BASE] Âncoras visuais: cabelos castanhos volumosos e desalinhados, olhos âmbar; casaco de aventura escuro com gola de pelo e detalhes dourados, túnica escura, cinto marrom, calças e botas. Referência(s) associada(s): R-SNAYMI (IDENTITY). Posição: à direita, voltado para Miku; ação: provoca-a com um pequeno sorriso; expressão: brincalhão, tranquilo; forma: humano; figurino: SNAYMI-12-AVENTURA; penteado: SNAYMI-CASTANHO-DESALINHADO; estado temporário: {\"condition\": \"extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; capaz de caminhar e falar conforme a cena\", \"mana_control\": \"sob controle, como declarado por Snaymi nesta cena\", \"mana_manifestation\": \"ausente\", \"modes\": \"BIOCOLOR e Assassin Mode inativos no presente\", \"dagger\": \"localização da adaga física desconhecida; não desenhar\"}.",
+        "anchor_ids": [
+          "SNAYMI-A1",
+          "SNAYMI-A2"
+        ]
+      },
+      {
+        "panel_id": "P043-P05",
+        "character_id": "MIKU",
+        "text": "[Miku | MIKU-12-HUMANOIDE] Âncoras visuais: identidade felina reconhecível por traços escuros e detalhes violetas; na forma humanoide: cabelos longos escuros com reflexos violetas, olhos dourados, orelhas e cauda felinas; na forma humanoide, traje de combate preto e violeta com detalhes dourados, pelagem nas extremidades e guizo na cauda. Referência(s) associada(s): R-MIKU (IDENTITY). Posição: à esquerda, ouvindo; ação: prepara a resposta; expressão: surpresa divertida; forma: humanoide felina; figurino: MIKU-12-HUMANOIDE-COMBATE; penteado: MIKU-CABELO-VIOLETA-ESCURO; estado temporário: {\"tail_motion\": \"swishing\", \"ear_position\": \"raised\"}.",
+        "anchor_ids": [
+          "MIKU-A1",
+          "MIKU-A2",
+          "MIKU-A3"
+        ]
+      },
+      {
+        "panel_id": "P043-P06",
+        "character_id": "MIKU",
+        "text": "[Miku | MIKU-12-HUMANOIDE] Âncoras visuais: identidade felina reconhecível por traços escuros e detalhes violetas; na forma humanoide: cabelos longos escuros com reflexos violetas, olhos dourados, orelhas e cauda felinas; na forma humanoide, traje de combate preto e violeta com detalhes dourados, pelagem nas extremidades e guizo na cauda. Referência(s) associada(s): R-MIKU (IDENTITY). Posição: centro, mãos na cintura; ação: infla as bochechas e responde; expressão: irritada de brincadeira; forma: humanoide felina; figurino: MIKU-12-HUMANOIDE-COMBATE; penteado: MIKU-CABELO-VIOLETA-ESCURO; estado temporário: {\"tail_motion\": \"swishing\", \"ear_position\": \"raised\"}.",
+        "anchor_ids": [
+          "MIKU-A1",
+          "MIKU-A2",
+          "MIKU-A3"
+        ]
+      },
+      {
+        "panel_id": "P043-P07",
+        "character_id": "FERNANDA",
+        "text": "[Fernanda | FERNANDA-12-COMBATE] Âncoras visuais: cabelos ruivos longos em rabo de cavalo alto com tranças laterais, olhos âmbar; uniforme imperial de combate escuro com detalhes dourados, luvas, proteções e botas altas; cicatrizes de queimadura permanentes, sem feridas abertas; discretas em repouso e luminosas somente no estado de memória indicado. Referência(s) associada(s): R-FERNANDA (IDENTITY). Posição: ao lado do grupo; ação: solta uma pequena risada; expressão: afetuosa; forma: humana; figurino: FERNANDA-12-COMBATE; penteado: FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS; estado temporário: {\"scars\": \"cicatrizes de queimadura permanentes; discretas quando não reagem; no presente não há luminosidade ativa nem fogo azul\"}.",
+        "anchor_ids": [
+          "FERNANDA-A1",
+          "FERNANDA-A2",
+          "FERNANDA-A3"
+        ]
+      },
+      {
+        "panel_id": "P043-P07",
+        "character_id": "MIKU",
+        "text": "[Miku | MIKU-12-HUMANOIDE] Âncoras visuais: identidade felina reconhecível por traços escuros e detalhes violetas; na forma humanoide: cabelos longos escuros com reflexos violetas, olhos dourados, orelhas e cauda felinas; na forma humanoide, traje de combate preto e violeta com detalhes dourados, pelagem nas extremidades e guizo na cauda. Referência(s) associada(s): R-MIKU (IDENTITY). Posição: próxima de Snaymi; ação: permanece na interação; expressão: divertida; forma: humanoide felina; figurino: MIKU-12-HUMANOIDE-COMBATE; penteado: MIKU-CABELO-VIOLETA-ESCURO; estado temporário: {\"tail_motion\": \"swishing\", \"ear_position\": \"raised\"}.",
+        "anchor_ids": [
+          "MIKU-A1",
+          "MIKU-A2",
+          "MIKU-A3"
+        ]
+      },
+      {
+        "panel_id": "P043-P07",
+        "character_id": "SNAYMI",
+        "text": "[Snaymi | SNAYMI-12-BASE] Âncoras visuais: cabelos castanhos volumosos e desalinhados, olhos âmbar; casaco de aventura escuro com gola de pelo e detalhes dourados, túnica escura, cinto marrom, calças e botas. Referência(s) associada(s): R-SNAYMI (IDENTITY). Posição: voltado para Miku; ação: sustenta o sorriso; expressão: descontraído; forma: humano; figurino: SNAYMI-12-AVENTURA; penteado: SNAYMI-CASTANHO-DESALINHADO; estado temporário: {\"condition\": \"extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; capaz de caminhar e falar conforme a cena\", \"mana_control\": \"sob controle, como declarado por Snaymi nesta cena\", \"mana_manifestation\": \"ausente\", \"modes\": \"BIOCOLOR e Assassin Mode inativos no presente\", \"dagger\": \"localização da adaga física desconhecida; não desenhar\"}.",
+        "anchor_ids": [
+          "SNAYMI-A1",
+          "SNAYMI-A2"
+        ]
+      }
+    ],
+    "transmitted_text": null,
+    "transmitted_sha256": null
+  },
+  "tool": {
+    "name": "image_gen.imagegen",
+    "reference_limit": null,
+    "api_gate_supported": false
+  },
+  "candidates": [],
+  "final_candidate_id": null,
+  "trace": [],
+  "visual_review": [],
+  "correction_plan": null,
+  "preflight": {
+    "recorded_fingerprint": "78721841D354FF2D5E21FAA6A29C7B5E3C2683231273259304E25411F1AA99B0",
+    "status": "PRONTO"
+  },
+  "generation_policy": {
+    "max_generation_images_per_page": 3,
+    "max_additional_attempts": 2,
+    "retry_requires_material_critical_or_major_failure": true,
+    "stop_after_three_without_approval": true
+  },
+  "page_review": null
+}

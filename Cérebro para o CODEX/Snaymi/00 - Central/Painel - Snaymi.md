@@ -6,7 +6,7 @@ status_canon: CANÔNICO; PENDENTE
 fontes:
   - "[[99 - Fontes Originais/Quem é Snaymi.txt]]"
 tags: [snaymi, meu-manga]
-revisado_em: 2026-12-02
+revisado_em: 2026-12-15
 ---
 
 # Cérebro narrativo — Snaymi
@@ -28,6 +28,6 @@ Snaymi tem 19 anos, é protagonista e aventureiro. Alegre, espontâneo e proteto
 ## Categorias
 **CANÔNICO:** explicitado na fonte narrativa. **VISUALMENTE CONFIRMADO:** observável nas imagens, sem prova de permanência. **SEGREDO DO AUTOR:** verdade ainda desconhecida pelos personagens. **PENDENTE:** ambiguidade ou ausência. **PROPOSTA CRIATIVA:** sugestão não aprovada, nunca fato.
 
-## Continuidade mais recente — capítulo 6
+## Continuidade mais recente — capítulo 11
 
-No Espelho de Cinzas, Snaymi apoiou Fernanda e atravessou ileso suas chamas naturais em forma base, sem BIOCOLOR ou Assassin Mode. Não sabe da missão em Sparrow. Consulte [[Temporada 2/Capítulo 6 - Outra Perspectiva]].
+Snaymi terminou vivo e consciente no túnel de Sparrow, exausto, com ferimento ativo no ombro direito e incapaz de usar magia naquele momento. O pacto foi usado pela primeira vez: Érebo controlou seu corpo por 60 segundos e a contenção passou ao nível 3. Syrax retornou voluntariamente para resgatá-lo. Jamie caiu inconsciente da montanha; destino não confirmado. Lufa ainda não o reconhece. Consulte [[05 - Continuidade e Segredos/Snaymi - Estado Atual]] e [[Temporada 2/Capítulo 11 - Uma Vingança Fraternal]].

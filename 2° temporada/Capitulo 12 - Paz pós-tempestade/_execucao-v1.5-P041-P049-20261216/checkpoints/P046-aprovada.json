@@ -1,0 +1,20 @@
+{
+  "page": 46,
+  "manifest": "manifestos-execucao/046.manifest.json",
+  "candidate_id": "T2-C12-P046-CAND-02",
+  "final_path": "046.png",
+  "sha256": "B25E1B911A515CCEB81D447EE985A7C807A4572F703D53B1A4003290C62DD496",
+  "panel_count_expected": 6,
+  "panel_count_observed": 6,
+  "generation_calls": 2,
+  "images_generated": 2,
+  "approved_on_first_attempt": false,
+  "additional_attempts": 1,
+  "geometry_only_regenerations": 0,
+  "review": "PRONTO",
+  "minor_variations": [
+    "P046-P06: mãos atrás das costas não aparecem no enquadramento; rubor e sorriso preservam a intenção envergonhada sem impacto narrativo material."
+  ],
+  "saved_at": "2026-12-17T00:54:54.4585798-03:00",
+  "next_page": 47
+}

@@ -2,15 +2,16 @@
 id: erebo-estado-atual
 personagem: Érebo
 tipo: estado-atual
-status_canon: "ESTADO ATUALIZADO ATÉ O CAPÍTULO 10"
+status_canon: "ESTADO ATUALIZADO ATÉ O CAPÍTULO 11"
 fontes:
   - "[[Temporada 2/Capítulo 9 - O Terror de um Caçador]]"
+  - "[[Temporada 2/Capítulo 11 - Uma Vingança Fraternal]]"
   - '[[Temporada 2/Capítulo 4 - Dimensão Paralela]]'
   - '[[Temporada 2/Capítulo 5 - Explorando opções]]'
   - "E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt"
   - '[[Érebo/99 - Fontes Originais/Ficha Canônica Consolidada - Érebo.txt]]'
 tags: [erebo, continuidade, meu-manga]
-revisado_em: 2026-12-11
+revisado_em: 2026-12-15
 ---
 
 # Estado atual — Érebo
@@ -74,3 +75,10 @@ Fonte: [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]. Érebo permanece p
 ## Estado no encerramento do capítulo 10
 
 Fonte: [[Temporada 2/Capítulo 10 - Quem é você]]. Érebo continua preso no interior de Snaymi. Não há possessão, execução do pacto ou mudança do nível 4 do selo. Os clones de Snaymi demonstram uso preciso de energia azul-negra atribuída a Érebo; um deles afirma que a energia não se esgota para ele e que não se cansa ao consumi-la. Isso é uma fala do clone, não prova de ausência de fadiga física, poder sem limites ou mudança na condição de Érebo.
+
+<!-- t2-cap11-erebo-state -->
+## 2ª temporada, capítulo 11 — após o primeiro pacto executado
+
+Snaymi cedeu voluntariamente o corpo a Érebo por 60 segundos. Durante esse intervalo, a contenção caiu do nível 4 para o nível 3. Érebo devolveu o controle ao fim do minuto; permanece dentro de Snaymi, sem controle corporal. O primeiro minuto do pacto foi integralmente consumido, sem novo uso imediatamente confirmado.
+
+Na forma adulta do receptáculo, rejeitou Jamie como receptáculo, prendeu-o com correntes azul-negativas e usou Unleash the Beast. A técnica provocou tempestade e colapso do Mundo Invertido e continuou ativa depois que Érebo devolveu o corpo. Antes do fim do minuto, avisou Fernanda, Lufa e Miku de que a dimensão seria destruída; declarou que o pacto não o obrigava a ajudá-las. Fernanda agradeceu diretamente; Érebo recordou o gesto e enviou energia negativa a Miku, permitindo seu retorno à forma humanoide habitual. Isso não estabelece redenção nem amizade. Seu paradeiro final continua sendo a consciência contida em Snaymi. [[Temporada 2/Capítulo 11 - Uma Vingança Fraternal]]

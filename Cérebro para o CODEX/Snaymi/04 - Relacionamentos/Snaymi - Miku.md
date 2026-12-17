@@ -6,7 +6,7 @@ status_canon: CANÔNICO; PENDENTE
 fontes:
   - "[[99 - Fontes Originais/Quem é Snaymi.txt]]"
 tags: [snaymi, meu-manga]
-revisado_em: 2026-11-08
+revisado_em: 2026-12-15
 ---
 
 # Snaymi e Miku
@@ -47,3 +47,8 @@ Limites das formas, distância/tempo e motivo da absorção.
 Miku Selvagem fere Snaymi, que não a trata como inimiga nem revida. Após voltar à forma base, ela lamenta o que ocorreu e teme perder seu lugar no grupo. Snaymi diz que sabe que ela não queria machucá-lo e reafirma que ela continua sendo sua amiga. Ele a abraça junto de Fernanda. O vínculo continua fraterno; o capítulo não cria romance entre os dois.
 
 [[Temporada 2/Capítulo 7 - Sol Ardente]]
+
+<!-- t2-cap11-snaymi-miku -->
+## Atualização — capítulo 11
+
+Quando Jamie sobrecarrega Miku com energia, Snaymi a recebe sem atacá-la, absorve a energia de Érebo que ela carregava e a ajuda a se acalmar. Mais tarde, Miku volta à forma humanoide, foge e carrega Snaymi ferido até o túnel. A sequência reafirma o vínculo de cuidado e confiança entre os dois; não introduz romance nem prova que a energia natural de Miku tenha sido removida. [[Temporada 2/Capítulo 11 - Uma Vingança Fraternal]]

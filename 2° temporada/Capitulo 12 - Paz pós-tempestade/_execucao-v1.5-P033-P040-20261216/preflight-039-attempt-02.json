@@ -1,0 +1,54 @@
+{
+  "page": 39,
+  "attempt": 2,
+  "status": "PRONTO",
+  "organizer_fingerprint": "9AF727BF4FE79AF24FF8ABB7C1043B952C8BD4A4E46F5EA241772E8F27B8217A",
+  "execution_copy_fingerprint": "AAF89F3567B55D880758F093E2A165DC1DB1E891B6F6271660D4E5A2C08FC7FD",
+  "sequence_next": 39,
+  "references": [
+    {
+      "id": "R-FERNANDA",
+      "exists": true,
+      "expected": "9485C44C10D361724847EBB897CABDE6ED6FCC26DE0FA0BA11D5B38E07EE27B9",
+      "actual": "9485C44C10D361724847EBB897CABDE6ED6FCC26DE0FA0BA11D5B38E07EE27B9",
+      "match": true
+    },
+    {
+      "id": "R-RILEY",
+      "exists": true,
+      "expected": "3B44C582722A831244C46641D25FAFA4D46D252C8757F4046D4889F0F84784F9",
+      "actual": "3B44C582722A831244C46641D25FAFA4D46D252C8757F4046D4889F0F84784F9",
+      "match": true
+    },
+    {
+      "id": "R-P038-CONTINUITY",
+      "exists": true,
+      "expected": "1195FB3845E2EF3E40D3CEE0A8FE85591CA9ACEB1AF0C3CD4C3B95F6F97E211E",
+      "actual": "1195FB3845E2EF3E40D3CEE0A8FE85591CA9ACEB1AF0C3CD4C3B95F6F97E211E",
+      "match": true
+    }
+  ],
+  "edit_target_sha256": "EFD5356AB438F8E5DB69920F61E62FF97AC24A0D24B83D52A5E79D6D9412C302",
+  "prepared_prompt_sha256": "9AE95D9D6E6A56A14B334B14140500110684044DBAD9983C2750E3FF7118DF23",
+  "rejection_reason": "P08 ear exposure and reversed N03/N04 reading order",
+  "correction_plan": {
+    "target_character_id": "RILEY",
+    "panel_ids": [
+      "P08"
+    ],
+    "method": "LOCAL_EDIT",
+    "capability_confirmed": true,
+    "protected_character_ids": [
+      "FERNANDA"
+    ],
+    "revalidate_all": true,
+    "error": "P08 mostra uma orelha pontuda fora do capuz; as caixas N03/N04 também estão invertidas em leitura RTL.",
+    "correction_method": "Editar a candidata existente: ocultar completamente a orelha sob capuz/cabelo e trocar apenas a posição das caixas N03/N04.",
+    "correction_justification": "Erros MAJOR com impacto canônico e narrativo; preservar as outras oito cenas, nove painéis, texto exato, personagens, luz de entardecer e composição.",
+    "failure_categories": [
+      "CANONICAL_STATE",
+      "READING_ORDER"
+    ]
+  },
+  "timestamp": "2026-12-16T22:34:03.5118604-03:00"
+}

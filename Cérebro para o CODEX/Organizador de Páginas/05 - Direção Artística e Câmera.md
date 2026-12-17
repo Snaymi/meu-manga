@@ -3,8 +3,9 @@ id: protocolo-05-direcao-artistica-e-camera
 tipo: protocolo-producao
 agente: organizador-de-paginas
 status: ATIVO
-versao: 1.2
-revisado_em: 2026-12-11
+versao: 1.5
+compatibilidade_operacional: 1.5
+revisado_em: 2026-12-16
 tags: [producao-manga, protocolo, organizador]
 ---
 
@@ -25,3 +26,6 @@ Registre primeiro a intenção narrativa/emocional, o acontecimento de maior des
 Ação/combate: mostre preparação, trajetória, peso, impacto e consequência com causalidade clara. Romance/afeto: use olhar, mãos, postura, distância, aproximação e pausas; não force vergonha ou rubor. Tristeza/tragédia: privilegie respiração, postura, espaço negativo, distância e expressões contidas, sem acrescentar sofrimento. Suspense/terror: controle revelação, silhuetas, sombras, perspectiva parcial e reações progressivas sem antecipar informação. Diálogo/comédia: preserve individualidade, escuta, pausa, reação e ritmo literal sem adicionar gag ou fala. Uma mesma página pode combinar intenções.
 
 Uma página inteira de 1 painel ou dois/três painéis grandes pode servir ação, silêncio, ambiente, romance, tristeza, revelação ou transformação. Não subdivida para preencher. A criatividade pode variar câmera, escala, fundo, perspectiva e espaço negativo; nunca altera o cânone, o perfil ativo ou o roteiro.
+
+## Versão 1.3 — Brief visual por página
+O brief curto por página registra intenção, atmosfera, emoção, foco, acontecimento principal, ritmo/tempo, painel dominante, composição, leitura, relação com a página anterior e preparação da seguinte. Escolha câmera e atuação pela função dramática, preserve eixo/olhares e perfil ativo. Use silêncio/espaço negativo sem preenchimento automático. Revalide continuidade nas mudanças de cena/lote, retornos, transformações, close e splash. Checklist e direção por tipo de cena: [[Protocolo de Produção/13 - Direção Artística, Ritmo e Composição Narrativa]].

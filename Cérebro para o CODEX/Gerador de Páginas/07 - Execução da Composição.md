@@ -3,21 +3,28 @@ id: protocolo-07-execucao-da-composicao
 tipo: protocolo-producao
 agente: gerador-de-paginas
 status: ATIVO
-versao: 1.2
-revisado_em: 2026-12-11
+versao: 1.5
+compatibilidade_operacional: 1.5
+revisado_em: 2026-12-16
 tags: [producao-manga, protocolo, gerador]
 ---
 
 # Execução da Composição
 
-Reproduza a geometria e ordem especificadas. Não subdivida, una, reordene, corte, amplie, espelhe ou converta painel para acomodar modelo. Respeite margens, gutters, formas, áreas reservadas, sobreposições e espaço de fala. Transforme coordenadas normalizadas em layout físico consistente com proporção da página.
+Respeite a quantidade exata e a ordem especificadas; não subdivida, una, reordene ou elimine painéis. Use a geometria e os espaços planejados como referência, adaptando dimensões e divisórias conforme a composição pedir. Preserve leitura, conteúdo, margens relevantes e espaço para falas.
 
-Se a geração em página inteira não seguir geometria, marque falha. Alternativas (referência geométrica, painéis em grupos ou composição externa) só depois de confirmar ferramenta e autorização de fluxo; não prometem resultado nem autorizam cortar conteúdo. A aparência pode ter acabamento próprio, mas a relação espacial e a leitura do storyboard são imutáveis.
+ A saída não precisa reproduzir coordenadas, proporções ou divisórias matematicamente. Registre diferenças geométricas e avalie seu efeito real; elas só bloqueiam quando mudam a contagem, omitem/cortam conteúdo, confundem a leitura ou prejudicam materialmente a narrativa. Adaptação geométrica sem esse efeito já está autorizada e não exige consulta, correção nem regeneração.
 
-## Versão 1.1 — Adaptação antes da geração
-Mantenha quantidade de quadros, ordem e acontecimentos. Antes de gerar, se o método não consegue executar a geometria, proponha uma adaptação sem alteração narrativa e obtenha a autorização de fluxo prevista no contrato. Não improvise subdivisões após gerar nem declare conforme um quadro adicional.
+## Versão 1.1 — Adaptação antes da geração (histórico, substituído em v1.5)
+Mantenha quantidade de quadros, ordem e acontecimentos. A autorização do Organizador protege identidade estrutural, narrativa e intenção; diferenças geométricas não materiais podem ser adaptadas sem autorização adicional. Nunca subdivida nem acrescente quadros.
 
-Mapeie cada quadro esperado a uma moldura observada por ID. Preserve hierarquia visual e área de fala. Coordenadas, referências geométricas e layouts são instruções, não garantia técnica; compare a saída e registre o resultado. Arte pode variar em pose/câmera onde não altera posições, contato, leitura ou continuidade.
+Mapeie cada painel narrativo esperado a uma moldura observada por ID. Preserve hierarquia, intenção e área legível para falas. Coordenadas e proporções orientam, mas não fixam a saída; variação de layout, pose, câmera ou posição é aceitável enquanto evento, contato essencial, leitura e continuidade permanecem claros.
 
 ## Versão 1.2 — Contagem oficial
-Aceite plantas com qualquer contagem inteira de 1 a 9 painéis narrativos. Execute a quantidade e os IDs do storyboard exatamente; painéis únicos e composições com 2–3 quadros são válidos. Métricas de diversidade ou formato não substituem a planta e não podem invalidar essas páginas. Não acrescente quadros ornamentais que se leiam como unidades narrativas, não subdivida/funda para compensar limitações; se o fluxo não suportar a planta, registre e resolva antes da geração conforme o contrato.
+Aceite plantas com qualquer contagem inteira de 1 a 9 painéis narrativos. Execute a quantidade e os IDs do storyboard exatamente; painéis únicos e composições com 2–3 quadros são válidos. Métricas de diversidade ou formato não substituem a planta e não podem invalidar essas páginas. Não acrescente quadros ornamentais que se leiam como unidades narrativas, nem subdivida/funda para compensar limitações. Adapte dimensões e divisórias da geometria para manter leitura/conteúdo; a diferença numérica não bloqueia.
+
+## Versão 1.3 — Hierarquia e geometrias intencionais (histórico, substituído em v1.5)
+Preserve a hierarquia e a intenção, com a mesma contagem/ordem e a mesma leitura narrativa. A posição e as dimensões das molduras podem variar naturalmente; não exija reprodução geométrica ou gabarito. Splash definida como um painel continua uma unidade. A regra anterior de acionar o contrato antes de adaptação geométrica foi substituída pela flexibilidade v1.5.
+
+## Gate de execução v1.5
+Execute apenas após PGG PRONTO e fingerprint atual. Preserve quantidade/ordem de painéis, elenco, texto, ações, identidade e estado. Geometria é referência flexível: rejeite somente uma consequência material observada, nunca a diferença numérica isolada. Consulte [[Protocolo de Produção/15 - Identidade Visual e Confiabilidade Operacional]] e [[Protocolo de Produção/17 - Aprovação Artística e Economia de Gerações v1.5]].

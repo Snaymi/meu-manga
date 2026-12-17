@@ -2,12 +2,12 @@
 id: miku-miku-diario-de-evolucao
 personagem: Miku
 tipo: registro
-status_canon: "CANÔNICO; DIÁRIO ATUALIZADO ATÉ CAPÍTULO 10"
+status_canon: "CANÔNICO; DIÁRIO ATUALIZADO ATÉ CAPÍTULO 11"
 fontes:
   - "[[99 - Fontes Originais/Quem é miku.txt]]"
   - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
 tags: [miku, meu-manga]
-revisado_em: 2026-12-11
+revisado_em: 2026-12-15
 ---
 
 # Diário de Evolução
@@ -101,3 +101,8 @@ Fonte: [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]. Miku auxilia a eva
 ## Capítulo 10 — primeiro controle consciente observado
 
 Fonte: [[Temporada 2/Capítulo 10 - Quem é você]]. Miku alcança a Forma Selvagem 100% humanoide, mantém consciência e dirige os próprios movimentos para enfrentar os seguidores da fortaleza. Os trinta atacantes no salão ficam fora de combate, sem confirmação de mortes individuais. Miku permanece transformada no final e oferece apoio a Snaymi. Registrar como avanço visto nessa ocorrência; duração, custo, estabilidade e repetibilidade continuam desconhecidos.
+
+<!-- t2-cap11-miku-diary -->
+## 2026-12-15 — Capítulo 11 encerrado
+
+A perda de controle de Miku tem causa externa clara: Jamie acelerou a convergência de energia negativa além do que ela conseguia processar. Snaymi a acolheu e ajudou a acalmá-la; mais tarde, Miku absorveu energia enviada por Érebo e escolheu continuar protegendo o grupo, carregando Snaymi. As duas mudanças de forma são observações desta sequência, não prova de que Miku agora controla todos os estados ou não tenha custos. [[Temporada 2/Capítulo 11 - Uma Vingança Fraternal]]

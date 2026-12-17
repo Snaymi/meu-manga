@@ -3,8 +3,9 @@ id: protocolo-03-selecao-de-referencias
 tipo: protocolo-producao
 agente: gerador-de-paginas
 status: ATIVO
-versao: 1.2
-revisado_em: 2026-12-11
+versao: 1.5
+compatibilidade_operacional: 1.5
+revisado_em: 2026-12-16
 tags: [producao-manga, protocolo, gerador]
 ---
 
@@ -23,3 +24,6 @@ O número máximo observado continua provisório; não transforme cinco referên
 
 ## Versão 1.2 — Referências associadas ao perfil
 Para cada referência, confirme o personagem e perfil operacional, a peça/forma/penteado, a cena e sua finalidade. Use o figurino e a referência capilar vigentes. Não misture imagens de roupa de capítulos diferentes, não use uma referência de estilo ou cenário para inferir aparência e não propague erros de arte anterior. Registre evidência de inspeção e envio; imagem apenas listada/anexada não prova que foi analisada ou encaminhada. Não omita referência essencial silenciosamente.
+
+## RBS v1.4
+Confirme ID visual, perfil, finalidade, validade, hash e estados de cada arquivo. Inspeção semântica é distinta do hash; estilo/ambiente não representa identidade. Registre preparada/enviada/aceita somente na etapa observada; sem recibo use NÃO VERIFICÁVEL. Siga [[Protocolo de Produção/15 - Identidade Visual e Confiabilidade Operacional]].

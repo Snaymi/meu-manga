@@ -3,8 +3,9 @@ id: protocolo-11-modelo-de-manifesto-de-referencias-estados-e-validacao
 tipo: protocolo-producao
 agente: compartilhado
 status: ATIVO
-versao: 1.2
-revisado_em: 2026-12-11
+versao: 1.5
+compatibilidade_operacional: 1.5
+revisado_em: 2026-12-16
 tags: [producao-manga, protocolo, protocolo]
 ---
 
@@ -79,3 +80,24 @@ O Organizador mantém este manifesto fora do Cérebro e o amplia conforme novas 
 Tipo/intenção de cena e emoção: · objetivo narrativo: · acontecimento de maior destaque: · quantidade exata de painéis (1–9): · justificativa artística da escolha: · planta e ordem de leitura: · relação/ritmo com página anterior e seguinte: · estados inicial/final:
 
 Na validação, compare identidade e aparência vigentes com suas fontes por personagem, inclusive após ausência prolongada ou troca de lote. Para cada peça de roupa/equipamento e cada elemento de penteado, registre esperado/observado/evidência/estado/severidade/decisão. “Oculto pela câmera” não equivale a ausente; requisito crítico não verificável impede aprovação técnica. Rejeite troca visual sem transição autorizada quando comprometer continuidade/identidade; não propague erro de página anterior.
+
+## Campos de sequência e direção — v1.3
+
+### Plano e resultado por página
+| Página | Intenção/emoção | Atmosfera/foco/beat principal | Ritmo/tempo | Painéis planejados (contagem) | Painéis observados | Composição/hierarquia planejada | Composição/hierarquia observada | Orientações predominantes | Repetição? motivo/função | Referências reais | Limitação técnica | Resultado/evidência |
+|---|---|---|---|---:|---:|---|---|---|---|---|---|---|
+
+Painel dominante planejado (ID/área/função): · Observado (ID/área): · Splash (sim/não; se sim, exatamente um painel?): · Sobreposições planejadas e verificadas: · Divergências de geometria/leitura: · Divergências de identidade/figurino/atuação: · Relação com até cinco páginas anteriores: · Função da repetição ou alternativa adotada: · virada/preparação seguinte:
+
+### Checkpoint de sequência/lote
+Ritmo e variação: · progressão emocional: · continuidade de espaço/ação: · consistência do perfil visual: · distribuição de foco/densidade: · padrões repetidos e motivo: · página de maior impacto: · silêncio/espaço negativo preservado: · textos/estados/ordem conferidos: · pendências e limite da ferramenta: · arquivos efetivamente abertos/inspecionados:
+
+Registre `NÃO VERIFICÁVEL` se a imagem, a fronteira de painel, o texto ou a fonte não puder ser inspecionada com qualidade suficiente. Não estime estatística global a partir de miniaturas ou amostra não representativa.
+
+## Campos estruturados v1.4 — histórico
+Manifestos v1.4 permanecem fontes históricas, íntegras e compatíveis sob v1.5. Não reescreva seus campos, hashes ou decisões; use `--compat-v1.4` para validação/leitura nos termos atuais.
+
+## Campos estruturados v1.5
+Para páginas novas, use um JSON por página fora do Cérebro baseado em [[Protocolo de Produção/ferramentas/manifesto-pagina-v1.5.template.json]]. O JSON é a fonte estruturada única dos dados repetíveis; o storyboard conserva narrativa, ordem e intenção compositiva. Inclua associações RBS, perfis/fontes/âncoras, elenco por painel, estados/transições/objetos, texto e hashes, candidatas, VIV, `page_review`, política de tentativas e GTL. Registre quantidade planejada/observada separadamente da geometria aproximada/observada. Geometria não é tolerância fixa: anote impacto material somente quando afetar conteúdo, ordem ou legibilidade.
+
+Execute `braincheck.py validate` antes da geração e `braincheck.py review` depois de inspecionar a imagem. O validador confere documentos e registros, não pixels. Geometria não material não bloqueia; identidade/cânone e contagem permanecem rígidos. Para compatibilidade de manifesto v1.4, preserve a fonte e crie somente overlay externo rastreável quando uma revisão retrospectiva exigir novos campos.

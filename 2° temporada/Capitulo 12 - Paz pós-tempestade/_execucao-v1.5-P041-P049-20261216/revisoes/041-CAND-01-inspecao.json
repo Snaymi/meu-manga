@@ -1,0 +1,253 @@
+{
+  "candidate_id": "T2-C12-P041-CAND-01",
+  "candidate_path": "candidatas/041-tentativa-01.png",
+  "candidate_sha256": "98649050E732F81B492DD621B3BBD3898BD5E7A16F9E6870CCA33BFB98FCB796",
+  "visual_review": [
+    {
+      "panel_id": "P041-P01",
+      "character_id": "SNAYMI",
+      "expected": "Cabelo castanho desalinhado, olhos âmbar, casaco escuro/dourado com gola de pelo castanho; ferimento ativo no ombro direito; sem adaga visível.",
+      "observed": "Cabelo e olhos corretos, ferimento no ombro direito presente; gola de pelo aparece branca/creme.",
+      "evidence": "revisoes/041-tentativa-01-P01.png",
+      "severity": "MAJOR",
+      "result": "FAIL",
+      "reason": "Cor da gola diverge do figurino ativo descrito em P048-P02 e da referência canônica.",
+      "category": "OUTFIT",
+      "impact_material": true
+    },
+    {
+      "panel_id": "P041-P01",
+      "character_id": "BRICK",
+      "expected": "Homem humano muito musculoso, cabelo/olhos castanhos, roupa tradicional vermelho-alaranjada com dourado e contas escuras.",
+      "observed": "Identidade, constituição, roupa e contas correspondem; nenhum bastão aparece.",
+      "evidence": "P041 imagem completa e recortes por painel em revisoes/041-tentativa-01-Pxx.png.",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P041-P02",
+      "character_id": "SNAYMI",
+      "expected": "Mesmas âncoras de P041-P01; exausto, ferimento direito ativo; gola castanha; sem adaga visível.",
+      "observed": "Cabelo, olhos e ferimento corretos; gola de pelo branca/creme.",
+      "evidence": "revisoes/041-tentativa-01-P02.png",
+      "severity": "MAJOR",
+      "result": "FAIL",
+      "reason": "Cor da gola diverge do figurino ativo descrito em P048-P02 e da referência canônica.",
+      "category": "OUTFIT",
+      "impact_material": true
+    },
+    {
+      "panel_id": "P041-P02",
+      "character_id": "BRICK",
+      "expected": "Homem humano musculoso, cabelo/olhos castanhos, roupa vermelho-alaranjada/dourada e contas escuras; mão na cintura.",
+      "observed": "Identidade, roupa, contas e gesto correspondem.",
+      "evidence": "P041 imagem completa e recortes por painel em revisoes/041-tentativa-01-Pxx.png.",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P041-P03",
+      "character_id": "FERNANDA",
+      "expected": "Cabelo ruivo em rabo alto com tranças laterais, olhos âmbar, uniforme escuro/dourado; cicatrizes discretas, sem brilho/fogo azul.",
+      "observed": "Identidade, penteado, olhos e uniforme correspondem; cicatrizes discretas sem luminosidade.",
+      "evidence": "revisoes/041-tentativa-01-P03.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P041-P03",
+      "character_id": "RILEY",
+      "expected": "Cabelo/olhos verdes, capuz verde cobrindo orelhas élficas, vestes verde/branco/dourado; sem cajado confirmado.",
+      "observed": "Identidade e roupa correspondem; capuz cobre as orelhas; nenhum cajado visível.",
+      "evidence": "P041 imagem completa e recortes por painel em revisoes/041-tentativa-01-Pxx.png.",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P041-P04",
+      "character_id": "FERNANDA",
+      "expected": "Cabelo ruivo/tranças laterais, olhos âmbar, uniforme escuro/dourado; cicatrizes suaves, discretas, sem brilho ou chama azul.",
+      "observed": "Rosto, cabelo e uniforme correspondem; marcas sutis sem luminosidade ou aspecto de ferida aberta.",
+      "evidence": "revisoes/041-tentativa-01-P04.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P041-P04",
+      "character_id": "RILEY",
+      "expected": "Cabelo verde, capuz cobrindo orelhas élficas e roupa de viagem verde/branca/dourada.",
+      "observed": "Presença desfocada, cabelo e capuz verdes reconhecíveis; orelhas cobertas.",
+      "evidence": "P041 imagem completa e recortes por painel em revisoes/041-tentativa-01-Pxx.png.",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P041-P04",
+      "character_id": "SNAYMI",
+      "expected": "Cabelo castanho/olhos âmbar, casaco escuro com gola castanha; exausto e ferido no ombro direito.",
+      "observed": "Figura desfocada com cabelo e casaco reconhecíveis; gola de pelo branca/creme.",
+      "evidence": "revisoes/041-tentativa-01-P04.png",
+      "severity": "MAJOR",
+      "result": "FAIL",
+      "reason": "Gola em cor divergente do figurino ativo.",
+      "category": "OUTFIT",
+      "impact_material": true
+    },
+    {
+      "panel_id": "P041-P07",
+      "character_id": "SNAYMI",
+      "expected": "Cabelo castanho desalinhado/olhos âmbar, casaco escuro com gola castanha, ferimento ativo direito; sem adaga visível.",
+      "observed": "Identidade e ferimento reconhecíveis; gola branca/creme; adaga não aparece de forma identificável.",
+      "evidence": "revisoes/041-tentativa-01-P07.png",
+      "severity": "MAJOR",
+      "result": "FAIL",
+      "reason": "Gola em cor divergente do figurino ativo.",
+      "category": "OUTFIT",
+      "impact_material": true
+    },
+    {
+      "panel_id": "P041-P07",
+      "character_id": "BRICK",
+      "expected": "Homem humano muito musculoso, cabelo/olhos castanhos, roupa vermelho-alaranjada/dourada e contas escuras.",
+      "observed": "Identidade, porte, roupa e contas correspondem.",
+      "evidence": "P041 imagem completa e recortes por painel em revisoes/041-tentativa-01-Pxx.png.",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P041-P07",
+      "character_id": "FERNANDA",
+      "expected": "Cabelo ruivo alto com tranças, olhos âmbar, uniforme escuro/dourado; cicatrizes discretas sem brilho.",
+      "observed": "Identidade e uniforme reconhecíveis; sem brilho azul/fogo.",
+      "evidence": "P041 imagem completa e recortes por painel em revisoes/041-tentativa-01-Pxx.png.",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P041-P07",
+      "character_id": "RILEY",
+      "expected": "Cabelo/olhos verdes, capuz cobrindo orelhas élficas, roupa verde/branca/dourada.",
+      "observed": "Identidade/roupa reconhecíveis; capuz cobre as orelhas; sem cajado.",
+      "evidence": "P041 imagem completa e recortes por painel em revisoes/041-tentativa-01-Pxx.png.",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P041-P07",
+      "character_id": "ZACK",
+      "expected": "Cabelo/olhos castanhos curtos, armadura azul/prata/dourada; sem escudo/marreta confirmados.",
+      "observed": "Identidade e armadura correspondem; escudo e marreta não aparecem.",
+      "evidence": "P041 imagem completa e recortes por painel em revisoes/041-tentativa-01-Pxx.png.",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P041-P07",
+      "character_id": "MIKU",
+      "expected": "Forma humanoide felina; cabelo escuro com reflexos violetas, olhos dourados, traje preto/violeta/dourado; orelhas baixas neste painel.",
+      "observed": "Identidade e cores reconhecíveis, mas ambas as orelhas estão erguidas; cauda fica fora do enquadramento.",
+      "evidence": "revisoes/041-tentativa-01-P07.png",
+      "severity": "MAJOR",
+      "result": "FAIL",
+      "reason": "Posição temporária das orelhas diverge do estado planejado.",
+      "category": "TEMPORARY_STATE",
+      "impact_material": true
+    },
+    {
+      "panel_id": "P041-P07",
+      "character_id": "LUFA",
+      "expected": "Mulher humana, cabelo negro longo/olhos âmbar, roupa de arqueira verde/creme/couro marrom; sem arco confirmado.",
+      "observed": "Identidade, roupa e adorno floral reconhecíveis; arco não aparece.",
+      "evidence": "P041 imagem completa e recortes por painel em revisoes/041-tentativa-01-Pxx.png.",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    }
+  ],
+  "page_review": {
+    "candidate_id": "T2-C12-P041-CAND-01",
+    "panel_count_expected": 7,
+    "panel_count_observed": 7,
+    "checks": [
+      {
+        "category": "READING_ORDER",
+        "expected": "Painéis 1–7 na ordem declarada, leitura direita-para-esquerda.",
+        "observed": "A posição visual põe P02 à esquerda de P03 e P04 à esquerda de P05; lendo da direita para a esquerda, os pares se invertem.",
+        "evidence": "Candidata completa e recortes P02/P03/P04/P05.",
+        "severity": "MAJOR",
+        "result": "FAIL",
+        "impact_material": true
+      },
+      {
+        "category": "NARRATIVE",
+        "expected": "P041-P05 mostra nuvens e vento; P041-P06 mostra apenas as primeiras gotas.",
+        "observed": "P05 já mostra chuva contínua intensa; P06 mostra água em volume e escorrimento.",
+        "evidence": "revisoes/041-tentativa-01-P05.png e P06.png.",
+        "severity": "MAJOR",
+        "result": "FAIL",
+        "impact_material": true
+      },
+      {
+        "category": "DIALOGUE_LEGIBILITY",
+        "expected": "D44 e M01 sem caracteres além do texto literal; M01 em itálico.",
+        "observed": "Texto legível, mas D44 termina em “()” e M01 mostra asteriscos literais.",
+        "evidence": "revisoes/041-tentativa-01-P04.png e P07.png.",
+        "severity": "MINOR",
+        "result": "FAIL",
+        "impact_material": false
+      },
+      {
+        "category": "CONTINUITY",
+        "expected": "Gola de Snaymi castanha; Miku com orelhas baixas; clima em progressão gradual.",
+        "observed": "Gola branca/creme, orelhas de Miku erguidas e chuva intensa antes da batida inicial no telhado.",
+        "evidence": "Recortes P01, P02, P05, P06 e P07.",
+        "severity": "MAJOR",
+        "result": "FAIL",
+        "impact_material": true
+      },
+      {
+        "category": "GEOMETRY",
+        "expected": "Planta de referência deve preservar ordem de leitura 1–7 direita-para-esquerda.",
+        "observed": "Os painéis P02/P03 e P04/P05 estão em colunas que induzem leitura reversa da ordem declarada.",
+        "evidence": "Candidata completa e recortes P02/P03/P04/P05.",
+        "severity": "MAJOR",
+        "result": "FAIL",
+        "impact_material": true
+      }
+    ]
+  },
+  "status": "REJECTED",
+  "reviewed_at": "2026-12-16T23:35:35.6205210-03:00"
+}

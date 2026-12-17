@@ -1,0 +1,729 @@
+{
+  "protocol_version": "1.5",
+  "chapter": {
+    "id": "T2-C12",
+    "season": 2,
+    "number": 12,
+    "title": "Paz Pós-Tempestade"
+  },
+  "page_number": 49,
+  "storyboard": {
+    "id": "T2-C12-P041-P049-v1.5",
+    "path": "storyboard-P041-P049-v1.5.md",
+    "status": "APPROVED"
+  },
+  "panel_count": 5,
+  "roster": [
+    "SNAYMI",
+    "FERNANDA"
+  ],
+  "characters": [
+    {
+      "id": "SNAYMI",
+      "name": "Snaymi",
+      "aliases": []
+    },
+    {
+      "id": "FERNANDA",
+      "name": "Fernanda",
+      "aliases": []
+    }
+  ],
+  "profiles": [
+    {
+      "id": "SNAYMI-12-BASE",
+      "character_id": "SNAYMI",
+      "status": "ACTIVE",
+      "valid_from_page": 1,
+      "valid_to_page": null,
+      "form": "humano",
+      "outfit_id": "SNAYMI-12-AVENTURA",
+      "hairstyle_id": "SNAYMI-CASTANHO-DESALINHADO",
+      "temporary_state": {
+        "condition": "extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; capaz de caminhar e falar conforme a cena",
+        "mana_control": "sob controle, como declarado por Snaymi nesta cena",
+        "mana_manifestation": "ausente",
+        "modes": "BIOCOLOR e Assassin Mode inativos no presente",
+        "dagger": "localização da adaga física desconhecida; não desenhar"
+      },
+      "sources": [
+        {
+          "id": "S1",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Snaymi\\01 - Identidade\\Snaymi - Ficha Mestre.md",
+          "kind": "CANONICAL",
+          "field": "identidade e anatomia",
+          "sha256": "1B113F8D4864C0D5BED6D5DCBD7E9B9F489BB96CA64AC0AC416D2AA89BC3B87E"
+        },
+        {
+          "id": "S2",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Snaymi\\06 - Referências Visuais\\Snaymi - Guia Visual.md",
+          "kind": "CANONICAL",
+          "field": "aparência e figurino",
+          "sha256": "176C4E82DE7A5BCEED50392C1C41AE9867DD375A3431C009DF711CA2F8DC461E"
+        },
+        {
+          "id": "S3",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Snaymi\\05 - Continuidade e Segredos\\Snaymi - Estado Atual.md",
+          "kind": "CANONICAL",
+          "field": "estado atual",
+          "sha256": "8EABE8EB294DC24F263E9BFCBF1DB89BD0BD5107AA0A704DE4C21FC139747456"
+        },
+        {
+          "id": "S4",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Snaymi\\03 - Poderes e Combate\\Snaymi - Condição Física e Regeneração.md",
+          "kind": "CANONICAL",
+          "field": "ferimento e condição física",
+          "sha256": "EB70F280B8EEF8A15D65282B0586E5EC94864375FEB379C70FB97D13FE8EBA88"
+        },
+        {
+          "id": "S5",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Capítulo 11 - Uma Vingança Fraternal.md",
+          "kind": "CANONICAL",
+          "field": "estados e figurino ao fim do Capítulo 11",
+          "sha256": "2700E1B9A18BC98B753654A7F78C6188E9B2E3B47D24ADEC0AB98724D5FD6648"
+        },
+        {
+          "id": "S6",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Capítulo 12 - Preparação.md",
+          "kind": "CANONICAL",
+          "field": "continuidade visual do Capítulo 12",
+          "sha256": "BF3E3B0CC841DBB681863D8376B472282380C68B71C31110B5FF51E61BE53850"
+        },
+        {
+          "id": "S_STATE",
+          "path": "K:\\meu-manga\\2° temporada\\Capitulo 12 - Paz pós-tempestade\\_storyboard-P033-P040-v1.5\\035.manifest.json",
+          "kind": "PREVIOUS_PAGE",
+          "field": "último estado presente planejado em P035; memória de P040 é linha temporal separada",
+          "sha256": "A942D8140AEC3E3C9F873082F18C94435125F60F5C4A2618422E7D8F6982BF6F"
+        }
+      ],
+      "anchors": [
+        {
+          "id": "SNAYMI-A1",
+          "text": "cabelos castanhos volumosos e desalinhados, olhos âmbar",
+          "source_id": "S2"
+        },
+        {
+          "id": "SNAYMI-A2",
+          "text": "casaco de aventura escuro com gola de pelo e detalhes dourados, túnica escura, cinto marrom, calças e botas",
+          "source_id": "S6"
+        }
+      ]
+    },
+    {
+      "id": "FERNANDA-12-COMBATE",
+      "character_id": "FERNANDA",
+      "status": "ACTIVE",
+      "valid_from_page": 1,
+      "valid_to_page": null,
+      "form": "humana",
+      "outfit_id": "FERNANDA-12-COMBATE",
+      "hairstyle_id": "FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS",
+      "temporary_state": {
+        "scars": "cicatrizes de queimadura permanentes; discretas quando não reagem; no presente não há luminosidade ativa nem fogo azul"
+      },
+      "sources": [
+        {
+          "id": "S1",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Fernanda\\01 - Identidade\\Fernanda - Ficha Mestre.md",
+          "kind": "CANONICAL",
+          "field": "identidade, anatomia e cabelo",
+          "sha256": "D80DA16A45FA2BAC8E4C60064FA09B73A61F70DB1DF99F3871DDBF86048F24ED"
+        },
+        {
+          "id": "S2",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Fernanda\\06 - Referências Visuais\\Fernanda - Guia Visual.md",
+          "kind": "CANONICAL",
+          "field": "aparência e figurino",
+          "sha256": "47A17A3720BA2033BC74DAB0F5E4B4189F5E18D701F59437F46479EAC269FDA8"
+        },
+        {
+          "id": "S3",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Fernanda\\05 - Continuidade e Segredos\\Fernanda - Estado Atual.md",
+          "kind": "CANONICAL",
+          "field": "estado atual",
+          "sha256": "C3E8B7BCA812D9BD7AAEA9AE84B4DDD951E1B248E5F8AA7C849A0E147E8D00E4"
+        },
+        {
+          "id": "S4",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Fernanda\\03 - Poderes e Combate\\Fernanda - Cicatrizes e Chamas Azuis.md",
+          "kind": "CANONICAL",
+          "field": "cicatrizes e estados de luminosidade",
+          "sha256": "11D621B5BE31F672E190F82F5D7176F0A51C1E12077719373790C23983DE37C3"
+        },
+        {
+          "id": "S5",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Capítulo 11 - Uma Vingança Fraternal.md",
+          "kind": "CANONICAL",
+          "field": "continuidade de roupa e efeitos no Capítulo 11",
+          "sha256": "2700E1B9A18BC98B753654A7F78C6188E9B2E3B47D24ADEC0AB98724D5FD6648"
+        },
+        {
+          "id": "S6",
+          "path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Capítulo 12 - Preparação.md",
+          "kind": "CANONICAL",
+          "field": "perfil visual ativo do Capítulo 12",
+          "sha256": "BF3E3B0CC841DBB681863D8376B472282380C68B71C31110B5FF51E61BE53850"
+        },
+        {
+          "id": "S_STATE",
+          "path": "K:\\meu-manga\\2° temporada\\Capitulo 12 - Paz pós-tempestade\\_storyboard-P033-P040-v1.5\\040.manifest.json",
+          "kind": "PREVIOUS_PAGE",
+          "field": "estado presente planejado em P040; sem imagem final",
+          "sha256": "E5C20D498A4E3E8F6863AB8DC2D09218CDF9940CD6D650D532A9982FCB74A976"
+        }
+      ],
+      "anchors": [
+        {
+          "id": "FERNANDA-A1",
+          "text": "cabelos ruivos longos em rabo de cavalo alto com tranças laterais, olhos âmbar",
+          "source_id": "S2"
+        },
+        {
+          "id": "FERNANDA-A2",
+          "text": "uniforme imperial de combate escuro com detalhes dourados, luvas, proteções e botas altas",
+          "source_id": "S6"
+        },
+        {
+          "id": "FERNANDA-A3",
+          "text": "cicatrizes de queimadura permanentes, sem feridas abertas; discretas em repouso e luminosas somente no estado de memória indicado",
+          "source_id": "S4"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "R-SNAYMI",
+      "path": "referencias/R-SNAYMI.png",
+      "character_id": "SNAYMI",
+      "profile_id": "SNAYMI-12-BASE",
+      "purpose": "IDENTITY",
+      "active": true,
+      "selected": true,
+      "essential": true,
+      "deliverability": "AVAILABLE",
+      "sha256": "2D1A3BEDFDE5E8544B9CE854A1A29D72B616DF8FAF96AD7C8B9E30735D36A4D0",
+      "origin_path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Referências Visuais\\Capítulo 11\\Snaymi - figurino de aventura.png",
+      "source_sha256": "2D1A3BEDFDE5E8544B9CE854A1A29D72B616DF8FAF96AD7C8B9E30735D36A4D0",
+      "status": "PREPARADA PARA ENVIO",
+      "history": [
+        "LOCALIZADA",
+        "LIDA",
+        "INSPECIONADA",
+        "SELECIONADA",
+        "PREPARADA PARA ENVIO"
+      ],
+      "inspection": {
+        "status": "PASS",
+        "visual_subject_id": "SNAYMI",
+        "evidence": "Quadro principal identifica Snaymi por cabelos castanhos volumosos, olhos âmbar e casaco escuro comprido com gola de pelo e detalhes dourados; os demais textos da arte são ignorados."
+      }
+    },
+    {
+      "id": "R-FERNANDA",
+      "path": "referencias/R-FERNANDA.png",
+      "character_id": "FERNANDA",
+      "profile_id": "FERNANDA-12-COMBATE",
+      "purpose": "IDENTITY",
+      "active": true,
+      "selected": true,
+      "essential": true,
+      "deliverability": "AVAILABLE",
+      "sha256": "9485C44C10D361724847EBB897CABDE6ED6FCC26DE0FA0BA11D5B38E07EE27B9",
+      "origin_path": "K:\\meu-manga\\Cérebro para o CODEX\\Temporada 2\\Referências Visuais\\Capítulo 11\\Fernanda - uniforme imperial de combate.png",
+      "source_sha256": "9485C44C10D361724847EBB897CABDE6ED6FCC26DE0FA0BA11D5B38E07EE27B9",
+      "status": "PREPARADA PARA ENVIO",
+      "history": [
+        "LOCALIZADA",
+        "LIDA",
+        "INSPECIONADA",
+        "SELECIONADA",
+        "PREPARADA PARA ENVIO"
+      ],
+      "inspection": {
+        "status": "PASS",
+        "visual_subject_id": "FERNANDA",
+        "evidence": "Imagem corrigida do perfil mostra Fernanda de cabelos ruivos presos com tranças laterais, olhos âmbar e uniforme imperial escuro/dourado com luvas e proteções. Textos da arte não são conteúdo do mangá."
+      }
+    }
+  ],
+  "panels": [
+    {
+      "id": "P049-P01",
+      "reading_order": 1,
+      "timeline_id": "VILLAGE",
+      "composition": {
+        "type": "rain_walk_start",
+        "geometry": {
+          "x": 0,
+          "y": 0,
+          "width": 1000,
+          "height": 180,
+          "coordinate_space": "1000x1500"
+        },
+        "camera": "Plano baixo da estrada molhada junto aos primeiros passos",
+        "visual_description": "Snaymi e Fernanda começam a caminhar pelas ruas de Sparrow; a chuva acompanha os passos. Ambiente: Britannia, Vila Sparrow, ruas de terra e construções atingidas pelo ataque anterior; chuva contínua, plantações recebendo água, moradores genéricos recolhendo ferramentas ou buscando abrigo. Sem identificar novos personagens nem acrescentar objetos específicos."
+      },
+      "cast": [
+        {
+          "character_id": "SNAYMI",
+          "profile_id": "SNAYMI-12-BASE",
+          "reference_ids": [
+            "R-SNAYMI"
+          ],
+          "position": "à frente, começando a caminhar",
+          "action": "dá os primeiros passos pela rua",
+          "expression": "focado, cansado",
+          "form": "humano",
+          "outfit_id": "SNAYMI-12-AVENTURA",
+          "hairstyle_id": "SNAYMI-CASTANHO-DESALINHADO",
+          "temporary_state": {
+            "condition": "extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; capaz de caminhar e falar conforme a cena",
+            "mana_control": "sob controle, como declarado por Snaymi nesta cena",
+            "mana_manifestation": "ausente",
+            "modes": "BIOCOLOR e Assassin Mode inativos no presente",
+            "dagger": "localização da adaga física desconhecida; não desenhar"
+          },
+          "prompt_anchor_ids": [
+            "SNAYMI-A1",
+            "SNAYMI-A2"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        },
+        {
+          "character_id": "FERNANDA",
+          "profile_id": "FERNANDA-12-COMBATE",
+          "reference_ids": [
+            "R-FERNANDA"
+          ],
+          "position": "ao lado",
+          "action": "inicia a caminhada com ele",
+          "expression": "tranquila",
+          "form": "humana",
+          "outfit_id": "FERNANDA-12-COMBATE",
+          "hairstyle_id": "FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS",
+          "temporary_state": {
+            "scars": "cicatrizes de queimadura permanentes; discretas quando não reagem; no presente não há luminosidade ativa nem fogo azul"
+          },
+          "prompt_anchor_ids": [
+            "FERNANDA-A1",
+            "FERNANDA-A2",
+            "FERNANDA-A3"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        }
+      ],
+      "objects": [],
+      "transitions": [],
+      "dialogue": [],
+      "narration": [],
+      "sound_effects": [
+        {
+          "id": "SFX08",
+          "text": "Tap... Tap... Tap..."
+        }
+      ],
+      "source_ids": [
+        "E68"
+      ],
+      "mentioned_not_visible": [],
+      "offscreen_presence": [],
+      "text_area": "balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade",
+      "geometry_note": "referência compositiva flexível; preservar contagem, ordem e legibilidade"
+    },
+    {
+      "id": "P049-P02",
+      "reading_order": 2,
+      "timeline_id": "VILLAGE",
+      "composition": {
+        "type": "rain_on_clothes",
+        "geometry": {
+          "x": 0,
+          "y": 190,
+          "width": 480,
+          "height": 300,
+          "coordinate_space": "1000x1500"
+        },
+        "camera": "Detalhe dos ombros, cabelos e gotas de chuva",
+        "visual_description": "Pequenas gotas atingem os cabelos e as vestimentas dos dois; sem alteração de figurino. Ambiente: Britannia, Vila Sparrow, ruas de terra e construções atingidas pelo ataque anterior; chuva contínua, plantações recebendo água, moradores genéricos recolhendo ferramentas ou buscando abrigo. Sem identificar novos personagens nem acrescentar objetos específicos."
+      },
+      "cast": [
+        {
+          "character_id": "SNAYMI",
+          "profile_id": "SNAYMI-12-BASE",
+          "reference_ids": [
+            "R-SNAYMI"
+          ],
+          "position": "primeiro plano, sobretudo visível",
+          "action": "caminha sob gotas de chuva; a barra do sobretudo começa a balançar",
+          "expression": "firme, exausto",
+          "form": "humano",
+          "outfit_id": "SNAYMI-12-AVENTURA",
+          "hairstyle_id": "SNAYMI-CASTANHO-DESALINHADO",
+          "temporary_state": {
+            "condition": "extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; capaz de caminhar e falar conforme a cena",
+            "mana_control": "sob controle, como declarado por Snaymi nesta cena",
+            "mana_manifestation": "ausente",
+            "modes": "BIOCOLOR e Assassin Mode inativos no presente",
+            "dagger": "localização da adaga física desconhecida; não desenhar"
+          },
+          "prompt_anchor_ids": [
+            "SNAYMI-A1",
+            "SNAYMI-A2"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        },
+        {
+          "character_id": "FERNANDA",
+          "profile_id": "FERNANDA-12-COMBATE",
+          "reference_ids": [
+            "R-FERNANDA"
+          ],
+          "position": "ao lado, cabelo ruivo e uniforme visíveis",
+          "action": "caminha sob as gotas",
+          "expression": "tranquila",
+          "form": "humana",
+          "outfit_id": "FERNANDA-12-COMBATE",
+          "hairstyle_id": "FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS",
+          "temporary_state": {
+            "scars": "cicatrizes de queimadura permanentes; discretas quando não reagem; no presente não há luminosidade ativa nem fogo azul"
+          },
+          "prompt_anchor_ids": [
+            "FERNANDA-A1",
+            "FERNANDA-A2",
+            "FERNANDA-A3"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        }
+      ],
+      "objects": [],
+      "transitions": [],
+      "dialogue": [],
+      "narration": [],
+      "sound_effects": [],
+      "source_ids": [
+        "E68"
+      ],
+      "mentioned_not_visible": [],
+      "offscreen_presence": [],
+      "text_area": "balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade",
+      "geometry_note": "referência compositiva flexível; preservar contagem, ordem e legibilidade"
+    },
+    {
+      "id": "P049-P03",
+      "reading_order": 3,
+      "timeline_id": "VILLAGE",
+      "composition": {
+        "type": "paired_walk",
+        "geometry": {
+          "x": 490,
+          "y": 190,
+          "width": 510,
+          "height": 300,
+          "coordinate_space": "1000x1500"
+        },
+        "camera": "Plano médio lateral, acompanhamento na altura do peito",
+        "visual_description": "O longo sobretudo de Snaymi balança suavemente a cada passo; Fernanda caminha próxima a ele com expressão tranquila. Ambiente: Britannia, Vila Sparrow, ruas de terra e construções atingidas pelo ataque anterior; chuva contínua, plantações recebendo água, moradores genéricos recolhendo ferramentas ou buscando abrigo. Sem identificar novos personagens nem acrescentar objetos específicos."
+      },
+      "cast": [
+        {
+          "character_id": "SNAYMI",
+          "profile_id": "SNAYMI-12-BASE",
+          "reference_ids": [
+            "R-SNAYMI"
+          ],
+          "position": "lado esquerdo do par",
+          "action": "segue pela rua, sobretudo balançando com os passos",
+          "expression": "sereno, atento",
+          "form": "humano",
+          "outfit_id": "SNAYMI-12-AVENTURA",
+          "hairstyle_id": "SNAYMI-CASTANHO-DESALINHADO",
+          "temporary_state": {
+            "condition": "extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; capaz de caminhar e falar conforme a cena",
+            "mana_control": "sob controle, como declarado por Snaymi nesta cena",
+            "mana_manifestation": "ausente",
+            "modes": "BIOCOLOR e Assassin Mode inativos no presente",
+            "dagger": "localização da adaga física desconhecida; não desenhar"
+          },
+          "prompt_anchor_ids": [
+            "SNAYMI-A1",
+            "SNAYMI-A2"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        },
+        {
+          "character_id": "FERNANDA",
+          "profile_id": "FERNANDA-12-COMBATE",
+          "reference_ids": [
+            "R-FERNANDA"
+          ],
+          "position": "junto dele",
+          "action": "mantém-se próxima enquanto caminham",
+          "expression": "tranquila",
+          "form": "humana",
+          "outfit_id": "FERNANDA-12-COMBATE",
+          "hairstyle_id": "FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS",
+          "temporary_state": {
+            "scars": "cicatrizes de queimadura permanentes; discretas quando não reagem; no presente não há luminosidade ativa nem fogo azul"
+          },
+          "prompt_anchor_ids": [
+            "FERNANDA-A1",
+            "FERNANDA-A2",
+            "FERNANDA-A3"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        }
+      ],
+      "objects": [],
+      "transitions": [],
+      "dialogue": [],
+      "narration": [],
+      "sound_effects": [],
+      "source_ids": [
+        "E68"
+      ],
+      "mentioned_not_visible": [],
+      "offscreen_presence": [],
+      "text_area": "balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade",
+      "geometry_note": "referência compositiva flexível; preservar contagem, ordem e legibilidade"
+    },
+    {
+      "id": "P049-P04",
+      "reading_order": 4,
+      "timeline_id": "VILLAGE",
+      "composition": {
+        "type": "villagers_shelter",
+        "geometry": {
+          "x": 0,
+          "y": 500,
+          "width": 1000,
+          "height": 260,
+          "coordinate_space": "1000x1500"
+        },
+        "camera": "Plano geral de vida da vila ao fundo, sem personagens identificáveis",
+        "visual_description": "As plantações recebem a chuva; moradores sem destaque recolhem suas ferramentas ou procuram abrigo sob telhados de construções existentes. Ambiente: Britannia, Vila Sparrow, ruas de terra e construções atingidas pelo ataque anterior; chuva contínua, plantações recebendo água, moradores genéricos recolhendo ferramentas ou buscando abrigo. Sem identificar novos personagens nem acrescentar objetos específicos."
+      },
+      "cast": [],
+      "objects": [],
+      "transitions": [],
+      "dialogue": [],
+      "narration": [],
+      "sound_effects": [],
+      "source_ids": [
+        "E68"
+      ],
+      "mentioned_not_visible": [],
+      "offscreen_presence": [
+        "Snaymi e Fernanda continuam caminhando próximos, fora do enquadramento principal."
+      ],
+      "text_area": "balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade",
+      "geometry_note": "referência compositiva flexível; preservar contagem, ordem e legibilidade"
+    },
+    {
+      "id": "P049-P05",
+      "reading_order": 5,
+      "timeline_id": "VILLAGE",
+      "composition": {
+        "type": "final_departure",
+        "geometry": {
+          "x": 0,
+          "y": 770,
+          "width": 1000,
+          "height": 730,
+          "coordinate_space": "1000x1500"
+        },
+        "camera": "Plano geral vertical profundo da estrada de terra; as duas silhuetas diminuem no horizonte",
+        "visual_description": "Snaymi e Fernanda se afastam gradualmente da cabana e seguem pela estrada de terra, deixando Sparrow para trás. Somente os dois são o foco da partida. Ambiente: Britannia, Vila Sparrow, ruas de terra e construções atingidas pelo ataque anterior; chuva contínua, plantações recebendo água, moradores genéricos recolhendo ferramentas ou buscando abrigo. Sem identificar novos personagens nem acrescentar objetos específicos."
+      },
+      "cast": [
+        {
+          "character_id": "SNAYMI",
+          "profile_id": "SNAYMI-12-BASE",
+          "reference_ids": [
+            "R-SNAYMI"
+          ],
+          "position": "silhueta ao lado de Fernanda",
+          "action": "segue com ela pela estrada para fora da vila",
+          "expression": "determinado",
+          "form": "humano",
+          "outfit_id": "SNAYMI-12-AVENTURA",
+          "hairstyle_id": "SNAYMI-CASTANHO-DESALINHADO",
+          "temporary_state": {
+            "condition": "extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; capaz de caminhar e falar conforme a cena",
+            "mana_control": "sob controle, como declarado por Snaymi nesta cena",
+            "mana_manifestation": "ausente",
+            "modes": "BIOCOLOR e Assassin Mode inativos no presente",
+            "dagger": "localização da adaga física desconhecida; não desenhar"
+          },
+          "prompt_anchor_ids": [
+            "SNAYMI-A1",
+            "SNAYMI-A2"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        },
+        {
+          "character_id": "FERNANDA",
+          "profile_id": "FERNANDA-12-COMBATE",
+          "reference_ids": [
+            "R-FERNANDA"
+          ],
+          "position": "silhueta junto a Snaymi",
+          "action": "segue ao lado dele",
+          "expression": "serena",
+          "form": "humana",
+          "outfit_id": "FERNANDA-12-COMBATE",
+          "hairstyle_id": "FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS",
+          "temporary_state": {
+            "scars": "cicatrizes de queimadura permanentes; discretas quando não reagem; no presente não há luminosidade ativa nem fogo azul"
+          },
+          "prompt_anchor_ids": [
+            "FERNANDA-A1",
+            "FERNANDA-A2",
+            "FERNANDA-A3"
+          ],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null,
+          "visibility": "VISÍVEL"
+        }
+      ],
+      "objects": [],
+      "transitions": [],
+      "dialogue": [],
+      "narration": [
+        {
+          "id": "N05",
+          "text": "Desta vez, apenas os dois.",
+          "kind": "NARRAÇÃO"
+        }
+      ],
+      "sound_effects": [],
+      "source_ids": [
+        "E68"
+      ],
+      "mentioned_not_visible": [],
+      "offscreen_presence": [],
+      "text_area": "balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade",
+      "geometry_note": "Composição ampla e profunda indispensável para a distância crescente e o fechamento; manter somente Snaymi e Fernanda como foco narrativo, moradores já fora do quadro."
+    }
+  ],
+  "request": {
+    "prepared_text": "Capítulo 12, página 049. Mangá 2:3, página vertical 1000x1500 de referência; manter cabeçalho e fólio. Leitura da direita para a esquerda. Preservar exatamente quantidade e ordem dos painéis, acontecimentos e texto literal. Geometria aproximada orienta ritmo; tolerar variações não materiais. Não acrescentar texto, poderes, personagens, armas ou estados não autorizados.\nCONTINUIDADE: as páginas definitivas P001–P040 existem e foram preservadas; P040 termina com Fernanda e Riley do lado de fora da cabana. P041 começa o retorno ao interior conforme o storyboard. As páginas seguintes seguem a continuidade imediata da página definitiva anterior, sem substituir os perfis canônicos. Cada personagem mantém o último estado narrativamente válido; aplique apenas transições autorizadas no storyboard e manifesto. A identidade vem dos perfis ativos e referências canônicas por personagem; ignore o texto decorativo impresso nas fichas visuais.\nINTENÇÃO DA PÁGINA: Acompanhar Snaymi e Fernanda caminhando juntos sob a chuva e fechar o trecho com uma composição ampla que os deixa sós na estrada para fora de Sparrow.\n\nP049-P01 — quadro 1 de 5; área x=0, y=0, largura=1000, altura=180 (referência flexível). Câmera: Plano baixo da estrada molhada junto aos primeiros passos Ação e composição: Snaymi e Fernanda começam a caminhar pelas ruas de Sparrow; a chuva acompanha os passos. Ambiente: Britannia, Vila Sparrow, ruas de terra e construções atingidas pelo ataque anterior; chuva contínua, plantações recebendo água, moradores genéricos recolhendo ferramentas ou buscando abrigo. Sem identificar novos personagens nem acrescentar objetos específicos.\n[Snaymi | SNAYMI-12-BASE] Âncoras visuais: cabelos castanhos volumosos e desalinhados, olhos âmbar; casaco de aventura escuro com gola de pelo e detalhes dourados, túnica escura, cinto marrom, calças e botas. Referência(s) associada(s): R-SNAYMI (IDENTITY). Posição: à frente, começando a caminhar; ação: dá os primeiros passos pela rua; expressão: focado, cansado; forma: humano; figurino: SNAYMI-12-AVENTURA; penteado: SNAYMI-CASTANHO-DESALINHADO; estado temporário: {\"condition\": \"extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; capaz de caminhar e falar conforme a cena\", \"mana_control\": \"sob controle, como declarado por Snaymi nesta cena\", \"mana_manifestation\": \"ausente\", \"modes\": \"BIOCOLOR e Assassin Mode inativos no presente\", \"dagger\": \"localização da adaga física desconhecida; não desenhar\"}.\n[Fernanda | FERNANDA-12-COMBATE] Âncoras visuais: cabelos ruivos longos em rabo de cavalo alto com tranças laterais, olhos âmbar; uniforme imperial de combate escuro com detalhes dourados, luvas, proteções e botas altas; cicatrizes de queimadura permanentes, sem feridas abertas; discretas em repouso e luminosas somente no estado de memória indicado. Referência(s) associada(s): R-FERNANDA (IDENTITY). Posição: ao lado; ação: inicia a caminhada com ele; expressão: tranquila; forma: humana; figurino: FERNANDA-12-COMBATE; penteado: FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS; estado temporário: {\"scars\": \"cicatrizes de queimadura permanentes; discretas quando não reagem; no presente não há luminosidade ativa nem fogo azul\"}.\nEfeito sonoro literal [SFX08]: Tap... Tap... Tap...\nÁrea para texto: balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade.\n\nP049-P02 — quadro 2 de 5; área x=0, y=190, largura=480, altura=300 (referência flexível). Câmera: Detalhe dos ombros, cabelos e gotas de chuva Ação e composição: Pequenas gotas atingem os cabelos e as vestimentas dos dois; sem alteração de figurino. Ambiente: Britannia, Vila Sparrow, ruas de terra e construções atingidas pelo ataque anterior; chuva contínua, plantações recebendo água, moradores genéricos recolhendo ferramentas ou buscando abrigo. Sem identificar novos personagens nem acrescentar objetos específicos.\n[Snaymi | SNAYMI-12-BASE] Âncoras visuais: cabelos castanhos volumosos e desalinhados, olhos âmbar; casaco de aventura escuro com gola de pelo e detalhes dourados, túnica escura, cinto marrom, calças e botas. Referência(s) associada(s): R-SNAYMI (IDENTITY). Posição: primeiro plano, sobretudo visível; ação: caminha sob gotas de chuva; a barra do sobretudo começa a balançar; expressão: firme, exausto; forma: humano; figurino: SNAYMI-12-AVENTURA; penteado: SNAYMI-CASTANHO-DESALINHADO; estado temporário: {\"condition\": \"extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; capaz de caminhar e falar conforme a cena\", \"mana_control\": \"sob controle, como declarado por Snaymi nesta cena\", \"mana_manifestation\": \"ausente\", \"modes\": \"BIOCOLOR e Assassin Mode inativos no presente\", \"dagger\": \"localização da adaga física desconhecida; não desenhar\"}.\n[Fernanda | FERNANDA-12-COMBATE] Âncoras visuais: cabelos ruivos longos em rabo de cavalo alto com tranças laterais, olhos âmbar; uniforme imperial de combate escuro com detalhes dourados, luvas, proteções e botas altas; cicatrizes de queimadura permanentes, sem feridas abertas; discretas em repouso e luminosas somente no estado de memória indicado. Referência(s) associada(s): R-FERNANDA (IDENTITY). Posição: ao lado, cabelo ruivo e uniforme visíveis; ação: caminha sob as gotas; expressão: tranquila; forma: humana; figurino: FERNANDA-12-COMBATE; penteado: FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS; estado temporário: {\"scars\": \"cicatrizes de queimadura permanentes; discretas quando não reagem; no presente não há luminosidade ativa nem fogo azul\"}.\nÁrea para texto: balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade.\n\nP049-P03 — quadro 3 de 5; área x=490, y=190, largura=510, altura=300 (referência flexível). Câmera: Plano médio lateral, acompanhamento na altura do peito Ação e composição: O longo sobretudo de Snaymi balança suavemente a cada passo; Fernanda caminha próxima a ele com expressão tranquila. Ambiente: Britannia, Vila Sparrow, ruas de terra e construções atingidas pelo ataque anterior; chuva contínua, plantações recebendo água, moradores genéricos recolhendo ferramentas ou buscando abrigo. Sem identificar novos personagens nem acrescentar objetos específicos.\n[Snaymi | SNAYMI-12-BASE] Âncoras visuais: cabelos castanhos volumosos e desalinhados, olhos âmbar; casaco de aventura escuro com gola de pelo e detalhes dourados, túnica escura, cinto marrom, calças e botas. Referência(s) associada(s): R-SNAYMI (IDENTITY). Posição: lado esquerdo do par; ação: segue pela rua, sobretudo balançando com os passos; expressão: sereno, atento; forma: humano; figurino: SNAYMI-12-AVENTURA; penteado: SNAYMI-CASTANHO-DESALINHADO; estado temporário: {\"condition\": \"extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; capaz de caminhar e falar conforme a cena\", \"mana_control\": \"sob controle, como declarado por Snaymi nesta cena\", \"mana_manifestation\": \"ausente\", \"modes\": \"BIOCOLOR e Assassin Mode inativos no presente\", \"dagger\": \"localização da adaga física desconhecida; não desenhar\"}.\n[Fernanda | FERNANDA-12-COMBATE] Âncoras visuais: cabelos ruivos longos em rabo de cavalo alto com tranças laterais, olhos âmbar; uniforme imperial de combate escuro com detalhes dourados, luvas, proteções e botas altas; cicatrizes de queimadura permanentes, sem feridas abertas; discretas em repouso e luminosas somente no estado de memória indicado. Referência(s) associada(s): R-FERNANDA (IDENTITY). Posição: junto dele; ação: mantém-se próxima enquanto caminham; expressão: tranquila; forma: humana; figurino: FERNANDA-12-COMBATE; penteado: FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS; estado temporário: {\"scars\": \"cicatrizes de queimadura permanentes; discretas quando não reagem; no presente não há luminosidade ativa nem fogo azul\"}.\nÁrea para texto: balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade.\n\nP049-P04 — quadro 4 de 5; área x=0, y=500, largura=1000, altura=260 (referência flexível). Câmera: Plano geral de vida da vila ao fundo, sem personagens identificáveis Ação e composição: As plantações recebem a chuva; moradores sem destaque recolhem suas ferramentas ou procuram abrigo sob telhados de construções existentes. Ambiente: Britannia, Vila Sparrow, ruas de terra e construções atingidas pelo ataque anterior; chuva contínua, plantações recebendo água, moradores genéricos recolhendo ferramentas ou buscando abrigo. Sem identificar novos personagens nem acrescentar objetos específicos.\nPresença fora de quadro: Snaymi e Fernanda continuam caminhando próximos, fora do enquadramento principal..\nÁrea para texto: balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade.\n\nP049-P05 — quadro 5 de 5; área x=0, y=770, largura=1000, altura=730 (referência flexível). Câmera: Plano geral vertical profundo da estrada de terra; as duas silhuetas diminuem no horizonte Ação e composição: Snaymi e Fernanda se afastam gradualmente da cabana e seguem pela estrada de terra, deixando Sparrow para trás. Somente os dois são o foco da partida. Ambiente: Britannia, Vila Sparrow, ruas de terra e construções atingidas pelo ataque anterior; chuva contínua, plantações recebendo água, moradores genéricos recolhendo ferramentas ou buscando abrigo. Sem identificar novos personagens nem acrescentar objetos específicos.\n[Snaymi | SNAYMI-12-BASE] Âncoras visuais: cabelos castanhos volumosos e desalinhados, olhos âmbar; casaco de aventura escuro com gola de pelo e detalhes dourados, túnica escura, cinto marrom, calças e botas. Referência(s) associada(s): R-SNAYMI (IDENTITY). Posição: silhueta ao lado de Fernanda; ação: segue com ela pela estrada para fora da vila; expressão: determinado; forma: humano; figurino: SNAYMI-12-AVENTURA; penteado: SNAYMI-CASTANHO-DESALINHADO; estado temporário: {\"condition\": \"extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; capaz de caminhar e falar conforme a cena\", \"mana_control\": \"sob controle, como declarado por Snaymi nesta cena\", \"mana_manifestation\": \"ausente\", \"modes\": \"BIOCOLOR e Assassin Mode inativos no presente\", \"dagger\": \"localização da adaga física desconhecida; não desenhar\"}.\n[Fernanda | FERNANDA-12-COMBATE] Âncoras visuais: cabelos ruivos longos em rabo de cavalo alto com tranças laterais, olhos âmbar; uniforme imperial de combate escuro com detalhes dourados, luvas, proteções e botas altas; cicatrizes de queimadura permanentes, sem feridas abertas; discretas em repouso e luminosas somente no estado de memória indicado. Referência(s) associada(s): R-FERNANDA (IDENTITY). Posição: silhueta junto a Snaymi; ação: segue ao lado dele; expressão: serena; forma: humana; figurino: FERNANDA-12-COMBATE; penteado: FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS; estado temporário: {\"scars\": \"cicatrizes de queimadura permanentes; discretas quando não reagem; no presente não há luminosidade ativa nem fogo azul\"}.\nNarração literal [N05]: Desta vez, apenas os dois.\nÁrea para texto: balões/legendas conforme texto literal; sem cobrir rostos ou marcas de identidade.\nDIREÇÃO DE EXECUÇÃO: Uma única página colorida de mangá vertical, proporção aproximada 2:3, com cabeçalho do capítulo e fólio numérico. Reproduza exatamente a quantidade de painéis deste manifesto, sem acrescentar, omitir, dividir ou fundir quadros. Ordem de leitura da direita para a esquerda e de cima para baixo conforme o storyboard. Arte de mangá colorida polida, linhas limpas, anatomia consistente, expressões faciais claras, linguagem corporal natural, sombras suaves e iluminação coerente com a cena; manter continuidade estética com a página 040 observada. Painéis claramente separados e diálogo/som/narração em português exatamente como registrado, legível, sem texto novo, sem marca d'água e sem reproduzir títulos ou textos decorativos das folhas de referência. A geometria orienta a composição e pode variar sem impacto material. Respeite cada bloco de identidade individual, ferimentos, estados e transições; não transfira atributos entre personagens nem invente objetos ou equipamentos. Dagger de Snaymi, arco de Lufa, cajado de Riley, bastão de Brick, espada de Fernanda, escudo e marreta de Zack: não desenhar em posse ou uso quando o estado diz localização não confirmada. Syrax só aparece no recorte de memória separado de P047-P08 e nunca no espaço presente.",
+    "prepared_sha256": "352EC8E39B4072FCCB5C3BF04F9EA0B5DDAEFD4BC891099DDB09DCF641F7BD5E",
+    "character_blocks": [
+      {
+        "panel_id": "P049-P01",
+        "character_id": "SNAYMI",
+        "text": "[Snaymi | SNAYMI-12-BASE] Âncoras visuais: cabelos castanhos volumosos e desalinhados, olhos âmbar; casaco de aventura escuro com gola de pelo e detalhes dourados, túnica escura, cinto marrom, calças e botas. Referência(s) associada(s): R-SNAYMI (IDENTITY). Posição: à frente, começando a caminhar; ação: dá os primeiros passos pela rua; expressão: focado, cansado; forma: humano; figurino: SNAYMI-12-AVENTURA; penteado: SNAYMI-CASTANHO-DESALINHADO; estado temporário: {\"condition\": \"extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; capaz de caminhar e falar conforme a cena\", \"mana_control\": \"sob controle, como declarado por Snaymi nesta cena\", \"mana_manifestation\": \"ausente\", \"modes\": \"BIOCOLOR e Assassin Mode inativos no presente\", \"dagger\": \"localização da adaga física desconhecida; não desenhar\"}.",
+        "anchor_ids": [
+          "SNAYMI-A1",
+          "SNAYMI-A2"
+        ]
+      },
+      {
+        "panel_id": "P049-P01",
+        "character_id": "FERNANDA",
+        "text": "[Fernanda | FERNANDA-12-COMBATE] Âncoras visuais: cabelos ruivos longos em rabo de cavalo alto com tranças laterais, olhos âmbar; uniforme imperial de combate escuro com detalhes dourados, luvas, proteções e botas altas; cicatrizes de queimadura permanentes, sem feridas abertas; discretas em repouso e luminosas somente no estado de memória indicado. Referência(s) associada(s): R-FERNANDA (IDENTITY). Posição: ao lado; ação: inicia a caminhada com ele; expressão: tranquila; forma: humana; figurino: FERNANDA-12-COMBATE; penteado: FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS; estado temporário: {\"scars\": \"cicatrizes de queimadura permanentes; discretas quando não reagem; no presente não há luminosidade ativa nem fogo azul\"}.",
+        "anchor_ids": [
+          "FERNANDA-A1",
+          "FERNANDA-A2",
+          "FERNANDA-A3"
+        ]
+      },
+      {
+        "panel_id": "P049-P02",
+        "character_id": "SNAYMI",
+        "text": "[Snaymi | SNAYMI-12-BASE] Âncoras visuais: cabelos castanhos volumosos e desalinhados, olhos âmbar; casaco de aventura escuro com gola de pelo e detalhes dourados, túnica escura, cinto marrom, calças e botas. Referência(s) associada(s): R-SNAYMI (IDENTITY). Posição: primeiro plano, sobretudo visível; ação: caminha sob gotas de chuva; a barra do sobretudo começa a balançar; expressão: firme, exausto; forma: humano; figurino: SNAYMI-12-AVENTURA; penteado: SNAYMI-CASTANHO-DESALINHADO; estado temporário: {\"condition\": \"extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; capaz de caminhar e falar conforme a cena\", \"mana_control\": \"sob controle, como declarado por Snaymi nesta cena\", \"mana_manifestation\": \"ausente\", \"modes\": \"BIOCOLOR e Assassin Mode inativos no presente\", \"dagger\": \"localização da adaga física desconhecida; não desenhar\"}.",
+        "anchor_ids": [
+          "SNAYMI-A1",
+          "SNAYMI-A2"
+        ]
+      },
+      {
+        "panel_id": "P049-P02",
+        "character_id": "FERNANDA",
+        "text": "[Fernanda | FERNANDA-12-COMBATE] Âncoras visuais: cabelos ruivos longos em rabo de cavalo alto com tranças laterais, olhos âmbar; uniforme imperial de combate escuro com detalhes dourados, luvas, proteções e botas altas; cicatrizes de queimadura permanentes, sem feridas abertas; discretas em repouso e luminosas somente no estado de memória indicado. Referência(s) associada(s): R-FERNANDA (IDENTITY). Posição: ao lado, cabelo ruivo e uniforme visíveis; ação: caminha sob as gotas; expressão: tranquila; forma: humana; figurino: FERNANDA-12-COMBATE; penteado: FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS; estado temporário: {\"scars\": \"cicatrizes de queimadura permanentes; discretas quando não reagem; no presente não há luminosidade ativa nem fogo azul\"}.",
+        "anchor_ids": [
+          "FERNANDA-A1",
+          "FERNANDA-A2",
+          "FERNANDA-A3"
+        ]
+      },
+      {
+        "panel_id": "P049-P03",
+        "character_id": "SNAYMI",
+        "text": "[Snaymi | SNAYMI-12-BASE] Âncoras visuais: cabelos castanhos volumosos e desalinhados, olhos âmbar; casaco de aventura escuro com gola de pelo e detalhes dourados, túnica escura, cinto marrom, calças e botas. Referência(s) associada(s): R-SNAYMI (IDENTITY). Posição: lado esquerdo do par; ação: segue pela rua, sobretudo balançando com os passos; expressão: sereno, atento; forma: humano; figurino: SNAYMI-12-AVENTURA; penteado: SNAYMI-CASTANHO-DESALINHADO; estado temporário: {\"condition\": \"extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; capaz de caminhar e falar conforme a cena\", \"mana_control\": \"sob controle, como declarado por Snaymi nesta cena\", \"mana_manifestation\": \"ausente\", \"modes\": \"BIOCOLOR e Assassin Mode inativos no presente\", \"dagger\": \"localização da adaga física desconhecida; não desenhar\"}.",
+        "anchor_ids": [
+          "SNAYMI-A1",
+          "SNAYMI-A2"
+        ]
+      },
+      {
+        "panel_id": "P049-P03",
+        "character_id": "FERNANDA",
+        "text": "[Fernanda | FERNANDA-12-COMBATE] Âncoras visuais: cabelos ruivos longos em rabo de cavalo alto com tranças laterais, olhos âmbar; uniforme imperial de combate escuro com detalhes dourados, luvas, proteções e botas altas; cicatrizes de queimadura permanentes, sem feridas abertas; discretas em repouso e luminosas somente no estado de memória indicado. Referência(s) associada(s): R-FERNANDA (IDENTITY). Posição: junto dele; ação: mantém-se próxima enquanto caminham; expressão: tranquila; forma: humana; figurino: FERNANDA-12-COMBATE; penteado: FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS; estado temporário: {\"scars\": \"cicatrizes de queimadura permanentes; discretas quando não reagem; no presente não há luminosidade ativa nem fogo azul\"}.",
+        "anchor_ids": [
+          "FERNANDA-A1",
+          "FERNANDA-A2",
+          "FERNANDA-A3"
+        ]
+      },
+      {
+        "panel_id": "P049-P05",
+        "character_id": "SNAYMI",
+        "text": "[Snaymi | SNAYMI-12-BASE] Âncoras visuais: cabelos castanhos volumosos e desalinhados, olhos âmbar; casaco de aventura escuro com gola de pelo e detalhes dourados, túnica escura, cinto marrom, calças e botas. Referência(s) associada(s): R-SNAYMI (IDENTITY). Posição: silhueta ao lado de Fernanda; ação: segue com ela pela estrada para fora da vila; expressão: determinado; forma: humano; figurino: SNAYMI-12-AVENTURA; penteado: SNAYMI-CASTANHO-DESALINHADO; estado temporário: {\"condition\": \"extremamente exausto, ferimento ativo no ombro direito e sinais de sangue/hematomas; capaz de caminhar e falar conforme a cena\", \"mana_control\": \"sob controle, como declarado por Snaymi nesta cena\", \"mana_manifestation\": \"ausente\", \"modes\": \"BIOCOLOR e Assassin Mode inativos no presente\", \"dagger\": \"localização da adaga física desconhecida; não desenhar\"}.",
+        "anchor_ids": [
+          "SNAYMI-A1",
+          "SNAYMI-A2"
+        ]
+      },
+      {
+        "panel_id": "P049-P05",
+        "character_id": "FERNANDA",
+        "text": "[Fernanda | FERNANDA-12-COMBATE] Âncoras visuais: cabelos ruivos longos em rabo de cavalo alto com tranças laterais, olhos âmbar; uniforme imperial de combate escuro com detalhes dourados, luvas, proteções e botas altas; cicatrizes de queimadura permanentes, sem feridas abertas; discretas em repouso e luminosas somente no estado de memória indicado. Referência(s) associada(s): R-FERNANDA (IDENTITY). Posição: silhueta junto a Snaymi; ação: segue ao lado dele; expressão: serena; forma: humana; figurino: FERNANDA-12-COMBATE; penteado: FERNANDA-RABO-DE-CAVALO-COM-TRANÇAS; estado temporário: {\"scars\": \"cicatrizes de queimadura permanentes; discretas quando não reagem; no presente não há luminosidade ativa nem fogo azul\"}.",
+        "anchor_ids": [
+          "FERNANDA-A1",
+          "FERNANDA-A2",
+          "FERNANDA-A3"
+        ]
+      }
+    ],
+    "transmitted_text": null,
+    "transmitted_sha256": null
+  },
+  "tool": {
+    "name": "image_gen.imagegen",
+    "reference_limit": null,
+    "api_gate_supported": false
+  },
+  "candidates": [],
+  "final_candidate_id": null,
+  "trace": [],
+  "visual_review": [],
+  "correction_plan": null,
+  "preflight": {
+    "recorded_fingerprint": null,
+    "status": "PENDING"
+  },
+  "generation_policy": {
+    "max_generation_images_per_page": 3,
+    "max_additional_attempts": 2,
+    "retry_requires_material_critical_or_major_failure": true,
+    "stop_after_three_without_approval": true
+  },
+  "page_review": null
+}

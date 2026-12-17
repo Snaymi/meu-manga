@@ -5,7 +5,7 @@ tipo: registro-de-alteracoes
 status_canon: INICIALIZADO
 fontes:
   - '[[Temporada 2/Capítulo 5 - Explorando opções]]'
-revisado_em: 2026-12-09
+revisado_em: 2026-12-15
 tags: [erebo, continuidade, meu-manga]
 ---
 
@@ -42,3 +42,8 @@ Fonte: resumo canônico de continuidade e páginas 001–090; [[Temporada 2/Cap�
 ## 2026-12-09 — negociação sem execução
 
 Fonte: [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]. Érebo aceita verbalmente um pacto e uma possível redução do selo, mas continua preso; o pacto não entra em vigor e o selo nível 4 permanece o último confirmado.
+
+<!-- t2-cap11-erebo-diary -->
+## 2026-12-15 — Capítulo 11: pacto executado
+
+O acordo verbal do capítulo 9 foi usado pela primeira vez. Snaymi entregou voluntariamente o controle por um minuto e a contenção desceu apenas um nível. Érebo escolheu punir Jamie, desencadeou Unleash the Beast e recusou ser movido pela obrigação de salvar os demais. Ainda assim, a gratidão sincera de Fernanda foi lembrada e precedeu uma ajuda concreta a Miku. O gesto é uma fissura de comportamento observável, não uma redenção nem uma aliança. A dimensão e o destino de Jamie ficaram sem confirmação final. [[Temporada 2/Capítulo 11 - Uma Vingança Fraternal]]

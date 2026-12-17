@@ -26,3 +26,8 @@ Fernanda manifesta a própria mana alaranjada e acerta Érebo. As cicatrizes per
 - Se as chamas claras são controladas ou concedidas por Érebo.
 
 Não atribuir intenções de proteção, posse ou domínio que a fonte não confirma. Para a conexão energética, consulte [[Érebo/03 - Poderes e Combate/Érebo - Manifestações Energéticas]].
+
+<!-- t2-cap11-erebo-fernanda -->
+## Capítulo 11 — gratidão reconhecida
+
+Durante o minuto em que Érebo controlou o corpo de Snaymi, Fernanda perguntou por Snaymi e agradeceu a Érebo diretamente, mesmo depois de ele esclarecer que não precisava ajudá-las. O narrador confirma que ela foi a primeira pessoa em milênios a fazê-lo. Érebo recordou o agradecimento e mais tarde enviou energia negativa a Miku para que pudesse voltar à forma humanoide e fugir. A sequência mostra que o gesto de Fernanda o afetou, mas não estabelece afeto, confiança, redenção ou mudança completa de alinhamento. [[Temporada 2/Capítulo 11 - Uma Vingança Fraternal]]

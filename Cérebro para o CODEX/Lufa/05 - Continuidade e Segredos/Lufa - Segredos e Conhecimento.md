@@ -18,3 +18,8 @@ O grupo dos Seguidores é apontado pelo autor como responsável pela remoção, 
 ## Separação entre autor e personagem
 
 A informação sobre os Seguidores e a remoção relacionada a Érebo é conhecimento de bastidor do autor. Não é conhecimento atual de Lufa ou dos companheiros.
+
+<!-- t2-cap11-lufa-memory -->
+## Confirmação após o capítulo 11
+
+Lufa termina o capítulo 11 sem reconhecer Snaymi e sem recuperar as memórias relacionadas a Érebo. Ela continua reconhecendo outras pessoas e preserva personalidade, reflexos e capacidades; a amnésia é seletiva no estado observado. Os Seguidores seguem identificados pelo autor como responsáveis pela remoção, mas método, escopo exato, duração, reversibilidade e recuperação permanecem desconhecidos. A dor de cabeça aparece no capítulo 10 e não tem resolução final confirmada. Lufa não conhece a causa por enquanto, salvo revelação futura em cena. [[Temporada 2/Capítulo 11 - Uma Vingança Fraternal]]

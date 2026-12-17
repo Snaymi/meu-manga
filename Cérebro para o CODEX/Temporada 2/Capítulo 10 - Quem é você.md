@@ -131,18 +131,11 @@ Lufa desperta, sente dor de cabeça, reconhece Fernanda e não reconhece Snaymi.
 
 O autor confirmou que os seguidores retiraram lembranças de Lufa relacionadas a Érebo, incluindo Snaymi. A cena final confirma primeiro que ela reconhece Fernanda e não reconhece Snaymi. A extensão para outras pessoas, fatos e habilidades não foi testada. Causa individual, método exato, duração, reversibilidade e recuperação permanecem pendentes. Não atribuir a perda ao choque redirecionado por Snaymi.
 
-## Pendências para o capítulo 11
+## Resolução dos ganchos no capítulo 11
 
-- A resposta de Snaymi e a reação de Lufa; se e quando outras memórias serão reconhecidas ou recuperadas.
-- O que Jamie fará e se já identificou o receptáculo.
-- Identidade, destino e possível filiação do manipulador; sua morte não foi confirmada.
-- Retirada segura da fortaleza e saída do Mundo Invertido.
-- Duração e custo da Forma Selvagem consciente; resultado em futuros episódios de sobrecarga.
-- Mecanismo da silhueta azul-negra diante das flechas, nome da percepção de filamentos e regras de criação/dissolução de clones.
-- Recolhimento da espada de Fernanda, recuperação de mana e tempo de recuperação do grupo.
-- Retorno de Syrax, relação com Snaymi e eventual transformação humanoide.
-- Entrega e funcionamento do anel de Merlin; execução do pacto e possível redução do selo seguem pendentes.
+Lufa continua sem reconhecer Snaymi no início e no fim do capítulo 11; permanece com outras lembranças, reflexos e personalidade. A missão de resgate termina com os cinco companheiros reunidos no túnel de Sparrow. Miku sofre sobrecarga externa imposta por Jamie, e Snaymi a acalma absorvendo a energia de Érebo que ela carregava. O confronto com Jamie, o pacto de sessenta segundos, a mudança da contenção para o nível 3, a fuga e o fechamento permanente da passagem estão registrados em [[Temporada 2/Capítulo 11 - Uma Vingança Fraternal]].
 
+Syrax retorna e revela a forma humanoide. Jamie é derrotado e cai inconsciente montanha abaixo; sua condição posterior continua desconhecida. Merlin ainda não entregou o anel, e os núcleos de Sparrow e Liones não aparecem no reencontro. Os detalhes e as perguntas em aberto seguem na ficha do capítulo 11.
 ## Referências
 
 [[Temporada 2/Capítulo 9 - O Terror de um Caçador]] · [[Temporada 2/Referências Visuais/Capítulo 10/Participantes e cenário]] · [[Temporada 2/Capítulo 10 - Preparação]] · [[Temporada 2/Personagens não identificados/Manipulador de Lufa - identidade pendente]] · [[Snaymi/03 - Poderes e Combate/Snaymi - Clones e retorno de memórias]] · [[Meliodas/01 - Identidade/Meliodas - Ficha Mestre]] · [[Zeldris/01 - Identidade/Zeldris - Ficha Mestre]] · [[Merlin/01 - Identidade/Merlin - Ficha Mestre]]

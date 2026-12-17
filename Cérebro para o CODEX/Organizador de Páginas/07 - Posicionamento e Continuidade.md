@@ -3,8 +3,9 @@ id: protocolo-07-posicionamento-e-continuidade
 tipo: protocolo-producao
 agente: organizador-de-paginas
 status: ATIVO
-versao: 1.2
-revisado_em: 2026-12-11
+versao: 1.5
+compatibilidade_operacional: 1.5
+revisado_em: 2026-12-16
 tags: [producao-manga, protocolo, organizador]
 ---
 
@@ -23,3 +24,6 @@ Por painel, registre estado de entrada → ação → alteração autorizada →
 O estado visual e espacial persiste para além da aparição imediatamente anterior. No manifesto externo, marque cada personagem como visível, fora do enquadramento, fora da cena, temporariamente ausente ou retornando. Se ficar ausente por muitas páginas, lotes ou conversas, carregue o último perfil visual válido e aplique somente eventos posteriores confirmados. Ausência não autoriza troca de roupa/penteado, remoção de acessórios, recuperação de ferimento, restauração de roupa danificada ou alteração de forma/arma.
 
 Cada mudança deve identificar evento e fonte, painel/página da transição, estado anterior, mudança autorizada, novo estado e elementos que permanecem. Se não for possível recuperar uma fonte essencial, investigue os registros disponíveis e marque a parte afetada pendente; não use lembrança de conversa como única memória.
+
+## Estados estruturados v1.4
+Por painel, registre entrada, posição, ação, estado e saída; objetos têm ID, proprietário, estado e localização. Mudança exige evento narrativo e fonte autorizadora. Ausência não encerra estado. O JSON externo é validado pelo PGG descrito em [[Protocolo de Produção/15 - Identidade Visual e Confiabilidade Operacional]].

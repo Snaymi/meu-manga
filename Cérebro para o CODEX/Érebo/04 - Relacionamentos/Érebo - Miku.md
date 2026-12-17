@@ -27,3 +27,8 @@ Miku absorve dentro de 800 metros uma quantidade significativa da energia negati
 A natureza de Miku como familiar lendário ainda não foi revelada aos personagens. Não coloque essa informação na fala ou no conhecimento deles sem revelação em cena.
 
 Mais detalhes da absorção: [[Miku/03 - Poderes e Combate/Miku - Percepção e Absorção Energética]].
+
+<!-- t2-cap11-erebo-miku -->
+## Capítulo 11 — energia recebida
+
+Durante o colapso do Mundo Invertido, Érebo enviou uma corrente azul-negativa a Miku. Ela a absorveu, recuperou a forma humanoide habitual e conseguiu fugir. Antes disso, Snaymi havia absorvido a energia de Érebo que Miku carregava para acalmá-la após a sobrecarga de Jamie. As cenas demonstram absorção e mudanças de forma nesta sequência, mas não explicam o efeito sobre Érebo nem significam que Miku conhece sua natureza secreta. [[Temporada 2/Capítulo 11 - Uma Vingança Fraternal]]

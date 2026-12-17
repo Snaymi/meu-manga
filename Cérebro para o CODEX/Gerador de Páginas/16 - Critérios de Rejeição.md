@@ -3,20 +3,21 @@ id: protocolo-16-criterios-de-rejeicao
 tipo: protocolo-producao
 agente: gerador-de-paginas
 status: ATIVO
-versao: 1.2
-revisado_em: 2026-12-11
+versao: 1.5
+compatibilidade_operacional: 1.5
+revisado_em: 2026-12-16
 tags: [producao-manga, protocolo, gerador]
 ---
 
-# Critérios de Rejeição
+# Critérios de Rejeição — v1.5
 
-Classifique defeitos pelo que alteram:
-- **Crítico:** personagem/raça/forma trocada, evento inventado/omitido, spoiler, sentido/locutor de fala errado, poder ou cânone contradito.
-- **Grave:** contagem/ordem/geométria/read flow errados, duplicação, roupa/arma/posição/continuidade errada, anatomia quebrada, fala ausente/duplicada/ilegível, perfil gráfico incompatível.
-- **Moderado:** expressão, enquadramento, profundidade, perspectiva, movimento ou composição que enfraquece intenção.
-- **Leve:** acabamento localizado que não muda leitura, identidade nem informação.
+Aplique a classificação de [[Protocolo de Produção/17 - Aprovação Artística e Economia de Gerações v1.5]].
 
-Crítico/grave rejeita a candidata. Moderado rejeita quando atrapalha intenção/compreensão; leve pode passar com nota. “Acabamento bonito” não compensa desvio narrativo. Para cada falha indique painel, expectativa, resultado e severidade. Validação técnica não é aprovação do autor.
+- **Crítico:** troca/mistura de identidade, cânone ou estado; elenco indevido/ausente quando essencial; contagem incorreta; painel narrativo obrigatório omitido, fundido ou subdividido; contradição canônica. Bloqueia sempre.
+- **Grave:** diálogo, locutor, ação, acontecimento, continuidade, leitura, legibilidade ou anatomia com efeito material. Bloqueia quando a consequência observável altera a compreensão.
+- **Variação artística aceitável:** proporção, altura/largura, posição de divisória, enquadramento, posição ou acabamento sem impacto material. Aprova e não gera nova tentativa.
+
+Não classifique uma diferença geométrica como erro grave por si só. Indique elemento afetado e impacto concreto. “Não verificável” em requisito essencial mantém a decisão pendente; não é aprovação automática. Validação técnica e aprovação autoral permanecem estados distintos.
 
 ## Versão 1.1 — Estados de saída e falha bloqueante
 Estados: CANDIDATA; EM VALIDAÇÃO; REJEITADA; VALIDADA TECNICAMENTE; VALIDADA COM RESSALVAS LEVES; APROVADA PELO AUTOR (somente confirmação explícita). Falha crítica/grave implica REJEITADA, fora da sequência final. “Não verificável” em requisito crítico impede validação técnica; “não aplicável” exige motivo.
@@ -26,4 +27,7 @@ A mensagem direta de autorização para gerar não altera o resultado de qualida
 ## Versão 1.2 — Continuidade do perfil visual
 Troca de figurino, penteado ou acessório sem transição autorizada é falha grave quando rompe continuidade; se alterar a identidade reconhecível ou a forma canônica, classifique como crítica. Rejeite roupa antiga restaurada após ausência, peça perdida sem remoção, trança acrescentada/removida sem fonte, e erro visual de página anterior propagado. Movimento natural do cabelo ou ocultação legítima pela câmera, por si só, não é falha.
 
-Uma contagem válida de 1–9 não é rejeitada por ser curta ou por não cumprir métricas geométricas de variedade. Contagem fora do intervalo sem autorização explícita do autor, ou divergente da planta exata, continua grave. “Não verificável” no perfil/peça essencial impede validação técnica; registre a fonte ausente e o escopo afetado.
+Uma contagem válida de 1–9 não é rejeitada por ser curta nem por não cumprir métricas de variedade. A saída deve corresponder à contagem e à ordem aprovadas, sem painel extra, omitido, fundido ou subdividido. Variação de largura, altura, percentuais ou divisórias, por si só, é aceitável. Bloqueie somente a consequência material observada (por exemplo, fala cortada, conteúdo omitido, leitura confundida), registrando esse efeito como motivo. “Não verificável” em perfil/requisito essencial mantém a revisão pendente; registre a fonte ausente e o escopo afetado.
+
+## Rejeição e estados v1.5
+Rejeite erros críticos/graves de identidade, roupa, penteado, forma, objeto, texto ou continuidade. Preserve a candidata e associe motivo/tentativa; nunca promova candidata rejeitada a final ou referência canônica. Dado não exposto pela ferramenta é NÃO VERIFICÁVEL. Siga a fonte única [[Protocolo de Produção/15 - Identidade Visual e Confiabilidade Operacional]].

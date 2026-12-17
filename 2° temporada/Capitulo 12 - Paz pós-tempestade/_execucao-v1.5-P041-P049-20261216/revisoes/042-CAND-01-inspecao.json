@@ -1,0 +1,166 @@
+{
+  "candidate_id": "T2-C12-P042-CAND-01",
+  "candidate_path": "candidatas/042-tentativa-01.png",
+  "candidate_sha256": "EEEE1FAC1B523AACA83E5E1CEF5E24B43A310E6A474BD36EEDA23E83E46A57C7",
+  "visual_review": [
+    {
+      "panel_id": "P042-P01",
+      "character_id": "ZACK",
+      "expected": "Humano, cabelo/olhos castanhos curtos, armadura azul/prata/dourada, sem escudo/marreta.",
+      "observed": "Identidade e armadura corretas; sem escudo/marreta.",
+      "evidence": "revisoes/042-tentativa-01/042-tentativa-01-01.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P042-P02",
+      "character_id": "MIKU",
+      "expected": "Forma humanoide felina, cabelo escuro/violeta, olhos dourados, traje preto/violeta/dourado; movimento curioso das orelhas.",
+      "observed": "Identidade correta, orelhas curiosas erguidas, cauda com guizo; sem arma.",
+      "evidence": "revisoes/042-tentativa-01/042-tentativa-01-02.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P042-P03",
+      "character_id": "RILEY",
+      "expected": "Elfa, cabelo/olhos verdes, capuz cobre as orelhas, roupa verde/branco/dourado; sem cajado.",
+      "observed": "Identidade e roupa corretas; capuz cobre orelhas; sem cajado.",
+      "evidence": "revisoes/042-tentativa-01/042-tentativa-01-03.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P042-P04",
+      "character_id": "SNAYMI",
+      "expected": "Cabelo castanho desalinhado, olhos âmbar; casaco escuro com gola de pelo castanha; ferimento ativo no ombro direito; forma base.",
+      "observed": "Cabelo/olhos e ferimento correspondem, mas a gola é branca/creme e há marcas vermelhas na face não presentes na continuidade imediatamente anterior.",
+      "evidence": "revisoes/042-tentativa-01/042-tentativa-01-04.png",
+      "severity": "MAJOR",
+      "result": "FAIL",
+      "reason": "Gola diverge do figurino e a face tem marcas novas não estabelecidas; chama mantida sobre a palma.",
+      "category": "OUTFIT",
+      "impact_material": true
+    },
+    {
+      "panel_id": "P042-P05",
+      "character_id": "MIKU",
+      "expected": "Identidade felina, olhos dourados, traje preto/violeta/dourado; orelhas erguidas e cauda balançando.",
+      "observed": "Identidade e estado temporário correspondem; orelhas erguidas, cauda e guizo visíveis.",
+      "evidence": "revisoes/042-tentativa-01/042-tentativa-01-05.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "TEMPORARY_STATE",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P042-P05",
+      "character_id": "SNAYMI",
+      "expected": "Somente mão esquerda/antebraço no quadro; pequena chama azul-negativa contida na palma.",
+      "observed": "Mão esquerda segura chama concentrada; sem projeção corporal ou adaga.",
+      "evidence": "revisoes/042-tentativa-01/042-tentativa-01-05.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "STATE",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P042-P06",
+      "character_id": "SNAYMI",
+      "expected": "Cabelo/olhos castanhos/âmbar, gola castanha, ferimento ativo no ombro direito, mana sob controle; sem modos.",
+      "observed": "Identidade/ferimento visíveis; gola branca/creme, marcas de sangue tipo corte na face, chama azul localizada sem aura.",
+      "evidence": "revisoes/042-tentativa-01/042-tentativa-01-06.png",
+      "severity": "MAJOR",
+      "result": "FAIL",
+      "reason": "Divergência de gola; marca facial não estabelecida na continuidade.",
+      "category": "OUTFIT",
+      "impact_material": true
+    },
+    {
+      "panel_id": "P042-P06",
+      "character_id": "MIKU",
+      "expected": "Humanoide felina; cabelo escuro/violeta, orelhas erguidas e cauda balançando.",
+      "observed": "Parte posterior de cabeça/orelhas e cauda visíveis, compatíveis com estado levantado/balançando.",
+      "evidence": "revisoes/042-tentativa-01/042-tentativa-01-06.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "TEMPORARY_STATE",
+      "impact_material": false
+    }
+  ],
+  "page_review": {
+    "candidate_id": "T2-C12-P042-CAND-01",
+    "panel_count_expected": 6,
+    "panel_count_observed": 6,
+    "checks": [
+      {
+        "category": "PANEL_COUNT",
+        "expected": "6 painéis planejados",
+        "observed": "6 painéis claramente separados",
+        "result": "PASS",
+        "severity": "INFO",
+        "impact_material": false,
+        "evidence": "Imagem completa e inspeção de cada quadro."
+      },
+      {
+        "category": "READING_ORDER",
+        "expected": "P01–P06 em ordem RTL, de cima para baixo.",
+        "observed": "O par P02/P03 está invertido (P03 à direita); o par P05/P06 está invertido (P06 à direita).",
+        "result": "FAIL",
+        "severity": "MAJOR",
+        "impact_material": true,
+        "evidence": "Imagem completa e recortes P02/P03/P05/P06."
+      },
+      {
+        "category": "NARRATIVE",
+        "expected": "Perguntas, reação de Miku e demonstração controlada da chama seguem a sequência planejada.",
+        "observed": "Os acontecimentos estão presentes; chama permanece localizada sobre a palma; ordem visual dos pares está registrada separadamente.",
+        "result": "PASS",
+        "severity": "INFO",
+        "impact_material": false,
+        "evidence": "Recortes P01–P06."
+      },
+      {
+        "category": "DIALOGUE_LEGIBILITY",
+        "expected": "D45, D46, D47 e D48 exatamente como no storyboard.",
+        "observed": "As palavras são legíveis, mas todos os balões recebem um ponto extra após a pontuação terminal (ex.: “chefe?.”, “Miku?.” e ponto após emoji).",
+        "result": "FAIL",
+        "severity": "MINOR",
+        "impact_material": false,
+        "evidence": "Recortes P01/P02/P03/P06."
+      },
+      {
+        "category": "CONTINUITY",
+        "expected": "Gola castanha e condição de Snaymi coerente com P041; disposição preserva ordem RTL.",
+        "observed": "Gola clara e marcas faciais não mostradas em P041; ambas as fileiras de pares induzem ordem reversa.",
+        "result": "FAIL",
+        "severity": "MAJOR",
+        "impact_material": true,
+        "evidence": "P041.png e recortes P04/P06."
+      },
+      {
+        "category": "GEOMETRY",
+        "expected": "A geometria deve permitir a ordem narrativa RTL.",
+        "observed": "P02/P03 e P05/P06 posicionados no sentido contrário à ordem de leitura.",
+        "result": "FAIL",
+        "severity": "MAJOR",
+        "impact_material": true,
+        "evidence": "Imagem completa."
+      }
+    ]
+  },
+  "status": "REJECTED",
+  "reviewed_at": "2026-12-16T23:59:57.1952778-03:00"
+}

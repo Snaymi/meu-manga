@@ -2,12 +2,12 @@
 id: fernanda-fernanda-diario-de-evolucao
 personagem: Fernanda
 tipo: registro
-status_canon: "CANÔNICO; DIÁRIO ATUALIZADO ATÉ CAPÍTULO 10"
+status_canon: "CANÔNICO; DIÁRIO ATUALIZADO ATÉ CAPÍTULO 11"
 fontes:
   - "[[99 - Fontes Originais/Fernanda - Ficha Canônica Consolidada.txt]]"
   - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
 tags: [fernanda, meu-manga]
-revisado_em: 2026-12-11
+revisado_em: 2026-12-15
 ---
 
 # Diário de Evolução
@@ -111,3 +111,8 @@ Fonte: [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]. Fernanda auxilia o
 ## Capítulo 10 — vitória sobre Rubus e amparo a Lufa
 
 Fonte: [[Temporada 2/Capítulo 10 - Quem é você]]. Fernanda protege Syrax durante a libertação e usa a Espada do Rei Caído e sua própria mana/fogo para derrotar Rubus. O desfecho exige quase toda a mana que ainda tinha e a deixa muito exausta; o capítulo não confirma mana zerada. Ao final, ampara Lufa quando ela desmaia e permanece ao lado dela no despertar. Esse feito não é atribuído ao BIOCOLOR nem a Snaymi.
+
+<!-- t2-cap11-fernanda-diary -->
+## 2026-12-15 — Capítulo 11 encerrado
+
+Fernanda protege Lufa e Miku, foge da fortaleza e confronta verbalmente Érebo para saber de Snaymi. Mesmo sabendo que a entidade não se considera obrigada a ajudá-las, agradece-lhe; o gesto é lembrado e precede a energia enviada a Miku. Depois, Fernanda se reúne com Snaymi e declara, por suas ações, que quer seu retorno ao grupo. A declaração de amor vem dele; não há resposta recíproca equivalente, beijo ou oficialização. Ela participa fisicamente do fechamento da fenda, sustentando o braço esquerdo dele. [[Temporada 2/Capítulo 11 - Uma Vingança Fraternal]]

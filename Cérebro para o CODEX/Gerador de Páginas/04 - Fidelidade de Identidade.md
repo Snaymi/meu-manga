@@ -3,8 +3,9 @@ id: protocolo-04-fidelidade-de-identidade
 tipo: protocolo-producao
 agente: gerador-de-paginas
 status: ATIVO
-versao: 1.2
-revisado_em: 2026-12-11
+versao: 1.5
+compatibilidade_operacional: 1.5
+revisado_em: 2026-12-16
 tags: [producao-manga, protocolo, gerador]
 ---
 
@@ -21,3 +22,6 @@ Associe explicitamente descrição, personagem, figurino e referência. Em pain�
 
 ## Versão 1.2 — Perfil ativo e retorno
 Antes de comparar a candidata, recupere o perfil visual ativo do manifesto e compare-o às fontes associadas. Valide identidade permanente e aparência vigente separadamente. Para cabelo, confira cor, comprimento, estrutura, franja/divisão, preso/solto, tranças e acessórios; movimento natural por vento, gravidade, combate ou umidade não autoriza nova estrutura. Ao retornar após ausência, aplique o último estado válido e não escolha uma versão antiga. Sem evidência suficiente, marque NÃO VERIFICÁVEL.
+
+## VIV por painel v1.4
+Compare cada pessoa com perfil e âncoras discriminativas vinculados às fontes; registre esperado/observado/evidência/gravidade/resultado. Câmera e iluminação podem ocultar traços sem mudá-los. Os metadados do gate não substituem julgamento visual. Ver [[Protocolo de Produção/15 - Identidade Visual e Confiabilidade Operacional]].

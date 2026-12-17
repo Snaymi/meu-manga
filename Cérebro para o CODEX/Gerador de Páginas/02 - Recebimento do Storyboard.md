@@ -3,8 +3,9 @@ id: protocolo-02-recebimento-do-storyboard
 tipo: protocolo-producao
 agente: gerador-de-paginas
 status: ATIVO
-versao: 1.2
-revisado_em: 2026-12-11
+versao: 1.5
+compatibilidade_operacional: 1.5
+revisado_em: 2026-12-16
 tags: [producao-manga, protocolo, gerador]
 ---
 
@@ -21,3 +22,6 @@ A autorização não elimina validação técnica. Verifique inconsistência ess
 
 ## Versão 1.2 — Campos visuais obrigatórios
 Confirme que cada página indica intenção narrativa/emocional, objetivo, acontecimento de maior destaque, quantidade exata de 1–9 painéis, planta e ordem, perfil visual ativo e estado inicial/final. O pacote deve trazer manifesto externo com todos os personagens do trecho, os que permanecem no ambiente e os ausentes/retornando, referências associadas e validade do perfil. Se não houver perfil ou transição essencial, marque pendente e interrompa apenas o trecho dependente; não invente roupa ou penteado.
+
+## Recebimento v1.4
+Além do storyboard aprovado, exija manifesto JSON correspondente e coerente com página, elenco, perfis, referências e contagem. Divergência crítica bloqueia só a página dependente até resolução. Aplique [[Protocolo de Produção/15 - Identidade Visual e Confiabilidade Operacional]].

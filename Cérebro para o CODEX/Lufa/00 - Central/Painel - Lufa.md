@@ -2,11 +2,11 @@
 id: lufa-painel
 personagem: Lufa
 tipo: painel
-status_canon: "CANÔNICO; ESTADO ATUALIZADO ATÉ O CAPÍTULO 10"
+status_canon: "CANÔNICO; ESTADO ATUALIZADO ATÉ O CAPÍTULO 11"
 fontes:
   - "[[Lufa/99 - Fontes Originais/Ficha Canônica Consolidada - Lufa.txt]]"
 tags: [lufa, meu-manga]
-revisado_em: 2026-12-11
+revisado_em: 2026-12-15
 ---
 
 # Cérebro narrativo — Lufa
@@ -35,6 +35,6 @@ Sua precisão natural não depende de mana. Pode multiplicar flechas até trinta
 - O disparo supersônico não é instantâneo.
 - No final do capítulo 10, Lufa reconhece Fernanda e não reconhece Snaymi. O autor confirmou que os Seguidores removeram lembranças relacionadas a Érebo, incluindo Snaymi; método, escopo, duração e recuperação estão pendentes. Consulte [[Lufa/05 - Continuidade e Segredos/Lufa - Segredos e Conhecimento]].
 
-## Continuidade mais recente — capítulo 10
+## Continuidade mais recente — capítulo 11
 
-Na fortaleza do Mundo Invertido, Lufa foi libertada do controle mágico e acordou com dor de cabeça. Reconheceu Fernanda, mas não Snaymi. As demais memórias e a recuperação não foram esclarecidas. Consulte [[Temporada 2/Capítulo 10 - Quem é você]] e [[Lufa/05 - Continuidade e Segredos/Lufa - Estado Atual]].
+Lufa escapou do Mundo Invertido com Fernanda e Miku e está no túnel de Sparrow. Continua sem reconhecer Snaymi; preserva as demais memórias, personalidade, reflexos e capacidades observadas. A dor de cabeça permanece sem desfecho definido. Ainda não reencontrou Brick, Riley e Zack. Consulte [[Lufa/05 - Continuidade e Segredos/Lufa - Estado Atual]] e [[Temporada 2/Capítulo 11 - Uma Vingança Fraternal]].

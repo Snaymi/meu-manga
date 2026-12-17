@@ -1,0 +1,180 @@
+{
+  "protocol_version": "1.4",
+  "chapter": {
+    "id": "PREENCHER-ID-DO-CAPITULO",
+    "season": 0,
+    "number": 0,
+    "title": "PREENCHER"
+  },
+  "page_number": 0,
+  "storyboard": {
+    "id": "PREENCHER-ID-DO-STORYBOARD",
+    "path": "PREENCHER/caminho/relativo/storyboard.md",
+    "status": "APPROVED"
+  },
+  "panel_count": 0,
+  "roster": [],
+  "characters": [
+    {
+      "id": "PREENCHER-ID-INEQUIVOCO",
+      "name": "PREENCHER-NOME",
+      "aliases": []
+    }
+  ],
+  "profiles": [
+    {
+      "id": "PREENCHER-ID-DO-PERFIL",
+      "character_id": "PREENCHER-ID-INEQUIVOCO",
+      "status": "ACTIVE",
+      "valid_from_page": 1,
+      "valid_to_page": null,
+      "form": "PREENCHER-FORMA",
+      "outfit_id": "PREENCHER-FIGURINO",
+      "hairstyle_id": "PREENCHER-PENTEADO",
+      "temporary_state": {},
+      "sources": [
+        {
+          "id": "S1",
+          "path": "PREENCHER/caminho/da/fonte-canonica.md",
+          "kind": "CANONICAL",
+          "field": "PREENCHER-CAMPO"
+        }
+      ],
+      "anchors": [
+        {
+          "id": "PREENCHER-ANCORA-1",
+          "text": "PREENCHER-TRAÇO DISCRIMINATIVO CONFIRMADO",
+          "source_id": "S1"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "R1",
+      "path": "PREENCHER/caminho/referencia.png",
+      "character_id": "PREENCHER-ID-INEQUIVOCO",
+      "profile_id": "PREENCHER-ID-DO-PERFIL",
+      "purpose": "IDENTITY",
+      "active": true,
+      "selected": true,
+      "essential": true,
+      "deliverability": "AVAILABLE",
+      "sha256": "PREENCHER-64-HEX-DO-ARQUIVO",
+      "status": "PREPARADA PARA ENVIO",
+      "history": [
+        "LOCALIZADA",
+        "LIDA",
+        "INSPECIONADA",
+        "SELECIONADA",
+        "PREPARADA PARA ENVIO"
+      ],
+      "inspection": {
+        "status": "PASS",
+        "visual_subject_id": "PREENCHER-ID-INEQUIVOCO",
+        "evidence": "PREENCHER-OBSERVACAO REAL DA INSPECAO VISUAL"
+      }
+    }
+  ],
+  "panels": [
+    {
+      "id": "P01",
+      "timeline_id": "main",
+      "composition": {
+        "type": "PREENCHER-LIVREMENTE"
+      },
+      "cast": [
+        {
+          "character_id": "PREENCHER-ID-INEQUIVOCO",
+          "profile_id": "PREENCHER-ID-DO-PERFIL",
+          "reference_ids": ["R1"],
+          "position": "PREENCHER",
+          "action": "PREENCHER",
+          "expression": "PREENCHER",
+          "form": "PREENCHER-FORMA",
+          "outfit_id": "PREENCHER-FIGURINO",
+          "hairstyle_id": "PREENCHER-PENTEADO",
+          "temporary_state": {},
+          "prompt_anchor_ids": ["PREENCHER-ANCORA-1"],
+          "occluded_anchor_ids": [],
+          "occlusion_reason": null
+        }
+      ],
+      "objects": [],
+      "transitions": []
+    }
+  ],
+  "request": {
+    "prepared_text": "PREENCHER-COM-O-PEDIDO-MONTADO",
+    "prepared_sha256": "PREENCHER-SHA256-DO-TEXTO-UTF8",
+    "character_blocks": [
+      {
+        "panel_id": "P01",
+        "character_id": "PREENCHER-ID-INEQUIVOCO",
+        "text": "PREENCHER-BLOCO INDIVIDUAL COM AS ÂNCORAS VISIVEIS",
+        "anchor_ids": ["PREENCHER-ANCORA-1"]
+      }
+    ],
+    "transmitted_text": null,
+    "transmitted_sha256": null
+  },
+  "tool": {
+    "name": "image_gen.imagegen",
+    "reference_limit": null,
+    "api_gate_supported": false
+  },
+  "candidates": [],
+  "final_candidate_id": null,
+  "trace": [
+    {
+      "attempt_id": "PREENCHER",
+      "page_id": "PREENCHER",
+      "attempt_number": 1,
+      "page_started": false,
+      "generation_called": false,
+      "tool_rejected": false,
+      "rejected_candidates": 0,
+      "corrections": 0,
+      "author_intervention": false,
+      "visual_review_done": false,
+      "failure_categories": [],
+      "recurrence": false,
+      "credits_consumed": null,
+      "timestamp": "PREENCHER-ISO-8601",
+      "manifest_id": "PREENCHER",
+      "preflight_status": "PREENCHER",
+      "preflight_fingerprint": "PREENCHER",
+      "prepared_prompt_sha256": "PREENCHER",
+      "transmitted_prompt_sha256": null,
+      "prepared_reference_ids": [],
+      "sent_reference_ids": [],
+      "attachment_order": [],
+      "tool_name": "PREENCHER",
+      "tool_version": null,
+      "tool_response": "PREENCHER-OU-NAO-VERIFICAVEL",
+      "acceptance_receipt": null,
+      "candidate_path": null,
+      "visual_review_id": null,
+      "rejection_reason": null,
+      "correction_method": null,
+      "outcome": "PREENCHER"
+    }
+  ],
+  "visual_review": [
+    {
+      "panel_id": "P01",
+      "character_id": "PREENCHER-ID-INEQUIVOCO",
+      "expected": "PREENCHER-TRAÇO/Figurino/Estado",
+      "observed": "PREENCHER-OBSERVACAO",
+      "evidence": "PREENCHER-POSICAO OU DESCRICAO OBSERVADA",
+      "severity": "CRITICAL|MAJOR|MINOR",
+      "result": "PASS|FAIL|NOT_VERIFIABLE|NOT_APPLICABLE",
+      "reason": null
+    }
+  ],
+  "correction_plan": null,
+  "preflight": {
+    "recorded_fingerprint": null,
+    "status": "PENDING"
+  }
+}

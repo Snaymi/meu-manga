@@ -3,8 +3,9 @@ id: protocolo-19-limitacoes-e-metodos-alternativos
 tipo: protocolo-producao
 agente: gerador-de-paginas
 status: ATIVO
-versao: 1.2
-revisado_em: 2026-12-11
+versao: 1.5
+compatibilidade_operacional: 1.5
+revisado_em: 2026-12-16
 tags: [producao-manga, protocolo, gerador]
 ---
 
@@ -18,3 +19,6 @@ Fluxos possíveis, sujeitos a suporte e autorização: página inteira em uma ge
 Capacidades e limites são associados à ferramenta/sessão/data testada. Cinco referências permanece observação provisória, não limite universal. Mantenha separados: método comprovado, método proposto e método não testado. Nesta versão, não houve novo teste de máscaras, edição localizada, composição externa, geração em grupos, letreiramento separado ou referências geométricas visuais.
 
 Compare conceitualmente fidelidade, consistência, chamadas e trabalho operacional, mas não apresente hipótese como capacidade existente. Não gerar testes fora do escopo; pedir decisão somente se falta de capacidade bloquear requisito essencial.
+
+## Limitações documentadas v1.4
+Não presuma limite de referências, recibo, controle localizado ou consumo de créditos se não expostos pela ferramenta. Diferencie capacidade não verificada de falha real. Sem gate técnico suportado, aplique PGG operacional e registre fingerprint/limites. Fonte: [[Protocolo de Produção/15 - Identidade Visual e Confiabilidade Operacional]].

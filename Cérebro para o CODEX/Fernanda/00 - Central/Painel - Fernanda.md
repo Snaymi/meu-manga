@@ -6,7 +6,7 @@ status_canon: CANÔNICO; VISUALMENTE CONFIRMADO; PENDENTE
 fontes:
   - "[[99 - Fontes Originais/Fernanda - Ficha Canônica Consolidada.txt]]"
 tags: [fernanda, meu-manga]
-revisado_em: 2026-12-02
+revisado_em: 2026-12-15
 ---
 
 # Cérebro narrativo — Fernanda
@@ -34,6 +34,6 @@ Fernanda tem 18 anos, é humana, aventureira e segunda protagonista. Nasceu e cr
 - **PENDENTE:** ponto não resolvido ou futuro ainda não narrado.
 - **PROPOSTA CRIATIVA:** sugestão não aprovada; não consta como fato.
 
-## Continuidade mais recente — capítulo 6
+## Continuidade mais recente — capítulo 11
 
-Fernanda manifestou chamas naturais alaranjadas numa coluna contínua de quase 5 km e conseguiu desativá-las ao se tranquilizar, com orientação de Merlin. Diferenciar do brilho azul-claro das cicatrizes. Consulte [[Temporada 2/Capítulo 6 - Outra Perspectiva]].
+Fernanda fugiu com Lufa e Miku, agradeceu diretamente a Érebo e reencontrou Snaymi no túnel de Sparrow. Ele declarou que a ama; ela pediu que voltasse para o grupo. Não houve declaração verbal equivalente, beijo ou namoro oficial. Ela o amparou para fechar a fenda e termina exausta, com a mana ainda reduzida. [[Temporada 2/Capítulo 11 - Uma Vingança Fraternal]]

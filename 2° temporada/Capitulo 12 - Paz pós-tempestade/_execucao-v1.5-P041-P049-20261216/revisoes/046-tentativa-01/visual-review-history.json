@@ -1,0 +1,261 @@
+{
+  "candidate_id": "T2-C12-P046-CAND-01",
+  "visual_review": [
+    {
+      "panel_id": "P046-P03",
+      "character_id": "SNAYMI",
+      "expected": "Cabelo castanho/olhos âmbar, casaco escuro com gola castanha, ombro direito ferido; sem chama ou adaga.",
+      "observed": "Identidade, gola, ombro e estado corretos; mana ausente.",
+      "evidence": "revisoes/046-tentativa-01/046-tentativa-01-03.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "CONTINUITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P046-P03",
+      "character_id": "BRICK",
+      "expected": "Muito musculoso, cabelo castanho, roupa vermelho-alaranjada/dourada, contas escuras; sem bastão.",
+      "observed": "Cabelo/porte/roupa/contas correspondem; sem bastão.",
+      "evidence": "revisoes/046-tentativa-01/046-tentativa-01-03.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P046-P03",
+      "character_id": "ZACK",
+      "expected": "Cabelo/olhos castanhos, armadura azul/prata/dourada; sem escudo ou marreta.",
+      "observed": "Armadura e cabelo correspondem; nenhum equipamento não autorizado.",
+      "evidence": "revisoes/046-tentativa-01/046-tentativa-01-03.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P046-P03",
+      "character_id": "MIKU",
+      "expected": "Humanoide felina de cabelo escuro/violeta, olhos dourados, traje preto/violeta/dourado; orelhas baixas, cauda em movimento.",
+      "observed": "Cores, rosto e traje correspondem; orelhas baixas; cauda não visível no enquadramento.",
+      "evidence": "revisoes/046-tentativa-01/046-tentativa-01-03.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "TEMPORARY_STATE",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P046-P03",
+      "character_id": "RILEY",
+      "expected": "Cabelo/olhos verdes, capuz cobrindo orelhas élficas, roupa verde/branca/dourada; sem cajado.",
+      "observed": "Capuz e roupa correspondem; orelhas cobertas; sem cajado.",
+      "evidence": "revisoes/046-tentativa-01/046-tentativa-01-03.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P046-P03",
+      "character_id": "FERNANDA",
+      "expected": "Cabelo ruivo preso com tranças, olhos âmbar, uniforme escuro/dourado; face sem marca nova; sem fogo/luminosidade.",
+      "observed": "Identidade e uniforme correspondem; rosto sem marca, sem fogo/luminosidade.",
+      "evidence": "revisoes/046-tentativa-01/046-tentativa-01-03.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P046-P03",
+      "character_id": "LUFA",
+      "expected": "Cabelo negro longo, olhos âmbar, roupa verde/creme/couro marrom; sem arco.",
+      "observed": "Cabelo, flor e vestimenta correspondem; sem arco.",
+      "evidence": "revisoes/046-tentativa-01/046-tentativa-01-03.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P046-P04",
+      "character_id": "ZACK",
+      "expected": "Close de Zack piscando e perguntando; cabelo/olhos castanhos, armadura azul/prata/dourada; sem equipamento.",
+      "observed": "Identidade e armadura correspondem; piscar e fala D61 aparecem; sem arma.",
+      "evidence": "revisoes/046-tentativa-01/046-tentativa-01-04.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P046-P05",
+      "character_id": "FERNANDA",
+      "expected": "Fernanda caminha ao lado de Snaymi, cabelo ruivo/tranças, olhos âmbar, uniforme escuro/dourado.",
+      "observed": "Identidade/figurino corretos; expressão afetuosa e ação correspondem; sem marca facial.",
+      "evidence": "revisoes/046-tentativa-01/046-tentativa-01-05.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P046-P05",
+      "character_id": "SNAYMI",
+      "expected": "Cabelo castanho, gola marrom, ferimento no ombro direito; face limpa, sem chama.",
+      "observed": "Gola e ferimento contínuos, rosto limpo, sem poder visível.",
+      "evidence": "revisoes/046-tentativa-01/046-tentativa-01-05.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "CONTINUITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P046-P06",
+      "character_id": "FERNANDA",
+      "expected": "Mãos atrás das costas, sorriso discreto envergonhado; uniforme escuro/dourado, sem fogo.",
+      "observed": "Pose e expressão correspondem; uniforme e rosto sem divergência.",
+      "evidence": "revisoes/046-tentativa-01/046-tentativa-01-06.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "TEMPORARY_STATE",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P046-P06",
+      "character_id": "SNAYMI",
+      "expected": "Ao lado de Fernanda, gola castanha, ombro ferido, sem adaga/chama.",
+      "observed": "Identidade/roupa/ferimento correspondem; sem adaga ou chama.",
+      "evidence": "revisoes/046-tentativa-01/046-tentativa-01-06.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "CONTINUITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P046-P06",
+      "character_id": "ZACK",
+      "expected": "Olha entre Fernanda e Snaymi; armadura azul/prata/dourada, sem escudo/marreta.",
+      "observed": "Zack visível à esquerda, armadura correta, gesto de surpresa; sem equipamento.",
+      "evidence": "revisoes/046-tentativa-01/046-tentativa-01-06.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P046-P06",
+      "character_id": "RILEY",
+      "expected": "Sorri, cabelo verde, capuz cobrindo orelhas, roupa verde/branca/dourada; sem cajado.",
+      "observed": "Capuz/roupa/cabelo correspondem; sem cajado.",
+      "evidence": "revisoes/046-tentativa-01/046-tentativa-01-06.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "IDENTITY",
+      "impact_material": false
+    },
+    {
+      "panel_id": "P046-P06",
+      "character_id": "MIKU",
+      "expected": "Humanoide felina, cabelo escuro/violeta, olhos dourados; uma orelha ergue-se, cauda em movimento.",
+      "observed": "Identidade e roupa correspondem; uma orelha erguida, outra baixa; cauda fora do enquadramento.",
+      "evidence": "revisoes/046-tentativa-01/046-tentativa-01-06.png",
+      "severity": "INFO",
+      "result": "PASS",
+      "reason": null,
+      "category": "TEMPORARY_STATE",
+      "impact_material": false
+    }
+  ],
+  "page_review": {
+    "candidate_id": "T2-C12-P046-CAND-01",
+    "panel_count_expected": 6,
+    "panel_count_observed": 6,
+    "checks": [
+      {
+        "category": "PANEL_COUNT",
+        "expected": "6 painéis",
+        "observed": "6 quadros distintos.",
+        "result": "PASS",
+        "severity": "INFO",
+        "impact_material": false,
+        "evidence": "Imagem completa e seis recortes P01–P06."
+      },
+      {
+        "category": "READING_ORDER",
+        "expected": "P01–P06 RTL, direita para esquerda e de cima para baixo.",
+        "observed": "P01–P03 e P06 full width; P04 à direita de P05.",
+        "result": "PASS",
+        "severity": "INFO",
+        "impact_material": false,
+        "evidence": "Imagem completa."
+      },
+      {
+        "category": "NARRATIVE",
+        "expected": "Chuva intensifica; Snaymi anuncia retorno e busca não identificada; Zack pergunta; Fernanda se posiciona e responde.",
+        "observed": "A sequência de eventos e o objeto não especificado foram preservados.",
+        "result": "PASS",
+        "severity": "INFO",
+        "impact_material": false,
+        "evidence": "Recortes P01–P06."
+      },
+      {
+        "category": "DIALOGUE_LEGIBILITY",
+        "expected": "D60, D61 e D62 exatos e legíveis.",
+        "observed": "Três falas legíveis, atribuídas e sem texto extra.",
+        "result": "PASS",
+        "severity": "INFO",
+        "impact_material": false,
+        "evidence": "Recortes P03/P04/P06."
+      },
+      {
+        "category": "IDENTITY",
+        "expected": "Elenco de cada painel igual ao manifesto; Brick e Lufa ausentes de P06.",
+        "observed": "Brick e Lufa estão claramente visíveis no fundo de P06, embora não constem no cast desse painel.",
+        "result": "FAIL",
+        "severity": "CRITICAL",
+        "impact_material": true,
+        "evidence": "Recorte P046-P06; manifesto P046-P06.cast lista somente FERNANDA, SNAYMI, ZACK, RILEY e MIKU."
+      },
+      {
+        "category": "CONTINUITY",
+        "expected": "Roupas/ferimentos/estados atuais; sem trovões/relâmpagos, poderes ou pistas da coisa.",
+        "observed": "Figurinos e estados correspondem; não há raio/trovão explícito nem objeto mostrado; Miku ergue uma orelha em P06.",
+        "result": "PASS",
+        "severity": "INFO",
+        "impact_material": false,
+        "evidence": "P045 final e recortes P01–P06."
+      },
+      {
+        "category": "GEOMETRY",
+        "expected": "Geometria flexível preserva sequência e contagem.",
+        "observed": "Painéis distintos, pares e blocos em ordem de leitura.",
+        "result": "PASS",
+        "severity": "INFO",
+        "impact_material": false,
+        "evidence": "Imagem completa."
+      }
+    ]
+  },
+  "review_result": {
+    "status": "BLOQUEADO",
+    "blocker": "IDENTITY falhou em requisito canônico (CRITICAL)",
+    "approval_granted": false
+  },
+  "trace_id": "T2-C12-P046-ATT-01"
+}

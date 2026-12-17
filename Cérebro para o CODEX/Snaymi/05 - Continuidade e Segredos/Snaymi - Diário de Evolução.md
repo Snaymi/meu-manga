@@ -2,12 +2,12 @@
 id: snaymi-diario-de-evolucao
 personagem: Snaymi
 tipo: registro
-status_canon: "CANÔNICO; DIÁRIO ATUALIZADO ATÉ CAPÍTULO 10"
+status_canon: "CANÔNICO; DIÁRIO ATUALIZADO ATÉ CAPÍTULO 11"
 fontes:
   - "[[99 - Fontes Originais/Quem é Snaymi.txt]]"
   - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
 tags: [snaymi, meu-manga]
-revisado_em: 2026-12-11
+revisado_em: 2026-12-15
 ---
 
 # Diário de Evolução
@@ -119,3 +119,8 @@ Fonte autoral: [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]. Snaymi rec
 ## Capítulo 10 — informação, proteção e custo pessoal
 
 Fonte: [[Temporada 2/Capítulo 10 - Quem é você]]. Snaymi recebe memórias de clones após dissoluções voluntárias e usa energia dourada para redirecionar para si um choque mágico que poderia atingir Lufa. A ação protege Lufa, mas causa dor intensa, tremores e pressão na cabeça; ele termina fisicamente debilitado. A cena acrescenta uma aplicação específica da energia dourada, sem confirmar cura, absorção ilimitada, transferência de outros danos ou imunidade. Lufa desperta sem reconhecê-lo, sem resposta dele antes do corte.
+
+<!-- t2-cap11-snaymi-diary -->
+## 2026-12-15 — Capítulo 11 encerrado
+
+Snaymi escolhe arriscar-se para proteger o grupo e, pela primeira vez, executa voluntariamente o pacto com Érebo: 60 segundos de controle corporal, com a contenção descendo um nível, de 4 para 3. O custo narrativo é real: volta exausto, com espasmos e sem poder usar magia naquele momento, embora o minuto restaure os ferimentos anteriores. Syrax, libertada sem exigência de lealdade, decide resgatá-lo; Fernanda e Miku também o ajudam. Snaymi declara que ama Fernanda, sem que o capítulo formalize um namoro. [[Temporada 2/Capítulo 11 - Uma Vingança Fraternal]]

@@ -2,13 +2,13 @@
 id: fernanda-fernanda-linha-do-tempo
 personagem: Fernanda
 tipo: cronologia
-status_canon: "EVENTOS NARRADOS ATÉ CAPÍTULO 10"
+status_canon: "EVENTOS NARRADOS ATÉ CAPÍTULO 11"
 fontes:
   - "E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt"
   - "[[99 - Fontes Originais/Fernanda - Ficha Canônica Consolidada.txt]]"
   - "[[Temporada 2/Capítulo 5 - Explorando opções]]"
 tags: [fernanda, meu-manga]
-revisado_em: 2026-12-11
+revisado_em: 2026-12-15
 ---
 
 # Linha do Tempo
@@ -79,3 +79,8 @@ Ajuda os feridos da vila, carrega Brick com cuidado e protege Riley durante a cr
 ## 2ª temporada, capítulo 10 — Syrax, Rubus e Lufa
 
 Fonte: [[Temporada 2/Capítulo 10 - Quem é você]]. Corta as fixações das correntes de Syrax com a Espada do Rei Caído e mana flamejante, evitando atingir o dragão. Na fortaleza, enfrenta Rubus; prepara bolas de fogo que orbitam ao redor dela para conter as correntes, é desarmada, detona as bolas e usa um disparo flamejante concentrado pelo indicador. O ataque mata Rubus e atravessa o teto. No corte final, Fernanda ampara Lufa, que reconhece Fernanda, e está muito cansada, com pouca mana. A espada não é mostrada de volta às mãos dela.
+
+<!-- t2-cap11-fernanda-timeline -->
+## 2ª temporada, capítulo 11 — fuga e declaração
+
+Protegeu Lufa e levou-a com Miku para fora da fortaleza enquanto Snaymi enfrentava Jamie. Ouviu Érebo anunciar o colapso e, ao falar de Snaymi, agradeceu à entidade; não declarou confiança nem aliança com ela. Miku recebeu energia de Érebo e pôde ajudar na fuga. Reencontrou Snaymi no túnel de Sparrow, pediu que voltasse para o grupo e o amparou. Snaymi declarou que a ama, mas o capítulo não mostra resposta verbal equivalente ou namoro oficial. Ao fechar a fenda, sustentou cuidadosamente o braço esquerdo dele. Termina reunida ao grupo, exausta e ainda com recuperação de mana pendente. [[Temporada 2/Capítulo 11 - Uma Vingança Fraternal]]

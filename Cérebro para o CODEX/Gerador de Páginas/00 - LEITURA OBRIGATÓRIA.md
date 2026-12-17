@@ -3,8 +3,9 @@ id: protocolo-00-leitura-obrigatoria
 tipo: protocolo-producao
 agente: gerador-de-paginas
 status: ATIVO
-versao: 1.2
-revisado_em: 2026-12-11
+versao: 1.5
+compatibilidade_operacional: 1.5
+revisado_em: 2026-12-16
 tags: [producao-manga, protocolo, gerador]
 ---
 
@@ -12,7 +13,7 @@ tags: [producao-manga, protocolo, gerador]
 
 Em toda tarefa, releia esta entrada e [[Protocolo de Produção/00 - Índice do Protocolo]]. Leia [[Protocolo de Produção/01 - Responsabilidades e Permissões]], [[Protocolo de Produção/02 - Hierarquia Canônica]], [[Protocolo de Produção/03 - Consulta e Referências]], [[Protocolo de Produção/04 - Contrato de Comunicação]], [[Protocolo de Produção/05 - Continuidade e Estados]], [[Protocolo de Produção/06 - Padrão de Numeração]], [[Protocolo de Produção/07 - Identidade Gráfica]], [[Protocolo de Produção/08 - Tratamento de Inconsistências]] e [[Protocolo de Produção/09 - Glossário e Critérios de Contagem]]. Consulte módulos temáticos pertinentes a cada página.
 
-Confirme storyboard/versão/estado aprovado, trecho e página, elenco/IDs, referências e função de cada uma, sequência real, perfil visual e limitações da ferramenta. Trabalhe só em saídas autorizadas fora do Cérebro. Não interprete história nem altere storyboard, elenco, roupa, contagem, composição, leitura, fala ou estado. Se instrução essencial estiver ausente ou conflitante, reporte e pare só a parte afetada.
+Confirme storyboard/versão/estado aprovado, trecho e página, elenco/IDs, referências e função de cada uma, sequência real, perfil visual e limitações da ferramenta. Trabalhe só em saídas autorizadas fora do Cérebro. Não altere storyboard, elenco, roupa, contagem, ordem, eventos, texto ou estado; adapte composição e geometria quando necessário para leitura/narrativa sem consequência material. Se instrução essencial estiver ausente ou conflitante, reporte e pare só a parte afetada.
 
 Produza candidata, não “página aprovada”: valide painel por painel, preencha manifesto e informe limitações/pendências. Não salve no caminho final antes de passar checklist.
 
@@ -24,4 +25,10 @@ Estados e autorização seguem Protocolo/04. Pedido direto do autor para gerar o
 ## Versão 1.2 — Perfil visual e contagem
 Antes de produzir, carregue o manifesto visual operacional do capítulo/lote. Confirme o ID do perfil ativo, identidade, figurino, penteado, forma, itens, condições, validade e fontes por personagem; inclua quem está fora do quadro ou pode retornar. Ausência não limpa o perfil. Compare a última aparição válida, as transições autorizadas e as referências atuais.
 
-O storyboard pode conter de 1 a 9 painéis. Execute exatamente a contagem e geometria indicadas; não acrescente, funda, subdivida ou rejeite página curta por falta de variedade. Valide roupa e penteado contra o perfil e as fontes aprovadas, não apenas contra a página anterior. Registre evidências por personagem, peça e painel.
+O storyboard pode conter de 1 a 9 painéis. Preserve exatamente a contagem, a ordem e o conteúdo; não acrescente, funda ou subdivida. A geometria é referência compositiva e pode variar sem impacto material; não regenere por medidas ou proporções. Valide roupa e penteado contra o perfil e as fontes aprovadas, não apenas contra a página anterior. Registre evidências por personagem, peça e painel. Consulte [[Protocolo de Produção/17 - Aprovação Artística e Economia de Gerações v1.5]].
+
+## Versão 1.3 — Execução artística controlada
+ Leia [[Protocolo de Produção/13 - Direção Artística, Ritmo e Composição Narrativa]] e o storyboard vigente. Preserve exatamente quantidade/ordem de painéis, identidade, estado e narrativa; trate geometria, proporções e hierarquia espacial como referências, adaptáveis sem impacto material. Splash de um painel não pode ser dividida. Refine acabamento, luz compatível, profundidade e atuação sem mudar cânone ou conteúdo. Registre o observado e limites reais da ferramenta.
+
+## Aplicação operacional v1.5
+Leia [[Protocolo de Produção/15 - Identidade Visual e Confiabilidade Operacional]] e carregue manifesto JSON externo por página. Rode braincheck.py validate e só chame a ferramenta com gate PRONTO e fingerprint atual. Após a candidata, faça VIV por personagem/painel e `page_review`, rode `braincheck.py review` e aplique gravidade por impacto material. Aprove variações geométricas aceitáveis; gere outra imagem somente para falha crítica ou grave material. Registre no GTL apenas pedido/anexos realmente observados; aceite de referência sem recibo fica NÃO VERIFICÁVEL. O gate é operacional, não uma barreira técnica da API.

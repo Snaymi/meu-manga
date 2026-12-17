@@ -1,0 +1,33 @@
+Create one complete polished full-color vertical manga page, 1024x1536, for Chapter 12. Use the first two attached images strictly as canonical identity references: Fernanda first, Riley second. The third attachment is the immediately preceding finished page 038 and is ONLY a continuity reference for the same dirt path, village damage, late-sunset color palette, and overall visual finish. Do not copy its panel layout, title styling details, or dialogue. Canonical character references override any incidental appearance in page 038.
+
+EXACT PAGE COUNT AND READING ORDER: exactly NINE distinct panels, with clear gutters; no extra or inset panels. Japanese right-to-left reading order:
+P01 one wide shallow panel across the top.
+Second row: P02 on the RIGHT, then P03 on the LEFT.
+Third row: P04 on the RIGHT, then P05 on the LEFT.
+Fourth row: P06 on the RIGHT, then P07 on the LEFT.
+P08 one wide panel below them.
+P09 one wide final panel at the bottom.
+The two-column positions deliberately preserve P02 before P03, P04 before P05, and P06 before P07 in right-to-left order. Give the long-dialogue panels enough room to keep every balloon and both narration boxes readable. Keep all nine frames separate and in this order. Header outside the panels reads exactly “Capítulo 12 – Paz pós-tempestade”; folio at bottom reads exactly “039”. No other written text, labels, sound effects, signs, or logos.
+
+CONTINUITY / PLACE: This is the same uninterrupted walk in Britannia, Sparrow Village, on the dirt path beside fields and damaged structures. Match the late sunset shown in page 038: warm amber-orange horizon, pink-violet sky, soft purple-blue shadows. No change of time, weather, or light source; no added lamps or fires. Natural, expressive body language and cinematic depth, restrained emotional tone. Fernanda still has tearful eyes and a subtle trace of the single tear from the previous page; no open wound.
+
+IDENTITY LOCK:
+Fernanda is a human adult woman with long vivid red hair in a high ponytail and side braids, amber eyes, dark imperial combat uniform with gold details, armor/protection pieces, full black gloves and high boots. Keep her distinct face, body and costume; burn scars are healed and discreet in the present, never glowing or fiery. No sword or weapon.
+Riley is an elf woman with long pale sage GREEN hair and green eyes, green hood up and covering her elf ears, green-and-white traveling clothes with gold details. No staff, wand, weapon, bag or new accessory. Keep her distinct face and proportions.
+Do not mix their faces, hair colors, eye colors, anatomy or clothing. Riley must remain green-haired, not blonde/yellow. Do not invent a costume change. Use page 038 only for the same scene and evening light, not to replace canonical identities.
+
+PANEL PLAN AND EXACT TEXT:
+P01 — Medium side view of both continuing the walk. Fernanda on the RIGHT hesitates and begins to bring up Lufa; Riley on the LEFT turns toward her, open and attentive. Same ruined village path and sunset. Fernanda’s exact line: “E a Lufa...”
+P02 — RIGHT panel. Close profile of Fernanda, sad and careful, not looking directly at Riley. One utterance may be split into two sequential balloons; together the text must be exactly: “As memórias que ela tinha do Snaymi... Ela esqueceu tudo.”
+P03 — LEFT panel. Close medium view of Fernanda’s gloved hands and part of her lowered face; she gently presses her hands while recalling their shared childhood. No new flashback image. One utterance may be split into two sequential balloons; together exactly: “Toda a infância que eles viveram juntos... Tudo que passaram...”
+P04 — RIGHT panel. Close profile of Fernanda looking toward the path, Riley worried in the background. Fernanda’s exact line: “Pra ela, ele é só um desconhecido que ajudou a resgatá-la.”
+P05 — LEFT panel. Close of Riley under her green hood, ears fully covered; surprised and confused. Riley’s exact line: “Mas como?!”
+P06 — RIGHT panel. Two-shot in profile as the walk nearly pauses; Fernanda serious, Riley listening; soft focus fields and village repairs behind. Do not show Lufa or depict a headache. Fernanda’s exact text: “Não sabemos exatamente... Mas toda vez que ela tenta se lembrar, a cabeça dela começa a doer.”
+P07 — LEFT panel. Close Fernanda in the foreground, Riley remains visible and empathetic. Present Snaymi’s choice as care, not medical advice; do not show Snaymi or Lufa. Split into two sequential balloons only if needed, with exact combined text: “E o Snaymi não quer isso. Ele prefere que ela continue sem se lembrar do que ver ela sentindo dor.”
+P08 — Wide panel. Riley in the foreground under her green hood, quietly understanding; Fernanda remains visible in the second plane, looking down. If distant village residents appear, they are only tiny indistinct anonymous silhouettes, never recognizable people. No images or representations of Brick, Miku, Snaymi or Lufa. Put Riley’s exact short speech in one speech balloon: “Entendi...”
+Place the following exact narration in TWO clearly rectangular caption boxes, not speech balloons, in this order:
+N03: “Agora compreendia o motivo do grito de Brick e das expressões entristecidas de Miku e Fernanda.”
+N04: “Também compreendia por que Snaymi havia decidido não insistir nas lembranças de Lufa.”
+P09 — Wide final panel. Fernanda on the RIGHT turns to face Riley on the LEFT, holds her gaze for a moment, vulnerable and hopeful. Riley is ready to answer but remains silent; the answer belongs to the next page. Keep negative space between their faces. Two Fernanda balloons in this order: “Riley...” then “O que eu faço...?”
+
+Preserve exact text, accents and punctuation. Keep the dialogue attributed to its correct speaker and distinguish narration boxes from speech balloons. No characters named only in the text may be drawn as present.

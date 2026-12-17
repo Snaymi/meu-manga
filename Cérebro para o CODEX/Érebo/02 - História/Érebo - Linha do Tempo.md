@@ -9,7 +9,7 @@ fontes:
   - "E:/GitHub/Personal/meu-manga/ROTEIROS PARA MEMORIA/capitulo 36.txt"
   - '[[Érebo/99 - Fontes Originais/Ficha Canônica Consolidada - Érebo.txt]]'
 tags: [erebo, historia, cronologia, meu-manga]
-revisado_em: 2026-12-09
+revisado_em: 2026-12-15
 ---
 
 # Linha do tempo — Érebo
@@ -70,3 +70,7 @@ Merlin e Meliodas revelam a Snaymi, Fernanda e Miku que CAOS criou Érebo. Melio
 
 No subconsciente de Snaymi, recebe uma proposta de pacto que permitiria até sessenta segundos de controle e uma redução do selo ao nível 3. Aceita verbalmente, mas o acordo não é executado. Permanece preso, sem assumir o corpo; o nível 4 é o último selo confirmado. [[Temporada 2/Capítulo 9 - O Terror de um Caçador]]
 
+<!-- t2-cap11-erebo-timeline -->
+## 2ª temporada, capítulo 11 — primeiro minuto do pacto
+
+Snaymi aceitou ceder o corpo por 60 segundos e baixar voluntariamente a contenção do nível 4 para o nível 3. Érebo assumiu o receptáculo, rejeitou a oferta de Jamie de ser seu novo hospedeiro e o torturou com correntes azul-negativas. Usou Unleash the Beast para iniciar o colapso ambiental do Mundo Invertido; a técnica permaneceu ativa depois da devolução do corpo. Avisou Fernanda, Lufa e Miku que a dimensão seria destruída, mas afirmou que não tinha obrigação de ajudá-las. Após Fernanda agradecer, enviou energia a Miku, que a absorveu e voltou à forma humanoide habitual. Devolveu o controle de Snaymi ao completar os 60 segundos. Ao fim, permanece contido no nível 3. [[Temporada 2/Capítulo 11 - Uma Vingança Fraternal]]

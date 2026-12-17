@@ -1,0 +1,42 @@
+{
+  "page": 39,
+  "attempt": 1,
+  "status": "PRONTO",
+  "organizer_fingerprint": "9AF727BF4FE79AF24FF8ABB7C1043B952C8BD4A4E46F5EA241772E8F27B8217A",
+  "execution_copy_fingerprint": "A36DA247E0C57D6B94C83BA349D31DFC4CBC28E987ABFA813E68265C678F7DC8",
+  "sequence_next": 39,
+  "references": [
+    {
+      "id": "R-FERNANDA",
+      "purpose": "IDENTITY",
+      "selected": true,
+      "essential": true,
+      "exists": true,
+      "expected": "9485C44C10D361724847EBB897CABDE6ED6FCC26DE0FA0BA11D5B38E07EE27B9",
+      "actual": "9485C44C10D361724847EBB897CABDE6ED6FCC26DE0FA0BA11D5B38E07EE27B9",
+      "match": true
+    },
+    {
+      "id": "R-RILEY",
+      "purpose": "IDENTITY",
+      "selected": true,
+      "essential": true,
+      "exists": true,
+      "expected": "3B44C582722A831244C46641D25FAFA4D46D252C8757F4046D4889F0F84784F9",
+      "actual": "3B44C582722A831244C46641D25FAFA4D46D252C8757F4046D4889F0F84784F9",
+      "match": true
+    },
+    {
+      "id": "R-P038-CONTINUITY",
+      "purpose": "CONTINUITY",
+      "selected": true,
+      "essential": false,
+      "exists": true,
+      "expected": "1195FB3845E2EF3E40D3CEE0A8FE85591CA9ACEB1AF0C3CD4C3B95F6F97E211E",
+      "actual": "1195FB3845E2EF3E40D3CEE0A8FE85591CA9ACEB1AF0C3CD4C3B95F6F97E211E",
+      "match": true
+    }
+  ],
+  "prepared_prompt_sha256": "56279C821F92B19E40944FE5BD1E03AED0BCCF6EDDAEDAFA79DD8B1FD911C873",
+  "timestamp": "2026-12-16T22:27:47.2046588-03:00"
+}

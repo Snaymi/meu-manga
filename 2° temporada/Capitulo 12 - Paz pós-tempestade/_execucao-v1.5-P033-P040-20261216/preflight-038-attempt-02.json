@@ -1,0 +1,43 @@
+{
+  "page": 38,
+  "attempt": 2,
+  "status": "PRONTO",
+  "fingerprint": "654545BE589735D216EEADC5B5C627011A5BBB5B9769764EA2DEB5FAE40909BB",
+  "sequence_next": 38,
+  "references": [
+    {
+      "id": "R-FERNANDA",
+      "exists": true,
+      "expected": "9485C44C10D361724847EBB897CABDE6ED6FCC26DE0FA0BA11D5B38E07EE27B9",
+      "actual": "9485C44C10D361724847EBB897CABDE6ED6FCC26DE0FA0BA11D5B38E07EE27B9",
+      "match": true
+    },
+    {
+      "id": "R-RILEY",
+      "exists": true,
+      "expected": "3B44C582722A831244C46641D25FAFA4D46D252C8757F4046D4889F0F84784F9",
+      "actual": "3B44C582722A831244C46641D25FAFA4D46D252C8757F4046D4889F0F84784F9",
+      "match": true
+    }
+  ],
+  "edit_target_sha256": "7AF7774CB7B3E1C764EF8073A0C8C605CF5BC87ABC9B6B9B2D7849E592BDCF5C",
+  "prepared_prompt_sha256": "2D1A6F4A2701D78FA355D1941F0ACCEF6C662CB1483CE4C59CAC07BBBD72AFE4",
+  "rejection_reason": "MAJOR continuity and outfit errors in candidate 1",
+  "correction_plan": {
+    "previous_candidate_id": "T2-C12-P038-CAND-01",
+    "severity": "MAJOR",
+    "error": "Luz clara de dia rompe a continuidade do entardecer mostrado na P036; dedos de Fernanda expostos no P04 apesar das luvas completas do uniforme.",
+    "impact": "Material: continuidade ambiental e figurino no detalhe central da ação.",
+    "possible_cause": "O primeiro pedido não fixou a paleta de entardecer nem especificou cobertura integral dos dedos.",
+    "strategy": "Editar a candidata existente, corrigindo apenas a luz para o entardecer rosa/laranja/violeta da P036 e cobrindo os dedos com a luva preta completa.",
+    "protect": [
+      "5 quadros separados",
+      "ordem RTL P01→P02→P03→P04→P05",
+      "header, folio e falas exatas",
+      "identidade/cabelo/olhos/figurino dos dois personagens",
+      "lágrima e cicatriz curada",
+      "sem cajado, arma, toque ou beijo"
+    ]
+  },
+  "timestamp": "2026-12-16T22:18:10.8403085-03:00"
+}

@@ -6,7 +6,7 @@ status_canon: CANÔNICO PRELIMINAR; VISUALMENTE CONFIRMADO; SEGREDO DO AUTOR; PE
 fontes:
   - "[[99 - Fontes Originais/Quem é miku.txt]]"
 tags: [miku, meu-manga]
-revisado_em: 2026-12-11
+revisado_em: 2026-12-15
 ---
 
 # Cérebro narrativo — Miku
@@ -35,11 +35,6 @@ Miku é uma companheira de características felinas cuja primeira aparição oco
 - **TEXTO NA ARTE:** inscrições promocionais sobre as imagens não são, por si, fatos narrativos.
 - **PROPOSTA CRIATIVA:** ideia não aprovada; não consta como fato.
 
-## Continuidade mais recente — capítulo 6
+## Continuidade mais recente — capítulo 11
 
-Miku assistiu às chamas naturais de Fernanda no Espelho de Cinzas; Merlin a impediu de entrar e ela não testou a propriedade do fogo. Consulte [[Temporada 2/Capítulo 6 - Outra Perspectiva]].
-
-<!-- t2-cap10-miku-panel -->
-## Estado no corte do capítulo 10
-
-Miku completa a Forma Selvagem 100% humanoide e, nesta ocorrência, permanece consciente e conduz suas ações. Neutraliza os seguidores do salão, sem mortes individuais confirmadas, e oferece apoio a Snaymi. Duração, custo e estabilidade futura permanecem desconhecidos. [[Temporada 2/Capítulo 10 - Quem é você]]
+Jamie sobrecarregou Miku com energia negativa em velocidade que ela não podia controlar; ela perdeu consciência e controle. Snaymi a acalmou e ela voltou à forma de pequena gata. Mais tarde, absorveu energia enviada por Érebo, recuperou sua forma humanoide e ajudou a fuga. O evento não apaga o controle consciente demonstrado no capítulo 10. [[Temporada 2/Capítulo 11 - Uma Vingança Fraternal]]

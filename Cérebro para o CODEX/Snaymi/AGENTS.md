@@ -8,7 +8,7 @@ Antes de escrever cenas ou modificar informações sobre Snaymi, identifique e c
 
 ## Preservação do cânone
 
-Nunca contradiga informação confirmada sem avisar o autor. Não transforme hipótese em fato, não invente eventos para preencher lacunas, não aumente/diminua poderes, não altere relacionamentos nem cronologia sem aprovação. Preserve nomes. Não trate aparência circunstancial como permanente. Não confunda conhecimento de autor/leitor com o dos personagens. Érebo não é amigo/benfeitor; Assassin Mode não é voluntário; resistência/regeneração não significam imortalidade.
+Nunca contradiga informação confirmada sem avisar o autor. Não transforme hipótese em fato, não invente eventos para preencher lacunas, não aumente/diminua poderes, não altere relacionamentos nem cronologia sem aprovação. Preserve nomes. Não trate aparência circunstancial como permanente. Não confunda conhecimento de autor/leitor com o dos personagens. Érebo não é amigo/benfeitor. Assassin Mode era involuntário antes da união das versões; após a união, o capítulo 11 confirma ativação voluntária. Resistência/regeneração não significam imortalidade.
 
 ## Proteção dos segredos
 
