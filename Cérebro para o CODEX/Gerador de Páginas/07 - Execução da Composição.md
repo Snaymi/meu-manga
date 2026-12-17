@@ -3,9 +3,9 @@ id: protocolo-07-execucao-da-composicao
 tipo: protocolo-producao
 agente: gerador-de-paginas
 status: ATIVO
-versao: 1.5
-compatibilidade_operacional: 1.5
-revisado_em: 2026-12-16
+versao: 1.6
+compatibilidade_operacional: 1.6
+revisado_em: 2026-12-17
 tags: [producao-manga, protocolo, gerador]
 ---
 
@@ -27,4 +27,4 @@ Aceite plantas com qualquer contagem inteira de 1 a 9 painéis narrativos. Execu
 Preserve a hierarquia e a intenção, com a mesma contagem/ordem e a mesma leitura narrativa. A posição e as dimensões das molduras podem variar naturalmente; não exija reprodução geométrica ou gabarito. Splash definida como um painel continua uma unidade. A regra anterior de acionar o contrato antes de adaptação geométrica foi substituída pela flexibilidade v1.5.
 
 ## Gate de execução v1.5
-Execute apenas após PGG PRONTO e fingerprint atual. Preserve quantidade/ordem de painéis, elenco, texto, ações, identidade e estado. Geometria é referência flexível: rejeite somente uma consequência material observada, nunca a diferença numérica isolada. Consulte [[Protocolo de Produção/15 - Identidade Visual e Confiabilidade Operacional]] e [[Protocolo de Produção/17 - Aprovação Artística e Economia de Gerações v1.5]].
+Regra histórica: “PGG PRONTO” não substitui os estados independentes atuais. Na v1.6, execute apenas com `PAGE_READY=true` e fingerprint atual. Preserve quantidade/ordem de painéis, elenco, texto, ações, identidade e estado. Geometria é referência flexível: rejeite somente consequência material observada, nunca diferença numérica isolada. Consulte [[Protocolo de Produção/15 - Identidade Visual e Confiabilidade Operacional]], [[Protocolo de Produção/17 - Aprovação Artística e Economia de Gerações v1.5]] e [[Protocolo de Produção/19 - ASL, VIL e Prontidão Operacional v1.6]].

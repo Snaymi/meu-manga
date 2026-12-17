@@ -3,9 +3,9 @@ id: protocolo-18-validacao-obrigatoria
 tipo: protocolo-producao
 agente: organizador-de-paginas
 status: ATIVO
-versao: 1.5
-compatibilidade_operacional: 1.5
-revisado_em: 2026-12-16
+versao: 1.6
+compatibilidade_operacional: 1.6
+revisado_em: 2026-12-17
 tags: [producao-manga, protocolo, organizador]
 ---
 
@@ -28,3 +28,6 @@ Além da validação por painel, revise a sequência de até cinco páginas disp
 
 ## Pré-handoff v1.4
 Além da revisão narrativa, execute braincheck.py validate no manifesto externo. Corrija IDs, fontes, referências essenciais, âncoras, estado/transição, contagem e hash do pedido; entregue bloqueios e itens NÃO VERIFICÁVEIS ao Gerador. Esta verificação documental não substitui inspeção de imagem posterior. Detalhes: [[Protocolo de Produção/15 - Identidade Visual e Confiabilidade Operacional]].
+
+## Pré-handoff v1.6
+Use o template v1.6 e confira contagem exata de 1–9, `reading_order`, `expected_cast_ids` por painel, texto literal e continuidade. Declare ASL aprovado ou `PENDING_AUTHOR_APPROVAL`; não escolha estilo por inferência. Registre consulta/preparação de referências sem marcar envio. Passe pendências ao pacote sem declarar `PAGE_READY` ou autorizar produção.

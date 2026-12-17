@@ -3,9 +3,9 @@ id: protocolo-07-posicionamento-e-continuidade
 tipo: protocolo-producao
 agente: organizador-de-paginas
 status: ATIVO
-versao: 1.5
-compatibilidade_operacional: 1.5
-revisado_em: 2026-12-16
+versao: 1.6
+compatibilidade_operacional: 1.6
+revisado_em: 2026-12-17
 tags: [producao-manga, protocolo, organizador]
 ---
 
@@ -27,3 +27,6 @@ Cada mudança deve identificar evento e fonte, painel/página da transição, es
 
 ## Estados estruturados v1.4
 Por painel, registre entrada, posição, ação, estado e saída; objetos têm ID, proprietário, estado e localização. Mudança exige evento narrativo e fonte autorizadora. Ausência não encerra estado. O JSON externo é validado pelo PGG descrito em [[Protocolo de Produção/15 - Identidade Visual e Confiabilidade Operacional]].
+
+## Continuidade v1.6
+Declare `expected_cast_ids` em cada painel e `reading_order` igual à sequência aprovada de IDs. Registre lado anatômico e lado projetado na página em campos distintos; ferimento persistente mantém o lado canônico em todos os ângulos. Visibilidade é independente de presença e condição. Característica encoberta recebe justificativa de roupa/enquadramento, sem ser classificada como ausente.

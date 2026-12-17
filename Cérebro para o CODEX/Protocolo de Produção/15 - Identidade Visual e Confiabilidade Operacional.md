@@ -3,15 +3,18 @@ id: protocolo-15-identidade-visual-e-confiabilidade-operacional
 tipo: protocolo-producao
 agente: compartilhado
 status: ATIVO
-versao: 1.5
-revisado_em: 2026-12-16
-compatibilidade_operacional: 1.5
+versao: 1.6
+revisado_em: 2026-12-17
+compatibilidade_operacional: 1.6
 tags: [producao-manga, protocolo, identidade-visual, confiabilidade]
 ---
 
-# Identidade Visual e Confiabilidade Operacional — v1.5
+# Identidade Visual e Confiabilidade Operacional — base v1.5, aplicação v1.6
 
 Esta nota é a fonte única das regras de **Visual Identity Lock (VIL)**, **Reference Binding System (RBS)**, **Pre-Generation Gate (PGG)**, **Generation Trace Log (GTL)**, **Visual Identity Verification (VIV)** e **Generation Efficiency Monitor (GEM)**. Os módulos de Organizador e Gerador remetem a ela e descrevem somente a tarefa própria de cada função. Ela orienta a produção; o validador local executa os critérios que podem ser decididos por dados.
+
+## Aplicação vigente v1.6
+Este módulo conserva a base VIL/RBS/GTL. O ASL independente, a matriz VIL ampliada, o registro em quatro estados de referência e o gate `STRUCTURAL_READY` / `OPERATIONAL_READY` / `PAGE_READY` estão em [[Protocolo de Produção/19 - ASL, VIL e Prontidão Operacional v1.6]]. O resultado `PRONTO` de validação histórica v1.5 não libera chamada em v1.6. Métricas vigentes: [[Protocolo de Produção/21 - Métricas de Produção v1.6]].
 
 ## 1. Fonte de autoridade e escopo
 

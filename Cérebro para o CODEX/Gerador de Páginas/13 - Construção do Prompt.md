@@ -3,9 +3,9 @@ id: protocolo-13-construcao-do-prompt
 tipo: protocolo-producao
 agente: gerador-de-paginas
 status: ATIVO
-versao: 1.5
-compatibilidade_operacional: 1.5
-revisado_em: 2026-12-16
+versao: 1.6
+compatibilidade_operacional: 1.6
+revisado_em: 2026-12-17
 tags: [producao-manga, protocolo, gerador]
 ---
 
@@ -30,3 +30,6 @@ Inclua em bloco compacto a intenção/emoção, foco, acontecimento principal, r
 
 ## Prompt e fingerprint v1.4
 Monte blocos individuais por personagem/painel com ID, perfil, referência, âncoras visíveis, posição, ação, expressão, figurino e estado; preserve texto, contagem, ordem e intenção compositiva do storyboard. Coordenadas e proporções são guias e podem variar sem consequência material. Grave texto preparado/hash no JSON. Se o pedido mudar, refaça PGG e fingerprint. Não chame ferramenta com gate BLOQUEADO.
+
+## Prompt e transmissão v1.6
+Inclua ASL aprovado separado dos blocos VIL de personagem e separe elenco global de `expected_cast_ids` por painel. Prepare `text_items` com fonte literal e superfície visível formatada. Antes da chamada, preserve prompt final em UTF-8 e valide seu hash. Depois, registre texto efetivamente transmitido, hash, IDs e hashes das referências anexadas/transmitidas; esses dados entram no fingerprint. Mudança de ferramenta, modo, prompt ou anexos exige novo `validate`.

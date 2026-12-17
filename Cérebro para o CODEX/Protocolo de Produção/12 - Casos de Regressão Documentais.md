@@ -3,9 +3,9 @@ id: protocolo-casos-de-regressao-documentais
 tipo: protocolo-producao
 agente: compartilhado
 status: ATIVO
-versao: 1.5
-compatibilidade_operacional: 1.5
-revisado_em: 2026-12-16
+versao: 1.6
+compatibilidade_operacional: 1.6
+revisado_em: 2026-12-17
 tags: [producao-manga, protocolo, regressao, auditoria]
 ---
 
@@ -160,3 +160,28 @@ Os cenários A–T são implementados por testes unitários contra as funções 
 | R | T43 | Geometria informativa não impede validação nem progressão da sequência. |
 | S | T44 | Referência canônica essencial insuficiente mantém bloqueio pré-geração. |
 | Robustez | T46–T50 | Booleanos não contam como números, recusa técnica não conta como imagem, aprovação em qualquer tentativa encerra gerações e CLI trata JSON malformado; review CLI permite geometria não material. |
+
+## v1.6 — ASL, entrega, texto e recorrências
+
+Os testes T52–T69 em `ferramentas/test_braincheck_v16.py` usam fixtures temporárias sintéticas inspiradas nos riscos do lote P041–P049. Eles exercitam lógica do manifesto e registros; não geram nem inspecionam pixels.
+
+| Caso | Verificação |
+|---|---|
+| T52 | `STRUCTURAL_READY`, `OPERATIONAL_READY` e `PAGE_READY` são estados independentes. |
+| T53 | Referência essencial indisponível bloqueia prontidão operacional. |
+| T54 | Rota de anexação desconhecida bloqueia prontidão operacional. |
+| T55 | Referência preparada, mas ausente da chamada transmitida, bloqueia execução operacional. |
+| T56 | Aceitação não observada permanece desconhecida sem recibo fabricado. |
+| T57 | Prompt transmitido e referências anexadas alteram fingerprint; mudança após preflight bloqueia. |
+| T58 | ASL ausente, pendente ou incompatível nunca libera a página. |
+| T59 | Personagem fora do elenco planejado para o painel bloqueia estrutura. |
+| T60 | Falha de lateralidade registrada em inspeção VIL bloqueia. |
+| T61 | Marca permanente encoberta e justificada não vira erro automático. |
+| T62 | Conversão Markdown preserva o texto visível e emoji; alteração textual bloqueia. |
+| T63 | Contagem e ordem coincidem com o storyboard. |
+| T64 | Recorrência é contada em páginas distintas por categoria/personagem, sem duplicar eventos na mesma página; aprovações/custos permanecem separados. |
+| T65 | Hash do ASL cobre perfil, versão, controles e IDs de referência; mudança de controle sem novo hash bloqueia prontidão operacional. |
+| T66 | Campos de estado malformados com tipos não hasháveis retornam bloqueios sem derrubar o validador. |
+| T67 | Revisão v1.6 exige categorias de contagem, texto, elenco e renderização ASL. |
+| T68 | Falha em fidelidade textual bloqueia mesmo classificada como severidade menor e impacto não material. |
+| T69 | Rota de referência precisa corresponder ao modo efetivo da ferramenta. |

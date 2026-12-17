@@ -3,8 +3,8 @@ id: protocolo-09-dialogos-e-baloes
 tipo: protocolo-producao
 agente: organizador-de-paginas
 status: ATIVO
-versao: 1.2
-revisado_em: 2026-12-11
+versao: 1.6
+revisado_em: 2026-12-17
 tags: [producao-manga, protocolo, organizador]
 ---
 
@@ -21,3 +21,6 @@ Para cada balão indique ordem, posição, área limpa e cauda apontada ao locut
 Associe cada fala/SFX/cartela/pensamento a tipo, locutor, destinatário quando conhecido, texto literal, origem, ordem de leitura e quadro. Separe orientação emocional de texto a ser impresso somente quando a fonte marcar essa distinção. Comentário editorial e observação de continuidade não são fala nem legenda sem autorização.
 
 Se a fonte inclui emojis, mantenha a convenção corrente até decisão do autor; não remova, acrescente nem transforme automaticamente emoji em arte. Registre dúvida como pendência. Compare texto original e storyboard por ID antes do handoff e do salvamento; qualquer omissão, duplicação, troca de locutor ou alteração literal bloqueia a página.
+
+## Texto estruturado v1.6
+Para cada fala, associe ID, painel, locutor, texto-fonte e superfície visível. Preserve emojis e pontuação. Converta marcadores Markdown em formatação sem imprimir delimitadores; a superfície visível deve corresponder ao texto-fonte após a conversão declarada. Marque notas editoriais e conteúdo não imprimível separadamente. A ordem RTL do storyboard é explícita e não se altera no handoff.

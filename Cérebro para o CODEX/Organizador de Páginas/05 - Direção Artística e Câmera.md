@@ -3,9 +3,9 @@ id: protocolo-05-direcao-artistica-e-camera
 tipo: protocolo-producao
 agente: organizador-de-paginas
 status: ATIVO
-versao: 1.5
-compatibilidade_operacional: 1.5
-revisado_em: 2026-12-16
+versao: 1.6
+compatibilidade_operacional: 1.6
+revisado_em: 2026-12-17
 tags: [producao-manga, protocolo, organizador]
 ---
 
@@ -29,3 +29,6 @@ Uma página inteira de 1 painel ou dois/três painéis grandes pode servir açã
 
 ## Versão 1.3 — Brief visual por página
 O brief curto por página registra intenção, atmosfera, emoção, foco, acontecimento principal, ritmo/tempo, painel dominante, composição, leitura, relação com a página anterior e preparação da seguinte. Escolha câmera e atuação pela função dramática, preserve eixo/olhares e perfil ativo. Use silêncio/espaço negativo sem preenchimento automático. Revalide continuidade nas mudanças de cena/lote, retornos, transformações, close e splash. Checklist e direção por tipo de cena: [[Protocolo de Produção/13 - Direção Artística, Ritmo e Composição Narrativa]].
+
+## ASL v1.6
+Registre ID/versão/hash do ASL somente se o autor aprovou o perfil. O ASL rege acabamento, textura, tipografia e identidade editorial; não restringe intenção, perspectiva, ângulo, enquadramento, pose, câmera, hierarquia ou geometria. Se o perfil estiver pendente, mantenha a pendência explícita no handoff.

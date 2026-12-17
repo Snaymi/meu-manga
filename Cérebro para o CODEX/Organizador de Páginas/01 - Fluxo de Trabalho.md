@@ -3,9 +3,9 @@ id: protocolo-01-fluxo-de-trabalho
 tipo: protocolo-producao
 agente: organizador-de-paginas
 status: ATIVO
-versao: 1.5
-compatibilidade_operacional: 1.5
-revisado_em: 2026-12-16
+versao: 1.6
+compatibilidade_operacional: 1.6
+revisado_em: 2026-12-17
 tags: [producao-manga, protocolo, organizador]
 ---
 
@@ -41,3 +41,6 @@ Antes de fixar páginas, interprete intenção/emoção/foco e planeje a sequên
 
 ## Gate e handoff v1.4
 Antes de entregar ao Gerador, confira que storyboard e manifesto externo identificam cada personagem/perfil e suas referências e estados. Rode o PGG em modo somente leitura e entregue status, fingerprint e pendências; não marque referência como enviada/aceita. Fonte: [[Protocolo de Produção/15 - Identidade Visual e Confiabilidade Operacional]].
+
+## Integração v1.6
+Crie o pacote externo pelo manifesto v1.6. Registre autorização por página, perfil ASL aprovado ou pendência autoral, matriz VIL, elenco esperado por painel, texto visível e estado de cada referência. Não selecione estilo por conta própria. `STRUCTURAL_READY` descreve consistência documental; `OPERATIONAL_READY` e `PAGE_READY` são conferidos pelo Gerador.

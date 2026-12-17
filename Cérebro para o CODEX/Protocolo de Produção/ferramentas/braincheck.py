@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Read-only preflight, review, sequence, and efficiency checks for protocol v1.5."""
+"""Read-only preflight, review, sequence, and efficiency checks for protocol v1.6."""
 from __future__ import annotations
 import argparse
 import hashlib
@@ -9,8 +9,8 @@ import sys
 from pathlib import Path
 from typing import Any
 
-PROTOCOL_VERSION = "1.5"
-COMPATIBLE_PROTOCOL_VERSIONS = {"1.4", PROTOCOL_VERSION}
+PROTOCOL_VERSION = "1.6"
+COMPATIBLE_PROTOCOL_VERSIONS = {"1.4", "1.5", PROTOCOL_VERSION}
 MAX_GENERATION_CALLS_PER_PAGE = 3
 REFERENCE_STATES = (
     "LOCALIZADA", "LIDA", "INSPECIONADA", "SELECIONADA",
@@ -38,6 +38,12 @@ def sha256_file(path: Path) -> str:
 def canonical_json_hash(value: Any) -> str:
     payload = json.dumps(value, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode("utf-8")
     return sha256_bytes(payload)
+
+def asl_profile_payload(asl: dict[str, Any]) -> dict[str, Any]:
+    """Return the stable ASL profile fields covered by its declared fingerprint."""
+    keys = ("profile_id", "version", "compatible_protocol_version", "control_domains", "controls",
+            "style_reference_ids")
+    return {key: asl.get(key) for key in keys}
 
 def _resolve(base_dir: Path, raw_path: Any) -> Path | None:
     if not isinstance(raw_path, str) or not raw_path.strip():
@@ -82,10 +88,6 @@ def _fingerprint_payload(manifest: dict[str, Any]) -> dict[str, Any]:
     for key in ("preflight", "validation", "candidates", "visual_review", "page_review",
                 "trace", "attempts", "generation_policy"):
         data.pop(key, None)
-    request = data.get("request")
-    if isinstance(request, dict):
-        request.pop("transmitted_text", None)
-        request.pop("transmitted_sha256", None)
     return data
 
 def manifest_fingerprint(manifest: dict[str, Any]) -> str:
@@ -110,6 +112,322 @@ def _state_value(record: dict[str, Any], field: str) -> Any:
         return record.get("temporary_state", {}).get(field.split(".", 1)[1])
     return None
 
+
+ASL_CONTROL_DOMAINS = (
+    "line_style", "line_weight_finish", "shading", "contrast", "textures",
+    "palette_color_grading", "lighting", "detail_density", "typography",
+    "speech_bubbles", "headers", "page_numbers", "editorial_identity",
+)
+VIL_REVIEW_CATEGORIES = (
+    "FACE_IDENTITY", "HAIR_COLOR", "EYE_COLOR", "SPECIES_TRAITS",
+    "OUTFIT_ACCESSORIES", "PERMANENT_SCARS", "TEMPORARY_INJURY",
+    "ANATOMICAL_LATERALITY", "FORM_TRANSFORMATION", "PHYSICAL_MAGICAL_STATE",
+)
+
+
+def _visible_markdown_text(source: str) -> str:
+    """Return visible words while preserving Unicode, punctuation, and escaped markers."""
+    text = source.replace(r"\*", "\u0000ASTERISK\u0000").replace(r"\_", "\u0000UNDERSCORE\u0000")
+    text = re.sub(r"(?<!\\)(\*\*|__|~~|`|\*|_)", "", text)
+    return text.replace("\u0000ASTERISK\u0000", "*").replace("\u0000UNDERSCORE\u0000", "_")
+
+
+def _v16_structural_checks(manifest: dict[str, Any]) -> tuple[list[str], list[str]]:
+    """Validate v1.6 fields without inferring visual facts from absent pixels."""
+    invalid: list[str] = []
+    blockers: list[str] = []
+    asl = manifest.get("asl")
+    if not isinstance(asl, dict):
+        invalid.append("campo ASL obrigatório ausente ou inválido")
+        asl = {}
+    domains = asl.get("control_domains")
+    if (not isinstance(domains, list) or any(not isinstance(value, str) for value in domains)
+            or set(domains) != set(ASL_CONTROL_DOMAINS)):
+        invalid.append("ASL.control_domains deve enumerar todos os domínios v1.6")
+    controls = asl.get("controls")
+    if not isinstance(controls, dict) or set(controls) != set(ASL_CONTROL_DOMAINS):
+        invalid.append("ASL.controls deve declarar todos os domínios v1.6")
+    if asl.get("compatible_protocol_version") != PROTOCOL_VERSION:
+        blockers.append("ASL incompatível com o protocolo v1.6")
+    if not isinstance(asl.get("status"), str) or asl.get("status") not in {"PENDING_AUTHOR_APPROVAL", "APPROVED"}:
+        invalid.append("ASL.status deve ser PENDING_AUTHOR_APPROVAL ou APPROVED")
+    style_reference_ids = asl.get("style_reference_ids")
+    if not isinstance(style_reference_ids, list) or any(not isinstance(ref_id, str) for ref_id in style_reference_ids):
+        invalid.append("ASL.style_reference_ids deve ser lista de IDs")
+    if asl.get("status") == "APPROVED" and not style_reference_ids:
+        blockers.append("ASL aprovado sem referências próprias")
+
+    profiles = manifest.get("profiles", [])
+    if isinstance(profiles, list):
+        for profile in profiles:
+            if not isinstance(profile, dict):
+                continue
+            requirements = profile.get("vil_requirements")
+            if (not isinstance(requirements, list) or any(not isinstance(value, str) for value in requirements)
+                    or set(requirements) != set(VIL_REVIEW_CATEGORIES)):
+                invalid.append(f"perfil {profile.get('id', '?')} deve declarar a matriz VIL v1.6")
+
+    panels = manifest.get("panels", [])
+    if isinstance(panels, list):
+        panel_ids = [p.get("id") for p in panels if isinstance(p, dict)]
+        reading_order = manifest.get("reading_order")
+        if not isinstance(reading_order, list) or reading_order != panel_ids:
+            blockers.append("reading_order deve preservar exatamente a ordem dos painéis do storyboard")
+        for panel in panels:
+            if not isinstance(panel, dict):
+                continue
+            panel_id = str(panel.get("id", "?"))
+            expected_cast = panel.get("expected_cast_ids")
+            actual_cast = [member.get("character_id") for member in panel.get("cast", [])
+                           if isinstance(member, dict)] if isinstance(panel.get("cast"), list) else []
+            if not isinstance(expected_cast, list) or any(not isinstance(cid, str) for cid in expected_cast):
+                invalid.append(f"{panel_id}: expected_cast_ids deve ser lista de IDs")
+            elif any(not isinstance(cid, str) for cid in actual_cast):
+                invalid.append(f"{panel_id}: cast deve conter character_id textual")
+            elif set(expected_cast) != set(actual_cast):
+                blockers.append(f"{panel_id}: elenco do painel diverge de expected_cast_ids")
+
+    request = manifest.get("request", {})
+    text_items = request.get("text_items", []) if isinstance(request, dict) else []
+    if not isinstance(text_items, list):
+        invalid.append("request.text_items deve ser lista")
+        text_items = []
+    panel_map = {p.get("id"): p for p in panels
+                 if isinstance(p, dict) and isinstance(p.get("id"), str)} if isinstance(panels, list) else {}
+    refs = manifest.get("references", [])
+    if not isinstance(refs, list):
+        refs = []
+    reference_map = {ref.get("id"): ref for ref in refs if isinstance(ref, dict) and isinstance(ref.get("id"), str)}
+    for ref_id in style_reference_ids if isinstance(style_reference_ids, list) else []:
+        if not isinstance(ref_id, str):
+            continue
+        ref = reference_map.get(ref_id)
+        if not ref or ref.get("purpose") != "STYLE" or ref.get("character_id") is not None:
+            blockers.append(f"ASL deve usar referência STYLE independente de personagem: {ref_id}")
+    for ref in reference_map.values():
+        delivery = ref.get("delivery")
+        if not isinstance(delivery, dict):
+            invalid.append(f"referência {ref.get('id', '?')} requer registro separado de entrega")
+            continue
+        allowed = {
+            "prepared_status": {"PREPARED", "NOT_PREPARED", "UNKNOWN"},
+            "attached_status": {"ATTACHED", "NOT_ATTACHED", "UNKNOWN"},
+            "transmitted_status": {"TRANSMITTED", "NOT_TRANSMITTED", "UNKNOWN"},
+            "tool_acceptance_status": {"ACCEPTED", "REJECTED", "UNKNOWN", "NOT_REPORTED"},
+        }
+        for field, values in allowed.items():
+            value = delivery.get(field)
+            if not isinstance(value, str) or value not in values:
+                invalid.append(f"referência {ref.get('id', '?')}: {field} inválido")
+        if delivery.get("attached_status") == "ATTACHED" and not delivery.get("attachment_evidence"):
+            blockers.append(f"referência {ref.get('id', '?')} marcada anexada sem evidência")
+        if delivery.get("transmitted_status") == "TRANSMITTED" and not delivery.get("transmission_evidence"):
+            blockers.append(f"referência {ref.get('id', '?')} marcada transmitida sem evidência")
+        if delivery.get("tool_acceptance_status") in ("ACCEPTED", "REJECTED") and not delivery.get("acceptance_evidence"):
+            blockers.append(f"referência {ref.get('id', '?')} tem confirmação da ferramenta sem evidência")
+    for index, item in enumerate(text_items, 1):
+        if not isinstance(item, dict):
+            invalid.append(f"request.text_items[{index}] deve ser objeto")
+            continue
+        for field in ("id", "panel_id", "kind", "source_text", "visible_text"):
+            if not isinstance(item.get(field), str):
+                invalid.append(f"request.text_items[{index}] requer {field} textual")
+        if not all(isinstance(item.get(field), str) for field in ("source_text", "visible_text")):
+            continue
+        if _visible_markdown_text(item["source_text"]) != item["visible_text"]:
+            blockers.append(f"texto {item.get('id', index)} diverge da fonte após conversão Markdown")
+        if item["visible_text"] not in str(request.get("prepared_text", "")):
+            blockers.append(f"texto {item.get('id', index)} ausente do pedido preparado")
+        panel_id = item.get("panel_id")
+        panel = panel_map.get(panel_id) if isinstance(panel_id, str) else None
+        speaker_id = item.get("speaker_id")
+        if item.get("kind") == "DIALOGUE":
+            if not isinstance(speaker_id, str) or not speaker_id:
+                blockers.append(f"texto {item.get('id', index)} sem locutor identificado")
+            elif panel is None or speaker_id not in (panel.get("expected_cast_ids") or []):
+                blockers.append(f"texto {item.get('id', index)} atribuído a personagem ausente no painel")
+
+    transmission = request.get("transmission", {}) if isinstance(request, dict) else {}
+    if (not isinstance(transmission, dict) or not isinstance(transmission.get("status"), str)
+            or transmission.get("status") not in {"PENDING", "TRANSMITTED", "FAILED", "UNKNOWN"}):
+        invalid.append("request.transmission.status ausente ou inválido")
+    elif transmission.get("status") == "TRANSMITTED":
+        transmitted_text = request.get("transmitted_text") if isinstance(request, dict) else None
+        transmitted_hash = request.get("transmitted_sha256") if isinstance(request, dict) else None
+        if not isinstance(transmitted_text, str) or transmitted_hash != sha256_bytes(transmitted_text.encode("utf-8")):
+            blockers.append("hash do prompt efetivamente transmitido ausente ou divergente")
+        if not transmission.get("evidence"):
+            blockers.append("prompt marcado como transmitido sem evidência")
+        elif isinstance(transmitted_text, str):
+            for item in text_items:
+                if isinstance(item, dict) and isinstance(item.get("visible_text"), str) \
+                        and item["visible_text"] not in transmitted_text:
+                    blockers.append(f"texto {item.get('id', '?')} ausente do prompt efetivamente transmitido")
+        transmitted_ids = transmission.get("reference_ids")
+        if not isinstance(transmitted_ids, list):
+            invalid.append("request.transmission.reference_ids deve ser lista")
+        elif any(not isinstance(ref_id, str) for ref_id in transmitted_ids):
+            invalid.append("request.transmission.reference_ids deve conter IDs textuais")
+    elif isinstance(request, dict) and (request.get("transmitted_text") is not None or request.get("transmitted_sha256")):
+        blockers.append("prompt transmitido informado enquanto request.transmission não está TRANSMITTED")
+
+    auth = manifest.get("authorization")
+    if not isinstance(auth, dict):
+        invalid.append("campo authorization obrigatório ausente ou inválido")
+    elif not isinstance(auth.get("status"), str) or auth.get("status") not in {"PENDING", "AUTHORIZED"}:
+        invalid.append("authorization.status deve ser PENDING ou AUTHORIZED")
+    return invalid, blockers
+
+
+def _v16_operational_checks(manifest: dict[str, Any]) -> tuple[list[str], list[str]]:
+    """Check whether known tool routes, references, and an approved ASL can support a call."""
+    blockers: list[str] = []
+    not_verifiable: list[str] = []
+    asl = manifest.get("asl", {})
+    if not isinstance(asl, dict) or asl.get("status") != "APPROVED":
+        blockers.append("ASL ainda não foi aprovado pelo autor")
+    else:
+        approval = asl.get("approval", {})
+        if (not isinstance(asl.get("profile_id"), str) or not asl.get("profile_id")
+                or not isinstance(asl.get("version"), str) or not asl.get("version")
+                or not isinstance(asl.get("sha256"), str)
+                or not re.fullmatch(r"[0-9A-Fa-f]{64}", asl.get("sha256", ""))
+                or asl.get("sha256", "").upper() != canonical_json_hash(asl_profile_payload(asl))):
+            blockers.append("ASL aprovado requer profile_id, versão e hash SHA-256")
+        if (not isinstance(approval, dict) or approval.get("status") != "AUTHOR_APPROVED"
+                or not approval.get("evidence")):
+            blockers.append("ASL aprovado sem evidência explícita de aprovação autoral")
+        controls = asl.get("controls", {})
+        if not isinstance(controls, dict) or any(not isinstance(controls.get(key), str)
+                                                 or not controls[key].strip()
+                                                 for key in ASL_CONTROL_DOMAINS):
+            blockers.append("ASL aprovado tem domínio de estilo sem definição")
+        style_ids = asl.get("style_reference_ids", [])
+        raw_refs = manifest.get("references", [])
+        if not isinstance(raw_refs, list):
+            raw_refs = []
+        refs = {ref.get("id"): ref for ref in raw_refs
+                if isinstance(ref, dict) and isinstance(ref.get("id"), str)}
+        if (not isinstance(style_ids, list) or not style_ids
+                or any(not isinstance(ref_id, str) for ref_id in style_ids)):
+            blockers.append("ASL aprovado requer referências visuais próprias")
+        else:
+            for ref_id in style_ids:
+                ref = refs.get(ref_id)
+                if (not ref or ref.get("purpose") != "STYLE" or ref.get("character_id") is not None
+                        or ref.get("active") is not True or ref.get("selected") is not True
+                        or ref.get("essential") is not True or ref.get("deliverability") != "AVAILABLE"):
+                    blockers.append(f"referência ASL inválida ou associada a personagem: {ref_id}")
+
+    tool = manifest.get("tool", {})
+    route = tool.get("reference_route") if isinstance(tool, dict) else None
+    if not isinstance(route, dict) or route.get("status") != "SUPPORTED":
+        blockers.append("rota de anexação de referências não comprovada para a ferramenta/modo atuais")
+    elif (not route.get("route_id") or not route.get("mode")
+          or not isinstance(route.get("evidence"), dict)
+          or not route["evidence"].get("source") or not route["evidence"].get("observed_at")):
+        blockers.append("rota de anexação marcada SUPPORTED sem evidência rastreável")
+    elif not isinstance(tool, dict) or route.get("mode") != tool.get("mode"):
+        blockers.append("rota de anexação não corresponde ao modo atual da ferramenta")
+
+    route_id = route.get("route_id") if isinstance(route, dict) else None
+    request = manifest.get("request", {})
+    transmission = request.get("transmission", {}) if isinstance(request, dict) else {}
+    if isinstance(transmission, dict) and transmission.get("status") == "TRANSMITTED":
+        raw_refs = manifest.get("references", [])
+        if not isinstance(raw_refs, list):
+            raw_refs = []
+        actual_ids = sorted(ref.get("id") for ref in raw_refs
+                            if isinstance(ref, dict) and isinstance(ref.get("id"), str)
+                            and isinstance(ref.get("delivery"), dict)
+                            and ref["delivery"].get("transmitted_status") == "TRANSMITTED")
+        declared_ids = transmission.get("reference_ids", [])
+        if (not isinstance(declared_ids, list) or any(not isinstance(ref_id, str) for ref_id in declared_ids)
+                or sorted(declared_ids) != actual_ids):
+            blockers.append("registro da chamada omite ou inventa referências efetivamente transmitidas")
+        for ref in raw_refs:
+            if not isinstance(ref, dict) or not ref.get("essential") or not ref.get("selected", True):
+                continue
+            delivery = ref.get("delivery", {})
+            if not isinstance(delivery, dict) or delivery.get("attached_status") != "ATTACHED":
+                blockers.append(f"referência essencial {ref.get('id', '?')} foi preparada, mas não anexada à chamada")
+            elif delivery.get("transmitted_status") != "TRANSMITTED":
+                blockers.append(f"referência essencial {ref.get('id', '?')} não foi registrada como transmitida")
+    raw_refs = manifest.get("references", [])
+    if not isinstance(raw_refs, list):
+        raw_refs = []
+    for ref in raw_refs:
+        if not isinstance(ref, dict) or not ref.get("essential") or not ref.get("selected", True):
+            continue
+        ref_id = ref.get("id", "?")
+        if ref.get("deliverability") != "AVAILABLE":
+            blockers.append(f"referência essencial {ref_id} sem rota de entrega disponível")
+        delivery = ref.get("delivery")
+        if not isinstance(delivery, dict) or delivery.get("route_id") != route_id:
+            blockers.append(f"referência essencial {ref_id} sem rota de entrega vinculada")
+        elif delivery.get("prepared_status") != "PREPARED":
+            blockers.append(f"referência essencial {ref_id} não está marcada como preparada")
+
+    auth = manifest.get("authorization", {})
+    page = manifest.get("page_number")
+    if isinstance(auth, dict) and auth.get("status") == "AUTHORIZED":
+        scope = auth.get("scope_pages")
+        if (not auth.get("authorized_by") or not auth.get("evidence")
+                or not isinstance(scope, list) or page not in scope):
+            blockers.append("autorização não comprova autor, evidência e inclusão desta página no escopo")
+    return blockers, not_verifiable
+
+
+def _attach_readiness(result: dict[str, Any], manifest: Any, *, legacy: bool = False) -> dict[str, Any]:
+    structural_blockers = list(result.get("invalid", [])) + list(result.get("blockers", []))
+    structural_ready = not structural_blockers
+    if legacy:
+        result["readiness"] = {
+            "STRUCTURAL_READY": {"status": "READY" if structural_ready else "BLOCKED",
+                                 "blockers": sorted(set(structural_blockers))},
+            "OPERATIONAL_READY": {"status": "NOT_EVALUATED_LEGACY", "blockers": []},
+            "PAGE_READY": {"status": "BLOCKED_LEGACY", "blockers": ["manifesto histórico não libera geração"]},
+        }
+        result["STRUCTURAL_READY"] = structural_ready
+        result["OPERATIONAL_READY"] = False
+        result["PAGE_READY"] = False
+        result["status"] = "VALIDADO_HISTORICO" if structural_ready else "BLOQUEADO"
+        return result
+    if not structural_ready or not isinstance(manifest, dict) or manifest.get("protocol_version") != PROTOCOL_VERSION:
+        result["readiness"] = {
+            "STRUCTURAL_READY": {"status": "BLOCKED", "blockers": sorted(set(structural_blockers))},
+            "OPERATIONAL_READY": {"status": "NOT_EVALUATED", "blockers": []},
+            "PAGE_READY": {"status": "BLOCKED", "blockers": ["estrutura inválida"]},
+        }
+        result["STRUCTURAL_READY"] = False
+        result["OPERATIONAL_READY"] = False
+        result["PAGE_READY"] = False
+        result["status"] = "BLOCKED_STRUCTURAL"
+        return result
+
+    op_blockers, op_unverified = _v16_operational_checks(manifest)
+    op_blockers.extend(result.get("operational_blockers", []))
+    result["not_verifiable"] = sorted(set(result.get("not_verifiable", []) + op_unverified))
+    operational_ready = not op_blockers
+    auth = manifest.get("authorization", {})
+    authorized = isinstance(auth, dict) and auth.get("status") == "AUTHORIZED"
+    page_ready = structural_ready and operational_ready and authorized
+    page_blockers = [] if page_ready else (op_blockers[:] if not operational_ready else ["autorização do autor ainda pendente"])
+    result["readiness"] = {
+        "STRUCTURAL_READY": {"status": "READY", "blockers": []},
+        "OPERATIONAL_READY": {"status": "READY" if operational_ready else "BLOCKED",
+                              "blockers": sorted(set(op_blockers))},
+        "PAGE_READY": {"status": "READY" if page_ready else "BLOCKED",
+                       "blockers": sorted(set(page_blockers))},
+    }
+    result["STRUCTURAL_READY"] = structural_ready
+    result["OPERATIONAL_READY"] = operational_ready
+    result["PAGE_READY"] = page_ready
+    result["operational_blockers"] = sorted(set(op_blockers))
+    result["status"] = ("PAGE_READY" if page_ready else "BLOCKED_OPERATIONAL" if not operational_ready
+                        else "WAITING_AUTHOR_AUTHORIZATION")
+    return result
+
 def _transition_for(transitions: list[dict[str, Any]], *, character_id: str, field: str,
                     before: Any, after: Any, base_dir: Path, object_id: str | None = None) -> bool:
     for event in transitions:
@@ -129,26 +447,31 @@ def _transition_for(transitions: list[dict[str, Any]], *, character_id: str, fie
     return False
 
 def validate_manifest(manifest: Any, base_dir: Path, expected_fingerprint: str | None = None,
-                      compat_v14: bool = False) -> dict[str, Any]:
-    """Validate a v1.5 manifest, or read a v1.4 manifest under v1.5 rules."""
+                      compat_v14: bool = False, compat_v15: bool = False) -> dict[str, Any]:
+    """Validate v1.6 for generation readiness, or inspect an explicitly compatible historical manifest."""
     base_dir = Path(base_dir)
     invalid: list[str] = []
     blockers: list[str] = []
     not_verifiable: list[str] = []
+    operational_blockers: list[str] = []
     if not isinstance(manifest, dict):
-        return {"status": "BLOQUEADO", "invalid": ["raiz JSON deve ser objeto"], "blockers": [],
-                "not_verifiable": [], "fingerprint": None}
+        return _attach_readiness({"status": "BLOQUEADO", "invalid": ["raiz JSON deve ser objeto"], "blockers": [],
+                                  "not_verifiable": [], "fingerprint": None}, manifest)
     required = ("protocol_version", "chapter", "page_number", "storyboard", "panel_count",
                 "roster", "characters", "profiles", "references", "panels", "request", "tool")
     for key in required:
         if key not in manifest:
             invalid.append(f"campo obrigatório ausente: {key}")
     if invalid:
-        return {"status": "BLOQUEADO", "invalid": invalid, "blockers": [], "not_verifiable": [],
-                "fingerprint": manifest_fingerprint(manifest)}
+        return _attach_readiness({"status": "BLOQUEADO", "invalid": invalid, "blockers": [], "not_verifiable": [],
+                                  "fingerprint": manifest_fingerprint(manifest)}, manifest,
+                                 legacy=bool(isinstance(manifest, dict) and (
+                                     (compat_v14 and manifest.get("protocol_version") == "1.4")
+                                     or (compat_v15 and manifest.get("protocol_version") == "1.5"))))
     source_version = manifest.get("protocol_version")
-    if source_version != PROTOCOL_VERSION and not (compat_v14 and source_version == "1.4"):
-        invalid.append(f"manifesto deve usar protocolo {PROTOCOL_VERSION}; use --compat-v1.4 para entrada histórica")
+    is_legacy = (compat_v14 and source_version == "1.4") or (compat_v15 and source_version == "1.5")
+    if source_version != PROTOCOL_VERSION and not is_legacy:
+        invalid.append(f"manifesto deve usar protocolo {PROTOCOL_VERSION}; use a rota explícita de compatibilidade para leitura histórica")
     chapter = manifest.get("chapter")
     if not isinstance(chapter, dict) or not chapter.get("id") or not chapter.get("number") or not chapter.get("season"):
         invalid.append("capítulo requer id, season e number")
@@ -353,7 +676,10 @@ def validate_manifest(manifest: Any, base_dir: Path, expected_fingerprint: str |
         if ref.get("status") == "NÃO VERIFICÁVEL" and not ref.get("acceptance_evidence"):
             not_verifiable.append(f"aceitação da ferramenta para {rid} não verificável; nenhum recibo foi presumido")
         if ref.get("deliverability") == "NOT_AVAILABLE" and ref.get("essential"):
-            blockers.append(f"referência essencial {rid} não pode ser fornecida")
+            if source_version == PROTOCOL_VERSION:
+                operational_blockers.append(f"referência essencial {rid} não pode ser fornecida")
+            else:
+                blockers.append(f"referência essencial {rid} não pode ser fornecida")
         if ref.get("deliverability") == "UNKNOWN":
             not_verifiable.append(f"capacidade de fornecer a referência {rid} não confirmada")
         if purpose in char_purposes and cid in char_by_id:
@@ -660,9 +986,13 @@ def validate_manifest(manifest: Any, base_dir: Path, expected_fingerprint: str |
                 blockers.append("método de correção desconhecido")
 
     fingerprint = manifest_fingerprint(manifest)
+    if source_version == PROTOCOL_VERSION:
+        v16_invalid, v16_blockers = _v16_structural_checks(manifest)
+        invalid.extend(v16_invalid)
+        blockers.extend(v16_blockers)
     if expected_fingerprint and expected_fingerprint.upper() != fingerprint:
         blockers.append("conteúdo mudou após o fingerprint registrado; registre nova pré-validação")
-    return {
+    result = {
         "status": "BLOQUEADO" if invalid or blockers else "PRONTO",
         "invalid": invalid,
         "blockers": sorted(set(blockers)),
@@ -670,8 +1000,15 @@ def validate_manifest(manifest: Any, base_dir: Path, expected_fingerprint: str |
         "fingerprint": fingerprint,
         "policy_version": PROTOCOL_VERSION,
         "source_protocol_version": source_version,
-        "compatibility": "v1.4 interpretado sob critérios v1.5" if source_version == "1.4" and compat_v14 else None,
+        "compatibility": (f"v{source_version} interpretado em modo histórico; geração bloqueada"
+                          if is_legacy else None),
     }
+    if source_version == PROTOCOL_VERSION:
+        result["operational_blockers"] = sorted(set(operational_blockers))
+        return _attach_readiness(result, manifest)
+    if is_legacy:
+        return _attach_readiness(result, manifest, legacy=True)
+    return _attach_readiness(result, manifest)
 
 def validate_visual_review(manifest: Any) -> dict[str, Any]:
     """Check post-generation VIV coverage and recorded decisions, not image pixels."""
@@ -754,6 +1091,83 @@ def validate_visual_review(manifest: Any) -> dict[str, Any]:
             "not_verifiable": sorted(set(not_verifiable))}
 
 
+def validate_vil_review(manifest: Any) -> dict[str, Any]:
+    """Validate explicit v1.6 VIL checks while treating documented occlusion as non-failure."""
+    invalid: list[str] = []
+    blockers: list[str] = []
+    not_verifiable: list[str] = []
+    panels = manifest.get("panels") if isinstance(manifest, dict) else None
+    if not isinstance(panels, list):
+        return {"status": "BLOCKED", "invalid": ["panels inválidos para VIL"],
+                "blockers": [], "not_verifiable": []}
+    expected_pairs = {
+        (str(panel.get("id")), str(member.get("character_id")))
+        for panel in panels if isinstance(panel, dict)
+        for member in panel.get("cast", []) if isinstance(member, dict) and member.get("character_id")
+    }
+    reviews = manifest.get("vil_review")
+    if not isinstance(reviews, list):
+        return {"status": "BLOCKED", "invalid": ["vil_review deve ser lista"],
+                "blockers": [], "not_verifiable": []}
+    seen_pairs: set[tuple[str, str]] = set()
+    valid_results = {"PASS", "FAIL", "NOT_VERIFIABLE", "NOT_APPLICABLE"}
+    valid_visibility = {"VISIBLE", "OCCLUDED", "NOT_IN_FRAME", "NOT_APPLICABLE", "NOT_VERIFIABLE"}
+    for review in reviews:
+        if not isinstance(review, dict) or not review.get("panel_id") or not review.get("character_id"):
+            invalid.append("registro VIL requer panel_id e character_id")
+            continue
+        pair = (str(review["panel_id"]), str(review["character_id"]))
+        if pair in seen_pairs:
+            invalid.append(f"registro VIL duplicado: {pair[0]}/{pair[1]}")
+        seen_pairs.add(pair)
+        if pair not in expected_pairs:
+            blockers.append(f"VIL sem personagem previsto no painel: {pair[0]}/{pair[1]}")
+        checks = review.get("checks")
+        if not isinstance(checks, list):
+            invalid.append(f"VIL {pair[0]}/{pair[1]} requer checks")
+            continue
+        by_category: dict[str, dict[str, Any]] = {}
+        for check in checks:
+            if not isinstance(check, dict):
+                invalid.append(f"VIL {pair[0]}/{pair[1]} contém check inválido")
+                continue
+            category = str(check.get("category", "")).upper()
+            if category not in VIL_REVIEW_CATEGORIES:
+                invalid.append(f"VIL {pair[0]}/{pair[1]} tem categoria inválida: {category or '?'}")
+                continue
+            if category in by_category:
+                invalid.append(f"VIL duplicado: {pair[0]}/{pair[1]}/{category}")
+            by_category[category] = check
+            for field in ("expected", "observed", "evidence"):
+                if not isinstance(check.get(field), str) or not check[field].strip():
+                    invalid.append(f"VIL {pair[0]}/{pair[1]}/{category} requer {field}")
+            visibility, result = check.get("visibility"), check.get("result")
+            if not isinstance(visibility, str) or visibility not in valid_visibility:
+                invalid.append(f"VIL {pair[0]}/{pair[1]}/{category} tem visibility inválida")
+            if not isinstance(result, str) or result not in valid_results:
+                invalid.append(f"VIL {pair[0]}/{pair[1]}/{category} tem result inválido")
+                continue
+            if visibility in {"OCCLUDED", "NOT_IN_FRAME", "NOT_APPLICABLE"}:
+                if result == "FAIL":
+                    invalid.append(f"VIL {pair[0]}/{pair[1]}/{category}: item não visível não pode ser classificado FAIL")
+                if result == "NOT_APPLICABLE" and not check.get("reason"):
+                    invalid.append(f"VIL {pair[0]}/{pair[1]}/{category}: ocultação exige justificativa")
+            if result == "FAIL":
+                blockers.append(f"VIL {pair[0]}/{pair[1]}/{category} diverge do requisito visual esperado")
+            elif result == "NOT_VERIFIABLE":
+                not_verifiable.append(f"VIL {pair[0]}/{pair[1]}/{category} não verificável")
+            elif result == "NOT_APPLICABLE" and not check.get("reason"):
+                invalid.append(f"VIL {pair[0]}/{pair[1]}/{category} NOT_APPLICABLE requer reason")
+        for category in VIL_REVIEW_CATEGORIES:
+            if category not in by_category:
+                invalid.append(f"VIL ausente: {pair[0]}/{pair[1]}/{category}")
+    for pair in sorted(expected_pairs - seen_pairs):
+        invalid.append(f"VIL ausente para painel/personagem {pair[0]}/{pair[1]}")
+    status = "BLOCKED" if invalid or blockers else "NOT_VERIFIABLE" if not_verifiable else "READY"
+    return {"status": status, "invalid": sorted(set(invalid)), "blockers": sorted(set(blockers)),
+            "not_verifiable": sorted(set(not_verifiable))}
+
+
 def validate_page_review(manifest: Any, page_review: Any | None = None) -> dict[str, Any]:
     """Validate page-level narrative/structure checks and treat non-material art variation as informational."""
     invalid: list[str] = []
@@ -784,6 +1198,8 @@ def validate_page_review(manifest: Any, page_review: Any | None = None) -> dict[
         invalid.append("page_review.checks deve ser lista")
         checks = []
     required_categories = {"READING_ORDER", "NARRATIVE", "DIALOGUE_LEGIBILITY", "CONTINUITY"}
+    if manifest.get("protocol_version") == PROTOCOL_VERSION:
+        required_categories |= {"PANEL_COUNT", "TEXT_FIDELITY", "CAST_PRESENCE", "ASL_RENDERING"}
     seen_categories: set[str] = set()
     acceptable_variations = 0
     valid_severity = {"CRITICAL", "MAJOR", "MINOR", "ART_VARIATION", "INFO"}
@@ -817,7 +1233,8 @@ def validate_page_review(manifest: Any, page_review: Any | None = None) -> dict[
                 acceptable_variations += 1
                 informational.append(f"{category}: variação artística aceitável; sem impacto material")
         elif result == "FAIL":
-            identity_categories = {"IDENTITY", "CHARACTER_IDENTITY", "CANONICAL_IDENTITY", "OUTFIT", "CANONICAL_STATE"}
+            identity_categories = {"IDENTITY", "CHARACTER_IDENTITY", "CANONICAL_IDENTITY", "OUTFIT",
+                                  "CANONICAL_STATE", "CAST_PRESENCE", "TEXT_FIDELITY", "READING_ORDER", "PANEL_COUNT"}
             if category == "GEOMETRY" and impact is False:
                 informational.append("GEOMETRY: divergência apenas compositiva; sem consequência material")
                 acceptable_variations += 1
@@ -1136,7 +1553,7 @@ def _print_result(result: dict[str, Any], as_json: bool) -> None:
         print("INFORMATIVO: " + item)
 
 def summarize_metrics(records: list[dict[str, Any]]) -> dict[str, Any]:
-    """Aggregate GTL attempt rows without treating unknown credits as zero."""
+    """Aggregate GTL outcomes, approval stages, and cross-page failure recurrences."""
     started: set[str] = set()
     approved: set[str] = set()
     first_approved: set[str] = set()
@@ -1144,8 +1561,15 @@ def summarize_metrics(records: list[dict[str, Any]]) -> dict[str, Any]:
     manual_pages: set[str] = set()
     visual_pages: set[str] = set()
     failure_pages: dict[str, set[str]] = {}
+    failure_pages_by_character: dict[str, dict[str, set[str]]] = {}
+    recurrence_groups: dict[tuple[str, str], set[str]] = {}
     calls_by_page: dict[str, int] = {}
-    tool_rejections = rejected_candidates = corrections = interventions = recurrences = 0
+    tool_rejections = failed_calls = rejected_candidates = corrections = interventions = 0
+    legacy_recurrence_flags = 0
+    technical_approval_pages: set[str] = set()
+    artistic_reviewed_pages: set[str] = set()
+    author_approval_pages: set[str] = set()
+    candidate_total = candidate_approved = candidate_rejected = 0
     approved_art_variations: set[str] = set()
     blocked_persistent: set[str] = set()
     regeneration_events = 0
@@ -1176,6 +1600,27 @@ def summarize_metrics(records: list[dict[str, Any]]) -> dict[str, Any]:
                 first_approved.add(page_id)
             if row.get("acceptable_art_variation") or row.get("page_review_status") == "PRONTO_COM_VARIACOES_ARTISTICAS":
                 approved_art_variations.add(page_id)
+        approval = row.get("approval", {})
+        approval = approval if isinstance(approval, dict) else {}
+        technical_state = row.get("technical_review_status", approval.get("technical_review"))
+        artistic_state = row.get("artistic_review_status", approval.get("artistic_review"))
+        author_state = row.get("author_approval_status", approval.get("author_approval"))
+        if row.get("outcome") == "APPROVED_TECHNICAL" or technical_state in {"APPROVED", "PASS"}:
+            technical_approval_pages.add(page_id)
+        if artistic_state in {"APPROVED", "PASS", "REJECTED"} or row.get("visual_review_done"):
+            artistic_reviewed_pages.add(page_id)
+        if row.get("outcome") == "APPROVED_AUTHOR" or author_state in {"APPROVED", "AUTHOR_APPROVED"}:
+            author_approval_pages.add(page_id)
+        candidate_events = row.get("candidate_events")
+        if isinstance(candidate_events, list):
+            candidate_total += len(candidate_events)
+            candidate_approved += sum(1 for item in candidate_events if isinstance(item, dict) and item.get("status") == "APPROVED")
+            candidate_rejected += sum(1 for item in candidate_events if isinstance(item, dict) and item.get("status") == "REJECTED")
+        elif isinstance(row.get("candidate_count"), int):
+            candidate_total += max(0, row["candidate_count"])
+            candidate_rejected += max(0, int(row.get("rejected_candidates", 0) or 0))
+            if row.get("outcome") in {"APPROVED", "APPROVED_TECHNICAL", "APPROVED_AUTHOR"}:
+                candidate_approved += 1
         if row.get("outcome") in ("STOP_AUTHOR_DECISION", "BLOCKED_PERSISTENT_FAILURE"):
             blocked_persistent.add(page_id)
         reasons = row.get("regeneration_reason_categories", row.get("failure_categories", []))
@@ -1201,12 +1646,58 @@ def summarize_metrics(records: list[dict[str, Any]]) -> dict[str, Any]:
             visual_pages.add(page_id)
         if row.get("tool_rejected"):
             tool_rejections += 1
+        if row.get("generation_called") and (row.get("tool_rejected") is True
+                or row.get("tool_call_failed") is True
+                or row.get("outcome") in {"TOOL_REJECTED", "CALL_FAILED", "ERROR"}):
+            failed_calls += 1
         rejected_candidates += int(row.get("rejected_candidates", 0) or 0)
         corrections += int(row.get("corrections", 0) or 0)
-        recurrences += int(bool(row.get("recurrence")))
+        legacy_recurrence_flags += int(bool(row.get("recurrence")))
+        failure_events = row.get("failure_events", [])
+        event_categories = {
+            str(event.get("category")).upper() for event in failure_events
+            if isinstance(event, dict) and event.get("category")
+        } if isinstance(failure_events, list) else set()
         for category in row.get("failure_categories", []):
-            failure_pages.setdefault(str(category), set()).add(page_id)
+            normalized_category = str(category).upper()
+            failure_pages.setdefault(normalized_category, set()).add(page_id)
+            if normalized_category not in event_categories:
+                recurrence_groups.setdefault((normalized_category, ""), set()).add(page_id)
+        if isinstance(failure_events, list):
+            for event in failure_events:
+                if not isinstance(event, dict) or not event.get("category"):
+                    continue
+                category = str(event["category"]).upper()
+                character_id = str(event.get("character_id") or "")
+                event_page_id = str(event.get("page_id") or page_id)
+                failure_pages.setdefault(category, set()).add(event_page_id)
+                recurrence_groups.setdefault((category, character_id), set()).add(event_page_id)
+                if character_id:
+                    failure_pages_by_character.setdefault(character_id, {}).setdefault(category, set()).add(event_page_id)
     approved_calls = sum(calls_by_page.get(page, 0) for page in approved)
+    recurrence_details = {
+        f"{category}:{character or 'UNSPECIFIED'}": {
+            "category": category, "character_id": character or None,
+            "distinct_pages": len(pages), "recurrence_count": max(0, len(pages) - 1),
+            "pages": sorted(pages),
+        }
+        for (category, character), pages in sorted(recurrence_groups.items()) if len(pages) > 1
+    }
+    recurrence_categories = {
+        category: {"distinct_pages": len(pages), "recurrence_count": max(0, len(pages) - 1),
+                   "pages": sorted(pages)}
+        for category, pages in sorted(failure_pages.items()) if len(pages) > 1
+    }
+    recurrence_characters = {
+        character: {
+            category: {"distinct_pages": len(pages), "recurrence_count": max(0, len(pages) - 1),
+                       "pages": sorted(pages)}
+            for category, pages in sorted(categories.items()) if len(pages) > 1
+        }
+        for character, categories in sorted(failure_pages_by_character.items())
+        if any(len(pages) > 1 for pages in categories.values())
+    }
+    pages_with_generation = {page for page, count in calls_by_page.items() if count > 0}
     return {
         "attempt_rows": len(records),
         "pages_started": len(started),
@@ -1231,13 +1722,24 @@ def summarize_metrics(records: list[dict[str, Any]]) -> dict[str, Any]:
         "pages_approved_with_acceptable_art_variations": len(approved_art_variations),
         "pages_blocked_by_persistent_relevant_failures": len(blocked_persistent),
         "tool_rejections": tool_rejections,
+        "failed_tool_calls": failed_calls,
         "rejected_candidates": rejected_candidates,
         "corrections": corrections,
         "author_intervention_events": interventions,
         "pages_with_author_intervention": len(manual_pages),
         "failures_by_category_pages": {key: len(value) for key, value in sorted(failure_pages.items())},
         "visual_review_pages": len(visual_pages),
-        "recurrences": recurrences,
+        "recurrences": sum(item["recurrence_count"] for item in recurrence_details.values()),
+        "legacy_recurrence_flags": legacy_recurrence_flags,
+        "recurrences_by_category": recurrence_categories,
+        "recurrences_by_character": recurrence_characters,
+        "cross_page_recurrence_groups": recurrence_details,
+        "pages_approved_technical": len(technical_approval_pages),
+        "pages_reviewed_artistic": len(artistic_reviewed_pages),
+        "pages_approved_author": len(author_approval_pages),
+        "candidates_counted": candidate_total if candidate_total else None,
+        "candidates_approved": candidate_approved if candidate_total else None,
+        "candidates_rejected": candidate_rejected if candidate_total else None,
         "pages_blocked_before_generation": len(blocked),
         "credits_consumed_known": credits,
         "calls_with_credit_unknown": unknown_credit_calls,
@@ -1249,6 +1751,12 @@ def summarize_metrics(records: list[dict[str, Any]]) -> dict[str, Any]:
             "mean_generation_calls_per_approved_page": (
                 approved_calls / len(approved) if approved else None
             ),
+            "approved_pages_per_page_with_generation": (
+                len(approved & pages_with_generation) / len(pages_with_generation) if pages_with_generation else None
+            ),
+            "candidate_approval_yield": (
+                candidate_approved / candidate_total if candidate_total else None
+            ),
             "tool_rejection_per_generation_call": (
                 tool_rejections / sum(1 for row in records if row.get("generation_called"))
                 if any(row.get("generation_called") for row in records) else None
@@ -1257,15 +1765,16 @@ def summarize_metrics(records: list[dict[str, Any]]) -> dict[str, Any]:
                 len(manual_pages) / len(started) if started else None
             ),
         },
-        "note": "Créditos só somam valores observados; taxa sem denominador suficiente é null. Rejeições técnicas pré-geração não contam como imagens geradas sem evidência. Não há cota diária presumida.",
+        "note": "Recorrências são contadas entre páginas distintas por categoria; por personagem exigem failure_events com character_id. Flags legadas são reportadas à parte. Créditos desconhecidos não viram zero, e taxas sem denominador suficiente são null.",
     }
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description="Validador local somente leitura do Protocolo do Mangá v1.5")
+    parser = argparse.ArgumentParser(description="Validador local somente leitura do Protocolo do Mangá v1.6")
     sub = parser.add_subparsers(dest="command", required=True)
     validate = sub.add_parser("validate", help="executa o Pre-Generation Gate de um manifesto JSON")
     validate.add_argument("manifest", type=Path)
     validate.add_argument("--expected-fingerprint", help="fingerprint registrado na pré-validação anterior")
     validate.add_argument("--compat-v1.4", dest="compat_v14", action="store_true", help="interpreta manifesto histórico v1.4 sob as regras v1.5")
+    validate.add_argument("--compat-v1.5", dest="compat_v15", action="store_true", help="valida manifesto v1.5 como histórico; nunca libera geração")
     validate.add_argument("--json", action="store_true", help="saída estruturada")
     sequence = sub.add_parser("sequence", help="inspeciona a sequência numérica sem alterar arquivos")
     sequence.add_argument("route", type=Path)
@@ -1273,6 +1782,7 @@ def main(argv: list[str] | None = None) -> int:
     review = sub.add_parser("review", help="valida VIV e verificações pós-geração já inspecionadas visualmente")
     review.add_argument("manifest", type=Path)
     review.add_argument("--compat-v1.4", dest="compat_v14", action="store_true", help="avalia candidata histórica sem mudar o manifesto-fonte")
+    review.add_argument("--compat-v1.5", dest="compat_v15", action="store_true", help="revisa manifesto v1.5 em modo histórico sem aprovar geração")
     review.add_argument("--candidate-id", help="ID obrigatório para revisão retrospectiva v1.4")
     review.add_argument("--review-overlay", type=Path, help="avaliação v1.5 externa, rastreável e sem alterar histórico")
     review.add_argument("--json", action="store_true", help="saída estruturada")
@@ -1306,11 +1816,24 @@ def main(argv: list[str] | None = None) -> int:
                           "blockers": [], "not_verifiable": []}
             else:
                 result = review_legacy_candidate(manifest, args.manifest, args.candidate_id, args.review_overlay)
+        elif manifest.get("protocol_version") == "1.5" and args.compat_v15:
+            viv = validate_visual_review(manifest)
+            page = validate_page_review(manifest)
+            attempt = validate_attempt_history(manifest.get("trace", [])) if isinstance(manifest.get("trace", []), list) else {
+                "status": "BLOQUEADO", "blockers": ["trace deve ser lista"], "informational": []}
+            blockers = viv.get("blockers", []) + page.get("blockers", []) + attempt.get("blockers", [])
+            invalid = viv.get("invalid", []) + page.get("invalid", [])
+            unverified = viv.get("not_verifiable", []) + page.get("not_verifiable", [])
+            status = "BLOCKED_REVIEW" if blockers or invalid else "REVIEW_NOT_VERIFIABLE" if unverified else "REVIEW_READY_HISTORICAL"
+            result = {"status": status, "invalid": invalid, "blockers": blockers,
+                      "not_verifiable": unverified, "technical_review": "PASS_HISTORICAL" if status == "REVIEW_READY_HISTORICAL" else status,
+                      "artistic_review": "RECORDED" if not invalid else "INCOMPLETE",
+                      "author_approval": "PENDING", "approval_granted": False}
         elif manifest.get("protocol_version") != PROTOCOL_VERSION:
-            result = {"status": "BLOQUEADO", "invalid": [f"protocolo incompatível; esperado {PROTOCOL_VERSION}"],
+            result = {"status": "BLOQUEADO", "invalid": [f"protocolo incompatível; esperado {PROTOCOL_VERSION}; use compatibilidade explícita para leitura histórica"],
                       "blockers": [], "not_verifiable": []}
         else:
-            viv = validate_visual_review(manifest)
+            viv = validate_vil_review(manifest)
             page = validate_page_review(manifest)
             attempt = validate_attempt_history(manifest.get("trace", [])) if isinstance(manifest.get("trace", []), list) else {
                 "status": "BLOQUEADO", "blockers": ["trace deve ser lista"], "informational": []}
@@ -1320,13 +1843,16 @@ def main(argv: list[str] | None = None) -> int:
             informational = page.get("informational", []) + attempt.get("informational", [])
             if page.get("acceptable_art_variations"):
                 informational.append(f"variações artísticas aceitáveis: {page['acceptable_art_variations']}")
-            status = "BLOQUEADO" if blockers or invalid else "NÃO VERIFICÁVEL" if unverified else "PRONTO"
+            status = "BLOCKED_REVIEW" if blockers or invalid else "REVIEW_NOT_VERIFIABLE" if unverified else "REVIEW_READY"
             result = {"status": status, "invalid": invalid, "blockers": blockers,
                       "not_verifiable": unverified, "informational": informational,
-                      "identity_visual_review": viv["status"], "page_review": page["status"],
-                      "attempt_policy": attempt["status"], "approval_granted": False}
+                      "technical_review": "PASS" if status == "REVIEW_READY" else status,
+                      "artistic_review": "RECORDED" if not invalid else "INCOMPLETE",
+                      "author_approval": "PENDING", "identity_visual_review": viv["status"],
+                      "page_review": page["status"], "attempt_policy": attempt["status"],
+                      "approval_granted": False}
         _print_result(result, args.json)
-        return 0 if result["status"] in ("PRONTO", "POTENCIALMENTE APROVÁVEL") else 2
+        return 0 if result["status"] in ("REVIEW_READY", "REVIEW_READY_HISTORICAL", "POTENCIALMENTE APROVÁVEL") else 2
 
     if args.command == "metrics":
         if not args.trace.exists() or not args.trace.is_file():
@@ -1345,13 +1871,15 @@ def main(argv: list[str] | None = None) -> int:
         else:
             for key in ("attempt_rows", "pages_started", "pages_approved", "pages_approved_first_attempt",
                         "generation_calls", "tool_invocations", "calls_with_generation_outcome_unknown",
+                        "failed_tool_calls", "pages_approved_technical", "pages_reviewed_artistic", "pages_approved_author",
                         "additional_generation_calls_justified", "additional_generation_events",
                         "regenerations_by_identity_failure", "regenerations_by_panel_count_failure",
                         "regenerations_by_narrative_failure", "regenerations_exclusively_geometric",
                         "pages_approved_with_acceptable_art_variations",
                         "pages_blocked_by_persistent_relevant_failures",
                         "tool_rejections", "rejected_candidates", "corrections",
-                        "author_intervention_events", "recurrences", "pages_blocked_before_generation",
+                        "author_intervention_events", "recurrences", "legacy_recurrence_flags",
+                        "pages_blocked_before_generation",
                         "credits_consumed_known", "calls_with_credit_unknown"):
                 print(f"{key}: {result[key]}")
             print("rates: " + json.dumps(result["rates"], ensure_ascii=False))
@@ -1371,9 +1899,10 @@ def main(argv: list[str] | None = None) -> int:
                       "blockers": [], "not_verifiable": [], "fingerprint": None}
             _print_result(result, args.json)
             return 3
-        result = validate_manifest(manifest, args.manifest.parent, args.expected_fingerprint, args.compat_v14)
+        result = validate_manifest(manifest, args.manifest.parent, args.expected_fingerprint,
+                                   args.compat_v14, args.compat_v15)
         _print_result(result, args.json)
-        return 0 if result["status"] == "PRONTO" else 2
+        return 0 if result["status"] in ("PAGE_READY", "VALIDADO_HISTORICO") else 2
 
     result = inspect_sequence(args.route)
     _print_result(result, args.json)

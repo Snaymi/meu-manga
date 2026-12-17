@@ -3,9 +3,9 @@ id: protocolo-03-selecao-de-referencias
 tipo: protocolo-producao
 agente: gerador-de-paginas
 status: ATIVO
-versao: 1.5
-compatibilidade_operacional: 1.5
-revisado_em: 2026-12-16
+versao: 1.6
+compatibilidade_operacional: 1.6
+revisado_em: 2026-12-17
 tags: [producao-manga, protocolo, gerador]
 ---
 
@@ -27,3 +27,8 @@ Para cada referência, confirme o personagem e perfil operacional, a peça/forma
 
 ## RBS v1.4
 Confirme ID visual, perfil, finalidade, validade, hash e estados de cada arquivo. Inspeção semântica é distinta do hash; estilo/ambiente não representa identidade. Registre preparada/enviada/aceita somente na etapa observada; sem recibo use NÃO VERIFICÁVEL. Siga [[Protocolo de Produção/15 - Identidade Visual e Confiabilidade Operacional]].
+
+## Entrega de referências v1.6
+Para cada arquivo registre `prepared_status`, `attached_status`, `transmitted_status` e `tool_acceptance_status` separadamente, com hashes e evidências quando observados. Antes da chamada, confirme rota suportada para ferramenta/modo/sessão atual. Referência essencial sem rota conhecida bloqueia `OPERATIONAL_READY`. Após chamada transmitida, referência essencial preparada mas não anexada bloqueia a execução registrada. `UNKNOWN` fica desconhecido.
+
+ASL usa referências `STYLE` próprias, sem vínculo de personagem. Não use automaticamente folhas compostas nem sacrifique referência canônica essencial por um gabarito. Um limite de referências só vale para o contexto em que foi comprovado.

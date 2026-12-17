@@ -3,9 +3,9 @@ id: protocolo-01-fluxo-de-trabalho
 tipo: protocolo-producao
 agente: gerador-de-paginas
 status: ATIVO
-versao: 1.5
-compatibilidade_operacional: 1.5
-revisado_em: 2026-12-16
+versao: 1.6
+compatibilidade_operacional: 1.6
+revisado_em: 2026-12-17
 tags: [producao-manga, protocolo, gerador]
 ---
 
@@ -43,3 +43,6 @@ Antes da geração, reconcilie a intenção/hierarquia, planta e painel dominant
 
 ## PGG v1.5 por página
 Antes de cada chamada, valide o JSON e o fingerprint do pedido/referências; qualquer edição posterior exige nova execução. BLOQUEADO impede operacionalmente a página. Depois, valide visualmente pessoa, figurino, estado, contagem, texto, leitura e continuidade; registre tentativas e limites observáveis no GTL. Geometria só bloqueia se gerar consequência material. Fonte: [[Protocolo de Produção/15 - Identidade Visual e Confiabilidade Operacional]] e [[Protocolo de Produção/17 - Aprovação Artística e Economia de Gerações v1.5]].
+
+## Gate de três estados v1.6
+`STRUCTURAL_READY` confirma o pacote; `OPERATIONAL_READY` confirma ASL aprovado e rota de entrega de referências essenciais; `PAGE_READY` exige ambos e autorização explícita cobrindo a página. Somente `PAGE_READY=true` libera operacionalmente uma chamada. Revalide se prompt, anexo, hash, ferramenta, modo ou escopo mudarem. Depois da geração, registre anexos efetivos, prompt transmitido, recibos disponíveis, inspeção técnica/artística e aprovação autoral em campos separados.

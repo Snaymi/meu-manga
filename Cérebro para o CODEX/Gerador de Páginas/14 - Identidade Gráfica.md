@@ -3,9 +3,9 @@ id: protocolo-14-identidade-grafica
 tipo: protocolo-producao
 agente: gerador-de-paginas
 status: ATIVO
-versao: 1.5
-compatibilidade_operacional: 1.5
-revisado_em: 2026-12-16
+versao: 1.6
+compatibilidade_operacional: 1.6
+revisado_em: 2026-12-17
 tags: [producao-manga, protocolo, gerador]
 ---
 
@@ -20,3 +20,6 @@ Perfil visual declarado guia borda, cabeçalho/título, número, tipografia, pal
 
 ## Versão 1.3 — Luz e atmosfera
 Pode refinar luz, contraste, sombra, reflexo, profundidade, clima e movimento secundário quando compatíveis com storyboard e perfil visual. Efeito de luz não altera cor canônica; clima não troca figurino; partículas decorativas não sugerem poder não autorizado. Preserve moldura, título, numeração, perfil editorial e hierarquia aprovada. Registre alteração técnica observada sem alegar controle que a ferramenta não oferece.
+
+## ASL v1.6
+Renderize conforme o perfil ASL aprovado e referenciado por ID/hash. ASL define superfície artística e componentes editoriais; não impõe painel, proporção, câmera, pose, hierarquia ou repetição. Se não existir ASL aprovado, pare operacionalmente e informe que referências candidatas aguardam escolha autoral. Não usar folha de personagem como ASL automático.

@@ -3,9 +3,9 @@ id: protocolo-05-figurinos-e-equipamentos
 tipo: protocolo-producao
 agente: gerador-de-paginas
 status: ATIVO
-versao: 1.5
-compatibilidade_operacional: 1.5
-revisado_em: 2026-12-16
+versao: 1.6
+compatibilidade_operacional: 1.6
+revisado_em: 2026-12-17
 tags: [producao-manga, protocolo, gerador]
 ---
 
@@ -27,3 +27,6 @@ Valide penteado como componente do visual, não como detalhe descartável. Não 
 
 ## Estado visual v1.4
 Carregue roupa, estrutura do penteado, forma, acessórios, armas, danos e proprietário/localização dos objetos do perfil válido. Alteração requer transição autorizada; ausência não restaura o padrão. Compare peça a peça e registre evidência por painel conforme [[Protocolo de Produção/15 - Identidade Visual e Confiabilidade Operacional]].
+
+## VIL v1.6
+Revise cicatrizes permanentes e ferimentos temporários em campos distintos. Discrimine condição corporal de visibilidade: roupa pode ocultar marca sem removê-la. Acessório/equipamento tem proprietário e estado. Não adicione peça a partir de arte de personagem não vinculada ao perfil vigente.

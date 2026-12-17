@@ -3,9 +3,9 @@ id: protocolo-16-criterios-de-rejeicao
 tipo: protocolo-producao
 agente: gerador-de-paginas
 status: ATIVO
-versao: 1.5
-compatibilidade_operacional: 1.5
-revisado_em: 2026-12-16
+versao: 1.6
+compatibilidade_operacional: 1.6
+revisado_em: 2026-12-17
 tags: [producao-manga, protocolo, gerador]
 ---
 
@@ -31,3 +31,6 @@ Uma contagem válida de 1–9 não é rejeitada por ser curta nem por não cumpr
 
 ## Rejeição e estados v1.5
 Rejeite erros críticos/graves de identidade, roupa, penteado, forma, objeto, texto ou continuidade. Preserve a candidata e associe motivo/tentativa; nunca promova candidata rejeitada a final ou referência canônica. Dado não exposto pela ferramenta é NÃO VERIFICÁVEL. Siga a fonte única [[Protocolo de Produção/15 - Identidade Visual e Confiabilidade Operacional]].
+
+## Estados de decisão v1.6
+Mantenha `STRUCTURAL_READY`, `OPERATIONAL_READY` e `PAGE_READY` distintos. Uma referência essencial sem rota conhecida, ASL pendente ou falta de autorização deixa `PAGE_READY` bloqueado. Em revisão visual, lateralidade, elenco, texto e identidade visivelmente incorretos são falhas; requisito oculto com justificativa não vira falha automática. `review` não aprova arte pelo autor; registre os três estágios separadamente.

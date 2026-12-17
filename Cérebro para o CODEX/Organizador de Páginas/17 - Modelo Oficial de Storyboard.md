@@ -3,13 +3,13 @@ id: protocolo-17-modelo-oficial-de-storyboard
 tipo: protocolo-producao
 agente: organizador-de-paginas
 status: ATIVO
-versao: 1.5
-compatibilidade_operacional: 1.5
-revisado_em: 2026-12-16
+versao: 1.6
+compatibilidade_operacional: 1.6
+revisado_em: 2026-12-17
 tags: [producao-manga, protocolo, organizador]
 ---
 
-# Modelo Oficial de Storyboard — versão 1.5
+# Modelo Oficial de Storyboard — versão 1.6
 Copie para a pasta externa autorizada. Um storyboard por página ou lote explicitamente solicitado. Fonte e autorização são rastreáveis; estados são operacionais, não cânone.
 
 ## A. Identificação e autorização
@@ -77,5 +77,10 @@ Intenção narrativa/emocional: · atmosfera: · objetivo/foco visual: · aconte
 
 Para cada painel, registre enquadramento, altura/ângulo, foco/profundidade, eixo, silhueta/linha de olhar, proporção hierárquica e espaço negativo conforme necessário. Declare sobreposição ou recorte intencional e suas camadas. Se a página for splash, marque **1 painel narrativo único** e descreva como os elementos internos permanecem uma só composição.
 
-## Handoff v1.5
-Mantenha storyboard como fonte narrativa/compositiva e prepare ao lado um JSON por página baseado em [[Protocolo de Produção/ferramentas/manifesto-pagina-v1.5.template.json]]. IDs/perfis/fontes, elenco/posição/ação/estado por painel, transições/objetos e blocos individuais de identidade são estruturados no JSON; não replique fichas completas nem declare envio de referências. Rode o PGG antes do handoff. A revisão pós-geração segue [[Protocolo de Produção/17 - Aprovação Artística e Economia de Gerações v1.5]].
+## Handoff v1.5 — histórico
+Esse modelo permanece para leitura de storyboard histórico e compatibilidade. Não use o template v1.5 em páginas novas. O handoff vigente está na seção v1.6 abaixo; a revisão artística e os limites de geração ainda incorporam a base de [[Protocolo de Produção/17 - Aprovação Artística e Economia de Gerações v1.5]].
+
+## Handoff v1.6
+O JSON por página usa [[Protocolo de Produção/ferramentas/manifesto-pagina-v1.6.template.json]]. Inclua autorização, estado do ASL (ou pendência), matriz VIL, `expected_cast_ids`, ordem, itens de texto visível e entrega separada de cada referência. Liste hashes e rotas somente com dados observados. Não escolha ASL definitivo nem prepare folha de estilo automaticamente.
+
+**Composição permanece livre:** a intenção determina contagem 1–9, geometria, câmera, hierarquia, pose e ritmo. ASL não fixa layout; o Gerador não altera contagem nem ordem.

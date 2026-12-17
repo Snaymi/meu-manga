@@ -1,0 +1,140 @@
+{
+  "protocol_version": "1.6",
+  "chapter": {"id": "PREENCHER", "season": 0, "number": 0, "title": "PREENCHER"},
+  "page_number": 0,
+  "authorization": {
+    "status": "PENDING",
+    "authorized_by": null,
+    "scope_pages": [],
+    "evidence": null
+  },
+  "storyboard": {"id": "PREENCHER", "path": "PREENCHER/storyboard.md", "status": "PENDING_APPROVAL"},
+  "panel_count": 0,
+  "reading_order": [],
+  "roster": [],
+  "characters": [{"id": "PREENCHER-ID", "name": "PREENCHER", "aliases": []}],
+  "profiles": [{
+    "id": "PREENCHER-PERFIL",
+    "character_id": "PREENCHER-ID",
+    "status": "ACTIVE",
+    "valid_from_page": 1,
+    "valid_to_page": null,
+    "form": "PREENCHER",
+    "outfit_id": "PREENCHER",
+    "hairstyle_id": "PREENCHER",
+    "temporary_state": {},
+    "vil_requirements": [
+      "FACE_IDENTITY", "HAIR_COLOR", "EYE_COLOR", "SPECIES_TRAITS", "OUTFIT_ACCESSORIES",
+      "PERMANENT_SCARS", "TEMPORARY_INJURY", "ANATOMICAL_LATERALITY", "FORM_TRANSFORMATION",
+      "PHYSICAL_MAGICAL_STATE"
+    ],
+    "sources": [{"id": "S1", "path": "PREENCHER/fonte-canonica.md", "kind": "CANONICAL", "field": "PREENCHER"}],
+    "anchors": [{"id": "PREENCHER-A1", "text": "TRAÇO CONFIRMADO", "source_id": "S1"}]
+  }],
+  "asl": {
+    "profile_id": null,
+    "version": null,
+    "sha256": null,
+    "status": "PENDING_AUTHOR_APPROVAL",
+    "compatible_protocol_version": "1.6",
+    "control_domains": [
+      "line_style", "line_weight_finish", "shading", "contrast", "textures", "palette_color_grading",
+      "lighting", "detail_density", "typography", "speech_bubbles", "headers", "page_numbers", "editorial_identity"
+    ],
+    "controls": {
+      "line_style": null, "line_weight_finish": null, "shading": null, "contrast": null,
+      "textures": null, "palette_color_grading": null, "lighting": null, "detail_density": null,
+      "typography": null, "speech_bubbles": null, "headers": null, "page_numbers": null,
+      "editorial_identity": null
+    },
+    "style_reference_ids": [],
+    "approval": {"status": "PENDING", "evidence": null}
+  },
+  "references": [{
+    "id": "R1",
+    "path": "PREENCHER/referencia.png",
+    "character_id": "PREENCHER-ID",
+    "profile_id": "PREENCHER-PERFIL",
+    "purpose": "IDENTITY",
+    "active": true,
+    "selected": true,
+    "essential": true,
+    "deliverability": "UNKNOWN",
+    "sha256": "PREENCHER-64-HEX",
+    "status": "PREPARADA PARA ENVIO",
+    "history": ["LOCALIZADA", "LIDA", "INSPECIONADA", "SELECIONADA", "PREPARADA PARA ENVIO"],
+    "inspection": {"status": "PASS", "visual_subject_id": "PREENCHER-ID", "evidence": "INSPEÇÃO REAL"},
+    "delivery": {
+      "route_id": null,
+      "prepared_status": "PREPARED",
+      "attached_status": "NOT_ATTACHED",
+      "attachment_evidence": null,
+      "transmitted_status": "NOT_TRANSMITTED",
+      "transmission_evidence": null,
+      "tool_acceptance_status": "UNKNOWN",
+      "acceptance_evidence": null
+    }
+  }],
+  "panels": [{
+    "id": "P01",
+    "timeline_id": "main",
+    "expected_cast_ids": ["PREENCHER-ID"],
+    "composition": {"type": "LIVRE, CONFORME À INTENÇÃO NARRATIVA"},
+    "cast": [{
+      "character_id": "PREENCHER-ID",
+      "profile_id": "PREENCHER-PERFIL",
+      "reference_ids": ["R1"],
+      "position": "PREENCHER",
+      "action": "PREENCHER",
+      "expression": "PREENCHER",
+      "form": "PREENCHER",
+      "outfit_id": "PREENCHER",
+      "hairstyle_id": "PREENCHER",
+      "temporary_state": {},
+      "prompt_anchor_ids": ["PREENCHER-A1"],
+      "occluded_anchor_ids": [],
+      "occlusion_reason": null
+    }],
+    "objects": [],
+    "transitions": []
+  }],
+  "request": {
+    "prepared_text": "PREENCHER-PROMPT-FINAL",
+    "prepared_sha256": "PREENCHER-64-HEX",
+    "character_blocks": [{"panel_id": "P01", "character_id": "PREENCHER-ID", "text": "PREENCHER", "anchor_ids": ["PREENCHER-A1"]}],
+    "text_items": [{
+      "id": "D1", "panel_id": "P01", "kind": "DIALOGUE", "speaker_id": "PREENCHER-ID",
+      "source_text": "*FALA LITERAL* 😅", "visible_text": "FALA LITERAL 😅"
+    }],
+    "transmitted_text": null,
+    "transmitted_sha256": null,
+    "transmission": {"status": "PENDING", "reference_ids": [], "evidence": null}
+  },
+  "tool": {
+    "name": "PREENCHER-NOME-REAL-DA-FERRAMENTA",
+    "mode": "fresh-image|edit-image",
+    "reference_limit": null,
+    "api_gate_supported": false,
+    "reference_route": {"status": "UNKNOWN", "route_id": null, "mode": null, "evidence": null}
+  },
+  "candidates": [],
+  "final_candidate_id": null,
+  "trace": [],
+  "vil_review": [],
+  "page_review": {
+    "candidate_id": "PREENCHER",
+    "panel_count_expected": 0,
+    "panel_count_observed": 0,
+    "checks": [
+      {"category": "PANEL_COUNT", "expected": "CONTAGEM EXATA", "observed": "PREENCHER", "evidence": "INSPEÇÃO", "severity": "CRITICAL", "result": "PASS"},
+      {"category": "READING_ORDER", "expected": "ORDEM RTL/APROVADA", "observed": "PREENCHER", "evidence": "INSPEÇÃO", "severity": "MAJOR", "result": "PASS"},
+      {"category": "NARRATIVE", "expected": "EVENTOS", "observed": "PREENCHER", "evidence": "COMPARAÇÃO", "severity": "MAJOR", "result": "PASS"},
+      {"category": "TEXT_FIDELITY", "expected": "FALAS LITERAIS", "observed": "PREENCHER", "evidence": "LEITURA VISUAL", "severity": "CRITICAL", "result": "PASS"},
+      {"category": "DIALOGUE_LEGIBILITY", "expected": "TEXTO LEGÍVEL", "observed": "PREENCHER", "evidence": "INSPEÇÃO", "severity": "MAJOR", "result": "PASS"},
+      {"category": "CAST_PRESENCE", "expected": "ELENCO POR PAINEL", "observed": "PREENCHER", "evidence": "INSPEÇÃO", "severity": "CRITICAL", "result": "PASS"},
+      {"category": "CONTINUITY", "expected": "ESTADOS", "observed": "PREENCHER", "evidence": "COMPARAÇÃO", "severity": "MAJOR", "result": "PASS"},
+      {"category": "ASL_RENDERING", "expected": "PERFIL APROVADO", "observed": "PREENCHER", "evidence": "COMPARAÇÃO VISUAL", "severity": "MAJOR", "result": "PASS"}
+    ]
+  },
+  "approval": {"technical_review": "PENDING", "artistic_review": "PENDING", "author_approval": "PENDING"}
+}

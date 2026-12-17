@@ -3,15 +3,15 @@ id: protocolo-00-indice-do-protocolo
 tipo: protocolo-producao
 agente: compartilhado
 status: ATIVO
-versao: 1.5
-compatibilidade_operacional: 1.5
-revisado_em: 2026-12-16
+versao: 1.6
+compatibilidade_operacional: 1.6
+revisado_em: 2026-12-17
 tags: [producao-manga, protocolo, protocolo]
 ---
 
 # Índice do Protocolo de Produção
 
-Versão vigente **1.5**, 2026-12-16. **OBRIGATÓRIA** indica critério de execução; **RECOMENDADA** admite justificativa narrativa.
+Versão vigente **1.6**, 2026-12-17. **OBRIGATÓRIA** indica critério de execução; **RECOMENDADA** admite justificativa narrativa.
 
 ## Portas de entrada
 - [[Organizador de Páginas/00 - LEITURA OBRIGATÓRIA]]: roteiro → storyboard.
@@ -19,7 +19,7 @@ Versão vigente **1.5**, 2026-12-16. **OBRIGATÓRIA** indica critério de execu�
 - [[Protocolo de Produção/11 - Modelo de Manifesto de Referências, Estados e Validação]]: rastreio comum.
 
 ## Módulos
-[[Protocolo de Produção/01 - Responsabilidades e Permissões]] · [[Protocolo de Produção/02 - Hierarquia Canônica]] · [[Protocolo de Produção/03 - Consulta e Referências]] · [[Protocolo de Produção/04 - Contrato de Comunicação]] · [[Protocolo de Produção/05 - Continuidade e Estados]] · [[Protocolo de Produção/06 - Padrão de Numeração]] · [[Protocolo de Produção/07 - Identidade Gráfica]] · [[Protocolo de Produção/08 - Tratamento de Inconsistências]] · [[Protocolo de Produção/09 - Glossário e Critérios de Contagem]] · [[Protocolo de Produção/10 - Controle de Versões]] · [[Protocolo de Produção/13 - Direção Artística, Ritmo e Composição Narrativa]] · [[Protocolo de Produção/14 - Auditoria Visual do Capítulo 11]] · [[Protocolo de Produção/15 - Identidade Visual e Confiabilidade Operacional]] · [[Protocolo de Produção/17 - Aprovação Artística e Economia de Gerações v1.5]].
+[[Protocolo de Produção/01 - Responsabilidades e Permissões]] · [[Protocolo de Produção/02 - Hierarquia Canônica]] · [[Protocolo de Produção/03 - Consulta e Referências]] · [[Protocolo de Produção/04 - Contrato de Comunicação]] · [[Protocolo de Produção/05 - Continuidade e Estados]] · [[Protocolo de Produção/06 - Padrão de Numeração]] · [[Protocolo de Produção/07 - Identidade Gráfica]] · [[Protocolo de Produção/08 - Tratamento de Inconsistências]] · [[Protocolo de Produção/09 - Glossário e Critérios de Contagem]] · [[Protocolo de Produção/10 - Controle de Versões]] · [[Protocolo de Produção/13 - Direção Artística, Ritmo e Composição Narrativa]] · [[Protocolo de Produção/14 - Auditoria Visual do Capítulo 11]] · [[Protocolo de Produção/15 - Identidade Visual e Confiabilidade Operacional]] · [[Protocolo de Produção/17 - Aprovação Artística e Economia de Gerações v1.5]] · [[Protocolo de Produção/19 - ASL, VIL e Prontidão Operacional v1.6]] · [[Protocolo de Produção/21 - Métricas de Produção v1.6]].
 
 A cada tarefa, identifique o papel, confirme a fonte e o escopo autorizados e releia a porta de entrada. Para toda produção, a leitura obrigatória inclui as notas 01–09, 11, 13 e 15, as fichas visuais e as instruções locais de personagens/locais presentes. A nota 10 rege alterações de versão; a nota 12 aplica-se em revisões/regressões; a nota 14 registra a auditoria do Capítulo 11. Módulos especializados são condicionais ao conteúdo da cena; exemplos são consulta, não moldes. Em cada página reavalie as regras pertinentes. O protocolo não é fonte de cânone: autor e fontes narrativas autorizadas prevalecem. Consulte a matriz de leitura na entrada da função. Cada regra compartilhada tem fonte oficial no Protocolo de Produção; notas de Organizador/Gerador apontam sua aplicação operacional e só acrescentam procedimentos próprios. Se houver repetição divergente, reporte e aplique a regra compartilhada enquanto a divergência é resolvida.
 
@@ -42,8 +42,13 @@ Use os estados operacionais definidos no Contrato de Comunicação. Pedido diret
 - A auditoria e seus limites estão em [[Protocolo de Produção/14 - Auditoria Visual do Capítulo 11]] · [[Protocolo de Produção/15 - Identidade Visual e Confiabilidade Operacional]].
 
 ## Versão 1.4 — Identidade visual e confiabilidade operacional (histórico)
-A fonte única do VIL, RBS, PGG, GTL, VIV, GEM, capacidades observadas e gate é [[Protocolo de Produção/15 - Identidade Visual e Confiabilidade Operacional]]. Para produção vigente, leia a revisão v1.5 abaixo.
+A fonte histórica do VIL, RBS, PGG, GTL, VIV, GEM e capacidades observadas é [[Protocolo de Produção/15 - Identidade Visual e Confiabilidade Operacional]]. Na operação atual, aplique essa base junto ao módulo v1.6 abaixo.
 Relatório histórico: [[Protocolo de Produção/16 - Relatório de Implementação v1.4]].
 
 ## Versão 1.5 — Aprovação e economia de gerações
 Identidade/cânone e contagem permanecem rígidos; geometria e composição podem variar sem consequência material. A política de gravidade, revisão, retentativas, compatibilidade v1.4 e métricas é [[Protocolo de Produção/17 - Aprovação Artística e Economia de Gerações v1.5]]. O manifesto v1.5 e braincheck.py integram `page_review`, limite de três imagens e rota compatível somente leitura. Relatório: [[Protocolo de Produção/18 - Relatório de Implementação v1.5]].
+
+## Versão 1.6 — ASL, VIL e prontidão operacional
+O módulo [[Protocolo de Produção/19 - ASL, VIL e Prontidão Operacional v1.6]] separa acabamento artístico de identidade de personagem, preserva toda liberdade compositiva do Organizador e define `STRUCTURAL_READY`, `OPERATIONAL_READY` e `PAGE_READY`. O validador v1.6 usa o manifesto, checkpoint e revisão em `ferramentas`; métricas cruzam páginas e separam revisão técnica, artística e aprovação autoral. Os perfis de ASL permanecem pendentes até decisão expressa do autor. Relatório: [[Protocolo de Produção/20 - Relatório de Implementação v1.6]].
+
+Para interpretações e fórmulas de recorrência, consulte [[Protocolo de Produção/21 - Métricas de Produção v1.6]].

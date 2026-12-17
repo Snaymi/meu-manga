@@ -3,9 +3,9 @@ id: protocolo-17-correcoes-e-regeneracao
 tipo: protocolo-producao
 agente: gerador-de-paginas
 status: ATIVO
-versao: 1.5
-compatibilidade_operacional: 1.5
-revisado_em: 2026-12-16
+versao: 1.6
+compatibilidade_operacional: 1.6
+revisado_em: 2026-12-17
 tags: [producao-manga, protocolo, gerador]
 ---
 
@@ -23,3 +23,6 @@ Ao corrigir roupa ou penteado, use o perfil e as referências vigentes, não a i
 
 ## Correção rastreável v1.5
 Delimite personagem/painel/traço e elementos protegidos; só alegue edição localizada se confirmada pela ferramenta. Se regenerar a página inteira, revalide todos os elementos afetáveis. Preserve rejeitadas e registre método, motivo, reincidência e resultado no GTL. Ver [[Protocolo de Produção/15 - Identidade Visual e Confiabilidade Operacional]].
+
+## Regeneração v1.6
+Registre eventos de falha com categoria, personagem, painel, página e motivo para métricas de recorrência entre páginas. Não gere novamente por variação geométrica aceitável. Antes de nova chamada, revalide prontidão, prompt e rota; depois atualize estados de anexo/transmissão sem inventar recibos. Preserve revisões técnica/artística/autoral independentes.

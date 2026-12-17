@@ -3,9 +3,9 @@ id: protocolo-04-fidelidade-de-identidade
 tipo: protocolo-producao
 agente: gerador-de-paginas
 status: ATIVO
-versao: 1.5
-compatibilidade_operacional: 1.5
-revisado_em: 2026-12-16
+versao: 1.6
+compatibilidade_operacional: 1.6
+revisado_em: 2026-12-17
 tags: [producao-manga, protocolo, gerador]
 ---
 
@@ -25,3 +25,6 @@ Antes de comparar a candidata, recupere o perfil visual ativo do manifesto e com
 
 ## VIV por painel v1.4
 Compare cada pessoa com perfil e âncoras discriminativas vinculados às fontes; registre esperado/observado/evidência/gravidade/resultado. Câmera e iluminação podem ocultar traços sem mudá-los. Os metadados do gate não substituem julgamento visual. Ver [[Protocolo de Produção/15 - Identidade Visual e Confiabilidade Operacional]].
+
+## Matriz VIL v1.6
+Revise separadamente rosto, cor de cabelo, cor dos olhos, traços de espécie, roupa/acessórios, cicatrizes permanentes, ferimentos temporários, lateralidade anatômica, forma/transformação e estado físico/mágico. Para cada requisito indique visibilidade, esperado, observado, evidência e resultado. Traço encoberto pelo enquadramento/roupa recebe justificativa `NOT_APPLICABLE` ou `NOT_VERIFIABLE`; não classifique falta de evidência como discrepância. Uma falha visível se compara à fonte canônica e ao estado da página.

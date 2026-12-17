@@ -3,9 +3,9 @@ id: protocolo-00-leitura-obrigatoria
 tipo: protocolo-producao
 agente: organizador-de-paginas
 status: ATIVO
-versao: 1.5
-compatibilidade_operacional: 1.5
-revisado_em: 2026-12-16
+versao: 1.6
+compatibilidade_operacional: 1.6
+revisado_em: 2026-12-17
 tags: [producao-manga, protocolo, organizador]
 ---
 
@@ -32,5 +32,5 @@ Escolha autonomamente de 1 a 9 painéis por página depois de interpretar a cena
 ## Versão 1.3 — Direção artística obrigatória
 Leia [[Protocolo de Produção/13 - Direção Artística, Ritmo e Composição Narrativa]] antes de paginar. Interprete intenção, emoção, foco, ritmo e sequência antes da contagem; escolha 1–9 sem preferência ou cota. Planeje hierarquia/painel dominante, geometria, câmera e virada, e compare as últimas cinco páginas disponíveis para decidir se uma repetição tem função. Entregue uma justificativa artística breve. Splash é opção legítima; exemplos são repertório, não moldes. Auditoria do capítulo anterior: [[Protocolo de Produção/14 - Auditoria Visual do Capítulo 11]].
 
-## Aplicação operacional v1.5
-Leia [[Protocolo de Produção/15 - Identidade Visual e Confiabilidade Operacional]] e [[Protocolo de Produção/17 - Aprovação Artística e Economia de Gerações v1.5]]. Para cada página, entregue storyboard e manifesto JSON externo com IDs, perfis, fontes/âncoras, elenco por painel, posição, estados, objetos e transições. Escolha 1–9 painéis conforme a narrativa; proporções/coordenadas são referências, não tolerâncias de aprovação. Use a sequência real; não declare referências enviadas. Rode braincheck.py validate e resolva bloqueios documentais. Cérebro permanece somente leitura durante a organização.
+## Aplicação operacional v1.6
+Leia [[Protocolo de Produção/15 - Identidade Visual e Confiabilidade Operacional]], [[Protocolo de Produção/17 - Aprovação Artística e Economia de Gerações v1.5]] e [[Protocolo de Produção/19 - ASL, VIL e Prontidão Operacional v1.6]]. Para cada página, entregue storyboard e manifesto JSON externo v1.6 com IDs, perfis, matriz VIL, referências, ASL, autorização, elenco por painel, texto, estados, objetos e transições. Escolha 1–9 painéis conforme a narrativa. Use a sequência real. Registre separado cada estado de referência; não declare envio sem evidência. Rode `braincheck.py validate` e resolva bloqueios estruturais. ASL fica pendente até aprovação autoral e não limita composição. Cérebro permanece somente leitura durante a organização.

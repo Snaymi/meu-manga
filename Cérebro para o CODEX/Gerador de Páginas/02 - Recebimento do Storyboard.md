@@ -3,9 +3,9 @@ id: protocolo-02-recebimento-do-storyboard
 tipo: protocolo-producao
 agente: gerador-de-paginas
 status: ATIVO
-versao: 1.5
-compatibilidade_operacional: 1.5
-revisado_em: 2026-12-16
+versao: 1.6
+compatibilidade_operacional: 1.6
+revisado_em: 2026-12-17
 tags: [producao-manga, protocolo, gerador]
 ---
 
@@ -25,3 +25,6 @@ Confirme que cada página indica intenção narrativa/emocional, objetivo, acont
 
 ## Recebimento v1.4
 Além do storyboard aprovado, exija manifesto JSON correspondente e coerente com página, elenco, perfis, referências e contagem. Divergência crítica bloqueia só a página dependente até resolução. Aplique [[Protocolo de Produção/15 - Identidade Visual e Confiabilidade Operacional]].
+
+## Recebimento v1.6
+Confirme versão 1.6, autorização/escopo, `reading_order`, `expected_cast_ids` por painel e estado do ASL. Se ASL estiver pendente, a página fica bloqueada operacionalmente até escolha do autor. O storyboard mantém liberdade de geometria, câmera, perspectiva, pose e ritmo.

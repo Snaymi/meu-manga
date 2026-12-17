@@ -3,15 +3,15 @@ id: protocolo-aprovacao-artistica-e-economia-v15
 tipo: protocolo-producao
 agente: compartilhado
 status: ATIVO
-versao: 1.5
-compatibilidade_operacional: 1.5
-revisado_em: 2026-12-16
+versao: 1.6
+compatibilidade_operacional: 1.6
+revisado_em: 2026-12-17
 tags: [producao-manga, aprovacao, identidade-visual, eficiencia]
 ---
 
-# Aprovação Artística e Economia de Gerações — v1.5
+# Aprovação Artística e Economia de Gerações — base v1.5, aplicação v1.6
 
-Esta nota define como avaliar páginas geradas. É a autoridade sobre gravidade, liberdade compositiva e novas tentativas. Para identidade visual, perfis ativos, referências, continuidade e pré-validação, aplique também [[Protocolo de Produção/15 - Identidade Visual e Confiabilidade Operacional]]. A documentação v1.4 permanece como histórico quando não foi atualizada; em conflito, prevalece esta política v1.5.
+Esta nota define gravidade, liberdade compositiva e novas tentativas. Para ASL, VIL ampliada, estados de prontidão e evidência de referência, aplique [[Protocolo de Produção/19 - ASL, VIL e Prontidão Operacional v1.6]]. Mantenha revisão técnica, revisão artística e aprovação autoral separadas. Para os demais mecanismos de identidade e confiabilidade, consulte [[Protocolo de Produção/15 - Identidade Visual e Confiabilidade Operacional]]. A aprovação de composição permanece subordinada à intenção narrativa e à liberdade geométrica.
 
 ## 1. Ordem de prioridade
 

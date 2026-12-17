@@ -3,9 +3,9 @@ id: protocolo-11-modelo-de-manifesto-de-referencias-estados-e-validacao
 tipo: protocolo-producao
 agente: compartilhado
 status: ATIVO
-versao: 1.5
-compatibilidade_operacional: 1.5
-revisado_em: 2026-12-16
+versao: 1.6
+compatibilidade_operacional: 1.6
+revisado_em: 2026-12-17
 tags: [producao-manga, protocolo, protocolo]
 ---
 
@@ -97,7 +97,25 @@ Registre `NÃO VERIFICÁVEL` se a imagem, a fronteira de painel, o texto ou a fo
 ## Campos estruturados v1.4 — histórico
 Manifestos v1.4 permanecem fontes históricas, íntegras e compatíveis sob v1.5. Não reescreva seus campos, hashes ou decisões; use `--compat-v1.4` para validação/leitura nos termos atuais.
 
-## Campos estruturados v1.5
+## Campos estruturados v1.5 — histórico
 Para páginas novas, use um JSON por página fora do Cérebro baseado em [[Protocolo de Produção/ferramentas/manifesto-pagina-v1.5.template.json]]. O JSON é a fonte estruturada única dos dados repetíveis; o storyboard conserva narrativa, ordem e intenção compositiva. Inclua associações RBS, perfis/fontes/âncoras, elenco por painel, estados/transições/objetos, texto e hashes, candidatas, VIV, `page_review`, política de tentativas e GTL. Registre quantidade planejada/observada separadamente da geometria aproximada/observada. Geometria não é tolerância fixa: anote impacto material somente quando afetar conteúdo, ordem ou legibilidade.
 
-Execute `braincheck.py validate` antes da geração e `braincheck.py review` depois de inspecionar a imagem. O validador confere documentos e registros, não pixels. Geometria não material não bloqueia; identidade/cânone e contagem permanecem rígidos. Para compatibilidade de manifesto v1.4, preserve a fonte e crie somente overlay externo rastreável quando uma revisão retrospectiva exigir novos campos.
+Na operação vigente, esse esquema foi substituído pelo modelo v1.6 abaixo. Use o template v1.5 somente para leitura histórica em modo de compatibilidade; ele nunca libera geração. Para compatibilidade de manifesto v1.4, preserve a fonte e crie somente overlay externo rastreável quando uma revisão retrospectiva exigir novos campos.
+
+## Campos estruturados v1.6 — vigente
+
+Para páginas novas, use [[Protocolo de Produção/ferramentas/manifesto-pagina-v1.6.template.json]]. O storyboard mantém intenção, ritmo, contagem e liberdade compositiva. O manifesto externo mantém:
+
+- `authorization`: estado, autor, páginas do escopo e evidência;
+- `asl`: perfil/versionamento/hash, domínios de estilo, referências `STYLE` independentes e aprovação autoral; valores pendentes bloqueiam `OPERATIONAL_READY`;
+- `profiles[].vil_requirements`: dez verificações de identidade/estado por personagem, incluindo lateralidade anatômica;
+- `panels[].expected_cast_ids` e `reading_order`: elenco de cada painel e ordem aprovada;
+- `references[].delivery`: estados distintos de preparação, anexação, transmissão e confirmação, cada qual com evidência própria;
+- `tool.reference_route`: capacidade de anexação ligada à ferramenta/modo e evidência datada; limite numérico só se comprovado no contexto;
+- `request.text_items`: fonte, superfície visível Markdown, painel, tipo e locutor; `request.transmission` registra prompt e referências transmitidos;
+- `vil_review` e `page_review`: visibilidade, resultado e evidência visual. Oclusão/corte requer justificativa e não vira falha automática;
+- `approval`: revisão técnica, revisão artística e aprovação autoral independentes.
+
+O resultado de `validate` expõe `STRUCTURAL_READY`, `OPERATIONAL_READY` e `PAGE_READY`. Os campos de prontidão não são substitutos de inspeção visual nem de decisão autoral. O `PAGE_READY` exige autorização explícita que inclua a página. O estado de aceitação da ferramenta fica `UNKNOWN` quando não houver recibo; nunca invente confirmação.
+
+O fingerprint inclui conteúdo efetivamente transmitido e IDs/hashes/estados de referências anexadas. Faça novo preflight se o prompt ou os anexos mudarem. O checkpoint externo usa [[Protocolo de Produção/ferramentas/checkpoint-pagina-v1.6.template.json]]; a inspeção usa [[Protocolo de Produção/ferramentas/revisao-candidata-v1.6.template.json]]. Compatibilidade v1.4/v1.5 é somente leitura e sempre retorna `PAGE_READY` falso.

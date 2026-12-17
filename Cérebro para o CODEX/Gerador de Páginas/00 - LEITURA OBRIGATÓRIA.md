@@ -3,9 +3,9 @@ id: protocolo-00-leitura-obrigatoria
 tipo: protocolo-producao
 agente: gerador-de-paginas
 status: ATIVO
-versao: 1.5
-compatibilidade_operacional: 1.5
-revisado_em: 2026-12-16
+versao: 1.6
+compatibilidade_operacional: 1.6
+revisado_em: 2026-12-17
 tags: [producao-manga, protocolo, gerador]
 ---
 
@@ -30,5 +30,5 @@ O storyboard pode conter de 1 a 9 painéis. Preserve exatamente a contagem, a or
 ## Versão 1.3 — Execução artística controlada
  Leia [[Protocolo de Produção/13 - Direção Artística, Ritmo e Composição Narrativa]] e o storyboard vigente. Preserve exatamente quantidade/ordem de painéis, identidade, estado e narrativa; trate geometria, proporções e hierarquia espacial como referências, adaptáveis sem impacto material. Splash de um painel não pode ser dividida. Refine acabamento, luz compatível, profundidade e atuação sem mudar cânone ou conteúdo. Registre o observado e limites reais da ferramenta.
 
-## Aplicação operacional v1.5
-Leia [[Protocolo de Produção/15 - Identidade Visual e Confiabilidade Operacional]] e carregue manifesto JSON externo por página. Rode braincheck.py validate e só chame a ferramenta com gate PRONTO e fingerprint atual. Após a candidata, faça VIV por personagem/painel e `page_review`, rode `braincheck.py review` e aplique gravidade por impacto material. Aprove variações geométricas aceitáveis; gere outra imagem somente para falha crítica ou grave material. Registre no GTL apenas pedido/anexos realmente observados; aceite de referência sem recibo fica NÃO VERIFICÁVEL. O gate é operacional, não uma barreira técnica da API.
+## Aplicação operacional v1.6
+Leia [[Protocolo de Produção/15 - Identidade Visual e Confiabilidade Operacional]], [[Protocolo de Produção/17 - Aprovação Artística e Economia de Gerações v1.5]] e [[Protocolo de Produção/19 - ASL, VIL e Prontidão Operacional v1.6]]. Carregue manifesto JSON v1.6 por página e só inicie chamada com `PAGE_READY=true` e fingerprint atual. Inspecione a candidata, registre VIL por requisito/personagem/painel e `page_review`, rode `braincheck.py review` e mantenha revisão técnica, artística e aprovação autoral separadas. ASL precisa de aprovação autoral; não restringe geometria ou composição. Registre por referência preparada/anexada/transmitida/aceita somente o estado com evidência. O validador lê registros; não inspeciona pixels nem impõe bloqueio técnico à ferramenta.

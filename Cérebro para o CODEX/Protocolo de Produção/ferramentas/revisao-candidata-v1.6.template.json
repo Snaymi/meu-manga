@@ -1,0 +1,16 @@
+{
+  "protocol_version": "1.6",
+  "candidate_id": "PREENCHER",
+  "candidate_path": "PREENCHER/candidata.png",
+  "candidate_sha256": "PREENCHER-64-HEX",
+  "manifest_sha256": "PREENCHER-64-HEX",
+  "inspected_by": "PREENCHER",
+  "inspected_at": "PREENCHER-ISO-8601",
+  "technical_review": "PENDING",
+  "artistic_review": "PENDING",
+  "author_approval": "PENDING",
+  "vil_review": [],
+  "page_review": {"panel_count_expected": 0, "panel_count_observed": 0, "checks": []},
+  "limits": [],
+  "approval_granted": false
+}

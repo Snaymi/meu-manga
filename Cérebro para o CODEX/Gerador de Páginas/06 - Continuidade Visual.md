@@ -3,9 +3,9 @@ id: protocolo-06-continuidade-visual
 tipo: protocolo-producao
 agente: gerador-de-paginas
 status: ATIVO
-versao: 1.5
-compatibilidade_operacional: 1.5
-revisado_em: 2026-12-16
+versao: 1.6
+compatibilidade_operacional: 1.6
+revisado_em: 2026-12-17
 tags: [producao-manga, protocolo, gerador]
 ---
 
@@ -27,3 +27,6 @@ Antes de validar, confirme o status do personagem (visível, fora de quadro, for
 
 ## Ledger v1.4
 Recupere perfil ativo mesmo após ausência e carregue estado de entrada/saída e propriedade de objetos entre painéis. Mude apenas com evento/fonte registrada; erro em página anterior não atualiza cânone. O PGG verifica os dados e o GTL registra a tentativa: [[Protocolo de Produção/15 - Identidade Visual e Confiabilidade Operacional]].
+
+## Continuidade v1.6
+Compare estado por personagem/painel e confirme `expected_cast_ids`; não replique o elenco global em todo painel. Lateralidade anatômica e posição no quadro são referências distintas. Compare transformação, ferimento e estado mágico com a transição autorizada; ausência de um traço fora do enquadramento recebe justificativa, sem apagar o estado persistente.

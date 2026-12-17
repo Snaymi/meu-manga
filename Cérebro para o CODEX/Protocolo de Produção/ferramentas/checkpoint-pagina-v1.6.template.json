@@ -1,0 +1,18 @@
+{
+  "protocol_version": "1.6",
+  "page_id": "PREENCHER",
+  "preflight_fingerprint": null,
+  "STRUCTURAL_READY": "PENDING",
+  "OPERATIONAL_READY": "PENDING",
+  "PAGE_READY": "PENDING",
+  "generation_started": false,
+  "reference_delivery": [],
+  "prompt_transmission": {"status": "PENDING", "sha256": null, "evidence": null},
+  "candidate_id": null,
+  "candidate_sha256": null,
+  "technical_review": "PENDING",
+  "artistic_review": "PENDING",
+  "author_approval": "PENDING",
+  "blockers": [],
+  "not_verifiable": []
+}

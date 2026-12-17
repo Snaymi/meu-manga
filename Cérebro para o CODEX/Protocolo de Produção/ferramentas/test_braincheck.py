@@ -100,7 +100,7 @@ class BrainCheckRegressions(unittest.TestCase):
         return doc
 
     def result(self, doc, expected=None):
-        return bc.validate_manifest(doc, self.base, expected)
+        return bc.validate_manifest(doc, self.base, expected, compat_v15=True)
 
     def assert_blocked(self, doc, fragment=None):
         result = self.result(doc)
@@ -111,7 +111,8 @@ class BrainCheckRegressions(unittest.TestCase):
 
     def assert_ready(self, doc):
         result = self.result(doc)
-        self.assertEqual(result["status"], "PRONTO", result)
+        self.assertEqual(result["status"], "VALIDADO_HISTORICO", result)
+        self.assertFalse(result["PAGE_READY"])
         return result
 
     def page_review_fixture(self, expected=5, observed=5):
@@ -248,9 +249,10 @@ class BrainCheckRegressions(unittest.TestCase):
     def test_T40_O_manifesto_v14_integro_e_compativel(self):
         doc = self.base_manifest()
         doc["protocol_version"] = "1.4"
-        self.assertEqual(bc.validate_manifest(doc, self.base)["status"], "BLOQUEADO")
+        self.assertEqual(bc.validate_manifest(doc, self.base)["status"], "BLOCKED_STRUCTURAL")
         result = bc.validate_manifest(doc, self.base, compat_v14=True)
-        self.assertEqual(result["status"], "PRONTO", result)
+        self.assertEqual(result["status"], "VALIDADO_HISTORICO", result)
+        self.assertFalse(result["PAGE_READY"])
         self.assertIn("v1.4", result["compatibility"])
 
     def test_T41_P_corte_de_conteudo_essencial_rejeita_pelo_impacto_narrativo(self):
@@ -351,9 +353,9 @@ class BrainCheckRegressions(unittest.TestCase):
         path.write_text(json.dumps(doc), encoding="utf-8")
         output = io.StringIO()
         with redirect_stdout(output):
-            code = bc.main(["review", str(path), "--json"])
+            code = bc.main(["review", str(path), "--compat-v1.5", "--json"])
         self.assertEqual(code, 0, output.getvalue())
-        self.assertIn('"status": "PRONTO"', output.getvalue())
+        self.assertIn('"status": "REVIEW_READY_HISTORICAL"', output.getvalue())
 
     def test_T01_troca_referencias_Fernanda_Miku(self):
         doc = self.base_manifest()
@@ -410,7 +412,7 @@ class BrainCheckRegressions(unittest.TestCase):
         profile = bc.resolve_active_profile(doc["profiles"], "RYO", 16)
         self.assertIsNotNone(profile)
         self.assertEqual(profile["id"], "RYO-P1")
-        self.assertEqual(self.assert_ready(doc)["status"], "PRONTO")
+        self.assertEqual(self.assert_ready(doc)["status"], "VALIDADO_HISTORICO")
 
     def test_T06_Fernanda_muda_roupa_e_penteado_sem_evento(self):
         doc = self.base_manifest()

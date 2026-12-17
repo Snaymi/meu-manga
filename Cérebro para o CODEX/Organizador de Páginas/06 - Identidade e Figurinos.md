@@ -3,9 +3,9 @@ id: protocolo-06-identidade-e-figurinos
 tipo: protocolo-producao
 agente: organizador-de-paginas
 status: ATIVO
-versao: 1.5
-compatibilidade_operacional: 1.5
-revisado_em: 2026-12-16
+versao: 1.6
+compatibilidade_operacional: 1.6
+revisado_em: 2026-12-17
 tags: [producao-manga, protocolo, organizador]
 ---
 
@@ -31,3 +31,6 @@ Quando existirem várias combinações de roupa/penteado no mesmo capítulo, atr
 
 ## VIL/RBS v1.4
 Derive âncoras e perfis ativos das fontes já existentes, preserve identidade permanente e aparência por intervalo, e associe referências por finalidade/personagem/perfil. Não crie uma ficha canônica paralela nem transforme inferência em fato. Campos e validação: [[Protocolo de Produção/15 - Identidade Visual e Confiabilidade Operacional]].
+
+## Matriz VIL v1.6
+Para cada painel/personagem, declare expectativas para rosto, cor de cabelo, cor dos olhos, traços de espécie, figurino/acessórios, cicatrizes permanentes, ferimentos temporários, lateralidade anatômica, forma/transformação e estado físico/mágico. Registre o que deve estar visível. Se roupa ou enquadramento ocultar a característica, anote motivo de visibilidade; ocultação não é falha automática. Separe lado anatômico do lado em tela.

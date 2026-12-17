@@ -3,9 +3,9 @@ id: protocolo-15-validacao-painel-por-painel
 tipo: protocolo-producao
 agente: gerador-de-paginas
 status: ATIVO
-versao: 1.5
-compatibilidade_operacional: 1.5
-revisado_em: 2026-12-16
+versao: 1.6
+compatibilidade_operacional: 1.6
+revisado_em: 2026-12-17
 tags: [producao-manga, protocolo, gerador]
 ---
 
@@ -32,3 +32,6 @@ Valide também hierarquia e área relativa, intenção, leitura, geometria irreg
 
 ## Evidência v1.5
 Registre VIV por personagem/painel e `page_review` por candidata. Bloqueie identidade/cânone, contagem exata e falhas narrativas ou de legibilidade materiais; aceite desvios geométricos sem consequência. A conformidade dos metadados não prova identidade dos pixels; característica oculta pela câmera requer justificativa, não rejeição automática. Siga [[Protocolo de Produção/15 - Identidade Visual e Confiabilidade Operacional]] e [[Protocolo de Produção/17 - Aprovação Artística e Economia de Gerações v1.5]].
+
+## Revisão v1.6
+Preencha matriz VIL para cada par painel/personagem e verifique rosto, cabelo/olhos, espécie, roupa/acessórios, marcas permanentes, ferimentos temporários, lateralidade, forma e estado. Registre o que está visível e o que está oculto com evidência. `page_review` inclui contagem, ordem RTL, narrativa, texto literal, elenco por painel, continuidade e renderização ASL. A ferramenta não inspeciona pixels automaticamente. Registre decisão técnica, avaliação artística e aprovação autoral separadamente.

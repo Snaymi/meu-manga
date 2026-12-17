@@ -3,9 +3,9 @@ id: protocolo-19-limitacoes-e-metodos-alternativos
 tipo: protocolo-producao
 agente: gerador-de-paginas
 status: ATIVO
-versao: 1.5
-compatibilidade_operacional: 1.5
-revisado_em: 2026-12-16
+versao: 1.6
+compatibilidade_operacional: 1.6
+revisado_em: 2026-12-17
 tags: [producao-manga, protocolo, gerador]
 ---
 
@@ -22,3 +22,6 @@ Compare conceitualmente fidelidade, consistência, chamadas e trabalho operacion
 
 ## Limitações documentadas v1.4
 Não presuma limite de referências, recibo, controle localizado ou consumo de créditos se não expostos pela ferramenta. Diferencie capacidade não verificada de falha real. Sem gate técnico suportado, aplique PGG operacional e registre fingerprint/limites. Fonte: [[Protocolo de Produção/15 - Identidade Visual e Confiabilidade Operacional]].
+
+## Rota e limites v1.6
+Registre a capacidade para ferramenta, modo e sessão atuais, com fonte e data observadas. Um route `UNKNOWN` bloqueia prontidão operacional para referências essenciais. `reference_limit: null` não significa limite universal; não use a antiga observação de cinco caminhos como regra do modelo. Não afirme aceitação de imagens sem confirmação. Métodos alternativos continuam hipótese até autorização e teste em escopo próprio; esta implementação não testou nem iniciou geração.
